@@ -1,4 +1,5 @@
-import { deleteVoid, getJson, postJson, putVoid } from "./http";
+import type { AuthUser } from "./authApi";
+import { deleteVoid, getJson, postJson, postVoid, putVoid } from "./http";
 import type { JlptExamAttempt, JlptSectionResult } from "./examApi";
 
 export interface AdminContentStats {
@@ -93,6 +94,8 @@ export interface AdminOverviewResponse {
   topForgottenVocab: AdminGlobalWeakItem[];
   recentExamResults: AdminStudentExamResult[];
   recentAuditLogs: AdminAuditLog[];
+  systemStudyDaily?: AdminStudyDay[];
+  guestDevicesCount?: number;
 }
 
 export interface AdminUserSummary {
@@ -191,12 +194,14 @@ export const adminApi = {
     params.set("limit", String(limit));
     return getJson<AdminStudentExamResult[]>(`/api/admin/exam-results?${params.toString()}`);
   },
+  createUser: (payload: { username: string; password: string; displayName?: string; role?: "admin" | "user" }) =>
+    postJson<AuthUser>("/api/admin/users", payload),
   updateRole: (id: string, role: "admin" | "user") =>
     putVoid(`/api/admin/users/${encodeURIComponent(id)}/role`, { role }),
   setDisabled: (id: string, isDisabled: boolean) =>
     putVoid(`/api/admin/users/${encodeURIComponent(id)}/status`, { isDisabled }),
   resetPassword: (id: string, newPassword: string) =>
-    postJson<void>(`/api/admin/users/${encodeURIComponent(id)}/reset-password`, { newPassword }),
+    postVoid(`/api/admin/users/${encodeURIComponent(id)}/reset-password`, { newPassword }),
   revokeSessions: (id: string) =>
     postJson<{ revoked: number }>(`/api/admin/users/${encodeURIComponent(id)}/revoke-sessions`),
   deleteUser: (id: string) =>

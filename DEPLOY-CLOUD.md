@@ -44,9 +44,10 @@ Project Supabase đã được tạo sẵn: **`nihongo-studio`** (Project Ref: `
 
 1. Vào Supabase Dashboard: [https://supabase.com/dashboard/project/hoahdtqxprreylookpoa](https://supabase.com/dashboard/project/hoahdtqxprreylookpoa).
 2. Bấm nút **Connect** trên thanh trên cùng → chọn tab **Session Pooler** (cổng `5432`, hỗ trợ IPv4 cho cả Render Free và Windows) → sao chép chuỗi `postgresql://postgres.hoahdtqxprreylookpoa:[YOUR-PASSWORD]@aws-0-ap-southeast-1.pooler.supabase.com:5432/postgres` (nếu quên mật khẩu DB, vào **Settings → Database → Reset database password**).
-3. **Trên Render.com**: vào Service `nihongo-studio` → **Environment** → thêm (hoặc điền) 2 biến:
+3. **Trên Render.com**: vào Service `nihongo-studio` → **Environment** → thêm (hoặc điền) 3 biến:
    - `NIHONGO_POSTGRES_CONNECTION` = *(dán chuỗi Session Pooler vừa sao chép)*
-   - `NIHONGO_ADMIN_USERNAME` = `admin`
+   - `NIHONGO_ADMIN_USERNAME` = *(tên tài khoản quản trị riêng của bạn, ví dụ `admin`)*
+   - `NIHONGO_ADMIN_PASSWORD` = *(mật khẩu mạnh ≥ 8 ký tự — server sẽ tự tạo sẵn tài khoản Admin ngay khi khởi động để không ai có thể đăng ký chiếm trước)*
    → bấm **Save Changes** để Render tự khởi động lại.
 4. **Trên máy tính local (nếu muốn máy tính dùng chung DB với bản Cloud)**:
    - Đặt biến môi trường PowerShell hoặc User Env Variable:
@@ -60,7 +61,18 @@ Project Supabase đã được tạo sẵn: **`nihongo-studio`** (Project Ref: `
 
 ---
 
-## Bước 4 — Cập nhật sau này
+## Bước 4 — Giữ Render & Supabase luôn thức 24/7 (Miễn phí, chống ngủ & chống Pause)
+
+Gói miễn phí của **Render** ngủ sau 15 phút (cold start 40–60 giây) và **Supabase** tạm dừng sau 7 ngày không có truy vấn. Bạn chỉ cần tạo 1 lịch ping miễn phí:
+
+1. Vào [https://cron-job.org](https://cron-job.org) (hoặc [https://uptimerobot.com](https://uptimerobot.com)) → tạo 1 monitor/cron mới:
+   - **URL**: `https://<ten-app>.onrender.com/api/health?db=1`
+   - **Tần suất**: mỗi **10 phút** (hoặc **14 phút**)
+2. Endpoint `/api/health?db=1` đã được tối ưu chạy 1 truy vấn `SELECT 1` siêu nhẹ lên Supabase (tối đa 1 lần / 4 phút nhờ bộ đệm), đồng thời trả về mã **503** nếu mất kết nối DB để hệ thống cảnh báo qua email ngay.
+
+---
+
+## Bước 5 — Cập nhật sau này
 
 - **Tự động cập nhật**: Mỗi khi bạn sửa code trên máy, chỉ cần chạy `git add . ; git commit -m "update" ; git push` — Render sẽ tự build và cập nhật bản web mới.
-- **Kiểm tra backend đang kết nối**: Mở `https://<ten-app>.onrender.com/api/health` — trường `"backend"` sẽ hiển thị **`"Supabase PostgreSQL"`** khi kết nối thành công.
+- **Kiểm tra backend đang kết nối**: Mở `https://<ten-app>.onrender.com/api/health?db=1` — trường `"backend"` sẽ hiển thị **`"Supabase PostgreSQL"`** và `"databaseConnected": true`.

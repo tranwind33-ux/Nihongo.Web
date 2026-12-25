@@ -15,6 +15,24 @@ import { setSpeechRate } from "../services/speech";
 
 const SENTENCES_DONE_KEY = "nihongo.sentences.done.v1";
 const VOCAB_REMEMBERED_KEY = "nihongo.vocab.remembered.v1";
+const CACHE_OWNER_KEY = "nihongo.cache.owner";
+const JLPT_DRAFT_KEY = "nihongo.jlpt.draft.v1";
+
+function getCacheOwner(): string {
+  try {
+    return localStorage.getItem(CACHE_OWNER_KEY) || "guest";
+  } catch {
+    return "guest";
+  }
+}
+
+function setCacheOwner(owner: string) {
+  try {
+    localStorage.setItem(CACHE_OWNER_KEY, owner);
+  } catch {
+    // ignore storage errors
+  }
+}
 
 function loadInitialSettings(): AppSettings {
   const savedEffect = localStorage.getItem("nihongo.effect") as AtmosphereEffect | null;
@@ -226,11 +244,34 @@ export function AppProvider({ children }: { children: ReactNode }) {
     }
   }, []);
 
+  const resetLocalLearningCache = useCallback(() => {
+    const emptyDojo = normalizeDojoProgress(null);
+    saveDojoProgress(emptyDojo, false);
+    setDojo(emptyDojo);
+
+    const emptyDone = new Set<string>();
+    saveLocalStringSet(SENTENCES_DONE_KEY, emptyDone);
+    setSentencesDone(emptyDone);
+
+    const emptyVocab = new Set<string>();
+    saveLocalStringSet(VOCAB_REMEMBERED_KEY, emptyVocab);
+    setVocabRemembered(emptyVocab);
+
+    setReviewDueCount(0);
+    try {
+      localStorage.removeItem(JLPT_DRAFT_KEY);
+    } catch {
+      // ignore storage errors
+    }
+  }, []);
+
   const login = useCallback(async (username: string, password: string): Promise<AuthUser> => {
     setSyncing(true);
     try {
       const session = await api.login(username, password);
+      resetLocalLearningCache();
       setAuthToken(session.token);
+      setCacheOwner(session.user.id);
       setUser(session.user);
       invalidateCache();
       await rehydrateFromServer("replace");
@@ -239,24 +280,29 @@ export function AppProvider({ children }: { children: ReactNode }) {
     } finally {
       setSyncing(false);
     }
-  }, [rehydrateFromServer]);
+  }, [rehydrateFromServer, resetLocalLearningCache]);
 
   const register = useCallback(
     async (username: string, password: string, displayName?: string, importGuestData = true): Promise<AuthUser> => {
       setSyncing(true);
       try {
+        const wasGuestCache = getCacheOwner() === "guest";
         const session = await api.register(username, password, displayName, importGuestData);
+        if (!importGuestData || !wasGuestCache) {
+          resetLocalLearningCache();
+        }
         setAuthToken(session.token);
+        setCacheOwner(session.user.id);
         setUser(session.user);
         invalidateCache();
-        await rehydrateFromServer(importGuestData ? "merge" : "replace");
+        await rehydrateFromServer(importGuestData && wasGuestCache ? "merge" : "replace");
         setSyncVersion((v) => v + 1);
         return session.user;
       } finally {
         setSyncing(false);
       }
     },
-    [rehydrateFromServer]
+    [rehydrateFromServer, resetLocalLearningCache]
   );
 
   const logout = useCallback(async () => {
@@ -264,25 +310,27 @@ export function AppProvider({ children }: { children: ReactNode }) {
     try {
       await api.logout().catch(() => {});
       setAuthToken(null);
+      setCacheOwner("guest");
       setUser(null);
+      resetLocalLearningCache();
       invalidateCache();
       await rehydrateFromServer("replace");
       setSyncVersion((v) => v + 1);
     } finally {
       setSyncing(false);
     }
-  }, [rehydrateFromServer]);
+  }, [rehydrateFromServer, resetLocalLearningCache]);
 
   const syncNow = useCallback(async () => {
     setSyncing(true);
     try {
       invalidateCache();
-      await rehydrateFromServer("merge");
+      await rehydrateFromServer(user ? "replace" : "merge");
       setSyncVersion((v) => v + 1);
     } finally {
       setSyncing(false);
     }
-  }, [rehydrateFromServer]);
+  }, [rehydrateFromServer, user]);
 
   // Initial startup: verify saved session token (if any) and hydrate synced state
   useEffect(() => {
@@ -292,20 +340,32 @@ export function AppProvider({ children }: { children: ReactNode }) {
       try {
         const me = await api.me();
         if (me.authenticated && me.user) {
+          if (getCacheOwner() !== me.user.id) {
+            resetLocalLearningCache();
+          }
+          setCacheOwner(me.user.id);
           setUser(me.user);
           await rehydrateFromServer("replace");
         } else {
+          const prevOwner = getCacheOwner();
           if (getAuthToken()) setAuthToken(null);
           setUser(null);
-          await rehydrateFromServer("merge");
+          if (prevOwner !== "guest") {
+            // Session expired or revoked: wipe previous account's local cache so it never leaks into Guest
+            setCacheOwner("guest");
+            resetLocalLearningCache();
+            await rehydrateFromServer("replace");
+          } else {
+            await rehydrateFromServer("merge");
+          }
         }
       } catch {
-        await rehydrateFromServer("merge");
+        // Server temporarily unreachable: keep existing local cache intact without pushing across profiles
       } finally {
         setAuthChecked(true);
       }
     })();
-  }, [rehydrateFromServer]);
+  }, [rehydrateFromServer, resetLocalLearningCache]);
 
   // Auto-sync when returning to the app tab (e.g. after studying on phone/PC), throttled to 30s
   useEffect(() => {
@@ -316,7 +376,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
       if (now - lastFocusSyncRef.current < 30_000) return;
       lastFocusSyncRef.current = now;
       invalidateCache();
-      rehydrateFromServer("merge").catch(() => {});
+      rehydrateFromServer("replace").catch(() => {});
     };
     document.addEventListener("visibilitychange", onVisible);
     return () => document.removeEventListener("visibilitychange", onVisible);

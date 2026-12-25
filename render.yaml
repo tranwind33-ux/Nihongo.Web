@@ -11,7 +11,9 @@ services:
       - key: NIHONGO_POSTGRES_CONNECTION
         sync: false
       - key: NIHONGO_ADMIN_USERNAME
-        value: admin
+        sync: false
+      - key: NIHONGO_ADMIN_PASSWORD
+        sync: false
       - key: NIHONGO_SQLSERVER_CONNECTION
         value: "off"
       - key: NIHONGO_DATA_ROOT

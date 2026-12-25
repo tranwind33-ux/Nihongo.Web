@@ -68,19 +68,38 @@ public sealed class CourseContentService(NihongoDatabase db, CatalogService cata
         return _kanjiDocsCache[character] = new(character, sources);
     }
 
+    private static bool IsSafePathSegment(string? segment)
+    {
+        if (string.IsNullOrWhiteSpace(segment)) return false;
+        if (segment.Contains("..", StringComparison.Ordinal)) return false;
+        if (segment.IndexOfAny(['/', '\\', ':', '\0']) >= 0) return false;
+        if (Path.IsPathRooted(segment)) return false;
+        return segment.IndexOfAny(Path.GetInvalidFileNameChars()) < 0;
+    }
+
     public (string Path, string ContentType)? ResolveClassroomAsset(string dirName, string folder, string fileName)
     {
-        if (dirName.Contains("..") || fileName.Contains("..") || folder is not ("images" or "pages")) return null;
-        var full = Path.Combine(db.DataRoot, "Classroom", dirName, folder, fileName);
-        if (!File.Exists(full)) return null;
-        var ext = Path.GetExtension(full).ToLowerInvariant();
+        if (folder is not ("images" or "pages")) return null;
+        if (!IsSafePathSegment(dirName) || !IsSafePathSegment(fileName)) return null;
+
+        var ext = Path.GetExtension(fileName).ToLowerInvariant();
         var ct = ext switch
         {
             ".jpg" or ".jpeg" => "image/jpeg",
             ".png" => "image/png",
             ".webp" => "image/webp",
-            _ => "application/octet-stream",
+            _ => null,
         };
+        if (ct is null) return null;
+
+        var classroomRoot = Path.GetFullPath(Path.Combine(db.DataRoot, "Classroom"));
+        var rootWithSep = classroomRoot.EndsWith(Path.DirectorySeparatorChar)
+            ? classroomRoot
+            : classroomRoot + Path.DirectorySeparatorChar;
+        var full = Path.GetFullPath(Path.Combine(classroomRoot, dirName, folder, fileName));
+        var cmp = OperatingSystem.IsWindows() ? StringComparison.OrdinalIgnoreCase : StringComparison.Ordinal;
+        if (!full.StartsWith(rootWithSep, cmp)) return null;
+        if (!File.Exists(full)) return null;
         return (full, ct);
     }
 

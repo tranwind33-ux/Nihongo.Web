@@ -10,6 +10,7 @@ import { MobileTopBarProvider } from "../contexts/MobileTopBarContext";
 import { MobileBottomNav, MobileTopBar } from "../layout/MobileNav";
 import { TopNav } from "../layout/TopNav";
 import { api } from "../services";
+import { getAuthToken } from "../services/http";
 import type { ProgressResponse } from "../types";
 import { type PageKey } from "./navigation";
 import { buildHashUrl, parseHashRoute } from "./router";
@@ -78,6 +79,12 @@ function AppShell() {
   useEffect(() => { localStorage.setItem("nihongo.page", page); }, [page]);
   useEffect(() => { localStorage.setItem("nihongo.expanded", expanded ? "1" : "0"); }, [expanded]);
 
+  useEffect(() => {
+    if (authChecked && page === "admin" && user?.role !== "admin") {
+      navigate("overview");
+    }
+  }, [authChecked, page, user, navigate]);
+
   // If an already-signed-in Admin opens the app root on Desktop, land in Admin Console.
   // On mobile (<= 860px), System/Admin is omitted so stay in learner views.
   useEffect(() => {
@@ -92,6 +99,7 @@ function AppShell() {
   // Lightweight study-time heartbeat: measures active visible study seconds per page and flushes every 60s or on hide
   useEffect(() => {
     if (page === "admin") return;
+    const ownerToken = getAuthToken();
     let startedAt = document.visibilityState === "visible" ? Date.now() : 0;
 
     const flush = (keepalive = false) => {
@@ -99,7 +107,7 @@ function AppShell() {
       const elapsedSec = Math.floor((Date.now() - startedAt) / 1000);
       startedAt = document.visibilityState === "visible" ? Date.now() : 0;
       if (elapsedSec >= 10) {
-        api.sendStudyHeartbeat(Math.min(elapsedSec, 300), page, keepalive);
+        api.sendStudyHeartbeat(Math.min(elapsedSec, 300), page, keepalive, ownerToken);
       }
     };
 
@@ -113,7 +121,10 @@ function AppShell() {
     document.addEventListener("visibilitychange", onVisibility);
     window.addEventListener("pagehide", onPageHide);
     return () => {
-      flush(true);
+      // Only flush under the same auth session that accumulated these seconds (skip if logged out/switched)
+      if (getAuthToken() === ownerToken) {
+        flush(true);
+      }
       window.clearInterval(interval);
       document.removeEventListener("visibilitychange", onVisibility);
       window.removeEventListener("pagehide", onPageHide);
@@ -125,10 +136,17 @@ function AppShell() {
   }, []);
 
   useEffect(() => {
+    if (syncVersion > 0) {
+      setProgress(null);
+      refreshProgress();
+    }
+  }, [syncVersion, refreshProgress]);
+
+  useEffect(() => {
     if (page === "overview" || page === "progress" || progress === null) {
       refreshProgress();
     }
-  }, [page, progress, refreshProgress, syncVersion]);
+  }, [page, progress, refreshProgress]);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {

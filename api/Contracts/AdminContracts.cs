@@ -87,7 +87,9 @@ public sealed record AdminOverviewResponse(
     IReadOnlyList<AdminGlobalWeakItemDto> TopGlobalWeaknesses,
     IReadOnlyList<AdminGlobalWeakItemDto> TopForgottenVocab,
     IReadOnlyList<AdminStudentExamResultDto> RecentExamResults,
-    IReadOnlyList<AdminAuditLogDto> RecentAuditLogs);
+    IReadOnlyList<AdminAuditLogDto> RecentAuditLogs,
+    IReadOnlyList<AdminStudyDayDto>? SystemStudyDaily = null,
+    int GuestDevicesCount = 0);
 
 public sealed record AdminUserSummaryDto(
     string Id,
@@ -157,6 +159,7 @@ public sealed record AdminUserDetailResponse(
     IReadOnlyList<JlptExamAttemptDto> JlptExams,
     IReadOnlyList<AdminUserQuizAttemptDto> QuizAttempts);
 
+public sealed record AdminCreateUserRequest(string Username, string Password, string? DisplayName = null, string Role = "user");
 public sealed record AdminUpdateRoleRequest(string Role);
 public sealed record AdminToggleStatusRequest(bool IsDisabled);
 public sealed record AdminResetPasswordRequest(string NewPassword);

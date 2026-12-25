@@ -7,7 +7,9 @@ public sealed record HealthResponse(
     string DatabaseName,
     int VocabularyCount,
     int KanjiCount,
-    int GrammarCount);
+    int GrammarCount,
+    bool? DatabaseConnected = null,
+    DateTimeOffset? LastDbPingUtc = null);
 
 /// <summary>Single Kana character with remembered flag.</summary>
 public sealed record KanaItemResponse(string Character, string Reading, string Script, bool Remembered);

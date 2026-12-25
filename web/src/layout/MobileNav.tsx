@@ -17,7 +17,7 @@ const CORE_DOCK_TABS: { key: PageKey; shortLabel: string }[] = [
 /** 5 Extended Learning Tabs inside the Auto-Close More Bottom Sheet (Admin excluded on Mobile). */
 const MORE_SHEET_TABS: { key: PageKey; label: string; shortLabel: string; sub: string; fullWidth?: boolean }[] = [
   { key: "alphabet", label: "Bảng chữ cái", shortLabel: "Kana", sub: "Hiragana · Katakana" },
-  { key: "lessons", label: "Bài học N3", shortLabel: "Bài N3", sub: "Khóa học 25 chương" },
+  { key: "lessons", label: "Bài học N3", shortLabel: "Bài N3", sub: "Khóa học 24 chương" },
   { key: "sentences", label: "Tập dịch câu", shortLabel: "Tập dịch", sub: "Luyện dịch & đọc hiểu" },
   { key: "game", label: "Trò chơi Dojo", shortLabel: "Dojo", sub: "5 chế độ phản xạ" },
   { key: "progress", label: "Tiến độ & Điểm yếu", shortLabel: "Tiến độ", sub: "Thống kê, XP & từ hay quên", fullWidth: true },

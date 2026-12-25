@@ -7,7 +7,15 @@ public static class CatalogEndpoints
 {
     public static RouteGroupBuilder MapCatalogEndpoints(this RouteGroupBuilder api)
     {
-        api.MapGet("/health", (NihongoDatabase db) => Results.Ok(db.GetHealth()));
+        api.MapGet("/health", (string? db, NihongoDatabase database) =>
+        {
+            var checkDb = string.Equals(db, "1", StringComparison.OrdinalIgnoreCase)
+                || string.Equals(db, "true", StringComparison.OrdinalIgnoreCase);
+            var (health, healthy) = database.CheckHealth(checkDb);
+            return healthy
+                ? Results.Ok(health)
+                : Results.Json(health, statusCode: StatusCodes.Status503ServiceUnavailable);
+        });
 
         api.MapGet("/kana", (CatalogService catalog) => Results.Ok(catalog.GetKana()));
         api.MapPost("/kana/{character}/remember", (string character, CatalogService catalog) =>

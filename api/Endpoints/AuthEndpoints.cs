@@ -17,7 +17,7 @@ public static class AuthEndpoints
             return session is not null
                 ? Results.Ok(session)
                 : Results.BadRequest(new { error = error ?? "Không thể đăng ký tài khoản." });
-        });
+        }).RequireRateLimiting("auth-strict");
 
         api.MapPost("/auth/login", (LoginRequest req, AuthService auth) =>
         {
@@ -25,7 +25,7 @@ public static class AuthEndpoints
             return session is not null
                 ? Results.Ok(session)
                 : Results.Json(new { error = error ?? "Sai thông tin đăng nhập." }, statusCode: StatusCodes.Status401Unauthorized);
-        });
+        }).RequireRateLimiting("auth-strict");
 
         api.MapGet("/auth/me", (HttpContext ctx, NihongoDatabase db) =>
         {

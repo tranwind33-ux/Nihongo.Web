@@ -202,6 +202,15 @@ public sealed class AuthAndSyncTests
             // Delete second user cleans up cleanly
             Assert.IsTrue(admin.DeleteUser(owner.User, second.User.Id).Ok);
             Assert.AreEqual(2, admin.GetUsers(null, null, null).Users.Count);
+
+            // Admin can create a learner directly & self-demotion is blocked even with another admin
+            var (created, createErr) = admin.CreateUser(owner.User, new("hoc_vien_moi", "pass1234", "Học Viên Mới", "admin"));
+            Assert.IsNull(createErr);
+            Assert.IsNotNull(created);
+            Assert.AreEqual("admin", created.Role);
+            Assert.IsFalse(admin.UpdateUserRole(owner.User, owner.User.Id, "user").Ok, "Admin must never demote themselves.");
+            Assert.IsNull(admin.CreateUser(owner.User, new("hoc_vien_moi", "pass1234", "Dup", "user")).User, "Duplicate username must be rejected.");
+            Assert.IsTrue(admin.GetAuditLogs(20).Any(l => l.Action == "CREATE_USER"));
         }
         finally
         {
@@ -220,6 +229,139 @@ public sealed class AuthAndSyncTests
         Assert.IsTrue(cs.Contains("Password=my#pass@123", StringComparison.Ordinal));
         Assert.IsTrue(cs.Contains("Database=postgres", StringComparison.OrdinalIgnoreCase));
         Assert.IsTrue(cs.Contains("SSL Mode=Require", StringComparison.OrdinalIgnoreCase));
+        Assert.IsTrue(cs.Contains("Tcp Keepalive=True", StringComparison.OrdinalIgnoreCase));
+    }
+
+    [TestMethod]
+    public void CheckHealth_DeepDbPingSucceeds_AndStrictCloudPostgresRefusesSilentSqliteFallback()
+    {
+        var (db, dir) = CreateTempSqliteDb();
+        try
+        {
+            var (health, healthy) = db.CheckHealth(checkDb: true);
+            Assert.IsTrue(healthy);
+            Assert.AreEqual("ok", health.Status);
+            Assert.AreEqual(true, health.DatabaseConnected);
+            Assert.IsNotNull(health.LastDbPingUtc);
+
+            // Simulate Production with an unreachable PostgreSQL endpoint: must NOT silently write to ephemeral SQLite
+            var strictConfig = new ConfigurationBuilder()
+                .AddInMemoryCollection(new Dictionary<string, string?>
+                {
+                    ["Database:PostgresConnectionString"] = "Host=127.0.0.1;Port=1;Database=postgres;Username=test;Password=test;Timeout=1;",
+                    ["Database:StrictPostgres"] = "true",
+                    ["Database:DisableStartupRetry"] = "true",
+                })
+                .Build();
+            var strictDb = new NihongoDatabase(strictConfig);
+            Assert.IsTrue(strictDb.IsPostgresConfigured);
+            Assert.IsFalse(strictDb.IsPostgres);
+            var (degraded, ok) = strictDb.CheckHealth(checkDb: true);
+            Assert.IsFalse(ok);
+            Assert.AreEqual("degraded", degraded.Status);
+            Assert.Throws<InvalidOperationException>(() => strictDb.OpenUserDb());
+        }
+        finally
+        {
+            CleanupTempDir(dir);
+        }
+    }
+
+    [TestMethod]
+    public void ResolveClassroomAsset_BlocksPathTraversalRootedPathsAndNonImages()
+    {
+        var (db, dir) = CreateTempSqliteDb();
+        try
+        {
+            var catalog = new CatalogService(db);
+            var course = new CourseContentService(db, catalog);
+
+            // Rooted paths (Windows & POSIX) must be blocked even without ".."
+            Assert.IsNull(course.ResolveClassroomAsset("lesson1", "images", @"C:\Windows\win.ini"));
+            Assert.IsNull(course.ResolveClassroomAsset("lesson1", "images", "/etc/passwd"));
+            Assert.IsNull(course.ResolveClassroomAsset("/etc", "images", "passwd.png"));
+
+            // Traversal, separators, and non-image extensions must be blocked
+            Assert.IsNull(course.ResolveClassroomAsset("..", "images", "pic.png"));
+            Assert.IsNull(course.ResolveClassroomAsset("lesson1", "pages", @"..\secret.png"));
+            Assert.IsNull(course.ResolveClassroomAsset("lesson1", "other", "pic.png"));
+            Assert.IsNull(course.ResolveClassroomAsset("lesson1", "images", "config.json"));
+            Assert.IsNull(course.ResolveClassroomAsset("lesson1", "images", "db.sqlite"));
+        }
+        finally
+        {
+            CleanupTempDir(dir);
+        }
+    }
+
+    [TestMethod]
+    public void EnsureSeededAdmin_CreatesLockedAdminAndPreventsPublicTakeover()
+    {
+        var (db, dir) = CreateTempSqliteDb();
+        try
+        {
+            Environment.SetEnvironmentVariable("NIHONGO_ADMIN_USERNAME", "super_owner");
+            Environment.SetEnvironmentVariable("NIHONGO_ADMIN_PASSWORD", "Str0ngPass99");
+            var auth = new AuthService(db);
+            auth.EnsureSeededAdmin();
+            auth.EnsureSeededAdmin(); // idempotent
+
+            // Stranger cannot hijack the seeded admin username via public registration
+            var (hijack, hijackErr) = auth.Register(new("super_owner", "attacker123", "Attacker", ImportGuestData: false));
+            Assert.IsNull(hijack);
+            Assert.IsNotNull(hijackErr);
+
+            // Owner logs in with seeded credentials and gets admin role
+            var (ownerSession, loginErr) = auth.Login(new("super_owner", "Str0ngPass99"));
+            Assert.IsNull(loginErr);
+            Assert.IsNotNull(ownerSession);
+            Assert.AreEqual("admin", ownerSession.User.Role);
+        }
+        finally
+        {
+            Environment.SetEnvironmentVariable("NIHONGO_ADMIN_USERNAME", null);
+            Environment.SetEnvironmentVariable("NIHONGO_ADMIN_PASSWORD", null);
+            CleanupTempDir(dir);
+        }
+    }
+
+    [TestMethod]
+    public void ScopedGuestProfiles_IsolateAnonymousDevicesAndImportOnlyOwnProgress()
+    {
+        var (db, dir) = CreateTempSqliteDb();
+        try
+        {
+            var auth = new AuthService(db);
+            var catalog = new CatalogService(db);
+
+            // Device A marks Kanji 日, Device B marks Kanji 月
+            using (NihongoDatabase.UseProfileScope("guest:device_aaa_1111"))
+                Assert.IsTrue(catalog.ToggleKanjiRemembered("日"));
+
+            using (NihongoDatabase.UseProfileScope("guest:device_bbb_2222"))
+                Assert.IsTrue(catalog.ToggleKanjiRemembered("月"));
+
+            // Registering from Device A imports ONLY Device A's progress, never Device B's
+            AuthSessionResponse? regA;
+            using (NihongoDatabase.UseProfileScope("guest:device_aaa_1111"))
+            {
+                var (s, err) = auth.Register(new("user_from_a", "pass1234", "User A", ImportGuestData: true));
+                Assert.IsNull(err);
+                regA = s;
+            }
+            Assert.IsNotNull(regA);
+
+            using (NihongoDatabase.UseProfileScope($"user:{regA.User.Id}"))
+            {
+                var set = catalog.GetRememberedKanjiSet();
+                Assert.IsTrue(set.Contains("日"), "Must import own guest device Kanji.");
+                Assert.IsFalse(set.Contains("月"), "Must NOT import another guest device's Kanji.");
+            }
+        }
+        finally
+        {
+            CleanupTempDir(dir);
+        }
     }
 
     [TestMethod]

@@ -25,6 +25,7 @@ const SECTION_LABELS: Record<string, string> = {
 };
 
 interface SavedExamDraft {
+  ownerId?: string;
   paper: JlptExamPaper;
   answers: Record<string, number>;
   flagged: string[];
@@ -75,7 +76,7 @@ function modeBadgeText(mode: string, focusSection?: string): string {
   return "Đề chuẩn 4 phần";
 }
 
-function loadValidDraft(): SavedExamDraft | null {
+function loadValidDraft(expectedOwnerId: string): SavedExamDraft | null {
   try {
     const raw = localStorage.getItem(DRAFT_STORAGE_KEY);
     if (!raw) return null;
@@ -86,6 +87,9 @@ function loadValidDraft(): SavedExamDraft | null {
     }
     if (!parsed.endsAtMs || parsed.endsAtMs <= Date.now() + 2000) {
       localStorage.removeItem(DRAFT_STORAGE_KEY);
+      return null;
+    }
+    if ((parsed.ownerId ?? "guest") !== expectedOwnerId) {
       return null;
     }
     return parsed;
@@ -109,7 +113,8 @@ function exitFullscreenSafe() {
 }
 
 export function JlptExamPanel({ onExamActiveChange, onGoToFsrs }: Props) {
-  const { setReviewDueCount } = useApp();
+  const { user, setReviewDueCount } = useApp();
+  const ownerId = user?.id ?? "guest";
   const [catalog, setCatalog] = useState<JlptExamCatalogResponse | null>(null);
   const [selectedLevel, setSelectedLevel] = useState("N5");
   const [strictChoice, setStrictChoice] = useState(false);
@@ -118,8 +123,12 @@ export function JlptExamPanel({ onExamActiveChange, onGoToFsrs }: Props) {
   const [loadingAttemptId, setLoadingAttemptId] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
 
-  // Resume draft state
-  const [savedDraft, setSavedDraft] = useState<SavedExamDraft | null>(() => loadValidDraft());
+  // Resume draft state (isolated per signed-in user / guest)
+  const [savedDraft, setSavedDraft] = useState<SavedExamDraft | null>(() => loadValidDraft(ownerId));
+
+  useEffect(() => {
+    setSavedDraft(loadValidDraft(ownerId));
+  }, [ownerId]);
 
   // Active exam state
   const [paper, setPaper] = useState<JlptExamPaper | null>(null);
@@ -291,6 +300,7 @@ export function JlptExamPanel({ onExamActiveChange, onGoToFsrs }: Props) {
   useEffect(() => {
     if (!paper || detail || !endsAtMs) return;
     const draft: SavedExamDraft = {
+      ownerId,
       paper,
       answers,
       flagged: Array.from(flagged),
@@ -305,7 +315,7 @@ export function JlptExamPanel({ onExamActiveChange, onGoToFsrs }: Props) {
     try {
       localStorage.setItem(DRAFT_STORAGE_KEY, JSON.stringify(draft));
     } catch {}
-  }, [paper, detail, answers, flagged, playCount, questionSeconds, currentIdx, startedAtMs, endsAtMs, focusViolations, focusAwaySeconds]);
+  }, [ownerId, paper, detail, answers, flagged, playCount, questionSeconds, currentIdx, startedAtMs, endsAtMs, focusViolations, focusAwaySeconds]);
 
   // Browser close / reload guard while an exam is active
   useEffect(() => {
@@ -978,7 +988,7 @@ export function JlptExamPanel({ onExamActiveChange, onGoToFsrs }: Props) {
                 onClick={() => {
                   stopSpeaking();
                   exitFullscreenSafe();
-                  setSavedDraft(loadValidDraft());
+                  setSavedDraft(loadValidDraft(ownerId));
                   setPaper(null);
                   setConfirmExit(false);
                 }}

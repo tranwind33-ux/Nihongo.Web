@@ -1,4 +1,4 @@
-import { getJson, postJson } from "./http";
+import { getJson, invalidateCache, postJson } from "./http";
 
 export type JlptExamMode = "standard" | "quick" | "section" | "weakness";
 export type JlptSectionKey = "vocab" | "grammar" | "reading" | "listening";
@@ -159,8 +159,11 @@ export const examApi = {
     if (strict) params.set("strict", "true");
     return getJson<JlptExamPaper>(`/api/exams/jlpt/generate?${params.toString()}`);
   },
-  submit: (payload: JlptExamSubmitRequest) =>
-    postJson<JlptExamAttemptDetail>("/api/exams/jlpt/submit", payload),
+  submit: async (payload: JlptExamSubmitRequest) => {
+    const res = await postJson<JlptExamAttemptDetail>("/api/exams/jlpt/submit", payload);
+    invalidateCache("/api/progress");
+    return res;
+  },
   attemptDetail: (id: string) =>
     getJson<JlptExamAttemptDetail>(`/api/exams/jlpt/attempts/${encodeURIComponent(id)}`),
 };

@@ -59,21 +59,30 @@ public sealed class NihongoDatabase
     private static readonly AsyncLocal<string?> RequestProfileId = new();
 
     private readonly ConcurrentDictionary<string, Dictionary<string, int>> _levelCountsCache = new(StringComparer.Ordinal);
-    private readonly ConcurrentDictionary<string, string?> _userDocsCache = new(StringComparer.Ordinal);
+    private readonly ConcurrentDictionary<string, CachedUserDoc> _userDocsCache = new(StringComparer.Ordinal);
+    private static readonly TimeSpan PostgresDocCacheTtl = TimeSpan.FromSeconds(5);
     private readonly object _lookupLock = new();
     private readonly object _userSchemaLock = new();
+    private readonly object _pgProbeLock = new();
     private bool _userSqliteReady;
     private bool _userPostgresReady;
     private bool _authSqlServerReady;
     private StaticLookupMaps? _lookups;
-    private HealthResponse? _healthCache;
+    private (int Vocab, int Kanji, int Grammar)? _catalogCountsCache;
+    private DateTimeOffset _lastPgReconnectAttemptUtc = DateTimeOffset.MinValue;
+    private DateTimeOffset _lastDbPingUtc = DateTimeOffset.MinValue;
+    private bool _lastDbPingOk = true;
+    private static readonly TimeSpan DbPingCacheTtl = TimeSpan.FromMinutes(4);
+    private static readonly TimeSpan PgReconnectCooldown = TimeSpan.FromSeconds(10);
 
     private readonly string _connectionString;
     private readonly string _postgresConnectionString;
+    private readonly bool _postgresConfigured;
+    private readonly bool _strictCloudPostgres;
     private readonly string _profileId;
     private readonly bool _useSqlServer;
-    private readonly bool _usePostgres;
-    private readonly string _databaseName;
+    private volatile bool _usePostgres;
+    private string _databaseName;
     private readonly string? _openJlptSqlite;
     private readonly string? _catalogSqlite;
     private readonly string _userDataDir;
@@ -86,6 +95,13 @@ public sealed class NihongoDatabase
             ? pgEnv
             : config["Database:PostgresConnectionString"] ?? "";
         _postgresConnectionString = NormalizePostgresConnectionString(rawPg);
+        _postgresConfigured = !string.IsNullOrWhiteSpace(_postgresConnectionString)
+            && !string.Equals(pgEnv, "off", StringComparison.OrdinalIgnoreCase);
+
+        var isCloudProd = !string.IsNullOrWhiteSpace(Environment.GetEnvironmentVariable("PORT"))
+            || string.Equals(Environment.GetEnvironmentVariable("ASPNETCORE_ENVIRONMENT"), "Production", StringComparison.OrdinalIgnoreCase)
+            || string.Equals(config["Database:StrictPostgres"], "true", StringComparison.OrdinalIgnoreCase);
+        _strictCloudPostgres = _postgresConfigured && isCloudProd;
 
         var env = Environment.GetEnvironmentVariable("NIHONGO_SQLSERVER_CONNECTION");
         _connectionString = !string.IsNullOrWhiteSpace(env) && !env.Equals("off", StringComparison.OrdinalIgnoreCase)
@@ -101,25 +117,44 @@ public sealed class NihongoDatabase
             : Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Nihongo");
 
         var pgDbName = "postgres";
-        _usePostgres = !string.IsNullOrWhiteSpace(_postgresConnectionString)
-            && !string.Equals(pgEnv, "off", StringComparison.OrdinalIgnoreCase)
-            && ProbePostgres(_postgresConnectionString, out pgDbName);
+        if (_postgresConfigured)
+        {
+            var maxAttempts = string.Equals(config["Database:DisableStartupRetry"], "true", StringComparison.OrdinalIgnoreCase) ? 1 : 3;
+            _usePostgres = ProbePostgresWithRetry(_postgresConnectionString, maxAttempts, out pgDbName);
+            _lastPgReconnectAttemptUtc = DateTimeOffset.UtcNow;
+            if (_usePostgres)
+            {
+                _lastDbPingUtc = DateTimeOffset.UtcNow;
+                _lastDbPingOk = true;
+            }
+            else
+            {
+                _lastDbPingOk = false;
+            }
+        }
 
-        var wantSql = !_usePostgres
+        var wantSql = !_postgresConfigured
             && !string.Equals(env, "off", StringComparison.OrdinalIgnoreCase)
             && string.Equals(config["Database:Provider"] ?? "SqlServer", "SqlServer", StringComparison.OrdinalIgnoreCase)
             && !string.IsNullOrWhiteSpace(_connectionString);
 
         var dbName = "NihongoDb";
         _useSqlServer = wantSql && ProbeSqlServer(_connectionString, out dbName);
-        _databaseName = _usePostgres ? pgDbName : _useSqlServer ? dbName : "nihongo_users.sqlite";
+        _databaseName = _usePostgres ? pgDbName : _strictCloudPostgres ? pgDbName : _useSqlServer ? dbName : "nihongo_users.sqlite";
     }
 
     public bool IsSqlServer => _useSqlServer;
     public bool IsPostgres => _usePostgres;
+    public bool IsPostgresConfigured => _postgresConfigured;
     public string DefaultProfileId => _profileId;
     public string ProfileId => RequestProfileId.Value ?? _profileId;
-    public string BackendName => _usePostgres ? "Supabase PostgreSQL" : _useSqlServer ? "SQL Server" : "SQLite ngoại tuyến";
+    public string BackendName => _usePostgres
+        ? "Supabase PostgreSQL"
+        : _strictCloudPostgres
+            ? "Supabase PostgreSQL (đang kết nối lại)"
+            : _useSqlServer
+                ? "SQL Server"
+                : "SQLite ngoại tuyến";
     public string DatabaseName => _databaseName;
     public string DataRoot { get; }
     public string UserDataDir => _userDataDir;
@@ -151,8 +186,51 @@ public sealed class NihongoDatabase
         return con;
     }
 
-    /// <summary>Opens the active user-data store (Supabase PostgreSQL when configured, otherwise local SQLite).</summary>
-    public DbConnection OpenUserDb() => _usePostgres ? OpenPostgres() : OpenUserSqlite();
+    /// <summary>
+    /// Opens the active user-data store (Supabase PostgreSQL when configured, otherwise local SQLite).
+    /// On Cloud/Production with PostgreSQL configured, auto-retries connecting instead of silently falling back to ephemeral disk.
+    /// </summary>
+    public DbConnection OpenUserDb()
+    {
+        if (_usePostgres) return OpenPostgres();
+        if (_postgresConfigured)
+        {
+            if (TryReconnectPostgres(force: false))
+                return OpenPostgres();
+            if (_strictCloudPostgres)
+                throw new InvalidOperationException("Cơ sở dữ liệu Supabase đang tạm thời không phản hồi. Vui lòng thử lại sau vài giây.");
+        }
+        return OpenUserSqlite();
+    }
+
+    private bool TryReconnectPostgres(bool force)
+    {
+        if (!_postgresConfigured) return false;
+        if (_usePostgres) return true;
+        var now = DateTimeOffset.UtcNow;
+        if (!force && now - _lastPgReconnectAttemptUtc < PgReconnectCooldown)
+            return false;
+
+        lock (_pgProbeLock)
+        {
+            if (_usePostgres) return true;
+            now = DateTimeOffset.UtcNow;
+            if (!force && now - _lastPgReconnectAttemptUtc < PgReconnectCooldown)
+                return false;
+            _lastPgReconnectAttemptUtc = now;
+
+            if (ProbePostgres(_postgresConnectionString, out var pgDbName))
+            {
+                _databaseName = pgDbName;
+                _usePostgres = true;
+                _lastDbPingUtc = DateTimeOffset.UtcNow;
+                _lastDbPingOk = true;
+                return true;
+            }
+            _lastDbPingOk = false;
+            return false;
+        }
+    }
 
     public SqliteConnection OpenUserSqlite()
     {
@@ -533,33 +611,54 @@ public sealed class NihongoDatabase
                 Username = userInfo.Length > 0 ? Uri.UnescapeDataString(userInfo[0]) : "",
                 Password = userInfo.Length > 1 ? Uri.UnescapeDataString(userInfo[1]) : "",
                 SslMode = SslMode.Require,
-                Timeout = 8,
+                Timeout = 15,
+                CommandTimeout = 15,
+                TcpKeepAlive = true,
+                ConnectionIdleLifetime = 60,
             };
             if (string.IsNullOrWhiteSpace(csb.Database)) csb.Database = "postgres";
             return csb.ConnectionString;
         }
-        catch
+        catch (Exception ex)
         {
+            Console.Error.WriteLine($"[NihongoDatabase] Invalid PostgreSQL URI format ({ex.GetType().Name}). If your password contains special characters like #, @, or %, URL-encode them.");
             return trimmed;
         }
+    }
+
+    private static bool ProbePostgresWithRetry(string connStr, int maxAttempts, out string dbName)
+    {
+        dbName = "postgres";
+        maxAttempts = Math.Clamp(maxAttempts, 1, 5);
+        for (var attempt = 1; attempt <= maxAttempts; attempt++)
+        {
+            if (ProbePostgres(connStr, out dbName)) return true;
+            if (attempt < maxAttempts)
+                Thread.Sleep(attempt * 1000);
+        }
+        return false;
     }
 
     private static bool ProbePostgres(string connStr, out string dbName)
     {
         dbName = "postgres";
+        string hostInfo = "unknown";
         try
         {
             var csb = new NpgsqlConnectionStringBuilder(connStr);
-            if (csb.Timeout <= 0 || csb.Timeout > 8) csb.Timeout = 8;
+            hostInfo = $"{csb.Host}:{csb.Port}/{csb.Database}";
+            if (csb.Timeout <= 0 || csb.Timeout > 15) csb.Timeout = 15;
             using var con = new NpgsqlConnection(csb.ConnectionString);
             con.Open();
             using var cmd = con.CreateCommand();
             cmd.CommandText = "SELECT current_database()";
             if (cmd.ExecuteScalar() is string name && name.Length > 0) dbName = name;
+            Console.WriteLine($"[NihongoDatabase] Connected to Supabase PostgreSQL ({hostInfo}).");
             return true;
         }
-        catch
+        catch (Exception ex)
         {
+            Console.Error.WriteLine($"[NihongoDatabase] PostgreSQL probe failed ({hostInfo}): {ex.Message}.");
             return false;
         }
     }
@@ -596,9 +695,109 @@ public sealed class NihongoDatabase
         return con;
     }
 
-    public HealthResponse GetHealth()
+    public HealthResponse GetHealth() => CheckHealth(checkDb: false).Health;
+
+    /// <summary>
+    /// Returns service health. When <paramref name="checkDb"/> is true (e.g. GET /api/health?db=1 from a keepalive cron),
+    /// runs a real lightweight SELECT 1 against the active user database (throttled to at most once every 4 minutes)
+    /// to keep both Render and Supabase active without overloading the DB.
+    /// </summary>
+    public (HealthResponse Health, bool Healthy) CheckHealth(bool checkDb)
     {
-        if (_healthCache is not null) return _healthCache;
+        var (vocab, kanji, grammar) = GetCatalogCounts();
+
+        if (!checkDb)
+        {
+            var connected = !_postgresConfigured || _usePostgres;
+            var status = (_strictCloudPostgres && !_usePostgres) ? "degraded" : "ok";
+            return (new HealthResponse(status, BackendName, DatabaseName, vocab, kanji, grammar, connected,
+                _lastDbPingUtc == DateTimeOffset.MinValue ? null : _lastDbPingUtc), true);
+        }
+
+        var now = DateTimeOffset.UtcNow;
+        var healthy = true;
+
+        if (_postgresConfigured)
+        {
+            if (!_usePostgres)
+            {
+                healthy = TryReconnectPostgres(force: true);
+            }
+            else if (now - _lastDbPingUtc >= DbPingCacheTtl)
+            {
+                lock (_pgProbeLock)
+                {
+                    now = DateTimeOffset.UtcNow;
+                    if (now - _lastDbPingUtc >= DbPingCacheTtl)
+                    {
+                        try
+                        {
+                            using var con = new NpgsqlConnection(_postgresConnectionString);
+                            con.Open();
+                            using var cmd = con.CreateCommand();
+                            cmd.CommandText = "SELECT 1";
+                            cmd.ExecuteScalar();
+                            _lastDbPingUtc = now;
+                            _lastDbPingOk = true;
+                        }
+                        catch (Exception ex)
+                        {
+                            Console.Error.WriteLine($"[NihongoDatabase] Keepalive DB ping failed: {ex.Message}");
+                            _lastDbPingUtc = now;
+                            _lastDbPingOk = false;
+                        }
+                    }
+                }
+                healthy = _lastDbPingOk;
+            }
+            else
+            {
+                healthy = _lastDbPingOk;
+            }
+        }
+        else if (_useSqlServer)
+        {
+            try
+            {
+                using var con = OpenSqlServer();
+                using var cmd = con.CreateCommand();
+                cmd.CommandText = "SELECT 1";
+                cmd.ExecuteScalar();
+                _lastDbPingUtc = now;
+                _lastDbPingOk = true;
+            }
+            catch
+            {
+                _lastDbPingOk = false;
+                healthy = false;
+            }
+        }
+        else
+        {
+            using var con = OpenUserSqlite();
+            using var cmd = con.CreateCommand();
+            cmd.CommandText = "SELECT 1";
+            cmd.ExecuteScalar();
+            _lastDbPingUtc = now;
+            _lastDbPingOk = true;
+        }
+
+        var health = new HealthResponse(
+            Status: healthy ? "ok" : "degraded",
+            Backend: BackendName,
+            DatabaseName: DatabaseName,
+            VocabularyCount: vocab,
+            KanjiCount: kanji,
+            GrammarCount: grammar,
+            DatabaseConnected: healthy,
+            LastDbPingUtc: _lastDbPingUtc == DateTimeOffset.MinValue ? null : _lastDbPingUtc);
+
+        return (health, healthy);
+    }
+
+    private (int Vocab, int Kanji, int Grammar) GetCatalogCounts()
+    {
+        if (_catalogCountsCache is { } cached) return cached;
         using var con = OpenCore();
         using var cmd = con.CreateCommand();
         cmd.CommandText = "SELECT (SELECT COUNT(*) FROM vocab), (SELECT COUNT(*) FROM kanji), (SELECT COUNT(*) FROM grammar)";
@@ -610,7 +809,8 @@ public sealed class NihongoDatabase
             kanji = Convert.ToInt32(r.GetValue(1));
             grammar = Convert.ToInt32(r.GetValue(2));
         }
-        return _healthCache = new("ok", BackendName, DatabaseName, vocab, kanji, grammar);
+        _catalogCountsCache = (vocab, kanji, grammar);
+        return (vocab, kanji, grammar);
     }
 
     public Dictionary<string, int> ReadLevelCounts(DbConnection con, string table)
@@ -766,8 +966,13 @@ public sealed class NihongoDatabase
     public string? ReadUserDocumentJsonForProfile(string profileId, string docKey)
     {
         var cacheKey = $"{profileId}\0{docKey}";
-        if (_userDocsCache.TryGetValue(cacheKey, out var cached)) return cached;
+        if (_userDocsCache.TryGetValue(cacheKey, out var cached)
+            && (!_usePostgres || DateTimeOffset.UtcNow - cached.CachedAtUtc < PostgresDocCacheTtl))
+        {
+            return cached.Payload;
+        }
         string? loaded = null;
+        var dbReadOk = false;
         if (_useSqlServer)
         {
             try
@@ -778,8 +983,12 @@ public sealed class NihongoDatabase
                 cmd.Parameters.AddWithValue("@p", profileId);
                 cmd.Parameters.AddWithValue("@k", docKey);
                 if (cmd.ExecuteScalar() is string s) loaded = s;
+                dbReadOk = true;
             }
-            catch { }
+            catch (Exception ex)
+            {
+                Console.Error.WriteLine($"[NihongoDatabase] Failed reading user document '{docKey}': {ex.Message}");
+            }
         }
         else
         {
@@ -791,8 +1000,18 @@ public sealed class NihongoDatabase
                 cmd.AddParam("@p", profileId);
                 cmd.AddParam("@k", docKey);
                 if (cmd.ExecuteScalar() is string s) loaded = s;
+                dbReadOk = true;
             }
-            catch { }
+            catch (Exception ex)
+            {
+                Console.Error.WriteLine($"[NihongoDatabase] Failed reading user document '{docKey}': {ex.Message}");
+            }
+        }
+
+        if (!dbReadOk)
+        {
+            // Transient DB error: return stale cached value if available instead of caching null and wiping client state
+            return cached is not null ? cached.Payload : null;
         }
 
         if (loaded is null && string.Equals(profileId, _profileId, StringComparison.Ordinal))
@@ -800,7 +1019,7 @@ public sealed class NihongoDatabase
             var local = Path.Combine(_userDataDir, docKey + ".json");
             if (File.Exists(local)) loaded = File.ReadAllText(local);
         }
-        _userDocsCache[cacheKey] = loaded;
+        _userDocsCache[cacheKey] = new(loaded, DateTimeOffset.UtcNow);
         return loaded;
     }
 
@@ -809,7 +1028,7 @@ public sealed class NihongoDatabase
     public void SaveUserDocumentJsonForProfile(string profileId, string docKey, string payload)
     {
         var cacheKey = $"{profileId}\0{docKey}";
-        _userDocsCache[cacheKey] = payload;
+        _userDocsCache[cacheKey] = new(payload, DateTimeOffset.UtcNow);
         if (_useSqlServer)
         {
             using var con = OpenSqlServer();
@@ -1257,4 +1476,6 @@ public sealed class NihongoDatabase
         }
         return null;
     }
+
+    private sealed record CachedUserDoc(string? Payload, DateTimeOffset CachedAtUtc);
 }

@@ -317,7 +317,12 @@ export function saveDojoProgress(p: DojoProgress, syncRemote = true) {
       const headers: Record<string, string> = { "Content-Type": "application/json" };
       try {
         const token = localStorage.getItem("nihongo.auth.token");
-        if (token) headers.Authorization = `Bearer ${token}`;
+        if (token) {
+          headers.Authorization = `Bearer ${token}`;
+        } else {
+          const guestId = localStorage.getItem("nihongo.guest.id");
+          if (guestId && /^[a-zA-Z0-9_-]{8,48}$/.test(guestId)) headers["X-Guest-Id"] = guestId;
+        }
       } catch {
         // ignore storage errors
       }

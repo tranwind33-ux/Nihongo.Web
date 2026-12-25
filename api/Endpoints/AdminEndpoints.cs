@@ -15,6 +15,13 @@ public static class AdminEndpoints
         admin.MapGet("/users", (HttpContext ctx, string? q, string? role, string? status, AdminService svc) =>
             RequireAdmin(ctx, out _) is { } err ? err : Results.Ok(svc.GetUsers(q, role, status)));
 
+        admin.MapPost("/users", (HttpContext ctx, AdminCreateUserRequest req, AdminService svc) =>
+        {
+            if (RequireAdmin(ctx, out var actor) is { } err) return err;
+            var (created, msg) = svc.CreateUser(actor!, req);
+            return created is not null ? Results.Ok(created) : Results.BadRequest(new { error = msg });
+        });
+
         admin.MapGet("/users/{id}/detail", (HttpContext ctx, string id, AdminService svc) =>
         {
             if (RequireAdmin(ctx, out _) is { } err) return err;

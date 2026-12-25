@@ -18,16 +18,102 @@ public sealed partial class AuthService(NihongoDatabase db)
     private const int SaltBytes = 16;
     private const int KeyBytes = 32;
     private static readonly TimeSpan SessionLifetime = TimeSpan.FromDays(30);
+    private static readonly TimeSpan SessionCacheTtl = TimeSpan.FromSeconds(30);
 
     private readonly ConcurrentDictionary<string, CachedSession> _sessionCache = new(StringComparer.Ordinal);
 
     [GeneratedRegex(@"^[a-zA-Z0-9._@-]{3,32}$")]
     private static partial Regex UsernameRegex();
 
+    public static bool IsValidUsername(string? username) =>
+        !string.IsNullOrWhiteSpace(username) && UsernameRegex().IsMatch(username.Trim());
+
     private static string ConfiguredAdminUsername()
     {
         var raw = Environment.GetEnvironmentVariable("NIHONGO_ADMIN_USERNAME");
         return string.IsNullOrWhiteSpace(raw) ? "admin" : raw.Trim().ToLowerInvariant();
+    }
+
+    /// <summary>
+    /// Idempotently seeds the configured Admin account on startup when NIHONGO_ADMIN_PASSWORD is set,
+    /// eliminating any public registration takeover window on cloud deployments.
+    /// </summary>
+    public void EnsureSeededAdmin()
+    {
+        var rawPass = Environment.GetEnvironmentVariable("NIHONGO_ADMIN_PASSWORD");
+        if (string.IsNullOrWhiteSpace(rawPass) || rawPass.Length < 6) return;
+
+        var adminUser = ConfiguredAdminUsername();
+        if (!UsernameRegex().IsMatch(adminUser)) return;
+
+        try
+        {
+            var now = DateTimeOffset.UtcNow;
+            if (db.IsSqlServer)
+            {
+                using var con = db.OpenSqlServer();
+                db.EnsureAuthSqlServerSchema(con);
+                using (var check = con.CreateCommand())
+                {
+                    check.CommandText = "SELECT COUNT(*) FROM dbo.users WHERE username_norm = @u";
+                    check.Parameters.AddWithValue("@u", adminUser);
+                    if (Convert.ToInt32(check.ExecuteScalar()) > 0)
+                    {
+                        using var promote = con.CreateCommand();
+                        promote.CommandText = "UPDATE dbo.users SET role = N'admin' WHERE username_norm = @u AND role <> N'admin'";
+                        promote.Parameters.AddWithValue("@u", adminUser);
+                        promote.ExecuteNonQuery();
+                        return;
+                    }
+                }
+                using var ins = con.CreateCommand();
+                ins.CommandText = """
+                    INSERT INTO dbo.users (id, username, username_norm, display_name, password_hash, role, is_disabled, last_login_at_utc, created_at_utc)
+                    VALUES (@id, @u, @un, @dn, @ph, N'admin', 0, NULL, @ts)
+                    """;
+                ins.Parameters.AddWithValue("@id", Guid.NewGuid().ToString("N"));
+                ins.Parameters.AddWithValue("@u", adminUser);
+                ins.Parameters.AddWithValue("@un", adminUser);
+                ins.Parameters.AddWithValue("@dn", "Quản trị viên");
+                ins.Parameters.AddWithValue("@ph", HashPassword(rawPass));
+                ins.Parameters.AddWithValue("@ts", now.UtcDateTime);
+                ins.ExecuteNonQuery();
+            }
+            else
+            {
+                using var con = db.OpenUserDb();
+                using (var check = con.CreateCommand())
+                {
+                    check.CommandText = "SELECT COUNT(*) FROM users WHERE username_norm = @u";
+                    check.AddParam("@u", adminUser);
+                    if (Convert.ToInt32(check.ExecuteScalar()) > 0)
+                    {
+                        using var promote = con.CreateCommand();
+                        promote.CommandText = "UPDATE users SET role = 'admin' WHERE username_norm = @u AND role <> 'admin'";
+                        promote.AddParam("@u", adminUser);
+                        promote.ExecuteNonQuery();
+                        return;
+                    }
+                }
+                using var ins = con.CreateCommand();
+                ins.CommandText = """
+                    INSERT INTO users (id, username, username_norm, display_name, password_hash, role, is_disabled, last_login_at_utc, created_at_utc)
+                    VALUES (@id, @u, @un, @dn, @ph, 'admin', 0, NULL, @ts)
+                    """;
+                ins.AddParam("@id", Guid.NewGuid().ToString("N"));
+                ins.AddParam("@u", adminUser);
+                ins.AddParam("@un", adminUser);
+                ins.AddParam("@dn", "Quản trị viên");
+                ins.AddParam("@ph", HashPassword(rawPass));
+                ins.AddParam("@ts", now.ToString("O"));
+                ins.ExecuteNonQuery();
+            }
+            Console.WriteLine($"[AuthService] Seeded configured admin account '{adminUser}'.");
+        }
+        catch (Exception ex)
+        {
+            Console.Error.WriteLine($"[AuthService] Failed to seed admin account: {ex.Message}");
+        }
     }
 
     public (AuthSessionResponse? Session, string? Error) Register(RegisterRequest req)
@@ -108,7 +194,11 @@ public sealed partial class AuthService(NihongoDatabase db)
 
         if (req.ImportGuestData)
         {
-            CopyGuestProgressToUser($"user:{userId}");
+            var sourceProfile = db.ProfileId;
+            if (!sourceProfile.StartsWith("user:", StringComparison.Ordinal))
+            {
+                CopyGuestProgressToUser(sourceProfile, $"user:{userId}");
+            }
         }
 
         var user = new AuthUserDto(userId, username, displayName, now, assignedRole);
@@ -254,7 +344,8 @@ public sealed partial class AuthService(NihongoDatabase db)
                 }
 
                 var user = new AuthUserDto(uid, uname, dname, created, role);
-                _sessionCache[tokenHash] = new(user, expires);
+                var cacheUntil = expires < now.Add(SessionCacheTtl) ? expires : now.Add(SessionCacheTtl);
+                _sessionCache[tokenHash] = new(user, cacheUntil);
                 return user;
             }
             catch { return null; }
@@ -298,7 +389,8 @@ public sealed partial class AuthService(NihongoDatabase db)
                 }
 
                 var user = new AuthUserDto(uid, uname, dname, created, role);
-                _sessionCache[tokenHash] = new(user, expires);
+                var cacheUntil = expires < now.Add(SessionCacheTtl) ? expires : now.Add(SessionCacheTtl);
+                _sessionCache[tokenHash] = new(user, cacheUntil);
                 return user;
             }
             catch { return null; }
@@ -438,13 +530,13 @@ public sealed partial class AuthService(NihongoDatabase db)
             cmd.ExecuteNonQuery();
         }
 
-        _sessionCache[tokenHash] = new(user, expires);
+        var cacheUntil = expires < now.Add(SessionCacheTtl) ? expires : now.Add(SessionCacheTtl);
+        _sessionCache[tokenHash] = new(user, cacheUntil);
         return rawToken;
     }
 
-    private void CopyGuestProgressToUser(string targetProfileId)
+    private void CopyGuestProgressToUser(string guestProfile, string targetProfileId)
     {
-        var guestProfile = db.DefaultProfileId;
         foreach (var docKey in UserStateService.BackupDocumentKeys)
         {
             var raw = db.ReadUserDocumentJsonForProfile(guestProfile, docKey);

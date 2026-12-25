@@ -22,7 +22,8 @@ public sealed class AdminService(
 
     public AdminOverviewResponse GetOverview()
     {
-        var usersResp = GetUsers(null, null, null);
+        var docStats = LoadProfileDocumentStats();
+        var usersResp = GetUsersInternal(null, null, null, docStats, out var guestDeviceCount);
         var users = usersResp.Users;
         var allProfiles = users.Append(usersResp.GuestSummary).ToArray();
         var sevenDaysAgo = DateTimeOffset.UtcNow.AddDays(-7);
@@ -33,6 +34,18 @@ public sealed class AdminService(
         var allJlptCount = allProfiles.Sum(u => u.JlptExamsCount);
         var allJlptPassed = allProfiles.Sum(u => u.JlptPassedCount);
         var jlptPassRate = allJlptCount > 0 ? (int)Math.Round(100.0 * allJlptPassed / allJlptCount) : 0;
+
+        // Build system-wide 7-day study trend in Vietnam time (UTC+7)
+        var todayVn = DateTimeOffset.UtcNow.ToOffset(TimeSpan.FromHours(7)).Date;
+        var systemStudyDaily = new List<AdminStudyDayDto>(7);
+        for (var d = 6; d >= 0; d--)
+        {
+            var key = todayVn.AddDays(-d).ToString("yyyy-MM-dd");
+            long sumSec = 0;
+            foreach (var m in docStats.Values)
+                if (m.DailySeconds.TryGetValue(key, out var s)) sumSec += s;
+            systemStudyDaily.Add(new(key, sumSec));
+        }
 
         var contentStats = BuildContentStats();
         var auditLogs = GetAuditLogs(20);
@@ -71,14 +84,23 @@ public sealed class AdminService(
             TopGlobalWeaknesses: topGlobalWeak,
             TopForgottenVocab: topForgottenVocab,
             RecentExamResults: recentExams,
-            RecentAuditLogs: auditLogs);
+            RecentAuditLogs: auditLogs,
+            SystemStudyDaily: systemStudyDaily,
+            GuestDevicesCount: guestDeviceCount);
     }
 
-    public AdminUsersResponse GetUsers(string? query, string? roleFilter, string? statusFilter)
+    public AdminUsersResponse GetUsers(string? query, string? roleFilter, string? statusFilter) =>
+        GetUsersInternal(query, roleFilter, statusFilter, LoadProfileDocumentStats(), out _);
+
+    private AdminUsersResponse GetUsersInternal(
+        string? query,
+        string? roleFilter,
+        string? statusFilter,
+        Dictionary<string, ProfileDocMetrics> docStats,
+        out int guestDevicesCount)
     {
         var rawUsers = LoadUserRows();
         var sessionCounts = LoadActiveSessionCountsByUser();
-        var docStats = LoadProfileDocumentStats();
         var (weakCounts, topWeakTopic, quizCounts, jlptStats) = LoadProfileActivityCounts();
         var todayKey = DateTimeOffset.UtcNow.ToOffset(TimeSpan.FromHours(7)).ToString("yyyy-MM-dd");
 
@@ -138,31 +160,122 @@ public sealed class AdminService(
             else if (sf == "disabled") list = list.Where(u => u.IsDisabled).ToList();
         }
 
-        var guest = BuildSummary(
-            id: db.DefaultProfileId,
-            username: "guest",
-            displayName: "Hồ sơ Khách (chưa đăng nhập)",
-            role: "guest",
-            disabled: false,
-            created: StartedAtUtc,
-            lastLogin: null,
-            profileId: db.DefaultProfileId);
+        // Aggregate all anonymous guest profiles ("default" + per-device "guest:*")
+        var guestProfileIds = new HashSet<string>(StringComparer.Ordinal);
+        foreach (var pid in docStats.Keys.Concat(weakCounts.Keys).Concat(quizCounts.Keys).Concat(jlptStats.Keys))
+            if (!pid.StartsWith("user:", StringComparison.Ordinal))
+                guestProfileIds.Add(pid);
+        guestDevicesCount = guestProfileIds.Count;
 
-        return new AdminUsersResponse(list, guest);
+        if (guestProfileIds.Count <= 1)
+        {
+            var singlePid = guestProfileIds.FirstOrDefault() ?? db.DefaultProfileId;
+            var guest = BuildSummary(
+                id: singlePid,
+                username: "guest",
+                displayName: "Hồ sơ Khách (chưa đăng nhập)",
+                role: "guest",
+                disabled: false,
+                created: StartedAtUtc,
+                lastLogin: null,
+                profileId: singlePid);
+            return new AdminUsersResponse(list, guest);
+        }
+
+        long gStudy = 0, gToday = 0;
+        int gKanji = 0, gKana = 0, gVocab = 0, gFsrs = 0, gN3 = 0, gSent = 0, gXp = 0;
+        int gWeak = 0, gQuiz = 0, gJlpt = 0, gJlptPassed = 0;
+        int? gBest = null;
+        DateTimeOffset? gLastActive = null;
+        string gTopTopic = "";
+        foreach (var pid in guestProfileIds)
+        {
+            if (docStats.TryGetValue(pid, out var ds))
+            {
+                gStudy += ds.StudyTotalSeconds;
+                if (ds.StudyTodayDate == todayKey) gToday += ds.StudyTodaySeconds;
+                gKanji += ds.Kanji;
+                gKana += ds.Kana;
+                gVocab += ds.Vocab;
+                gFsrs += ds.Fsrs;
+                gN3 += ds.N3;
+                gSent += ds.Sentences;
+                gXp += ds.DojoXp;
+                if (ds.LastActiveAtUtc is not null && (gLastActive is null || ds.LastActiveAtUtc > gLastActive))
+                    gLastActive = ds.LastActiveAtUtc;
+            }
+            gWeak += weakCounts.GetValueOrDefault(pid, 0);
+            if (gTopTopic.Length == 0 && topWeakTopic.TryGetValue(pid, out var tp)) gTopTopic = tp;
+            gQuiz += quizCounts.GetValueOrDefault(pid, 0);
+            if (jlptStats.TryGetValue(pid, out var js))
+            {
+                gJlpt += js.Count;
+                gJlptPassed += js.Passed;
+                if (js.Count > 0 && (gBest is null || js.BestScore > gBest)) gBest = js.BestScore;
+            }
+        }
+
+        var aggregatedGuest = new AdminUserSummaryDto(
+            Id: db.DefaultProfileId,
+            Username: "guest",
+            DisplayName: $"Hồ sơ Khách ({guestProfileIds.Count} thiết bị chưa đăng nhập)",
+            Role: "guest",
+            IsDisabled: false,
+            CreatedAtUtc: StartedAtUtc,
+            LastLoginAtUtc: null,
+            LastActiveAtUtc: gLastActive,
+            ActiveSessions: 0,
+            StudySecondsTotal: gStudy,
+            StudySecondsToday: gToday,
+            KanjiRemembered: gKanji,
+            KanaRemembered: gKana,
+            VocabRemembered: gVocab,
+            FsrsCards: gFsrs,
+            N3Completed: gN3,
+            SentencesDone: gSent,
+            DojoXp: gXp,
+            WeakItemsCount: gWeak,
+            TopWeakTopic: gTopTopic,
+            QuizAttempts: gQuiz,
+            JlptExamsCount: gJlpt,
+            JlptPassedCount: gJlptPassed,
+            BestJlptScore: gBest);
+
+        return new AdminUsersResponse(list, aggregatedGuest);
     }
 
     public AdminUserDetailResponse? GetUserDetail(string userId)
     {
         var usersResp = GetUsers(null, null, null);
-        var isGuest = string.Equals(userId, "guest", StringComparison.OrdinalIgnoreCase)
+        var isNamedGuestDevice = userId.StartsWith("guest:", StringComparison.Ordinal);
+        var isGuest = isNamedGuestDevice
+            || string.Equals(userId, "guest", StringComparison.OrdinalIgnoreCase)
             || string.Equals(userId, db.DefaultProfileId, StringComparison.OrdinalIgnoreCase);
 
-        var summary = isGuest
-            ? usersResp.GuestSummary
-            : usersResp.Users.FirstOrDefault(u => u.Id == userId);
-        if (summary is null) return null;
-
-        var profileId = isGuest ? db.DefaultProfileId : $"user:{summary.Id}";
+        AdminUserSummaryDto? summary;
+        string profileId;
+        if (isNamedGuestDevice)
+        {
+            profileId = userId;
+            var shortId = userId.Length > 14 ? userId[6..14] : userId[6..];
+            summary = usersResp.GuestSummary with
+            {
+                Id = userId,
+                Username = $"guest_{shortId}",
+                DisplayName = $"Khách #{shortId}",
+            };
+        }
+        else if (isGuest)
+        {
+            summary = usersResp.GuestSummary;
+            profileId = summary.Id.StartsWith("guest:", StringComparison.Ordinal) ? summary.Id : db.DefaultProfileId;
+        }
+        else
+        {
+            summary = usersResp.Users.FirstOrDefault(u => u.Id == userId);
+            if (summary is null) return null;
+            profileId = $"user:{summary.Id}";
+        }
         var maps = db.GetLookupMaps();
 
         // 1) Study time document
@@ -299,6 +412,17 @@ public sealed class AdminService(
         foreach (var u in rawUsers)
             profileMap[$"user:{u.Id}"] = (u.Id, u.Username, u.DisplayName);
 
+        (string Id, string Username, string DisplayName) ResolveProfileOwner(string pid)
+        {
+            if (profileMap.TryGetValue(pid, out var info)) return info;
+            if (pid.StartsWith("guest:", StringComparison.Ordinal))
+            {
+                var shortId = pid.Length > 14 ? pid[6..14] : pid[6..];
+                return (pid, $"guest_{shortId}", $"Khách #{shortId}");
+            }
+            return (pid, pid, pid);
+        }
+
         var results = new List<AdminStudentExamResultDto>(limit);
 
         try
@@ -319,8 +443,7 @@ public sealed class AdminService(
                     using var r = cmd.ExecuteReader();
                     while (r.Read())
                     {
-                        var pid = r.GetString(1);
-                        var who = profileMap.TryGetValue(pid, out var info) ? info : (Id: pid, Username: pid, DisplayName: pid);
+                        var who = ResolveProfileOwner(r.GetString(1));
                         var cc = r.GetInt32(7);
                         var tq = Math.Max(1, r.GetInt32(8));
                         var acc = (int)Math.Round(100.0 * cc / tq);
@@ -344,8 +467,7 @@ public sealed class AdminService(
                     using var r = cmd.ExecuteReader();
                     while (r.Read())
                     {
-                        var pid = r.GetString(1);
-                        var who = profileMap.TryGetValue(pid, out var info) ? info : (Id: pid, Username: pid, DisplayName: pid);
+                        var who = ResolveProfileOwner(r.GetString(1));
                         var cc = r.GetInt32(3);
                         var tq = Math.Max(1, r.GetInt32(4));
                         var acc = (int)Math.Round(100.0 * cc / tq);
@@ -371,8 +493,7 @@ public sealed class AdminService(
                     using var r = cmd.ExecuteReader();
                     while (r.Read())
                     {
-                        var pid = r.GetString(1);
-                        var who = profileMap.TryGetValue(pid, out var info) ? info : (Id: pid, Username: pid, DisplayName: pid);
+                        var who = ResolveProfileOwner(r.GetString(1));
                         var cc = r.GetInt32(7);
                         var tq = Math.Max(1, r.GetInt32(8));
                         var acc = (int)Math.Round(100.0 * cc / tq);
@@ -398,8 +519,7 @@ public sealed class AdminService(
                     using var r = cmd.ExecuteReader();
                     while (r.Read())
                     {
-                        var pid = r.GetString(1);
-                        var who = profileMap.TryGetValue(pid, out var info) ? info : (Id: pid, Username: pid, DisplayName: pid);
+                        var who = ResolveProfileOwner(r.GetString(1));
                         var cc = r.GetInt32(3);
                         var tq = Math.Max(1, r.GetInt32(4));
                         var acc = (int)Math.Round(100.0 * cc / tq);
@@ -436,11 +556,89 @@ public sealed class AdminService(
         return filtered.OrderByDescending(x => x.CompletedAtUtc).Take(limit).ToArray();
     }
 
+    public (AuthUserDto? User, string? Error) CreateUser(AuthUserDto actor, AdminCreateUserRequest req)
+    {
+        var username = (req.Username ?? "").Trim();
+        var password = req.Password ?? "";
+        var displayName = string.IsNullOrWhiteSpace(req.DisplayName) ? username : req.DisplayName.Trim();
+        var role = (req.Role ?? "user").Trim().ToLowerInvariant();
+
+        if (!AuthService.IsValidUsername(username))
+            return (null, "Tên đăng nhập dài 3–32 ký tự, chỉ gồm chữ cái, số hoặc . _ @ -");
+        if (password.Length < 6)
+            return (null, "Mật khẩu cần tối thiểu 6 ký tự.");
+        if (role is not ("admin" or "user"))
+            return (null, "Vai trò không hợp lệ (chỉ chấp nhận admin hoặc user).");
+        if (displayName.Length > 40)
+            displayName = displayName[..40];
+
+        var norm = username.ToLowerInvariant();
+        var userId = Guid.NewGuid().ToString("N");
+        var hash = AuthService.HashPassword(password);
+        var now = DateTimeOffset.UtcNow;
+
+        if (db.IsSqlServer)
+        {
+            using var con = db.OpenSqlServer();
+            db.EnsureAuthSqlServerSchema(con);
+            using (var check = con.CreateCommand())
+            {
+                check.CommandText = "SELECT COUNT(*) FROM dbo.users WHERE username_norm = @u";
+                check.Parameters.AddWithValue("@u", norm);
+                if (Convert.ToInt32(check.ExecuteScalar()) > 0)
+                    return (null, "Tên đăng nhập này đã tồn tại.");
+            }
+            using var ins = con.CreateCommand();
+            ins.CommandText = """
+                INSERT INTO dbo.users (id, username, username_norm, display_name, password_hash, role, is_disabled, last_login_at_utc, created_at_utc)
+                VALUES (@id, @u, @un, @dn, @ph, @role, 0, NULL, @ts)
+                """;
+            ins.Parameters.AddWithValue("@id", userId);
+            ins.Parameters.AddWithValue("@u", username);
+            ins.Parameters.AddWithValue("@un", norm);
+            ins.Parameters.AddWithValue("@dn", displayName);
+            ins.Parameters.AddWithValue("@ph", hash);
+            ins.Parameters.AddWithValue("@role", role);
+            ins.Parameters.AddWithValue("@ts", now.UtcDateTime);
+            ins.ExecuteNonQuery();
+        }
+        else
+        {
+            using var con = db.OpenUserDb();
+            using (var check = con.CreateCommand())
+            {
+                check.CommandText = "SELECT COUNT(*) FROM users WHERE username_norm = @u";
+                check.AddParam("@u", norm);
+                if (Convert.ToInt32(check.ExecuteScalar()) > 0)
+                    return (null, "Tên đăng nhập này đã tồn tại.");
+            }
+            using var ins = con.CreateCommand();
+            ins.CommandText = """
+                INSERT INTO users (id, username, username_norm, display_name, password_hash, role, is_disabled, last_login_at_utc, created_at_utc)
+                VALUES (@id, @u, @un, @dn, @ph, @role, 0, NULL, @ts)
+                """;
+            ins.AddParam("@id", userId);
+            ins.AddParam("@u", username);
+            ins.AddParam("@un", norm);
+            ins.AddParam("@dn", displayName);
+            ins.AddParam("@ph", hash);
+            ins.AddParam("@role", role);
+            ins.AddParam("@ts", now.ToString("O"));
+            ins.ExecuteNonQuery();
+        }
+
+        WriteAuditLog(actor.Username, "CREATE_USER", username, $"Tạo tài khoản {displayName} ({role})");
+        return (new AuthUserDto(userId, username, displayName, now, role), null);
+    }
+
     public (bool Ok, string? Error) UpdateUserRole(AuthUserDto actor, string targetUserId, string nextRole)
     {
         var role = (nextRole ?? "").Trim().ToLowerInvariant();
         if (role is not ("admin" or "user"))
             return (false, "Vai trò không hợp lệ (chỉ chấp nhận admin hoặc user).");
+
+        if (actor.Id == targetUserId && role != "admin")
+            return (false, "Bạn không thể tự gỡ quyền Admin của tài khoản đang đăng nhập.");
 
         var target = FindUserById(targetUserId);
         if (target is null) return (false, "Không tìm thấy người dùng.");
@@ -580,6 +778,7 @@ public sealed class AdminService(
                 DELETE FROM dbo.user_weakness_items WHERE profile_id = @p;
                 DELETE FROM dbo.user_quiz_attempts WHERE profile_id = @p;
                 DELETE FROM dbo.user_jlpt_exams WHERE profile_id = @p;
+                DELETE FROM dbo.user_jlpt_sessions WHERE profile_id = @p;
                 DELETE FROM dbo.users WHERE id = @id;
                 """;
             cmd.Parameters.AddWithValue("@id", targetUserId);
@@ -614,9 +813,35 @@ public sealed class AdminService(
 
     public int PurgeExpiredSessions(AuthUserDto actor)
     {
-        var count = auth.PurgeExpiredSessions();
-        WriteAuditLog(actor.Username, "PURGE_SESSIONS", "system", $"Dọn {count} phiên đăng nhập đã hết hạn");
-        return count;
+        var authPurged = auth.PurgeExpiredSessions();
+        var examPurged = 0;
+        var now = DateTimeOffset.UtcNow;
+        try
+        {
+            if (db.IsSqlServer)
+            {
+                using var con = db.OpenSqlServer();
+                db.EnsureAuthSqlServerSchema(con);
+                using var cmd = con.CreateCommand();
+                cmd.CommandText = "DELETE FROM dbo.user_jlpt_sessions WHERE expires_at_utc <= @now";
+                cmd.Parameters.AddWithValue("@now", now.UtcDateTime);
+                examPurged = cmd.ExecuteNonQuery();
+            }
+            else
+            {
+                using var con = db.OpenUserDb();
+                using var cmd = con.CreateCommand();
+                cmd.CommandText = "DELETE FROM user_jlpt_sessions WHERE expires_at_utc <= @now";
+                cmd.AddParam("@now", now.ToString("O"));
+                examPurged = cmd.ExecuteNonQuery();
+            }
+        }
+        catch { }
+
+        var total = authPurged + examPurged;
+        WriteAuditLog(actor.Username, "PURGE_SESSIONS", "system",
+            $"Dọn {authPurged} phiên đăng nhập & {examPurged} phiên đề thi JLPT hết hạn");
+        return total;
     }
 
     public IReadOnlyList<AdminAuditLogDto> GetAuditLogs(int limit = 50)
@@ -1200,6 +1425,14 @@ public sealed class AdminService(
                         if (la.Length == 0) la = NihongoDatabase.Str(root, "lastActiveAtUtc");
                         if (DateTimeOffset.TryParse(la, CultureInfo.InvariantCulture, DateTimeStyles.RoundtripKind, out var laDto))
                             m.LastActiveAtUtc = laDto;
+                        var dailyEl = root.TryGetProperty("DailySeconds", out var d1) ? d1
+                            : root.TryGetProperty("dailySeconds", out var d2) ? d2 : default;
+                        if (dailyEl.ValueKind == JsonValueKind.Object)
+                        {
+                            foreach (var dp in dailyEl.EnumerateObject())
+                                if (dp.Value.ValueKind == JsonValueKind.Number)
+                                    m.DailySeconds[dp.Name] = dp.Value.GetInt64();
+                        }
                         break;
                     case "course-progress-web":
                         if (root.ValueKind == JsonValueKind.Object)
@@ -1260,5 +1493,6 @@ public sealed class AdminService(
         public long StudyTodaySeconds { get; set; }
         public string StudyTodayDate { get; set; } = "";
         public DateTimeOffset? LastActiveAtUtc { get; set; }
+        public Dictionary<string, long> DailySeconds { get; } = new(StringComparer.Ordinal);
     }
 }
