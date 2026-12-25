@@ -78,7 +78,5 @@ button, input, select, textarea {
 }
 
 @media (max-width: 960px) {
-  .app-shell { grid-template-columns: 1fr; }
-  .sidebar { position: static; height: auto; border-right: none; border-bottom: 1px solid var(--line); }
   .grid-2, .grid-3 { grid-template-columns: 1fr; }
 }

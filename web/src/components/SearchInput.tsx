@@ -11,7 +11,7 @@ interface Props {
 /** Compact search input with inline one-click clear button. */
 export function SearchInput({ value, onChange, placeholder, style, ariaLabel }: Props) {
   return (
-    <div style={{ position: "relative", display: "inline-flex", alignItems: "center", width: "100%", ...style }}>
+    <div className="search-input-wrap" style={{ position: "relative", display: "inline-flex", alignItems: "center", width: "100%", ...style }}>
       <input
         className="search-input"
         style={{ minHeight: 36, paddingRight: value ? 30 : 14 }}

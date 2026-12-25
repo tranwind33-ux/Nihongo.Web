@@ -342,7 +342,7 @@ export function SentencesPage({
                   flexWrap: "wrap",
                 }}
               >
-                <div style={{ minWidth: 0, flex: 1 }}>
+                <div style={{ minWidth: "min(220px, 100%)", flex: "1 1 220px" }}>
                   <div style={{ display: "flex", gap: 6, flexWrap: "wrap", alignItems: "center" }}>
                     <span className="badge badge-info">{selected.level}</span>
                     {selected.sourceRef && <span className="badge badge-danger">{selected.sourceRef}</span>}

@@ -60,7 +60,7 @@ export function KanjiModal({ character, showFurigana, onClose, onSelectKanji }: 
             <KanjiDrawCanvas character={detail.character} strokes={detail.strokePaths} />
           </div>
         ) : (
-          <div className="grid-2" style={{ gridTemplateColumns: "230px 1fr", alignItems: "start" }}>
+          <div className="kanji-modal-grid">
             <div>
               <div style={{ background: "var(--info-soft)", borderRadius: 14, padding: 14, display: "grid", placeItems: "center" }}>
                 {detail.strokePaths.length > 0 ? (

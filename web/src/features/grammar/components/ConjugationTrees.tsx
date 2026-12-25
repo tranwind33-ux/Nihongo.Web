@@ -590,7 +590,7 @@ export function FormRuleTree({
                   <span style={{ fontSize: 11.5, fontWeight: 800 }}>{b.groupTag}</span>
                 </div>
                 <span className="stem-arrow" aria-hidden="true">→</span>
-                <div style={{ flex: 1, minWidth: 220, display: "flex", flexDirection: "column", gap: 6 }}>
+                <div style={{ flex: 1, minWidth: "min(220px, 100%)", display: "flex", flexDirection: "column", gap: 6 }}>
                   <div className="jp" style={{ fontSize: 13, fontWeight: 700, color: "var(--text)" }}>
                     {b.rule}
                     {b.note && (

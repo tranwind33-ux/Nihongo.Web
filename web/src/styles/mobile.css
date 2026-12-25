@@ -1,0 +1,805 @@
+/* ==========================================================================
+   SHARED RESPONSIVE COMPONENT GRIDS (DESKTOP DEFAULTS)
+   ========================================================================== */
+.mobile-topbar,
+.mobile-bottom-nav,
+.mobile-drawer-backdrop {
+  display: none;
+}
+
+.kanji-modal-grid {
+  display: grid;
+  grid-template-columns: 230px minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+
+.settings-effects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.settings-ambient-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 7px;
+  margin-bottom: 10px;
+}
+
+.quizlet-modal-backdrop {
+  padding: 16px 22px;
+}
+
+.quizlet-modal-backdrop.is-fullscreen {
+  padding: 0;
+}
+
+.quizlet-modal-sheet {
+  width: 95vw;
+  max-width: 1320px;
+  height: 90vh;
+  max-height: 92vh;
+  border-radius: 20px;
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.quizlet-modal-sheet.is-fullscreen {
+  width: 100vw;
+  max-width: 100vw;
+  height: 100vh;
+  max-height: 100vh;
+  border-radius: 0;
+}
+
+.quizlet-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 18px;
+  border-bottom: 1px solid var(--line);
+  background: var(--surface-tint);
+  flex-wrap: wrap;
+}
+
+.quizlet-mode-bar {
+  display: inline-flex;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 999px;
+  background: var(--page);
+  border: 1px solid var(--line);
+  max-width: 100%;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.quizlet-mode-bar::-webkit-scrollbar {
+  display: none;
+}
+
+.weak-item-row {
+  display: grid;
+  grid-template-columns: 110px minmax(0, 1fr) 140px auto;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.weak-item-stats {
+  font-size: 12px;
+  color: var(--muted);
+  text-align: right;
+}
+
+.weak-item-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.kana-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(86px, 1fr));
+  gap: 9px;
+}
+
+/* ==========================================================================
+   TABLET & MOBILE NAVIGATION CHROME (<= 860px)
+   ========================================================================== */
+@media (max-width: 860px) {
+  html,
+  body {
+    overflow-x: clip;
+  }
+
+  .app-shell,
+  .app-shell.expanded {
+    grid-template-columns: 1fr;
+    overflow-x: clip;
+  }
+
+  .sidebar,
+  .expanded-inline-dock {
+    display: none;
+  }
+
+  /* Sticky Top Bar */
+  .mobile-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    min-height: calc(54px + env(safe-area-inset-top));
+    padding: calc(8px + env(safe-area-inset-top)) 12px 8px;
+    background: var(--sidebar);
+    border-bottom: 1px solid var(--line);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+  }
+
+  .mobile-topbar-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+    flex: 1;
+  }
+
+  .mobile-topbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+  }
+
+  .mobile-brand-mark {
+    width: 30px;
+    height: 30px;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #D85757 0%, #B43838 100%);
+    color: #FFFFFF;
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    box-shadow: 0 3px 8px rgba(180, 56, 56, 0.24);
+  }
+
+  .mobile-topbar-title {
+    font-size: 16.5px;
+    font-weight: 800;
+    letter-spacing: -0.015em;
+    color: var(--text);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .mobile-topbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-shrink: 0;
+  }
+
+  /* Slide-Out Full Navigation Drawer */
+  .mobile-drawer-backdrop {
+    display: flex;
+    position: fixed;
+    inset: 0;
+    z-index: 85;
+    background: rgba(24, 20, 32, 0.44);
+    backdrop-filter: blur(3px);
+    -webkit-backdrop-filter: blur(3px);
+  }
+
+  .mobile-drawer-panel {
+    width: min(296px, 84vw);
+    height: 100dvh;
+    background: var(--sidebar);
+    border-right: 1px solid var(--line);
+    box-shadow: var(--shadow-lg);
+    padding: calc(14px + env(safe-area-inset-top)) 12px calc(14px + env(safe-area-inset-bottom));
+    display: flex;
+    flex-direction: column;
+    animation: mobileDrawerSlide 0.18s ease-out;
+  }
+
+  @keyframes mobileDrawerSlide {
+    from {
+      transform: translateX(-28px);
+    }
+    to {
+      transform: translateX(0);
+    }
+  }
+
+  .mobile-drawer-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .mobile-drawer-nav {
+    flex: 1;
+    overflow-y: auto;
+    padding: 6px 0 10px;
+  }
+
+  .mobile-drawer-nav .nav-btn {
+    min-height: 44px;
+    font-size: 14.5px;
+  }
+
+  .mobile-drawer-footer {
+    display: flex;
+    gap: 8px;
+    padding-top: 10px;
+    border-top: 1px solid var(--line);
+  }
+
+  /* Fixed Bottom 5-Tab Navigation Bar */
+  .mobile-bottom-nav {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 45;
+    background: var(--sidebar);
+    border-top: 1px solid var(--line);
+    box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.06);
+    padding: 5px 4px calc(6px + env(safe-area-inset-bottom));
+  }
+
+  .mobile-bottom-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    min-height: 46px;
+    padding: 3px 2px;
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    cursor: pointer;
+    border-radius: 10px;
+    -webkit-tap-highlight-color: transparent;
+    transition: color 0.14s ease;
+  }
+
+  .mobile-bottom-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3px 12px;
+    border-radius: 999px;
+    transition: background 0.14s ease;
+  }
+
+  .mobile-bottom-label {
+    font-size: 10.5px;
+    font-weight: 600;
+    line-height: 1.15;
+    white-space: nowrap;
+  }
+
+  .mobile-bottom-btn.active {
+    color: var(--accent-text);
+  }
+
+  .mobile-bottom-btn.active .mobile-bottom-icon {
+    background: var(--accent-soft);
+  }
+
+  .mobile-bottom-btn.active .mobile-bottom-label {
+    font-weight: 800;
+  }
+
+  /* Main Content Area clears fixed bottom bar */
+  .main-content,
+  .app-shell.expanded .main-content {
+    max-width: 100%;
+    padding: 12px 12px calc(86px + env(safe-area-inset-bottom));
+  }
+
+  /* Keep animal meadow above bottom bar */
+  .fx-meadow-stage {
+    bottom: calc(58px + env(safe-area-inset-bottom));
+    height: 42px;
+  }
+
+  /* Master-Detail Split Lists become compact horizontal-friendly panels */
+  .kanji-workspace,
+  .split-workspace {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .kanji-list-pane {
+    max-height: 210px;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .kanji-grid {
+    grid-template-columns: repeat(auto-fill, minmax(56px, 1fr));
+    gap: 6px;
+  }
+
+  .kanji-tile {
+    padding: 6px 3px;
+  }
+
+  .kanji-hero-strip {
+    gap: 12px;
+  }
+
+  .kanji-svg-frame {
+    width: 118px;
+    height: 118px;
+  }
+
+  .kanji-svg-frame svg {
+    width: 104px !important;
+    height: 104px !important;
+  }
+
+  .card {
+    padding: 14px;
+    min-width: 0;
+  }
+
+  .grid-2 > *,
+  .grid-3 > *,
+  .kanji-workspace > *,
+  .split-workspace > * {
+    min-width: 0;
+  }
+
+  .vocab-stage-card,
+  .grammar-t3-card {
+    padding: 13px 12px;
+  }
+}
+
+/* ==========================================================================
+   PHONE LAYOUT POLISH (<= 640px · 360px–430px VIEWPORTS)
+   ========================================================================== */
+@media (max-width: 640px) {
+  /* Prevent iOS Safari auto-zoom on form controls & allow fluid toolbar sizing */
+  .search-input,
+  input[type="text"],
+  input[type="search"],
+  select,
+  textarea {
+    font-size: 16px;
+  }
+
+  .search-input-wrap {
+    max-width: 100% !important;
+    flex: 1 1 100%;
+    width: 100% !important;
+  }
+
+  .search-input {
+    max-width: 100% !important;
+    flex: 1 1 180px;
+    min-height: 40px;
+  }
+
+  select.search-input {
+    flex: 1 1 160px;
+    max-width: 100% !important;
+  }
+
+  .page-title {
+    font-size: 20px !important;
+  }
+
+  /* Horizontally scrollable single-row filter strips */
+  .chip-row,
+  .stepper,
+  .sentence-mode-tabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    max-width: 100%;
+    padding-bottom: 2px;
+  }
+
+  .chip-row::-webkit-scrollbar,
+  .stepper::-webkit-scrollbar,
+  .sentence-mode-tabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  .chip,
+  .step-pill {
+    flex-shrink: 0;
+    white-space: nowrap;
+    min-height: 36px;
+  }
+
+  /* Touch-friendly minimum targets on icon controls */
+  .icon-btn {
+    width: 38px;
+    height: 38px;
+  }
+
+  /* Overview Hero Banner & Stat Cards */
+  .anime-hero {
+    min-height: 156px;
+    margin-bottom: 14px;
+  }
+
+  .anime-hero-content {
+    padding: 16px;
+    max-width: 100%;
+  }
+
+  .anime-hero-title {
+    font-size: 22px;
+  }
+
+  .anime-hero-sub {
+    font-size: 13px;
+  }
+
+  .stat-value {
+    font-size: 26px;
+  }
+
+  .daily-task-row {
+    padding: 10px;
+    gap: 8px;
+  }
+
+  .daily-task-row > div {
+    min-width: 0;
+    flex: 1;
+  }
+
+  .daily-task-row > span:last-child {
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+
+  /* Kanji Compound Tile: 2-row readable mobile card */
+  .kanji-compounds-grid,
+  .kanji-compounds-grid.wide {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .compound-tile {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 6px 10px;
+    padding: 10px 12px;
+    min-height: 0;
+    align-items: start;
+  }
+
+  .compound-divider {
+    display: none;
+  }
+
+  .compound-left {
+    grid-column: 1;
+    flex-direction: row;
+    align-items: baseline;
+    justify-content: flex-start;
+    gap: 8px;
+    flex-wrap: wrap;
+    text-align: left;
+  }
+
+  .compound-word-ruby {
+    font-size: 22px;
+    white-space: normal;
+  }
+
+  .compound-right {
+    grid-column: 1 / -1;
+    padding-top: 6px;
+    border-top: 1px dashed var(--line);
+  }
+
+  .compound-tile > .audio-btn {
+    grid-column: 2;
+    grid-row: 1;
+    align-self: center;
+  }
+
+  /* Vocabulary Card Grid & Native Bottom-Sheet Detail Drawer */
+  .vocab-toolbar {
+    gap: 7px;
+  }
+
+  .vocab-toolbar-actions {
+    margin-left: 0;
+  }
+
+  .vocab-card-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .vocab-card-word {
+    font-size: 21px;
+  }
+
+  .vocab-context-strip {
+    padding: 11px 12px;
+    gap: 10px;
+  }
+
+  .vocab-drawer-backdrop {
+    align-items: flex-end;
+    justify-content: center;
+  }
+
+  .vocab-drawer-panel {
+    width: 100vw;
+    max-width: 100vw;
+    height: auto;
+    max-height: 90dvh;
+    border-left: none;
+    border-top: 1.5px solid var(--line);
+    border-radius: 20px 20px 0 0;
+    padding: 14px 15px calc(18px + env(safe-area-inset-bottom));
+    animation: vocabSheetUp 0.2s ease-out;
+  }
+
+  @keyframes vocabSheetUp {
+    from {
+      transform: translateY(32px);
+    }
+    to {
+      transform: translateY(0);
+    }
+  }
+
+  /* Grammar Mẫu 3 & Conjugation Studio */
+  .grammar-t3-header {
+    gap: 10px;
+  }
+
+  .grammar-t3-seal {
+    padding: 6px 12px;
+  }
+
+  .grammar-t3-seal-pattern {
+    font-size: 20px;
+  }
+
+  .grammar-t3-meaning {
+    font-size: 17px;
+  }
+
+  .grammar-t3-diagram,
+  .grammar-mini-quiz {
+    padding: 11px 12px;
+  }
+
+  .grammar-clause-pill {
+    white-space: normal;
+    font-size: 14.5px;
+    text-align: center;
+  }
+
+  .grammar-quiz-opt {
+    flex: 1 1 calc(50% - 6px);
+    text-align: center;
+    padding: 8px 10px;
+  }
+
+  .conj-catalog-grid,
+  .conj-cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .conj-live-test-bar {
+    padding: 10px 12px;
+    gap: 8px;
+  }
+
+  .dtree-sub-split {
+    grid-template-columns: 1fr;
+  }
+
+  .stem-tree-root {
+    width: 100%;
+    min-width: 0;
+    padding: 10px;
+  }
+
+  .stem-vowel-node {
+    min-width: auto !important;
+    padding: 4px 10px;
+  }
+
+  .stem-leaf {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  /* Alphabet 4-Column Touch Grid */
+  .kana-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 7px;
+  }
+
+  .kana-grid .audio-btn--sm {
+    width: 26px;
+    height: 26px;
+  }
+
+  /* Sentences & N3 Lessons */
+  .sentence-mode-tabs {
+    display: flex;
+    width: 100%;
+    overflow-x: visible;
+  }
+
+  .sentence-mode-tab {
+    flex: 1;
+    min-width: 0;
+    padding: 6px 6px;
+    font-size: 11.5px;
+    white-space: normal;
+    text-align: center;
+    line-height: 1.25;
+  }
+
+  .sentence-stage-box {
+    padding: 12px;
+  }
+
+  .sentence-jp-hero {
+    font-size: 19px !important;
+    line-height: 1.9;
+  }
+
+  .sentence-parts-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Game & Dojo Mobile Polish */
+  .tier-ladder-bar {
+    padding: 9px 10px;
+    gap: 6px;
+  }
+
+  .tier-goal-caption {
+    margin-left: 0;
+    width: 100%;
+    font-size: 11.5px;
+  }
+
+  .match-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .match-card {
+    min-height: 88px;
+    padding: 22px 8px 10px;
+  }
+
+  .quiz-opt-btn {
+    min-height: 48px;
+    padding: 11px 36px;
+    font-size: 14px;
+  }
+
+  /* Flashcard 3D Mobile Sizing */
+  .fc3d-face {
+    padding: 15px 14px;
+  }
+
+  .fc3d-back-meaning {
+    font-size: 20px;
+  }
+
+  .fc3d-kbd-legend {
+    display: none;
+  }
+
+  /* Progress Page Weak-Item Rows */
+  .weak-item-row {
+    grid-template-columns: 1fr;
+    gap: 6px;
+    padding: 10px 12px;
+  }
+
+  .weak-item-stats {
+    text-align: left;
+  }
+
+  .weak-item-actions {
+    justify-content: space-between;
+  }
+
+  /* Modals: Tight Mobile Viewport Fit */
+  .modal-backdrop {
+    padding: 8px;
+  }
+
+  .modal-sheet,
+  .modal-sheet--game {
+    padding: 14px 13px 16px;
+    border-radius: 16px;
+    max-height: 94dvh;
+  }
+
+  .kanji-modal-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .settings-effects-grid,
+  .settings-ambient-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .setting-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .quizlet-modal-backdrop {
+    padding: 0;
+  }
+
+  .quizlet-modal-sheet {
+    width: 100vw;
+    max-width: 100vw;
+    height: 100dvh;
+    max-height: 100dvh;
+    border-radius: 0;
+  }
+
+  .quizlet-modal-header {
+    padding: 10px 12px;
+    gap: 8px;
+  }
+
+  .celebration-backdrop {
+    padding: 10px;
+  }
+
+  .celebration-card {
+    padding: 16px 15px 18px;
+    border-radius: 18px;
+    max-height: 92dvh;
+    overflow-y: auto;
+  }
+
+  .celebration-title {
+    font-size: 21px;
+  }
+
+  .draw-canvas-wrap {
+    max-width: 100%;
+  }
+}

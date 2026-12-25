@@ -37,38 +37,15 @@ export function QuizletEmbedModal({ title, setId, onClose }: Props) {
 
   return (
     <div
-      className="modal-backdrop"
-      style={{ padding: fullscreen ? 0 : "16px 22px" }}
+      className={`modal-backdrop quizlet-modal-backdrop ${fullscreen ? "is-fullscreen" : ""}`}
       onClick={onClose}
     >
       <div
-        className="modal-sheet"
-        style={{
-          width: fullscreen ? "100vw" : "95vw",
-          maxWidth: fullscreen ? "100vw" : 1320,
-          height: fullscreen ? "100vh" : "90vh",
-          maxHeight: fullscreen ? "100vh" : "92vh",
-          borderRadius: fullscreen ? 0 : 20,
-          padding: 0,
-          overflow: "hidden",
-          display: "flex",
-          flexDirection: "column",
-        }}
+        className={`modal-sheet quizlet-modal-sheet ${fullscreen ? "is-fullscreen" : ""}`}
         onClick={(e) => e.stopPropagation()}
       >
         {/* Sleek Studio Header Bar */}
-        <div
-          style={{
-            display: "flex",
-            justifyContent: "space-between",
-            alignItems: "center",
-            gap: 12,
-            padding: "12px 18px",
-            borderBottom: "1px solid var(--line)",
-            background: "var(--surface-tint)",
-            flexWrap: "wrap",
-          }}
-        >
+        <div className="quizlet-modal-header">
           <div style={{ display: "flex", alignItems: "center", gap: 11 }}>
             <div
               style={{
@@ -93,16 +70,7 @@ export function QuizletEmbedModal({ title, setId, onClose }: Props) {
           </div>
 
           {/* Segmented Mode Switcher */}
-          <div
-            style={{
-              display: "inline-flex",
-              gap: 4,
-              padding: 4,
-              borderRadius: 999,
-              background: "var(--page)",
-              border: "1px solid var(--line)",
-            }}
-          >
+          <div className="quizlet-mode-bar">
             {MODES.map((m) => (
               <button
                 key={m.id}

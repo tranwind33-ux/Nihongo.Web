@@ -76,6 +76,9 @@ export function KanjiHoverProvider({ children }: { children: ReactNode }) {
   }, []);
 
   const enterKanji = useCallback((ch: string, rect: DOMRect, contextText?: string, charIndex?: number) => {
+    if (typeof window !== "undefined" && window.matchMedia?.("(hover: none), (pointer: coarse)").matches) {
+      return;
+    }
     clearTimer();
     const token = `${ch}|${contextText ?? ""}|${charIndex ?? -1}`;
     activeTokenRef.current = token;

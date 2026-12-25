@@ -246,8 +246,8 @@ export function OverviewPage({ progress, showFurigana, onNavigate, onStartWeakDr
                 </div>
               </div>
 
-              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", paddingTop: 8, borderTop: "1px dashed var(--line)" }}>
-                <span style={{ fontSize: 12, color: "var(--muted)" }}>Rê chuột 1.25s hoặc bấm vào chữ để tập viết</span>
+              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8, flexWrap: "wrap", paddingTop: 8, borderTop: "1px dashed var(--line)" }}>
+                <span style={{ fontSize: 12, color: "var(--muted)" }}>Chạm vào chữ để xem chi tiết &amp; tập viết</span>
                 <button className="btn-link" style={{ padding: "2px 6px" }} onClick={() => onKanjiClick(dailyKanji.character)}>
                   Xem nét vẽ & từ ghép →
                 </button>

@@ -5,6 +5,7 @@ import { KanjiHoverProvider } from "../components/KanjiHoverCard";
 import { KanjiModal } from "../components/KanjiModal";
 import { SettingsModal } from "../components/SettingsModal";
 import { AppProvider, useApp } from "../contexts/AppContext";
+import { MobileBottomNav, MobileDrawer, MobileTopBar } from "../layout/MobileNav";
 import { Sidebar } from "../layout/Sidebar";
 import { api } from "../services";
 import type { ProgressResponse } from "../types";
@@ -32,6 +33,7 @@ function AppShell() {
   const { settings, patchSettings, rehydrateFromServer } = useApp();
   const [route, setRoute] = useState(getInitialRoute);
   const [expanded, setExpanded] = useState(() => localStorage.getItem("nihongo.expanded") === "1");
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [settingsOpen, setSettingsOpen] = useState(false);
   const [progress, setProgress] = useState<ProgressResponse | null>(null);
   const [modalKanji, setModalKanji] = useState<string | null>(null);
@@ -50,6 +52,10 @@ function AppShell() {
       window.location.hash = targetHash;
     }
     setRoute({ page: nextPage, param });
+    setMobileMenuOpen(false);
+    if (window.innerWidth <= 860) {
+      window.scrollTo({ top: 0, behavior: "instant" as ScrollBehavior });
+    }
   }, []);
 
   // Ensure initial URL has a clean hash & react to browser Back/Forward
@@ -168,6 +174,16 @@ function AppShell() {
         )}
 
         <div className="main-area">
+          <MobileTopBar
+            page={page}
+            menuOpen={mobileMenuOpen}
+            showFurigana={settings.showFurigana}
+            ambientActive={settings.ambient !== "off"}
+            onToggleMenu={() => setMobileMenuOpen((v) => !v)}
+            onToggleFurigana={() => patchSettings({ showFurigana: !settings.showFurigana })}
+            onOpenSettings={() => setSettingsOpen(true)}
+          />
+
           <main className="main-content">
             <Suspense fallback={<div className="card" style={{ textAlign: "center", padding: 36, color: "var(--muted)" }}>Đang tải không gian học…</div>}>
               {page === "overview" && (
@@ -230,7 +246,19 @@ function AppShell() {
               {page === "progress" && <ProgressPage onStartWeakDrill={startWeakDrill} expandedActions={expandedActions} />}
             </Suspense>
           </main>
+
+          <MobileBottomNav page={page} onSelectPage={(p) => navigate(p)} />
         </div>
+
+        <MobileDrawer
+          open={mobileMenuOpen}
+          page={page}
+          showFurigana={settings.showFurigana}
+          onSelectPage={(p) => navigate(p)}
+          onToggleFurigana={() => patchSettings({ showFurigana: !settings.showFurigana })}
+          onOpenSettings={() => setSettingsOpen(true)}
+          onClose={() => setMobileMenuOpen(false)}
+        />
 
         <KanjiModal
           character={modalKanji}

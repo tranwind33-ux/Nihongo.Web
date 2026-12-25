@@ -73,33 +73,24 @@ export function ProgressPage({ onStartWeakDrill, expandedActions }: Props) {
         {data && data.topWeakItems.length > 0 ? (
           <div style={{ display: "grid", gap: 8 }}>
             {data.topWeakItems.map((item) => (
-              <div
-                key={item.key}
-                style={{
-                  display: "grid",
-                  gridTemplateColumns: "110px 1fr 140px auto auto",
-                  alignItems: "center",
-                  gap: 12,
-                  padding: "10px 14px",
-                  border: "1px solid var(--line)",
-                  borderRadius: 12,
-                }}
-              >
+              <div key={item.key} className="weak-item-row">
                 <div>
                   <div className="jp" style={{ fontSize: 20, fontWeight: 700 }}>{item.prompt}</div>
                   <div className="jp" style={{ fontSize: 12, color: "var(--muted)" }}>{item.hint}</div>
                 </div>
-                <div>
+                <div style={{ minWidth: 0 }}>
                   <div style={{ fontWeight: 600 }}>{item.answer}</div>
                   <div style={{ fontSize: 12, color: "var(--secondary)" }}>{item.topicLabel}</div>
                 </div>
-                <div style={{ fontSize: 12, color: "var(--muted)", textAlign: "right" }}>
+                <div className="weak-item-stats">
                   Sai {item.wrongCount} · Đúng {item.correctCount} · {item.accuracyPercent}%
                 </div>
-                <span className={`badge ${item.severity === "Rất yếu" ? "badge-danger" : item.severity === "Hay nhầm" ? "badge-warn" : "badge-info"}`}>
-                  {item.severity}
-                </span>
-                <button className="btn-link" onClick={() => dismiss(item.key)}>Đã vững</button>
+                <div className="weak-item-actions">
+                  <span className={`badge ${item.severity === "Rất yếu" ? "badge-danger" : item.severity === "Hay nhầm" ? "badge-warn" : "badge-info"}`}>
+                    {item.severity}
+                  </span>
+                  <button className="btn-link" onClick={() => dismiss(item.key)}>Đã vững</button>
+                </div>
               </div>
             ))}
           </div>

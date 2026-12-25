@@ -138,7 +138,7 @@ export function SettingsModal({ open, settings, onChange, onBackupRestored, onCl
 
         {/* 6 Atmospheric Effects */}
         <div className="eyebrow" style={{ marginBottom: 8 }}>Hiệu ứng không gian (4 mùa Nhật Bản)</div>
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(3, minmax(0, 1fr))", gap: 8, marginBottom: 16 }}>
+        <div className="settings-effects-grid">
           {EFFECTS.map((ef) => (
             <button
               key={ef.id}
@@ -155,7 +155,7 @@ export function SettingsModal({ open, settings, onChange, onBackupRestored, onCl
 
         {/* 5 Ambient Sounds */}
         <div className="eyebrow" style={{ marginBottom: 8 }}>Âm thanh nền thư giãn (Offline)</div>
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(5, minmax(0, 1fr))", gap: 7, marginBottom: 10 }}>
+        <div className="settings-ambient-grid">
           {AMBIENTS.map((a) => (
             <button
               key={a.id}

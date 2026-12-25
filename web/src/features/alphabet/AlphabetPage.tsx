@@ -115,7 +115,7 @@ export function AlphabetPage({ expandedActions }: { expandedActions?: ReactNode 
       </div>
 
       <div className="card" style={{ padding: 14 }}>
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(86px, 1fr))", gap: 9 }}>
+        <div className="kana-grid">
           {list.map((item) => (
             <div
               key={item.character}

@@ -7,6 +7,7 @@ import "./styles/ui.css";
 import "./styles/study.css";
 import "./styles/flashcard.css";
 import "./styles/game.css";
+import "./styles/mobile.css";
 import { App } from "./app/App";
 
 createRoot(document.getElementById("root")!).render(
