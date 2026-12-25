@@ -1,20 +1,51 @@
 import type { RubySegment } from "../types";
-import { JpText } from "./JpText";
+import { isKanjiChar, JpText } from "./JpText";
 
 interface Props {
   text: string;
   ruby?: RubySegment[] | null;
   showFurigana: boolean;
-  /** Optional target word or grammar pattern to highlight in coral inside the sentence. */
+  /** Optional target word or grammar pattern to highlight prominently inside the sentence. */
   highlightWord?: string;
   onKanjiClick?: (ch: string) => void;
   className?: string;
 }
 
+/** Finds the best character span [start, end) to highlight inside `text`, including inflected stems. */
+function findHighlightSpan(text: string, highlightWord?: string): { start: number; end: number } | null {
+  const raw = highlightWord?.trim() || "";
+  if (!raw) return null;
+
+  // Strip common dictionary markers like ～ or 〜
+  const cleaned = raw.replace(/^[～〜~・\s]+|[～〜~・\s]+$/g, "");
+  if (!cleaned) return null;
+
+  const exactIdx = text.indexOf(cleaned);
+  if (exactIdx >= 0) {
+    return { start: exactIdx, end: exactIdx + cleaned.length };
+  }
+
+  // Fallback for conjugated verbs/adjectives: match leading Kanji stem (e.g., 休む -> 休 in 休みます)
+  const chars = [...cleaned];
+  let kanjiPrefixLen = 0;
+  while (kanjiPrefixLen < chars.length && isKanjiChar(chars[kanjiPrefixLen])) {
+    kanjiPrefixLen++;
+  }
+  if (kanjiPrefixLen > 0 && kanjiPrefixLen < chars.length) {
+    const stem = chars.slice(0, kanjiPrefixLen).join("");
+    const stemIdx = text.indexOf(stem);
+    if (stemIdx >= 0) {
+      return { start: stemIdx, end: stemIdx + stem.length };
+    }
+  }
+
+  return null;
+}
+
 /**
  * Renders a Japanese sentence with dictionary-aligned Furigana directly above each Kanji run,
- * optional bold coral highlighting of a target word/pattern, and full-sentence Kanji hover context.
- * Toggling showFurigana only toggles <rt> visibility so layout height never shifts (0px shift).
+ * prominent coral highlighting of a target word/pattern, and full-sentence Kanji hover context.
+ * Toggling showFurigana only toggles <rt> visibility so layout height/width never shift (0px shift).
  */
 export function RubySentence({
   text,
@@ -24,21 +55,21 @@ export function RubySentence({
   onKanjiClick,
   className = "",
 }: Props) {
-  const hl = highlightWord?.trim() || "";
-  const hlStart = hl.length > 0 ? text.indexOf(hl) : -1;
-  const hlEnd = hlStart >= 0 ? hlStart + hl.length : -1;
+  const span = findHighlightSpan(text, highlightWord);
+  const hlStart = span?.start ?? -1;
+  const hlEnd = span?.end ?? -1;
 
   // Fallback when server did not provide ruby segments
   if (!ruby || ruby.length === 0) {
     if (hlStart < 0) {
-      return <JpText text={text} contextText={text} onKanjiClick={onKanjiClick} className={className} />;
+      return <JpText text={text} contextText={text} onKanjiClick={onKanjiClick} className={`ruby-sentence ${className}`} />;
     }
     return (
-      <span className={`jp ${className}`}>
+      <span className={`jp ruby-sentence ${className}`}>
         <JpText text={text.slice(0, hlStart)} contextText={text} contextOffset={0} onKanjiClick={onKanjiClick} />
-        <strong style={{ color: "var(--accent-text)" }}>
-          <JpText text={hl} contextText={text} contextOffset={hlStart} onKanjiClick={onKanjiClick} />
-        </strong>
+        <mark className="jp-highlight">
+          <JpText text={text.slice(hlStart, hlEnd)} contextText={text} contextOffset={hlStart} onKanjiClick={onKanjiClick} />
+        </mark>
         <JpText text={text.slice(hlEnd)} contextText={text} contextOffset={hlEnd} onKanjiClick={onKanjiClick} />
       </span>
     );
@@ -46,7 +77,7 @@ export function RubySentence({
 
   let cursor = 0;
   return (
-    <span className={`jp ${className}`}>
+    <span className={`jp ruby-sentence ${className}`}>
       {ruby.map((seg, idx) => {
         const segStart = cursor;
         const segEnd = segStart + seg.text.length;
@@ -64,15 +95,14 @@ export function RubySentence({
             </ruby>
           );
           return overlapsHighlight ? (
-            <strong key={idx} style={{ color: "var(--accent-text)" }}>
+            <mark key={idx} className="jp-highlight">
               {inner}
-            </strong>
+            </mark>
           ) : (
             <span key={idx}>{inner}</span>
           );
         }
 
-        // Plain segment (may contain partial highlight boundary, e.g. particle or okurigana)
         if (!overlapsHighlight) {
           return <JpText key={idx} text={seg.text} contextText={text} contextOffset={segStart} onKanjiClick={onKanjiClick} />;
         }
@@ -89,14 +119,14 @@ export function RubySentence({
                 onKanjiClick={onKanjiClick}
               />
             )}
-            <strong style={{ color: "var(--accent-text)" }}>
+            <mark className="jp-highlight">
               <JpText
                 text={seg.text.slice(localStart, localEnd)}
                 contextText={text}
                 contextOffset={segStart + localStart}
                 onKanjiClick={onKanjiClick}
               />
-            </strong>
+            </mark>
             {localEnd < seg.text.length && (
               <JpText
                 text={seg.text.slice(localEnd)}

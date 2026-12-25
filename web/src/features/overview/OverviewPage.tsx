@@ -57,19 +57,19 @@ export function OverviewPage({ progress, showFurigana, onNavigate, onStartWeakDr
         onStartStudy={() => onNavigate("kanji")}
       />
 
-      {/* 3 Core Learning Stat Cards */}
-      <div className="grid-3" style={{ marginBottom: 16 }}>
+      {/* 3 Core Learning Stat Cards (compact 3-col horizontal strip on mobile!) */}
+      <div className="grid-3 compact-stats-3" style={{ marginBottom: 14 }}>
         <button
           type="button"
           className="card stat-card"
           style={{ textAlign: "left", cursor: "pointer" }}
           onClick={() => onNavigate("alphabet")}
         >
-          <div className="eyebrow">Bảng chữ cái</div>
+          <div className="eyebrow">Bảng chữ</div>
           <div className="stat-value">
             {progress ? `${progress.kanaRemembered}/${progress.kanaTotal}` : "—"}
           </div>
-          <div className="page-sub">Hiragana & Katakana đã nhớ</div>
+          <div className="page-sub desktop-only">Hiragana & Katakana đã nhớ</div>
         </button>
 
         <button
@@ -78,25 +78,25 @@ export function OverviewPage({ progress, showFurigana, onNavigate, onStartWeakDr
           style={{ textAlign: "left", cursor: "pointer" }}
           onClick={() => onNavigate("kanji")}
         >
-          <div className="eyebrow">Kanji đã nhớ</div>
+          <div className="eyebrow">Kanji nhớ</div>
           <div className="stat-value" style={{ color: "var(--accent-text)" }}>
             {progress ? `${progress.kanjiRemembered}/${progress.kanjiTotal}` : "—"}
           </div>
-          <div className="page-sub">N5 đến N1 · có nét vẽ & luyện viết</div>
+          <div className="page-sub desktop-only">N5 đến N1 · có nét vẽ & luyện viết</div>
         </button>
 
         <div className="card stat-card">
-          <div className="eyebrow">Điểm yếu cần ôn</div>
+          <div className="eyebrow">Điểm yếu</div>
           <div className="stat-value" style={{ color: "var(--success)" }}>
             {progress ? weakCount : "—"}
           </div>
           <div className="page-sub">
             {weakCount > 0 ? (
-              <button className="btn-link" style={{ padding: 0 }} onClick={onStartWeakDrill}>
-                Luyện điểm yếu ngay →
+              <button className="btn-link" style={{ padding: 0, fontSize: 12 }} onClick={onStartWeakDrill}>
+                Luyện ngay →
               </button>
             ) : (
-              "Chưa có từ hay sai"
+              <span className="desktop-only">Chưa có từ hay sai</span>
             )}
           </div>
         </div>
@@ -126,7 +126,7 @@ export function OverviewPage({ progress, showFurigana, onNavigate, onStartWeakDr
                   <span className="step-num" style={{ background: "var(--info-soft)", color: "var(--info)" }}>2</span>
                   <div style={{ textAlign: "left" }}>
                     <div style={{ fontWeight: 700, fontSize: 14 }}>Học từ vựng Minna 1–50</div>
-                    <div style={{ fontSize: 12, color: "var(--muted)" }}>Trọn bộ N5 & N4 có phiên âm, Flashcard & Quizlet</div>
+                    <div style={{ fontSize: 12, color: "var(--muted)" }}>Trọn bộ N5 & N4 có phiên âm, Flashcard & Trò chơi</div>
                   </div>
                 </div>
                 <span style={{ fontSize: 12.5, fontWeight: 700, color: "var(--info)" }}>Mở bài →</span>
@@ -151,7 +151,7 @@ export function OverviewPage({ progress, showFurigana, onNavigate, onStartWeakDr
             </div>
           </div>
 
-          <div className="chip-row" style={{ paddingTop: 6, borderTop: "1px dashed var(--line)" }}>
+          <div className="chip-row overview-quick-chips desktop-only" style={{ paddingTop: 6, borderTop: "1px dashed var(--line)" }}>
             <button className="chip" onClick={() => onNavigate("grammar")}>Ngữ pháp</button>
             <button className="chip" onClick={() => onNavigate("lessons")}>Bài học N3</button>
             <button className="chip" onClick={() => onNavigate("sentences")}>Tập dịch câu</button>

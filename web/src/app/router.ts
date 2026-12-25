@@ -7,9 +7,11 @@ export interface ParsedRoute {
   param?: string;
 }
 
-/** Parses `#/kanji/水` or `#/vocabulary` into a typed page key + optional route param. */
-export function parseHashRoute(hash: string, fallback: PageKey = "overview"): ParsedRoute {
-  const cleaned = (hash || "").replace(/^#\/?/, "").trim();
+/** Parses `#/kanji/水` or `/admin` into a typed page key + optional route param. */
+export function parseHashRoute(hash: string, fallback: PageKey = "overview", pathname = ""): ParsedRoute {
+  const cleanedHash = (hash || "").replace(/^#\/?/, "").trim();
+  const cleanedPath = (pathname || "").replace(/^\/+/, "").trim();
+  const cleaned = cleanedHash || cleanedPath;
   if (!cleaned) return { page: fallback };
   const [rawPage, ...rest] = cleaned.split("/");
   const page = VALID_PAGES.has(rawPage) ? (rawPage as PageKey) : fallback;

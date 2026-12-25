@@ -314,9 +314,16 @@ export function saveDojoProgress(p: DojoProgress, syncRemote = true) {
   if (typeof window !== "undefined") {
     window.dispatchEvent(new CustomEvent("nihongo:dojo-updated", { detail: p }));
     if (syncRemote && typeof fetch === "function") {
+      const headers: Record<string, string> = { "Content-Type": "application/json" };
+      try {
+        const token = localStorage.getItem("nihongo.auth.token");
+        if (token) headers.Authorization = `Bearer ${token}`;
+      } catch {
+        // ignore storage errors
+      }
       fetch("/api/user/state/dojo-progress", {
         method: "PUT",
-        headers: { "Content-Type": "application/json" },
+        headers,
         body: JSON.stringify(p),
       }).catch(() => {});
     }

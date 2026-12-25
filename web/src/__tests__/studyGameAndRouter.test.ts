@@ -5,12 +5,15 @@ import { buildCustomQuiz10, matchesTypedInput, normalizeAnswer, pickSmartDistrac
 import { buildKanaSession, buildKanjiSession, buildVocabularySession } from "../services/studyGameBuilder";
 import type { GamePair, KanjiDetail, KanjiSummary, VocabularyItem } from "../types";
 
-test("hash router parses routes and unicode kanji params cleanly", () => {
+test("hash router parses routes, direct path fallbacks, and unicode kanji params cleanly", () => {
   assert.deepEqual(parseHashRoute("#/kanji/%E6%B0%B4"), { page: "kanji", param: "水" });
   assert.deepEqual(parseHashRoute("#/vocabulary"), { page: "vocabulary" });
+  assert.deepEqual(parseHashRoute("#/admin"), { page: "admin" });
+  assert.deepEqual(parseHashRoute("", "overview", "/admin"), { page: "admin" });
   assert.deepEqual(parseHashRoute("#/unknown-page", "overview"), { page: "overview" });
   assert.equal(buildHashUrl("kanji", "水"), "#/kanji/%E6%B0%B4");
   assert.equal(buildHashUrl("sentences"), "#/sentences");
+  assert.equal(buildHashUrl("admin"), "#/admin");
 });
 
 test("normalizeAnswer strips Vietnamese diacritics and đ", () => {

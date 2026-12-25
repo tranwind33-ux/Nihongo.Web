@@ -30,6 +30,9 @@
   --warn: #B7791F;
   --warn-soft: #FDF5E6;
 
+  --danger: #D93838;
+  --danger-soft: rgba(217, 56, 56, 0.12);
+
   --particle: #6B4C9A;
   --particle-soft: #F3EEFA;
 
@@ -70,6 +73,9 @@
 
   --warn: #F4B95F;
   --warn-soft: rgba(244, 185, 95, 0.14);
+
+  --danger: #F87171;
+  --danger-soft: rgba(248, 113, 113, 0.18);
 
   --particle: #C4A2FF;
   --particle-soft: rgba(196, 162, 255, 0.14);
@@ -229,6 +235,9 @@
 
   --warn: #FBBF24;
   --warn-soft: rgba(251, 191, 36, 0.14);
+
+  --danger: #F87171;
+  --danger-soft: rgba(248, 113, 113, 0.18);
 
   --particle: #A78BFA;
   --particle-soft: rgba(167, 139, 250, 0.16);

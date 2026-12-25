@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { CelebrationOverlay, type CelebrationPayload } from "../../components/CelebrationOverlay";
+import { MobileContextPicker } from "../../components/MobileContextPicker";
 import { api, speakJa } from "../../services";
 import {
   DIFFICULTY_TIERS,
@@ -614,147 +615,351 @@ export function GamePage({
   const hidePromptHint = tierCfg.hideHint || escalation.level >= 2;
   const qTimerPct = tierCfg.questionTimeLimit > 0 ? Math.max(0, Math.round((qTimer * 100) / tierCfg.questionTimeLimit)) : 0;
 
+  const modeShortLabel =
+    mode === "match"
+      ? "Ghép cặp"
+      : mode === "sprint"
+        ? "Phản xạ"
+        : mode === "type"
+          ? "Gõ nhanh"
+          : mode === "gauntlet"
+            ? "Sinh tồn"
+            : "Kiểm tra 10";
+
   return (
     <div>
-      {/* Header + Dojo Rank + Milestones toggle */}
-      <div style={{ display: "flex", gap: 10, marginBottom: 12, flexWrap: "wrap", alignItems: "center" }}>
-        {customSession && <span className="hanko-chip">{customSession.badge}</span>}
-        <h1 className="page-title" style={{ fontSize: customSession ? 19 : 22 }}>
-          {customSession ? customSession.title : "Trò chơi & Kiểm tra"}
-        </h1>
+      {/* MOBILE AUTO-HIDING TOPBAR CONTEXT PICKER (when on full GamePage, not inside modal) */}
+      {!customSession && (
+        <MobileContextPicker
+          icon="game"
+          label={`${modeShortLabel} · ${level} · C${tier}`}
+          sheetTitle="Cài đặt Võ đường Dojo"
+        >
+          {(close) => (
+            <div className="mobile-picker-body">
+              <div className="mobile-picker-section">
+                <div className="mobile-picker-label">Chế độ chơi</div>
+                <div className="mobile-picker-chips">
+                  {(
+                    [
+                      ["match", "Ghép cặp"],
+                      ["sprint", "Phản xạ"],
+                      ["type", "Gõ nhanh"],
+                      ["gauntlet", "Sinh tồn"],
+                      ["quiz10", "Kiểm tra 10"],
+                    ] as const
+                  ).map(([id, lbl]) => (
+                    <button
+                      key={id}
+                      type="button"
+                      className={`mobile-picker-chip ${mode === id ? "active" : ""}`}
+                      onClick={() => { setMode(id); close(); }}
+                    >
+                      {lbl}
+                    </button>
+                  ))}
+                </div>
+              </div>
 
-        <div className="dojo-rank-pill" title={`Tổng XP Võ đường: ${dojo.xp}`}>
-          <span className="jp dojo-rank-seal">{rank.kanji}</span>
-          <span style={{ fontWeight: 700, fontSize: 12.5 }}>{rank.title}</span>
-          <span style={{ fontSize: 11.5, color: "var(--accent-text)", fontWeight: 800 }}>{dojo.xp} XP</span>
+              {mode !== "quiz10" && (
+                <div className="mobile-picker-section">
+                  <div className="mobile-picker-label">Chủ đề</div>
+                  <div className="mobile-picker-chips">
+                    {(
+                      [
+                        ["vocabulary", "Từ vựng"],
+                        ["kanji", "Kanji"],
+                        ["kana", "Kana"],
+                      ] as const
+                    ).map(([id, lbl]) => (
+                      <button
+                        key={id}
+                        type="button"
+                        className={`mobile-picker-chip ${topic === id ? "active" : ""}`}
+                        onClick={() => { setTopic(id); close(); }}
+                      >
+                        {lbl}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              {(mode === "quiz10" || topic !== "kana") && (
+                <div className="mobile-picker-section">
+                  <div className="mobile-picker-label">Cấp độ JLPT</div>
+                  <div className="mobile-picker-chips">
+                    {["N5", "N4", "N3", "N2", "N1"].map((lv) => (
+                      <button
+                        key={lv}
+                        type="button"
+                        className={`mobile-picker-chip ${level === lv ? "active" : ""}`}
+                        onClick={() => { setLevel(lv); close(); }}
+                      >
+                        {lv}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              <div className="mobile-picker-section">
+                <div className="mobile-picker-label">Cấp độ khó</div>
+                <div className="mobile-picker-chips">
+                  {DIFFICULTY_TIERS.map((t) => {
+                    const unlocked = t.tier <= dojo.unlockedTier;
+                    const cleared = t.tier <= dojo.maxTierCleared;
+                    return (
+                      <button
+                        key={t.code}
+                        type="button"
+                        disabled={!unlocked}
+                        className={`mobile-picker-chip ${tier === t.tier ? "active" : ""}`}
+                        onClick={() => {
+                          if (unlocked) { setTier(t.tier); close(); }
+                        }}
+                      >
+                        Cấp {t.tier}{cleared ? " ✓" : !unlocked ? " 🔒" : ""}
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+
+              <div className="mobile-picker-chips">
+                <button type="button" className={`mobile-picker-chip ${showMilestones ? "active" : ""}`} onClick={() => { setShowMilestones((v) => !v); close(); }}>
+                  ★ Mốc ({dojo.completedMilestones.length}/{MILESTONES.length})
+                </button>
+                {mode !== "quiz10" && (
+                  <button type="button" className={`mobile-picker-chip ${weakOnly ? "active" : ""}`} onClick={() => { setWeakOnly((v) => !v); close(); }}>
+                    Điểm yếu{weakCount > 0 ? ` (${weakCount})` : ""}
+                  </button>
+                )}
+                {(mode === "sprint" || mode === "gauntlet") && (
+                  <button type="button" className={`mobile-picker-chip ${reverse ? "active" : ""}`} onClick={() => { setReverse((v) => !v); close(); }}>
+                    Việt → Nhật
+                  </button>
+                )}
+              </div>
+            </div>
+          )}
+        </MobileContextPicker>
+      )}
+
+      {/* MOBILE SLIM BAR: full-page only needs Rank + New Round; modal keeps compact selects */}
+      {customSession ? (
+        <div className="mobile-only game-mobile-bar">
+          <div className="game-mobile-selects">
+            <select
+              className="mobile-mini-select"
+              value={mode}
+              aria-label="Chọn chế độ chơi"
+              onChange={(e) => setMode(e.target.value as GameMode)}
+            >
+              <option value="match">Ghép cặp</option>
+              <option value="sprint">Phản xạ</option>
+              <option value="type">Gõ nhanh</option>
+              <option value="gauntlet">Sinh tồn</option>
+              <option value="quiz10">Kiểm tra ({Math.min(10, customSession.pairs.length)})</option>
+            </select>
+            <select
+              className="mobile-mini-select mobile-mini-select--xs"
+              value={tier}
+              aria-label="Chọn cấp độ khó"
+              onChange={(e) => {
+                const nextTier = Number(e.target.value);
+                if (nextTier <= dojo.unlockedTier) setTier(nextTier);
+              }}
+            >
+              {DIFFICULTY_TIERS.map((t) => {
+                const unlocked = t.tier <= dojo.unlockedTier;
+                const cleared = t.tier <= dojo.maxTierCleared;
+                return (
+                  <option key={t.code} value={t.tier} disabled={!unlocked}>
+                    Cấp {t.tier}{cleared ? " ✓" : !unlocked ? " 🔒" : ""}
+                  </option>
+                );
+              })}
+            </select>
+            <button type="button" className="btn btn-primary btn-compact" style={{ minHeight: 34, padding: "0 10px", fontSize: 12.5 }} onClick={startRound}>
+              ↻ Mới
+            </button>
+            {onCloseModal && (
+              <button type="button" className="modal-close-btn" style={{ width: 32, height: 32 }} title="Thoát" aria-label="Thoát trò chơi" onClick={onCloseModal}>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                  <line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" />
+                </svg>
+              </button>
+            )}
+          </div>
         </div>
+      ) : (
+        <div className="mobile-only mobile-vocab-strip">
+          <div className="dojo-rank-pill" style={{ padding: "3px 9px 3px 5px", gap: 5 }}>
+            <span className="jp dojo-rank-seal" style={{ fontSize: 10.5, padding: "1px 5px" }}>{rank.kanji}</span>
+            <span style={{ fontSize: 12, color: "var(--accent-text)", fontWeight: 800 }}>{dojo.xp} XP</span>
+          </div>
+          <div className="mobile-vocab-strip-actions">
+            <button
+              type="button"
+              className={`icon-btn icon-btn--sm ${showMilestones ? "active" : ""}`}
+              title="Mốc hoàn thành"
+              aria-label="Mốc hoàn thành"
+              onClick={() => setShowMilestones((v) => !v)}
+            >
+              ★
+            </button>
+            <button type="button" className="btn btn-primary btn-compact" style={{ minHeight: 32, padding: "0 11px", fontSize: 12.5 }} onClick={startRound}>
+              ↻ Ván mới
+            </button>
+          </div>
+        </div>
+      )}
 
-        <button type="button" className={`chip ${showMilestones ? "active" : ""}`} onClick={() => setShowMilestones((v) => !v)}>
-          ★ Mốc hoàn thành ({dojo.completedMilestones.length}/{MILESTONES.length})
-        </button>
+      {/* DESKTOP CONTROLS (unchanged on > 640px) */}
+      <div className="desktop-only">
+        {/* Header + Dojo Rank + Milestones toggle */}
+        <div style={{ display: "flex", gap: 10, marginBottom: 12, flexWrap: "wrap", alignItems: "center" }}>
+          {customSession && <span className="hanko-chip">{customSession.badge}</span>}
+          <h1 className="page-title" style={{ fontSize: customSession ? 19 : 22 }}>
+            {customSession ? customSession.title : "Trò chơi & Kiểm tra"}
+          </h1>
 
-        <button className="btn btn-primary btn-compact" onClick={startRound}>Ván mới →</button>
-        {onCloseModal ? (
-          <button type="button" className="modal-close-btn" style={{ marginLeft: "auto" }} title="Thoát trò chơi (Esc)" aria-label="Thoát trò chơi" onClick={onCloseModal}>
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-              <line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" />
-            </svg>
+          <div className="dojo-rank-pill" title={`Tổng XP Võ đường: ${dojo.xp}`}>
+            <span className="jp dojo-rank-seal">{rank.kanji}</span>
+            <span style={{ fontWeight: 700, fontSize: 12.5 }}>{rank.title}</span>
+            <span style={{ fontSize: 11.5, color: "var(--accent-text)", fontWeight: 800 }}>{dojo.xp} XP</span>
+          </div>
+
+          <button type="button" className={`chip ${showMilestones ? "active" : ""}`} onClick={() => setShowMilestones((v) => !v)}>
+            ★ Mốc hoàn thành ({dojo.completedMilestones.length}/{MILESTONES.length})
           </button>
-        ) : (
-          expandedActions && <div style={{ marginLeft: "auto" }}>{expandedActions}</div>
-        )}
+
+          <button className="btn btn-primary btn-compact" onClick={startRound}>Ván mới →</button>
+          {onCloseModal ? (
+            <button type="button" className="modal-close-btn" style={{ marginLeft: "auto" }} title="Thoát trò chơi (Esc)" aria-label="Thoát trò chơi" onClick={onCloseModal}>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                <line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" />
+              </svg>
+            </button>
+          ) : (
+            expandedActions && <div style={{ marginLeft: "auto" }}>{expandedActions}</div>
+          )}
+        </div>
       </div>
 
       {showMilestones && <MilestoneDrawer dojo={dojo} rank={rank} />}
 
-      {/* Progressive 5-Tier Difficulty Ladder */}
-      <div className="tier-ladder-bar" role="group" aria-label="Chọn cấp độ khó tăng dần">
-        {DIFFICULTY_TIERS.map((t) => {
-          const isUnlocked = t.tier <= dojo.unlockedTier;
-          const isCleared = t.tier <= dojo.maxTierCleared;
-          const isSelected = tier === t.tier;
-          return (
-            <button
-              key={t.code}
-              type="button"
-              className={`tier-pill ${isSelected ? "active" : ""} ${isCleared ? "cleared" : ""} ${!isUnlocked ? "locked" : ""}`}
-              title={isUnlocked ? t.tagline : `Thắng 1 ván ở Cấp ${t.tier - 1} để mở khóa ${t.name}`}
-              onClick={() => {
-                if (isUnlocked) setTier(t.tier);
-                else setFeedback(`Hoàn thành mốc ở Cấp ${t.tier - 1} để mở khóa ${t.name}!`);
-              }}
-            >
-              <span className="jp tier-pill-kanji">{t.kanji}</span>
-              <span className="tier-pill-label">Cấp {t.tier}</span>
-              {isCleared ? <span className="tier-pill-state" aria-label="Đã chinh phục">✓</span> : !isUnlocked ? <span className="tier-pill-state" aria-label="Chưa mở khóa">🔒</span> : null}
-            </button>
-          );
-        })}
-        <div className="tier-goal-caption">
-          <strong>Mốc {tierCfg.name}:</strong> {modeGoalText} · <span style={{ color: "var(--accent-text)", fontWeight: 700 }}>XP ×{tierCfg.xpMultiplier}</span>
+      <div className="desktop-only">
+        {/* Progressive 5-Tier Difficulty Ladder */}
+        <div className="tier-ladder-bar" role="group" aria-label="Chọn cấp độ khó tăng dần">
+          {DIFFICULTY_TIERS.map((t) => {
+            const isUnlocked = t.tier <= dojo.unlockedTier;
+            const isCleared = t.tier <= dojo.maxTierCleared;
+            const isSelected = tier === t.tier;
+            return (
+              <button
+                key={t.code}
+                type="button"
+                className={`tier-pill ${isSelected ? "active" : ""} ${isCleared ? "cleared" : ""} ${!isUnlocked ? "locked" : ""}`}
+                title={isUnlocked ? t.tagline : `Thắng 1 ván ở Cấp ${t.tier - 1} để mở khóa ${t.name}`}
+                onClick={() => {
+                  if (isUnlocked) setTier(t.tier);
+                  else setFeedback(`Hoàn thành mốc ở Cấp ${t.tier - 1} để mở khóa ${t.name}!`);
+                }}
+              >
+                <span className="jp tier-pill-kanji">{t.kanji}</span>
+                <span className="tier-pill-label">Cấp {t.tier}</span>
+                {isCleared ? <span className="tier-pill-state" aria-label="Đã chinh phục">✓</span> : !isUnlocked ? <span className="tier-pill-state" aria-label="Chưa mở khóa">🔒</span> : null}
+              </button>
+            );
+          })}
+          <div className="tier-goal-caption">
+            <strong>Mốc {tierCfg.name}:</strong> {modeGoalText} · <span style={{ color: "var(--accent-text)", fontWeight: 700 }}>XP ×{tierCfg.xpMultiplier}</span>
+          </div>
         </div>
-      </div>
 
-      {/* Mode + Toggles */}
-      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 12, flexWrap: "wrap", marginBottom: 8 }}>
-        <div className="chip-row">
-          {(["match", "sprint", "type", "gauntlet", "quiz10"] as GameMode[]).map((m) => (
-            <button key={m} className={`chip ${mode === m ? "active" : ""}`} onClick={() => setMode(m)}>
-              {m === "match" ? "Ghép cặp" : m === "sprint" ? "Phản xạ" : m === "type" ? "Gõ nhanh" : m === "gauntlet" ? "Sinh tồn" : customSession ? `Kiểm tra (${Math.min(10, customSession.pairs.length)} câu)` : "Kiểm tra 10 câu"}
-            </button>
-          ))}
-        </div>
-        {mode !== "quiz10" && (
+        {/* Mode + Toggles */}
+        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 12, flexWrap: "wrap", marginBottom: 8 }}>
           <div className="chip-row">
-            {!customSession && (
-              <button type="button" className={`chip ${weakOnly ? "active" : ""}`} aria-pressed={weakOnly} onClick={() => setWeakOnly((v) => !v)}>
-                Ưu tiên điểm yếu{weakCount > 0 ? ` (${weakCount})` : ""}
+            {(["match", "sprint", "type", "gauntlet", "quiz10"] as GameMode[]).map((m) => (
+              <button key={m} className={`chip ${mode === m ? "active" : ""}`} onClick={() => setMode(m)}>
+                {m === "match" ? "Ghép cặp" : m === "sprint" ? "Phản xạ" : m === "type" ? "Gõ nhanh" : m === "gauntlet" ? "Sinh tồn" : customSession ? `Kiểm tra (${Math.min(10, customSession.pairs.length)} câu)` : "Kiểm tra 10 câu"}
               </button>
+            ))}
+          </div>
+          {mode !== "quiz10" && (
+            <div className="chip-row">
+              {!customSession && (
+                <button type="button" className={`chip ${weakOnly ? "active" : ""}`} aria-pressed={weakOnly} onClick={() => setWeakOnly((v) => !v)}>
+                  Ưu tiên điểm yếu{weakCount > 0 ? ` (${weakCount})` : ""}
+                </button>
+              )}
+              {(mode === "sprint" || mode === "gauntlet") && (
+                <button type="button" className={`chip ${reverse ? "active" : ""}`} aria-pressed={reverse} onClick={() => setReverse((v) => !v)}>
+                  Việt → Nhật
+                </button>
+              )}
+            </div>
+          )}
+        </div>
+
+        {/* Topic + Level or Active Study Session Banner */}
+        {customSession ? (
+          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 10, flexWrap: "wrap", marginBottom: 12 }}>
+            <div style={{ display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap" }}>
+              <span className="badge badge-danger">Dữ liệu từ phần đang học</span>
+              <span style={{ fontSize: 13, fontWeight: 600, color: "var(--secondary)" }}>{customSession.title}</span>
+            </div>
+            <span className="badge badge-info">{customSession.pairs.length} mục luyện tập</span>
+          </div>
+        ) : (
+          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 12, flexWrap: "wrap", marginBottom: 12 }}>
+            {mode !== "quiz10" ? (
+              <div className="chip-row">
+                {(["vocabulary", "kanji", "kana"] as GameTopic[]).map((t) => (
+                  <button key={t} className={`chip ${topic === t ? "active" : ""}`} onClick={() => setTopic(t)}>
+                    {t === "vocabulary" ? "Từ vựng" : t === "kanji" ? "Kanji" : "Bảng chữ cái"}
+                  </button>
+                ))}
+              </div>
+            ) : (
+              <span className="badge badge-info">Kiểm tra JLPT · Khó dần theo cấp & câu hỏi</span>
             )}
-            {(mode === "sprint" || mode === "gauntlet") && (
-              <button type="button" className={`chip ${reverse ? "active" : ""}`} aria-pressed={reverse} onClick={() => setReverse((v) => !v)}>
-                Việt → Nhật
-              </button>
+            {(mode === "quiz10" || topic !== "kana") && (
+              <div className="chip-row">
+                {["N5", "N4", "N3", "N2", "N1"].map((lv) => (
+                  <button key={lv} className={`chip ${level === lv ? "active" : ""}`} onClick={() => setLevel(lv)}>{lv}</button>
+                ))}
+              </div>
             )}
           </div>
         )}
       </div>
 
-      {/* Topic + Level or Active Study Session Banner */}
-      {customSession ? (
-        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 10, flexWrap: "wrap", marginBottom: 12 }}>
-          <div style={{ display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap" }}>
-            <span className="badge badge-danger">Dữ liệu từ phần đang học</span>
-            <span style={{ fontSize: 13, fontWeight: 600, color: "var(--secondary)" }}>{customSession.title}</span>
-          </div>
-          <span className="badge badge-info">{customSession.pairs.length} mục luyện tập</span>
-        </div>
-      ) : (
-        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 12, flexWrap: "wrap", marginBottom: 12 }}>
-          {mode !== "quiz10" ? (
-            <div className="chip-row">
-              {(["vocabulary", "kanji", "kana"] as GameTopic[]).map((t) => (
-                <button key={t} className={`chip ${topic === t ? "active" : ""}`} onClick={() => setTopic(t)}>
-                  {t === "vocabulary" ? "Từ vựng" : t === "kanji" ? "Kanji" : "Bảng chữ cái"}
-                </button>
-              ))}
-            </div>
-          ) : (
-            <span className="badge badge-info">Kiểm tra JLPT · Khó dần theo cấp & câu hỏi</span>
-          )}
-          {(mode === "quiz10" || topic !== "kana") && (
-            <div className="chip-row">
-              {["N5", "N4", "N3", "N2", "N1"].map((lv) => (
-                <button key={lv} className={`chip ${level === lv ? "active" : ""}`} onClick={() => setLevel(lv)}>{lv}</button>
-              ))}
-            </div>
-          )}
-        </div>
-      )}
-
       {/* Live HUD */}
-      <div className="card" style={{ padding: "10px 16px", marginBottom: 14 }}>
-        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 12 }}>
-          <div style={{ display: "flex", gap: 20, alignItems: "center", flexWrap: "wrap" }}>
+      <div className="card game-hud-card" style={{ padding: "10px 16px", marginBottom: 14 }}>
+        <div className="game-hud-row">
+          <div className="game-hud-metrics">
             <div>
-              <span className="eyebrow" style={{ marginRight: 6 }}>{mode === "match" ? "ĐÃ GHÉP" : mode === "sprint" ? "ĐIỂM" : mode === "quiz10" ? "CÂU" : "ĐÚNG"}</span>
-              <strong style={{ fontSize: 18, color: "var(--accent-text)" }}>
+              <span className="eyebrow" style={{ marginRight: 5 }}>{mode === "match" ? "GHÉP" : mode === "sprint" ? "ĐIỂM" : mode === "quiz10" ? "CÂU" : "ĐÚNG"}</span>
+              <strong style={{ fontSize: 17, color: "var(--accent-text)" }}>
                 {mode === "match" ? `${correct}/${matchCards.length / 2}` : mode === "sprint" ? `${score}/${tierCfg.targetScoreSprint}` : mode === "quiz10" ? `${Math.min(quizIndex + 1, quizList.length)}/${quizList.length}` : mode === "gauntlet" ? `${correct}/${tierCfg.targetCorrectGauntlet}` : `${correct}/${tierCfg.targetCorrectType}`}
               </strong>
             </div>
             <div>
-              <span className="eyebrow" style={{ marginRight: 6 }}>{mode === "quiz10" ? "ĐÚNG" : "CHUỖI"}</span>
-              <strong style={{ fontSize: 18, color: "var(--success)" }}>{mode === "quiz10" ? correct : streak > 0 ? `×${streak}` : "0"}</strong>
+              <span className="eyebrow" style={{ marginRight: 5 }}>{mode === "quiz10" ? "ĐÚNG" : "CHUỖI"}</span>
+              <strong style={{ fontSize: 17, color: "var(--success)" }}>{mode === "quiz10" ? correct : streak > 0 ? `×${streak}` : "0"}</strong>
             </div>
             <div>
-              <span className="eyebrow" style={{ marginRight: 6 }}>{mode === "gauntlet" ? "MẠNG" : (mode === "match" && tierCfg.matchTimeLimit === 0) || mode === "quiz10" ? "THỜI GIAN" : "CÒN LẠI"}</span>
-              <strong style={{ fontSize: 18, color: "var(--info)" }}>
+              <span className="eyebrow" style={{ marginRight: 5 }}>{mode === "gauntlet" ? "MẠNG" : "GIỜ"}</span>
+              <strong style={{ fontSize: 17, color: "var(--info)" }}>
                 {mode === "gauntlet" ? `${"♥".repeat(Math.max(0, lives))}${"♡".repeat(Math.max(0, tierCfg.gauntletLives - lives))}` : formatClock(seconds)}
               </strong>
             </div>
             {mode !== "match" && <span className={`escalation-badge escalation-badge--${escalation.tone}`}>{escalation.label}</span>}
           </div>
-          <span style={{ fontSize: 12, color: "var(--secondary)" }}>{feedback}</span>
+          <span className="game-hud-feedback desktop-only">{feedback}</span>
         </div>
 
         {!loading && !finished && tierCfg.questionTimeLimit > 0 && (mode === "sprint" || mode === "gauntlet" || mode === "quiz10") && (

@@ -37,13 +37,11 @@ interface VocabDetailDrawerProps {
   total: number;
   showFurigana: boolean;
   remembered: boolean;
-  hasQuizlet: boolean;
   canFlashcard: boolean;
   canGame: boolean;
   onToggleRemember: (id: string) => void;
   onNavigate: (delta: -1 | 1) => void;
   onKanjiClick: (ch: string) => void;
-  onOpenQuizlet: () => void;
   onOpenFlashcard: () => void;
   onOpenGame: () => void;
   onClose: () => void;
@@ -55,13 +53,11 @@ export function VocabDetailDrawer({
   total,
   showFurigana,
   remembered,
-  hasQuizlet,
   canFlashcard,
   canGame,
   onToggleRemember,
   onNavigate,
   onKanjiClick,
-  onOpenQuizlet,
   onOpenFlashcard,
   onOpenGame,
   onClose,
@@ -290,34 +286,28 @@ export function VocabDetailDrawer({
           )}
         </div>
 
-        {/* Footer quick practice toolbar */}
+        {/* Footer quick practice toolbar (Quizlet removed; icon + clean actions) */}
         <div className="vocab-drawer-footer">
-          {hasQuizlet && (
-            <button
-              type="button"
-              className="btn btn-secondary btn-compact"
-              onClick={() => {
-                onClose();
-                onOpenQuizlet();
-              }}
-            >
-              <strong style={{ color: "var(--accent-text)" }}>Q</strong> Quizlet bài này
-            </button>
-          )}
           <button
             type="button"
-            className="btn btn-secondary btn-compact"
+            className="icon-btn icon-btn--primary"
             disabled={!canFlashcard}
+            title="Luyện Flashcard 3D"
+            aria-label="Luyện Flashcard 3D"
             onClick={() => {
               onClose();
               onOpenFlashcard();
             }}
           >
-            Flashcard 3D
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <rect x="7" y="6" width="14" height="15" rx="2" />
+              <path d="M17 6V4a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h2" />
+            </svg>
           </button>
           <button
             type="button"
             className="btn btn-primary btn-compact"
+            style={{ flex: 1 }}
             disabled={!canGame}
             onClick={() => {
               onClose();

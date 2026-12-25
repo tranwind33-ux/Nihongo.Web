@@ -71,5 +71,20 @@ public sealed record ReviewDeckResponse(
 public sealed record AddReviewBatchRequest(string Kind, string Level, int Count);
 public sealed record RateReviewRequest(string CardId, int Grade);
 
+/// <summary>Single study item to enqueue directly into the learner's FSRS review deck.</summary>
+public sealed record AddReviewCardItemDto(
+    string Kind,
+    string ItemId,
+    string Word,
+    string Reading,
+    string MeaningVi,
+    string Level);
+
+/// <summary>Request payload to push specific wrong/weak items into the FSRS deck.</summary>
+public sealed record AddReviewItemsRequest(IReadOnlyList<AddReviewCardItemDto> Items);
+
+/// <summary>Response after pushing specific items into the FSRS deck.</summary>
+public sealed record AddReviewItemsResponse(int AddedCount, int AlreadyExistedCount, ReviewDeckResponse Deck);
+
 public sealed record MinnaVocabLessonSummaryDto(string Id, int Number, string Level, string Title, int Count, string? QuizletSetId = null);
 public sealed record MinnaVocabLessonDetailDto(string Id, int Number, string Level, string Title, IReadOnlyList<VocabularyItemResponse> Items, string? QuizletSetId = null);

@@ -177,7 +177,7 @@ export function ConjugationStudio({
               </button>
             ))}
           </div>
-          <span style={{ fontSize: 12, color: "var(--muted)" }}>
+          <span className="desktop-only" style={{ fontSize: 12, color: "var(--muted)" }}>
             Chọn 1 thể để xem sơ đồ cây, thuộc tính &amp; thử chia trực tiếp
           </span>
         </div>
@@ -204,7 +204,7 @@ export function ConjugationStudio({
               <div className="jp conj-topic-preview">{topic.preview}</div>
               <div style={{ fontSize: 12.5, color: "var(--secondary)", lineHeight: 1.45, flex: 1 }}>{topic.shortDesc}</div>
 
-              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginTop: 6, paddingTop: 6, borderTop: "1px dashed var(--line)" }}>
+              <div className="desktop-only" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginTop: 6, paddingTop: 6, borderTop: "1px dashed var(--line)" }}>
                 <span style={{ fontSize: 11, color: "var(--muted)" }}>Sơ đồ &amp; thử từ mẫu</span>
                 <span style={{ fontSize: 12, fontWeight: 700, color: "var(--accent-text)" }}>Mở chi tiết →</span>
               </div>

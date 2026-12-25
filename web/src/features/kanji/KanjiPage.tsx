@@ -1,13 +1,16 @@
-import { useEffect, useMemo, useState, type ReactNode } from "react";
+import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { createPortal } from "react-dom";
 import { AudioButton } from "../../components/AudioButton";
 import { FuriganaWord } from "../../components/FuriganaWord";
 import { KanjiDocModal } from "../../components/KanjiDocModal";
 import { useKanjiHover } from "../../components/KanjiHoverCard";
 import { KanjiDrawCanvas } from "../../components/KanjiDrawCanvas";
 import { KanjiQuickDrillModal } from "../../components/KanjiQuickDrillModal";
+import { MobileContextPicker } from "../../components/MobileContextPicker";
 import { RubySentence } from "../../components/RubySentence";
 import { SearchInput } from "../../components/SearchInput";
 import { StudyGameModal } from "../../components/StudyGameModal";
+import { MobileTopBarRight } from "../../contexts/MobileTopBarContext";
 import { api } from "../../services";
 import { matchesQuery } from "../../services/searchUtils";
 import { buildKanjiSession } from "../../services/studyGameBuilder";
@@ -71,9 +74,12 @@ export function KanjiPage({
   const [visibleStrokes, setVisibleStrokes] = useState<number | null>(null);
   const [drawMode, setDrawMode] = useState(false);
   const [listCollapsed, setListCollapsed] = useState(false);
+  const [mobileListOpen, setMobileListOpen] = useState(false);
+  const [mobilePickerOpen, setMobilePickerOpen] = useState(false);
   const [drillMode, setDrillMode] = useState<"flashcard" | "game" | null>(null);
   const [docs, setDocs] = useState<KanjiDocuments | null>(null);
   const [docOpen, setDocOpen] = useState(false);
+  const pendingPagePickRef = useRef<"first" | "last" | null>(null);
 
   useEffect(() => {
     if (initialChar) setSelectedChar(initialChar);
@@ -89,7 +95,11 @@ export function KanjiPage({
       const timer = setTimeout(() => {
         api.kanji(query, level, page, 24, ctrl.signal).then((res) => {
           setList(res);
+          const pickMode = pendingPagePickRef.current;
+          pendingPagePickRef.current = null;
           setSelectedChar((cur) => {
+            if (pickMode === "last" && res.items.length > 0) return res.items[res.items.length - 1].character;
+            if (pickMode === "first" && res.items.length > 0) return res.items[0].character;
             if (cur && (cur === initialChar || res.items.some((i) => i.character === cur))) return cur;
             return res.items[0]?.character ?? "";
           });
@@ -156,6 +166,59 @@ export function KanjiPage({
     [detail, displayedItems]
   );
 
+  const selectedIndex = useMemo(
+    () => displayedItems.findIndex((i) => i.character === selectedChar),
+    [displayedItems, selectedChar]
+  );
+
+  const canGoPrevKanji = selectedIndex > 0 || page > 1;
+  const canGoNextKanji = (selectedIndex >= 0 && selectedIndex < displayedItems.length - 1) || page < pageCount;
+
+  function stepKanji(delta: -1 | 1) {
+    if (displayedItems.length === 0) return;
+    const nextIdx = selectedIndex + delta;
+    if (nextIdx >= 0 && nextIdx < displayedItems.length) {
+      setSelectedChar(displayedItems[nextIdx].character);
+      return;
+    }
+    if (delta === -1 && page > 1) {
+      if (sourceId === "openjlpt") {
+        pendingPagePickRef.current = "last";
+        setPage((p) => p - 1);
+      } else {
+        const prevPage = page - 1;
+        setPage(prevPage);
+        const prevSlice = filteredClassroom.slice((prevPage - 1) * 24, prevPage * 24);
+        if (prevSlice.length > 0) setSelectedChar(prevSlice[prevSlice.length - 1].character);
+      }
+    } else if (delta === 1 && page < pageCount) {
+      if (sourceId === "openjlpt") {
+        pendingPagePickRef.current = "first";
+        setPage((p) => p + 1);
+      } else {
+        const nextPage = page + 1;
+        setPage(nextPage);
+        const nextSlice = filteredClassroom.slice((nextPage - 1) * 24, nextPage * 24);
+        if (nextSlice.length > 0) setSelectedChar(nextSlice[0].character);
+      }
+    }
+  }
+
+  useEffect(() => {
+    if (!mobileListOpen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setMobileListOpen(false);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [mobileListOpen]);
+
+  const activeSourceTitle = useMemo(() => {
+    if (sourceId === "openjlpt") return `Kanji · ${level || "Tất cả"}`;
+    const found = sources.find((s) => s.id === sourceId);
+    return found ? found.title : "Kanji lớp học";
+  }, [sourceId, level, sources]);
+
   async function toggleRemember() {
     if (!detail) return;
     const res = await api.toggleKanji(detail.character);
@@ -175,9 +238,170 @@ export function KanjiPage({
   }
 
   return (
-    <div>
-      {/* Top toolbar: Collapse list icon + Search + Source + JLPT Levels + Expanded inline actions */}
-      <div style={{ display: "flex", gap: 10, marginBottom: 12, flexWrap: "wrap", alignItems: "center" }}>
+    <div className="kanji-page-root">
+      {/* MOBILE AUTO-HIDING TOPBAR CONTEXT PICKER (Left slot) */}
+      <MobileContextPicker
+        icon="kanji"
+        label={activeSourceTitle}
+        sheetTitle="Chọn nguồn & cấp độ Kanji"
+        open={mobilePickerOpen}
+        onOpenChange={(v) => {
+          setMobilePickerOpen(v);
+          if (v) setMobileListOpen(false);
+        }}
+      >
+        {(close) => (
+          <div className="mobile-picker-body">
+            <SearchInput
+              placeholder="Tìm Kanji, Hán Việt, âm, nghĩa…"
+              value={query}
+              onChange={(v) => { setQuery(v); setPage(1); }}
+            />
+
+            {sourceId === "openjlpt" && (
+              <div className="mobile-picker-section">
+                <div className="mobile-picker-label">Cấp độ JLPT ({rememberedCount}/{totalMatches} đã nhớ)</div>
+                <div className="mobile-picker-chips">
+                  {LEVELS.map((lv) => (
+                    <button
+                      key={lv || "all"}
+                      type="button"
+                      className={`mobile-picker-chip ${level === lv ? "active" : ""}`}
+                      onClick={() => {
+                        setLevel(lv);
+                        setPage(1);
+                        close();
+                      }}
+                    >
+                      {lv || "Tất cả"}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {sources.length > 0 && (
+              <div className="mobile-picker-section">
+                <div className="mobile-picker-label">Nguồn học Kanji</div>
+                <div className="mobile-picker-list">
+                  <button
+                    type="button"
+                    className={`mobile-picker-option ${sourceId === "openjlpt" ? "active" : ""}`}
+                    onClick={() => { setSourceId("openjlpt"); setPage(1); close(); }}
+                  >
+                    <div>
+                      <strong>OpenJLPT (N5 – N1)</strong>
+                      <small>Kho chuẩn 2.136 chữ Kanji có nét viết</small>
+                    </div>
+                    {sourceId === "openjlpt" && <span>✓</span>}
+                  </button>
+                  {sources.map((s) => (
+                    <button
+                      key={s.id}
+                      type="button"
+                      className={`mobile-picker-option ${sourceId === s.id ? "active" : ""}`}
+                      onClick={() => { setSourceId(s.id); setPage(1); close(); }}
+                    >
+                      <div>
+                        <strong>{s.title}</strong>
+                        <small>{s.kanjiCount} chữ Kanji</small>
+                      </div>
+                      {sourceId === s.id && <span>✓</span>}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            )}
+          </div>
+        )}
+      </MobileContextPicker>
+
+      {/* MOBILE TOPBAR RIGHT: Kanji List Grid icon right next to Furigana icon */}
+      <MobileTopBarRight>
+        <button
+          type="button"
+          className={`mobile-ghost-btn ${mobileListOpen ? "active" : ""}`}
+          aria-label="Mở danh sách các chữ Kanji"
+          aria-expanded={mobileListOpen}
+          title="Danh sách Kanji"
+          onClick={() => {
+            setMobilePickerOpen(false);
+            setMobileListOpen((v) => !v);
+          }}
+        >
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <rect x="3" y="3" width="7" height="7" rx="1.5" />
+            <rect x="14" y="3" width="7" height="7" rx="1.5" />
+            <rect x="3" y="14" width="7" height="7" rx="1.5" />
+            <rect x="14" y="14" width="7" height="7" rx="1.5" />
+          </svg>
+        </button>
+      </MobileTopBarRight>
+
+      {/* MOBILE AUTO-HIDING KANJI GRID SHEET (opens from TopBar icon next to Furigana) */}
+      {mobileListOpen &&
+        createPortal(
+          <div
+            className="mobile-picker-backdrop"
+            role="dialog"
+            aria-modal="true"
+            aria-label="Danh sách chữ Kanji"
+            onClick={() => setMobileListOpen(false)}
+          >
+            <div className="mobile-picker-sheet" onClick={(e) => e.stopPropagation()}>
+              <div className="mobile-picker-head">
+                <span className="mobile-picker-title">
+                  Danh sách Kanji · {rememberedCount}/{totalMatches}
+                </span>
+                <span className="mobile-picker-hint">Chọn chữ tự ẩn ✓</span>
+              </div>
+
+              <div className="mobile-kanji-sheet-grid">
+                {displayedItems.map((item) => (
+                  <button
+                    key={item.character}
+                    type="button"
+                    className={`kanji-tile ${selectedChar === item.character ? "active" : ""}`}
+                    onClick={() => {
+                      setSelectedChar(item.character);
+                      setMobileListOpen(false);
+                    }}
+                  >
+                    {item.remembered && <span className="dot" />}
+                    <span className="jp" style={{ fontSize: 21, fontWeight: 700, lineHeight: 1.1 }}>{item.character}</span>
+                    <span style={{ fontSize: 9.5, color: "var(--accent-text)", fontWeight: 700, maxWidth: "100%", overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>
+                      {item.hanViet.split(",")[0]}
+                    </span>
+                  </button>
+                ))}
+              </div>
+
+              {displayedItems.length === 0 && (
+                <div style={{ padding: "14px 6px", textAlign: "center", fontSize: 13, color: "var(--muted)" }}>
+                  Không tìm thấy chữ Kanji phù hợp.
+                </div>
+              )}
+
+              {pageCount > 1 && (
+                <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginTop: 10 }}>
+                  <button type="button" className="btn btn-secondary btn-compact" disabled={page <= 1} onClick={() => setPage((p) => p - 1)}>
+                    ← Trang trước
+                  </button>
+                  <span style={{ fontSize: 12, fontWeight: 700, color: "var(--muted)" }}>
+                    Trang {page} / {pageCount}
+                  </span>
+                  <button type="button" className="btn btn-secondary btn-compact" disabled={page >= pageCount} onClick={() => setPage((p) => p + 1)}>
+                    Trang sau →
+                  </button>
+                </div>
+              )}
+            </div>
+          </div>,
+          document.body
+        )}
+
+      {/* DESKTOP Top toolbar: Collapse list icon + Search + Source + JLPT Levels + Expanded inline actions */}
+      <div className="desktop-only" style={{ display: "flex", gap: 10, marginBottom: 12, flexWrap: "wrap", alignItems: "center" }}>
         <button
           type="button"
           className={`icon-btn ${listCollapsed ? "" : "active"}`}
@@ -234,10 +458,10 @@ export function KanjiPage({
       </div>
 
       <div className={`kanji-workspace ${listCollapsed ? "list-collapsed" : ""}`}>
-        {/* Collapsible Left List Pane (no redundant "Thu gọn" text button) */}
+        {/* Collapsible Left List Pane (Desktop only — mobile opens list from TopBar icon next to Furigana!) */}
         {!listCollapsed && (
-          <div className="card kanji-list-pane" style={{ padding: 10 }}>
-            <div className="eyebrow" style={{ marginBottom: 8 }}>Danh sách</div>
+          <div className="card kanji-list-pane kanji-rail-pane desktop-only" style={{ padding: 10 }}>
+            <div className="eyebrow desktop-only" style={{ marginBottom: 8 }}>Danh sách</div>
             <div className="kanji-grid">
               {displayedItems.map((item) => (
                 <button
@@ -267,15 +491,17 @@ export function KanjiPage({
                 )}
               </div>
             )}
-            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginTop: 8 }}>
-              <button className="icon-btn icon-btn--sm" disabled={page <= 1} aria-label="Trang trước" onClick={() => setPage((p) => p - 1)}>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><polyline points="15 18 9 12 15 6" /></svg>
-              </button>
-              <span style={{ fontSize: 12, color: "var(--muted)" }}>{page}/{pageCount}</span>
-              <button className="icon-btn icon-btn--sm" disabled={page >= pageCount} aria-label="Trang sau" onClick={() => setPage((p) => p + 1)}>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
-              </button>
-            </div>
+            {pageCount > 1 && (
+              <div className="kanji-rail-pager" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginTop: 8 }}>
+                <button className="icon-btn icon-btn--sm" disabled={page <= 1} aria-label="Trang trước" onClick={() => setPage((p) => p - 1)}>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><polyline points="15 18 9 12 15 6" /></svg>
+                </button>
+                <span style={{ fontSize: 12, color: "var(--muted)" }}>{page}/{pageCount}</span>
+                <button className="icon-btn icon-btn--sm" disabled={page >= pageCount} aria-label="Trang sau" onClick={() => setPage((p) => p + 1)}>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
+                </button>
+              </div>
+            )}
           </div>
         )}
 
@@ -301,9 +527,10 @@ export function KanjiPage({
                                 key={s.order}
                                 d={s.path}
                                 fill="none"
+                                className={isHighlighted ? "kanji-stroke-lit" : undefined}
                                 stroke={isHighlighted ? "var(--accent)" : shown ? "var(--text)" : "var(--line)"}
-                                strokeOpacity={isDimmed ? 0.25 : 1}
-                                strokeWidth={isHighlighted ? 5.8 : 4.1}
+                                strokeOpacity={isDimmed ? 0.22 : 1}
+                                strokeWidth={isHighlighted ? 6.0 : 4.2}
                                 strokeLinecap="round"
                                 strokeLinejoin="round"
                               />
@@ -346,19 +573,28 @@ export function KanjiPage({
                   </div>
                 </div>
 
-                {/* Core Info + Pictographic Action Buttons + Hover/Click-Pin Radicals + Mnemonic */}
-                <div style={{ minWidth: 0, flex: 1 }}>
-                  <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", gap: 12, flexWrap: "wrap" }}>
-                    <div style={{ display: "flex", alignItems: "baseline", gap: 12, flexWrap: "wrap" }}>
-                      <span className="jp" style={{ fontSize: 42, fontWeight: 700, lineHeight: 1 }}>{detail.character}</span>
-                      <span style={{ fontSize: 24, fontWeight: 800, color: "var(--accent-text)" }}>{detail.hanViet}</span>
-                      <span style={{ fontSize: 12, color: "var(--muted)" }}>
-                        {detail.level} · {detail.strokes} nét {detail.radical ? `· Bộ ${detail.radical}` : ""}
-                      </span>
+                {/* Area: Head (Title + Meaning + Pictographic Action Buttons) */}
+                <div className="kanji-hero-head">
+                  <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", gap: 10 }}>
+                    <div style={{ minWidth: 0, flex: 1 }}>
+                      <div style={{ display: "flex", alignItems: "baseline", gap: 10, flexWrap: "wrap" }}>
+                        <span className="jp desktop-only" style={{ fontSize: 42, fontWeight: 700, lineHeight: 1 }}>{detail.character}</span>
+                        <span style={{ fontSize: 22, fontWeight: 800, color: "var(--accent-text)" }}>{detail.hanViet}</span>
+                        <span style={{ fontSize: 12, color: "var(--muted)" }}>
+                          {detail.level} · {detail.strokes} nét
+                          <span className="desktop-only">{detail.radical ? ` · Bộ ${detail.radical}` : ""}</span>
+                        </span>
+                      </div>
+                      <div style={{ display: "flex", alignItems: "baseline", gap: 10, flexWrap: "wrap", marginTop: 3 }}>
+                        <span style={{ fontSize: 16.5, fontWeight: 700 }}>{detail.meaningVi || detail.meaningsEn.join("; ")}</span>
+                        {detail.meaningVi && (
+                          <span className="desktop-only" style={{ fontSize: 12, color: "var(--muted)" }}>{detail.meaningsEn.join("; ")}</span>
+                        )}
+                      </div>
                     </div>
 
                     {/* Pictographic Action Cluster: Reading Doc + Flashcard + Game + Remember */}
-                    <div style={{ display: "flex", gap: 6, alignItems: "center" }} role="toolbar" aria-label="Luyện tập chữ này">
+                    <div style={{ display: "flex", gap: 6, alignItems: "center", flexShrink: 0 }} role="toolbar" aria-label="Luyện tập chữ này">
                       {docs && docs.sources.length > 0 && (
                         <button
                           type="button"
@@ -376,7 +612,7 @@ export function KanjiPage({
 
                       <button
                         type="button"
-                        className="icon-btn"
+                        className="icon-btn icon-btn--primary"
                         title={`Luyện Flashcard riêng chữ ${detail.character}`}
                         aria-label={`Luyện Flashcard chữ ${detail.character}`}
                         onClick={() => setDrillMode("flashcard")}
@@ -418,13 +654,10 @@ export function KanjiPage({
                       </button>
                     </div>
                   </div>
+                </div>
 
-                  <div style={{ display: "flex", alignItems: "baseline", gap: 10, flexWrap: "wrap", marginTop: 4 }}>
-                    <span style={{ fontSize: 18, fontWeight: 700 }}>{detail.meaningVi || detail.meaningsEn.join("; ")}</span>
-                    <span style={{ fontSize: 12, color: "var(--muted)" }}>{detail.meaningsEn.join("; ")}</span>
-                  </div>
-
-                  {/* Compact On / Kun */}
+                {/* Area: Meta (On / Kun + Clickable Mini Radicals) */}
+                <div className="kanji-hero-meta">
                   <div className="kanji-meta-strip">
                     <span>
                       <span className="eyebrow" style={{ marginRight: 6 }}>ON</span>
@@ -436,7 +669,6 @@ export function KanjiPage({
                     </span>
                   </div>
 
-                  {/* Radicals / Components: Hover highlights, Click pins/unpins */}
                   {detail.components.length > 0 && (
                     <div style={{ display: "flex", gap: 6, flexWrap: "wrap", marginTop: 8 }}>
                       {detail.components.map((c) => {
@@ -460,23 +692,23 @@ export function KanjiPage({
                       })}
                     </div>
                   )}
+                </div>
 
-                  {/* Mnemonic Sentence from Components */}
-                  <div className="mnemonic-strip">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0, marginTop: 2 }}>
-                      <path d="M9 18h6" />
-                      <path d="M10 22h4" />
-                      <path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z" />
-                    </svg>
-                    <span>{mnemonic}</span>
-                  </div>
+                {/* Area: Mnemonic Sentence from Components */}
+                <div className="mnemonic-strip kanji-hero-mnemonic">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0, marginTop: 2 }}>
+                    <path d="M9 18h6" />
+                    <path d="M10 22h4" />
+                    <path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z" />
+                  </svg>
+                  <span>{mnemonic}</span>
                 </div>
               </div>
 
               {/* Zero-Scroll Multi-Column Compounds Grid */}
               <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginTop: 12, marginBottom: 8 }}>
                 <span className="eyebrow">Từ ghép ({detail.compounds.length})</span>
-                <span style={{ fontSize: 11, color: "var(--muted)" }}>Rê chuột 1.25s xem nhanh · Bấm để mở thẻ</span>
+                <span className="desktop-only" style={{ fontSize: 11, color: "var(--muted)" }}>Rê chuột 1.25s xem nhanh · Bấm để mở thẻ</span>
               </div>
 
               <div className={`kanji-compounds-grid ${listCollapsed ? "wide" : ""}`}>
@@ -533,6 +765,38 @@ export function KanjiPage({
 
       {docOpen && docs && docs.sources.length > 0 && (
         <KanjiDocModal docs={docs} onClose={() => setDocOpen(false)} />
+      )}
+
+      {/* MOBILE THUMB-FRIENDLY PREV / NEXT KANJI ARROWS ABOVE FLOATING DOCK */}
+      {displayedItems.length > 1 && (
+        <div className="kanji-mobile-arrows" aria-label="Chuyển chữ Kanji nhanh">
+          <button
+            type="button"
+            className="kanji-mobile-arrow-btn"
+            disabled={!canGoPrevKanji}
+            aria-label="Chữ Kanji trước"
+            title="Chữ Kanji trước"
+            onClick={() => stepKanji(-1)}
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+              <line x1="19" y1="12" x2="5" y2="12" />
+              <polyline points="12 19 5 12 12 5" />
+            </svg>
+          </button>
+          <button
+            type="button"
+            className="kanji-mobile-arrow-btn"
+            disabled={!canGoNextKanji}
+            aria-label="Chữ Kanji tiếp theo"
+            title="Chữ Kanji tiếp theo"
+            onClick={() => stepKanji(1)}
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
+            </svg>
+          </button>
+        </div>
       )}
     </div>
   );

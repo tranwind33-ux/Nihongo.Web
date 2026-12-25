@@ -156,6 +156,26 @@ export function KanjiQuickDrillModal({ detail, showFurigana = true, onClose }: P
                     highlightWord={activeFlash.front}
                     className="compound-example"
                   />
+                ) : activeFlash.front === detail.character && detail.components.length > 0 ? (
+                  <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: 6 }}>
+                    {detail.components.slice(0, 5).map((c) => (
+                      <span
+                        key={c.id + c.element}
+                        style={{
+                          fontSize: 11.5,
+                          fontWeight: 700,
+                          padding: "2px 8px",
+                          borderRadius: 999,
+                          background: "var(--page)",
+                          border: "1px solid var(--line)",
+                          color: "var(--secondary)",
+                        }}
+                      >
+                        <strong className="jp" style={{ color: "var(--accent-text)", marginRight: 3 }}>{c.element}</strong>
+                        {c.name}
+                      </span>
+                    ))}
+                  </div>
                 ) : undefined
               }
               watermark={detail.character}

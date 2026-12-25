@@ -1,4 +1,5 @@
 using System.Text.Json;
+using Nihongo.Api.Contracts;
 using Nihongo.Api.Services;
 
 namespace Nihongo.Api.Endpoints;
@@ -12,6 +13,9 @@ public static class UserStateEndpoints
 
         api.MapPut("/user/state/{key}", (string key, JsonElement payload, UserStateService state) =>
             state.SaveState(key, payload) ? Results.NoContent() : Results.BadRequest(new { error = "Unknown state key." }));
+
+        api.MapPost("/user/study-heartbeat", (StudyHeartbeatRequest req, UserStateService state) =>
+            Results.Ok(state.RecordStudyHeartbeat(req.Seconds, req.Page)));
 
         api.MapGet("/user/backup", (UserStateService state) =>
             Results.Ok(state.ExportBackup()));

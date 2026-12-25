@@ -1,4 +1,5 @@
-import { useEffect, useState, type ReactNode } from "react";
+import { useEffect, useMemo, useState, type ReactNode } from "react";
+import { MobileContextPicker } from "../../components/MobileContextPicker";
 import { useApp } from "../../contexts/AppContext";
 import { api } from "../../services";
 import { getDojoRank, MILESTONES } from "../../services/gameProgression";
@@ -12,6 +13,7 @@ interface Props {
 export function ProgressPage({ onStartWeakDrill, expandedActions }: Props) {
   const { dojo, sentencesDone } = useApp();
   const [data, setData] = useState<ProgressResponse | null>(null);
+  const [weakTopicFilter, setWeakTopicFilter] = useState<string>("all");
   const rank = getDojoRank(dojo.xp);
 
   const load = () => { api.progress().then(setData).catch(() => {}); };
@@ -22,43 +24,91 @@ export function ProgressPage({ onStartWeakDrill, expandedActions }: Props) {
     load();
   }
 
+  const filteredWeakItems = useMemo(() => {
+    const items = data?.topWeakItems ?? [];
+    if (weakTopicFilter === "all") return items;
+    return items.filter((it) => it.topic === weakTopicFilter);
+  }, [data, weakTopicFilter]);
+
+  const filterLabel =
+    weakTopicFilter === "vocabulary"
+      ? "Tiến độ · Từ vựng"
+      : weakTopicFilter === "kanji"
+        ? "Tiến độ · Kanji"
+        : weakTopicFilter === "kana"
+          ? "Tiến độ · Kana"
+          : "Tiến độ & Điểm yếu";
+
   return (
     <div>
-      <div style={{ display: "flex", gap: 10, marginBottom: 14, flexWrap: "wrap", alignItems: "center" }}>
-        <h1 className="page-title" style={{ fontSize: 22 }}>Tiến độ & Điểm yếu</h1>
+      <MobileContextPicker
+        icon="progress"
+        label={filterLabel}
+        sheetTitle="Lọc danh sách Điểm yếu"
+      >
+        {(close) => (
+          <div className="mobile-picker-body">
+            <div className="mobile-picker-list">
+              {(
+                [
+                  ["all", "Tất cả mục yếu", "Từ vựng, Kanji, Ngữ pháp & Kana"],
+                  ["vocabulary", "Chỉ Từ vựng", "Các từ vựng hay quên"],
+                  ["kanji", "Chỉ Kanji", "Chữ Hán dễ nhầm âm / nghĩa"],
+                  ["kana", "Chỉ Bảng chữ cái", "Hiragana & Katakana"],
+                ] as const
+              ).map(([id, lbl, desc]) => (
+                <button
+                  key={id}
+                  type="button"
+                  className={`mobile-picker-option ${weakTopicFilter === id ? "active" : ""}`}
+                  onClick={() => { setWeakTopicFilter(id); close(); }}
+                >
+                  <div>
+                    <strong>{lbl}</strong>
+                    <small>{desc}</small>
+                  </div>
+                  {weakTopicFilter === id && <span>✓</span>}
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
+      </MobileContextPicker>
+      <div style={{ display: "flex", gap: 10, marginBottom: 10, flexWrap: "wrap", alignItems: "center" }}>
+        <h1 className="page-title mobile-hide-title" style={{ fontSize: 22 }}>Tiến độ & Điểm yếu</h1>
         <button className="btn btn-primary btn-compact" onClick={() => onStartWeakDrill(data?.weakestTopic ?? null, data?.weakestLevel ?? null)}>
           Luyện điểm yếu →
         </button>
         {expandedActions && <div style={{ marginLeft: "auto" }}>{expandedActions}</div>}
       </div>
 
-      <div className="grid-3" style={{ marginBottom: 16 }}>
+      <div className="grid-3 compact-stats-3" style={{ marginBottom: 14 }}>
         <div className="card">
-          <div className="eyebrow">Danh hiệu Võ đường</div>
-          <div style={{ display: "flex", alignItems: "baseline", gap: 8, marginTop: 4 }}>
-            <span className="jp dojo-rank-seal" style={{ fontSize: 13 }}>{rank.kanji}</span>
-            <span style={{ fontSize: 24, fontWeight: 800, color: "var(--accent-text)" }}>{dojo.xp} XP</span>
+          <div className="eyebrow">Võ đường</div>
+          <div style={{ display: "flex", alignItems: "baseline", gap: 6, marginTop: 4, flexWrap: "wrap" }}>
+            <span className="jp dojo-rank-seal desktop-only" style={{ fontSize: 13 }}>{rank.kanji}</span>
+            <span className="stat-value" style={{ fontSize: 24, color: "var(--accent-text)", marginTop: 0 }}>{dojo.xp} XP</span>
           </div>
-          <div className="page-sub">
+          <div className="page-sub desktop-only">
             {rank.title} · Cấp {dojo.unlockedTier}/5 · {dojo.completedMilestones.length}/{MILESTONES.length} mốc
           </div>
         </div>
         <div className="card">
-          <div className="eyebrow">Mục cần ôn & Độ chính xác</div>
-          <div style={{ display: "flex", alignItems: "baseline", gap: 10, marginTop: 4 }}>
-            <span style={{ fontSize: 30, fontWeight: 700, color: "var(--accent-text)" }}>{data?.weakCount ?? "—"}</span>
-            <span style={{ fontSize: 16, fontWeight: 700, color: "var(--success)" }}>
-              {data ? `${data.weakAccuracyPercent}% chính xác` : ""}
+          <div className="eyebrow">Cần ôn</div>
+          <div style={{ display: "flex", alignItems: "baseline", gap: 8, marginTop: 4, flexWrap: "wrap" }}>
+            <span className="stat-value" style={{ fontSize: 28, color: "var(--accent-text)", marginTop: 0 }}>{data?.weakCount ?? "—"}</span>
+            <span className="desktop-only" style={{ fontSize: 15, fontWeight: 700, color: "var(--success)" }}>
+              {data ? `${data.weakAccuracyPercent}% đúng` : ""}
             </span>
           </div>
-          <div className="page-sub">Trên {data?.weakTrackedCount ?? 0} mục theo dõi · {sentencesDone.size} bài dịch đã luyện</div>
+          <div className="page-sub desktop-only">Trên {data?.weakTrackedCount ?? 0} mục theo dõi · {sentencesDone.size} bài dịch đã luyện</div>
         </div>
         <div className="card">
-          <div className="eyebrow">Kanji đã nhớ</div>
-          <div style={{ fontSize: 30, fontWeight: 700, marginTop: 4 }}>
+          <div className="eyebrow">Kanji nhớ</div>
+          <div className="stat-value" style={{ fontSize: 28, marginTop: 4 }}>
             {data ? `${data.kanjiRemembered}/${data.kanjiTotal}` : "—"}
           </div>
-          <div className="page-sub">Kana: {data ? `${data.kanaRemembered}/${data.kanaTotal}` : "—"}</div>
+          <div className="page-sub desktop-only">Kana: {data ? `${data.kanaRemembered}/${data.kanaTotal}` : "—"}</div>
         </div>
       </div>
 
@@ -70,9 +120,9 @@ export function ProgressPage({ onStartWeakDrill, expandedActions }: Props) {
 
       <div className="card" style={{ marginBottom: 16 }}>
         <div className="eyebrow" style={{ marginBottom: 10 }}>Danh sách điểm yếu cần củng cố</div>
-        {data && data.topWeakItems.length > 0 ? (
+        {data && filteredWeakItems.length > 0 ? (
           <div style={{ display: "grid", gap: 8 }}>
-            {data.topWeakItems.map((item) => (
+            {filteredWeakItems.map((item) => (
               <div key={item.key} className="weak-item-row">
                 <div>
                   <div className="jp" style={{ fontSize: 20, fontWeight: 700 }}>{item.prompt}</div>

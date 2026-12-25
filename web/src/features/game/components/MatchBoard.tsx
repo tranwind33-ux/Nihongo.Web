@@ -7,15 +7,15 @@ interface Props {
 }
 
 export function MatchBoard({ cards, hideHint, onCardClick }: Props) {
-  const gridStyle =
+  const sizeClass =
     cards.length >= 20 || cards.length === 10
-      ? { gridTemplateColumns: "repeat(5, minmax(0, 1fr))" }
+      ? "match-grid--5"
       : cards.length === 6
-        ? { gridTemplateColumns: "repeat(3, minmax(0, 1fr))" }
-        : undefined;
+        ? "match-grid--3"
+        : "";
 
   return (
-    <div className="match-grid" style={gridStyle}>
+    <div className={`match-grid ${sizeClass}`}>
       {cards.map((c) => (
         <button
           key={c.key}

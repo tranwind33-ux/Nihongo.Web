@@ -22,7 +22,7 @@ interface Props {
   onClose: () => void;
 }
 
-const THEMES: { id: AppTheme; name: string; desc: string; swatch: [string, string, string] }[] = [
+export const THEMES: { id: AppTheme; name: string; desc: string; swatch: [string, string, string] }[] = [
   { id: "sakura", name: "Sakura Washi", desc: "Giấy Nhật ấm & đỏ Torii", swatch: ["#FAF6F2", "#C94A4A", "#F29CB4"] },
   { id: "midnight", name: "Tokyo Midnight", desc: "Tối dịu mắt anime đêm", swatch: ["#131622", "#F07189", "#7CB2FF"] },
   { id: "matcha", name: "Kyoto Matcha", desc: "Trà xanh thanh tĩnh", swatch: ["#F4F7F2", "#2E7D5B", "#A7C957"] },
@@ -34,7 +34,7 @@ const THEMES: { id: AppTheme; name: string; desc: string; swatch: [string, strin
   { id: "meadow", name: "Thảo Nguyên Thú Cưng", desc: "Shiba, mèo, thỏ nô đùa", swatch: ["#F4FAF0", "#35864D", "#D96B27"] },
 ];
 
-const EFFECTS: { id: AtmosphereEffect; label: string; desc: string }[] = [
+export const EFFECTS: { id: AtmosphereEffect; label: string; desc: string }[] = [
   { id: "none", label: "Tắt", desc: "Yên tĩnh" },
   { id: "animals", label: "Thú cưng", desc: "Nô đùa vui vẻ" },
   { id: "sakura", label: "Anh đào", desc: "Cánh hoa rơi" },
@@ -44,7 +44,7 @@ const EFFECTS: { id: AtmosphereEffect; label: string; desc: string }[] = [
   { id: "rain", label: "Mưa phùn", desc: "Mưa Kyoto" },
 ];
 
-const AMBIENTS: { id: AmbientPreset; label: string; desc: string }[] = [
+export const AMBIENTS: { id: AmbientPreset; label: string; desc: string }[] = [
   { id: "off", label: "Tắt", desc: "Yên tĩnh" },
   { id: "rain", label: "Mưa Kyoto", desc: "Mưa nhẹ" },
   { id: "wind", label: "Gió trúc", desc: "Gió thoảng" },
@@ -97,95 +97,108 @@ export function SettingsModal({ open, settings, onChange, onBackupRestored, onCl
     }
   }
 
+  const activeTheme = THEMES.find((t) => t.id === settings.theme) ?? THEMES[0];
+
   return (
     <div className="modal-backdrop" onClick={onClose}>
-      <div className="modal-sheet" style={{ maxWidth: 680 }} onClick={(e) => e.stopPropagation()}>
+      <div className="modal-sheet" style={{ maxWidth: 540 }} onClick={(e) => e.stopPropagation()}>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 14 }}>
           <div>
             <div className="eyebrow">Cài đặt ứng dụng</div>
-            <h2 style={{ margin: "2px 0 0", fontSize: 22 }}>Chủ đề, Hiệu ứng & Âm thanh</h2>
+            <h2 style={{ margin: "2px 0 0", fontSize: 20 }}>Chủ đề, Hiệu ứng &amp; Âm thanh</h2>
           </div>
-          <button type="button" className="modal-close-btn" title="Thoát (Esc)" aria-label="Thoát" onClick={onClose}>
+          <button type="button" className="modal-close-btn" title="Đóng (Esc)" aria-label="Đóng" onClick={onClose}>
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
               <line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" />
             </svg>
           </button>
         </div>
 
-        {/* 8-Theme Picker */}
-        <div className="eyebrow" style={{ marginBottom: 8 }}>Chủ đề giao diện (9 Theme Nhật Bản)</div>
-        <div className="grid-2" style={{ gap: 8, marginBottom: 16 }}>
-          {THEMES.map((t) => (
-            <button
-              key={t.id}
-              type="button"
-              className={`theme-card ${settings.theme === t.id ? "active" : ""}`}
-              style={{ padding: "9px 12px" }}
-              onClick={() => onChange(t.id === "meadow" ? { theme: t.id, effect: "animals" } : { theme: t.id })}
-            >
-              <div style={{ display: "flex", gap: 4 }}>
-                {t.swatch.map((c) => (
-                  <span key={c} style={{ width: 15, height: 15, borderRadius: 999, background: c, border: "1px solid rgba(0,0,0,0.14)" }} />
-                ))}
+        {/* Compact Dropdown Selectors for Theme, Effect & Ambient Sound */}
+        <div className="eyebrow" style={{ marginBottom: 8 }}>Giao diện &amp; Không gian</div>
+        <div className="settings-dropdown-group">
+          <label className="settings-select-row">
+            <div className="settings-select-meta">
+              <div style={{ display: "flex", alignItems: "center", gap: 7 }}>
+                <strong>Chủ đề (Theme)</strong>
+                <span style={{ display: "inline-flex", gap: 3 }}>
+                  {activeTheme.swatch.map((c) => (
+                    <span
+                      key={c}
+                      style={{ width: 11, height: 11, borderRadius: 999, background: c, border: "1px solid rgba(0,0,0,0.16)" }}
+                    />
+                  ))}
+                </span>
               </div>
-              <div style={{ textAlign: "left" }}>
-                <div style={{ fontWeight: 700, fontSize: 13.5 }}>{t.name}</div>
-                <div style={{ fontSize: 11.5, color: "var(--muted)" }}>{t.desc}</div>
-              </div>
-            </button>
-          ))}
-        </div>
-
-        {/* 6 Atmospheric Effects */}
-        <div className="eyebrow" style={{ marginBottom: 8 }}>Hiệu ứng không gian (4 mùa Nhật Bản)</div>
-        <div className="settings-effects-grid">
-          {EFFECTS.map((ef) => (
-            <button
-              key={ef.id}
-              type="button"
-              className={`chip ${settings.effect === ef.id ? "active" : ""}`}
-              style={{ minHeight: 46, flexDirection: "column", display: "flex", alignItems: "center", justifyContent: "center", borderRadius: 12, padding: "5px 8px" }}
-              onClick={() => onChange({ effect: ef.id })}
+              <small>{activeTheme.desc}</small>
+            </div>
+            <select
+              className="search-input settings-select-control"
+              value={settings.theme}
+              aria-label="Chọn chủ đề giao diện"
+              onChange={(e) => {
+                const nextTheme = e.target.value as AppTheme;
+                onChange(nextTheme === "meadow" ? { theme: nextTheme, effect: "animals" } : { theme: nextTheme });
+              }}
             >
-              <span>{ef.label}</span>
-              <span style={{ fontSize: 10, opacity: 0.75, fontWeight: 500 }}>{ef.desc}</span>
-            </button>
-          ))}
-        </div>
+              {THEMES.map((t) => (
+                <option key={t.id} value={t.id}>{t.name}</option>
+              ))}
+            </select>
+          </label>
 
-        {/* 5 Ambient Sounds */}
-        <div className="eyebrow" style={{ marginBottom: 8 }}>Âm thanh nền thư giãn (Offline)</div>
-        <div className="settings-ambient-grid">
-          {AMBIENTS.map((a) => (
-            <button
-              key={a.id}
-              type="button"
-              className={`chip ${settings.ambient === a.id ? "active" : ""}`}
-              style={{ minHeight: 46, flexDirection: "column", display: "flex", alignItems: "center", justifyContent: "center", borderRadius: 12, padding: "5px 6px" }}
-              onClick={() => onChange({ ambient: a.id })}
+          <label className="settings-select-row">
+            <div className="settings-select-meta">
+              <strong>Hiệu ứng nền</strong>
+              <small>4 mùa Nhật Bản &amp; thú cưng</small>
+            </div>
+            <select
+              className="search-input settings-select-control"
+              value={settings.effect}
+              aria-label="Chọn hiệu ứng nền"
+              onChange={(e) => onChange({ effect: e.target.value as AtmosphereEffect })}
             >
-              <span style={{ fontSize: 12 }}>{a.label}</span>
-              <span style={{ fontSize: 10, opacity: 0.75, fontWeight: 500 }}>{a.desc}</span>
-            </button>
-          ))}
+              {EFFECTS.map((ef) => (
+                <option key={ef.id} value={ef.id}>{ef.label} — {ef.desc}</option>
+              ))}
+            </select>
+          </label>
+
+          <label className="settings-select-row">
+            <div className="settings-select-meta">
+              <strong>Âm thanh nền</strong>
+              <small>Thư giãn không cần mạng</small>
+            </div>
+            <select
+              className="search-input settings-select-control"
+              value={settings.ambient}
+              aria-label="Chọn âm thanh nền"
+              onChange={(e) => onChange({ ambient: e.target.value as AmbientPreset })}
+            >
+              {AMBIENTS.map((a) => (
+                <option key={a.id} value={a.id}>{a.label} — {a.desc}</option>
+              ))}
+            </select>
+          </label>
+
+          {settings.ambient !== "off" && (
+            <div style={{ display: "flex", alignItems: "center", gap: 12, padding: "8px 12px", borderRadius: 10, background: "var(--page)" }}>
+              <span style={{ fontSize: 12, color: "var(--secondary)", fontWeight: 600 }}>Âm lượng nền</span>
+              <input
+                type="range"
+                min={0.05}
+                max={1}
+                step={0.05}
+                value={settings.ambientVolume}
+                onChange={(e) => onChange({ ambientVolume: Number(e.target.value) })}
+                style={{ flex: 1, accentColor: "var(--accent)" }}
+              />
+              <span style={{ fontSize: 12, fontWeight: 700, minWidth: 36, textAlign: "right" }}>
+                {Math.round(settings.ambientVolume * 100)}%
+              </span>
+            </div>
+          )}
         </div>
-        {settings.ambient !== "off" && (
-          <div style={{ display: "flex", alignItems: "center", gap: 12, marginBottom: 14, padding: "8px 12px", borderRadius: 10, background: "var(--page)" }}>
-            <span style={{ fontSize: 12, color: "var(--secondary)", fontWeight: 600 }}>Âm lượng nền</span>
-            <input
-              type="range"
-              min={0.05}
-              max={1}
-              step={0.05}
-              value={settings.ambientVolume}
-              onChange={(e) => onChange({ ambientVolume: Number(e.target.value) })}
-              style={{ flex: 1, accentColor: "var(--accent)" }}
-            />
-            <span style={{ fontSize: 12, fontWeight: 700, minWidth: 36, textAlign: "right" }}>
-              {Math.round(settings.ambientVolume * 100)}%
-            </span>
-          </div>
-        )}
 
         {/* Display & Speech */}
         <div className="eyebrow" style={{ marginTop: 12, marginBottom: 8 }}>Hiển thị & Phát âm</div>

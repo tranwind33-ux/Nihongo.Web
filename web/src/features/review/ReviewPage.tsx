@@ -1,7 +1,12 @@
 import { useEffect, useState, type ReactNode } from "react";
 import { Flashcard3D } from "../../components/Flashcard3D";
+import { MobileContextPicker } from "../../components/MobileContextPicker";
+import { useApp } from "../../contexts/AppContext";
 import { api, speakJa } from "../../services";
 import type { ReviewDeckResponse } from "../../types";
+import { JlptExamPanel } from "./JlptExamPanel";
+
+type ReviewTab = "fsrs" | "exam";
 
 export function ReviewPage({
   onKanjiClick,
@@ -10,20 +15,29 @@ export function ReviewPage({
   onKanjiClick: (ch: string) => void;
   expandedActions?: ReactNode;
 }) {
+  const { setReviewDueCount } = useApp();
+  const [activeTab, setActiveTab] = useState<ReviewTab>("fsrs");
+  const [examActive, setExamActive] = useState(false);
+  const [confirmLeaveExam, setConfirmLeaveExam] = useState(false);
   const [deck, setDeck] = useState<ReviewDeckResponse | null>(null);
   const [flipped, setFlipped] = useState(false);
   const [kind, setKind] = useState("vocabulary");
   const [level, setLevel] = useState("N5");
   const [busy, setBusy] = useState(false);
 
-  const load = () => { api.review().then(setDeck).catch(() => {}); };
+  const applyDeck = (next: ReviewDeckResponse) => {
+    setDeck(next);
+    setReviewDueCount(next.dueCount ?? 0);
+  };
+
+  const load = () => { api.review().then(applyDeck).catch(() => {}); };
   useEffect(() => { load(); }, []);
 
   async function addBatch() {
     setBusy(true);
     try {
       const updated = await api.addReviewBatch(kind, level, 10);
-      setDeck(updated);
+      applyDeck(updated);
       setFlipped(false);
     } finally { setBusy(false); }
   }
@@ -33,7 +47,7 @@ export function ReviewPage({
     setBusy(true);
     try {
       const updated = await api.rateReview(deck.nextCard.id, grade);
-      setDeck(updated);
+      applyDeck(updated);
       setFlipped(false);
     } finally { setBusy(false); }
   }
@@ -42,7 +56,7 @@ export function ReviewPage({
 
   // Keyboard shortcuts: Space/Enter flip, R speak, 1-4 grade when flipped
   useEffect(() => {
-    if (!card) return;
+    if (activeTab !== "fsrs" || !card) return;
     const onKey = (e: KeyboardEvent) => {
       if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement || e.target instanceof HTMLSelectElement) return;
       if (e.key === " " || e.key === "Enter") {
@@ -58,7 +72,7 @@ export function ReviewPage({
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [card, flipped, busy]);
+  }, [activeTab, card, flipped, busy]);
 
   const goodDays = card ? Math.max(1, Math.round(card.reps === 0 ? 2 : card.stability * 2.2)) : 2;
   const easyDays = card ? Math.max(2, Math.round(card.reps === 0 ? 4 : card.stability * 3.1)) : 4;
@@ -67,37 +81,179 @@ export function ReviewPage({
 
   return (
     <div>
-      <div style={{ display: "flex", gap: 10, marginBottom: 14, flexWrap: "wrap", alignItems: "center" }}>
-        <h1 className="page-title" style={{ fontSize: 22 }}>Ôn tập FSRS</h1>
-        <span className="badge badge-danger">{deck?.dueCount ?? 0} đến hạn</span>
-        <select className="search-input" style={{ width: "auto", minHeight: 34 }} value={kind} onChange={(e) => setKind(e.target.value)} aria-label="Loại thẻ">
-          <option value="vocabulary">Từ vựng</option>
-          <option value="kanji">Kanji</option>
-        </select>
-        <select className="search-input" style={{ width: "auto", minHeight: 34 }} value={level} onChange={(e) => setLevel(e.target.value)} aria-label="Cấp độ JLPT">
-          {["N5", "N4", "N3", "N2", "N1"].map((lv) => <option key={lv} value={lv}>{lv}</option>)}
-        </select>
-        <button className="btn btn-secondary btn-compact" disabled={busy} onClick={addBatch}>+ Thêm 10 thẻ</button>
+      {/* MOBILE AUTO-HIDING TOPBAR CONTEXT PICKER (yields to JlptExamPanel section title while an exam is active) */}
+      {!(activeTab === "exam" && examActive) && (
+        <MobileContextPicker
+          icon="review"
+          label={activeTab === "exam" ? "Kỳ thi JLPT" : `Ôn FSRS${deck?.dueCount ? ` (${deck.dueCount})` : ""}`}
+          sheetTitle="Chọn chế độ Ôn tập & Kỳ thi"
+        >
+          {(close) => (
+            <div className="mobile-picker-body">
+              <div className="mobile-picker-list">
+                <button
+                  type="button"
+                  className={`mobile-picker-option ${activeTab === "fsrs" ? "active" : ""}`}
+                  onClick={() => {
+                    setConfirmLeaveExam(false);
+                    setActiveTab("fsrs");
+                    load();
+                    close();
+                  }}
+                >
+                  <div>
+                    <strong>Thẻ ôn FSRS {deck?.dueCount ? `(${deck.dueCount} đến hạn)` : ""}</strong>
+                    <small>Flashcard 3D theo lịch lặp ngắt quãng thông minh</small>
+                  </div>
+                  {activeTab === "fsrs" && <span>✓</span>}
+                </button>
+                <button
+                  type="button"
+                  className={`mobile-picker-option ${activeTab === "exam" ? "active" : ""}`}
+                  onClick={() => {
+                    setConfirmLeaveExam(false);
+                    setActiveTab("exam");
+                    close();
+                  }}
+                >
+                  <div>
+                    <strong>Kỳ thi JLPT (N5 – N1)</strong>
+                    <small>Đề chuẩn 4 phần · Thi nhanh · Phục thù điểm yếu</small>
+                  </div>
+                  {activeTab === "exam" && <span>✓</span>}
+                </button>
+              </div>
+
+              {activeTab === "fsrs" && (
+                <div className="mobile-picker-section">
+                  <div className="mobile-picker-label">Thêm nhanh 10 thẻ vào bộ FSRS</div>
+                  <div style={{ display: "flex", gap: 6, flexWrap: "wrap", alignItems: "center" }}>
+                    <select className="search-input" style={{ flex: 1, minHeight: 38 }} value={kind} onChange={(e) => setKind(e.target.value)} aria-label="Loại thẻ">
+                      <option value="vocabulary">Từ vựng</option>
+                      <option value="kanji">Kanji</option>
+                    </select>
+                    <select className="search-input" style={{ width: 84, minHeight: 38 }} value={level} onChange={(e) => setLevel(e.target.value)} aria-label="Cấp độ JLPT">
+                      {["N5", "N4", "N3", "N2", "N1"].map((lv) => <option key={lv} value={lv}>{lv}</option>)}
+                    </select>
+                    <button
+                      type="button"
+                      className="btn btn-primary btn-compact"
+                      disabled={busy}
+                      onClick={() => { addBatch(); close(); }}
+                    >
+                      + 10 thẻ
+                    </button>
+                  </div>
+                </div>
+              )}
+            </div>
+          )}
+        </MobileContextPicker>
+      )}
+
+      <div className="review-toolbar desktop-only" style={{ display: "flex", gap: 8, marginBottom: 12, flexWrap: "wrap", alignItems: "center" }}>
+        <h1 className="page-title mobile-hide-title" style={{ fontSize: 22 }}>Ôn tập</h1>
+
+        <div className="admin-tabs-bar" style={{ marginBottom: 0 }} role="tablist" aria-label="Chế độ ôn tập">
+          <button
+            type="button"
+            role="tab"
+            aria-selected={activeTab === "fsrs"}
+            className={`admin-tab-btn ${activeTab === "fsrs" ? "active" : ""}`}
+            onClick={() => {
+              if (activeTab === "exam" && examActive) {
+                setConfirmLeaveExam(true);
+                return;
+              }
+              setConfirmLeaveExam(false);
+              setActiveTab("fsrs");
+              load();
+            }}
+          >
+            Thẻ ôn FSRS {deck?.dueCount ? `(${deck.dueCount})` : ""}
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={activeTab === "exam"}
+            className={`admin-tab-btn ${activeTab === "exam" ? "active" : ""}`}
+            onClick={() => {
+              setConfirmLeaveExam(false);
+              setActiveTab("exam");
+            }}
+          >
+            Kỳ thi JLPT {examActive ? "●" : ""}
+          </button>
+        </div>
+
+        {activeTab === "fsrs" && (
+          <>
+            <select className="search-input mobile-mini-select" style={{ width: "auto", minHeight: 34 }} value={kind} onChange={(e) => setKind(e.target.value)} aria-label="Loại thẻ">
+              <option value="vocabulary">Từ vựng</option>
+              <option value="kanji">Kanji</option>
+            </select>
+            <select className="search-input mobile-mini-select mobile-mini-select--xs" style={{ width: "auto", minHeight: 34 }} value={level} onChange={(e) => setLevel(e.target.value)} aria-label="Cấp độ JLPT">
+              {["N5", "N4", "N3", "N2", "N1"].map((lv) => <option key={lv} value={lv}>{lv}</option>)}
+            </select>
+            <button className="btn btn-secondary btn-compact" disabled={busy} onClick={addBatch}>+ 10 thẻ</button>
+          </>
+        )}
         {expandedActions && <div style={{ marginLeft: "auto" }}>{expandedActions}</div>}
       </div>
 
-      <div className="grid-3" style={{ marginBottom: 16 }}>
-        <div className="card" style={{ padding: "14px 18px" }}>
-          <div className="eyebrow">Đến hạn ôn</div>
-          <div style={{ fontSize: 30, fontWeight: 800, color: "var(--accent-text)", marginTop: 4 }}>{deck?.dueCount ?? 0}</div>
-        </div>
-        <div className="card" style={{ padding: "14px 18px" }}>
-          <div className="eyebrow">Tổng thẻ trong bộ</div>
-          <div style={{ fontSize: 30, fontWeight: 800, marginTop: 4 }}>{deck?.totalCards ?? 0}</div>
-        </div>
-        <div className="card" style={{ padding: "14px 18px" }}>
-          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-            <span className="eyebrow">Đã ôn hôm nay</span>
-            {totalSession > 0 && <span style={{ fontSize: 11.5, fontWeight: 700, color: "var(--success)" }}>{progressPct}%</span>}
+      {confirmLeaveExam && activeTab === "exam" && examActive && (
+        <div className="card jlpt-confirm-bar" style={{ marginBottom: 12 }}>
+          <span>
+            Bạn đang làm bài thi JLPT. Nếu rời sang thẻ ôn FSRS, bản nháp vẫn được tự động lưu nhưng đồng hồ vẫn chạy.
+          </span>
+          <div style={{ display: "flex", gap: 8 }}>
+            <button
+              type="button"
+              className="btn btn-primary btn-compact"
+              onClick={() => {
+                setConfirmLeaveExam(false);
+                setActiveTab("fsrs");
+                load();
+              }}
+            >
+              Chuyển sang FSRS
+            </button>
+            <button type="button" className="btn btn-secondary btn-compact" onClick={() => setConfirmLeaveExam(false)}>
+              Ở lại phòng thi
+            </button>
           </div>
-          <div style={{ fontSize: 30, fontWeight: 800, color: "var(--success)", marginTop: 4 }}>{deck?.reviewedToday ?? 0}</div>
+        </div>
+      )}
+
+      {activeTab === "exam" ? (
+        <JlptExamPanel
+          onExamActiveChange={setExamActive}
+          onGoToFsrs={() => {
+            setConfirmLeaveExam(false);
+            setActiveTab("fsrs");
+            load();
+          }}
+        />
+      ) : (
+        <>
+
+      <div className="grid-3 compact-stats-3" style={{ marginBottom: 14 }}>
+        <div className="card" style={{ padding: "12px 14px" }}>
+          <div className="eyebrow">Đến hạn</div>
+          <div className="stat-value" style={{ fontSize: 28, color: "var(--accent-text)", marginTop: 4 }}>{deck?.dueCount ?? 0}</div>
+        </div>
+        <div className="card" style={{ padding: "12px 14px" }}>
+          <div className="eyebrow">Tổng thẻ</div>
+          <div className="stat-value" style={{ fontSize: 28, marginTop: 4 }}>{deck?.totalCards ?? 0}</div>
+        </div>
+        <div className="card" style={{ padding: "12px 14px" }}>
+          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+            <span className="eyebrow">Hôm nay</span>
+            {totalSession > 0 && <span className="desktop-only" style={{ fontSize: 11.5, fontWeight: 700, color: "var(--success)" }}>{progressPct}%</span>}
+          </div>
+          <div className="stat-value" style={{ fontSize: 28, color: "var(--success)", marginTop: 4 }}>{deck?.reviewedToday ?? 0}</div>
           {totalSession > 0 && (
-            <div className="fc3d-progress-track" style={{ marginTop: 8 }}>
+            <div className="fc3d-progress-track desktop-only" style={{ marginTop: 8 }}>
               <div className="fc3d-progress-fill" style={{ width: `${progressPct}%` }} />
             </div>
           )}
@@ -164,6 +320,8 @@ export function ReviewPage({
           <p className="page-sub">Bấm nút "+ Thêm 10 thẻ" ở góc trên để thêm từ vựng hoặc Kanji theo cấp bạn muốn ôn.</p>
           <button className="btn btn-primary" style={{ marginTop: 14 }} disabled={busy} onClick={addBatch}>+ Thêm 10 thẻ {level} ngay</button>
         </div>
+      )}
+        </>
       )}
     </div>
   );

@@ -43,7 +43,6 @@ export function GrammarDetailView({
   reading,
   romaji,
   badge,
-  complexityTier,
   meaning,
   meaningEn,
   formation,
@@ -59,12 +58,14 @@ export function GrammarDetailView({
   onJumpToConjugation,
 }: Props) {
   const [noteExpanded, setNoteExpanded] = useState(false);
+  const [diagramOpen, setDiagramOpen] = useState(false);
   const [quizSeed, setQuizSeed] = useState(0);
   const [pickedOpt, setPickedOpt] = useState<string | null>(null);
   const [wrongOpts, setWrongOpts] = useState<Set<string>>(() => new Set());
 
   useEffect(() => {
     setNoteExpanded(false);
+    setDiagramOpen(false);
     setQuizSeed(0);
     setPickedOpt(null);
     setWrongOpts(new Set());
@@ -102,252 +103,202 @@ export function GrammarDetailView({
   }
 
   return (
-    <div className="card grammar-t3-card">
-      {/* TIER 1: Unified Header Bar (Coral Pattern Seal + Green Meaning + Action Cluster) */}
-      <div className="grammar-t3-header">
-        <div className="grammar-t3-title-group">
-          <div className="grammar-t3-seal">
-            <span className="grammar-t3-seal-badge">{badge}</span>
-            <div className="grammar-t3-seal-pattern">
-              <FuriganaWord
-                word={pattern}
-                reading={reading}
-                showFurigana={showFurigana}
-                onKanjiClick={onKanjiClick}
-                uniformHeight={false}
-              />
-            </div>
-          </div>
+    <div className="grammar-clean-stack">
+      {/* BLOCK 1: Calm Hero Card (Level Badge + Icon Actions, Big Pattern, Clear Meaning) */}
+      <section className="card grammar-clean-hero">
+        <div className="grammar-clean-top">
+          <span className="badge badge-info">{badge || "JLPT"}</span>
 
-          <div style={{ minWidth: 0, flex: 1 }}>
-            <div className="grammar-t3-meaning">{meaning}</div>
-            {(romaji || meaningEn) && (
-              <div style={{ fontSize: 12.5, color: "var(--muted)", marginTop: 3 }}>
-                {[romaji, meaningEn].filter(Boolean).join(" · ")}
-              </div>
+          <div className="grammar-clean-actions" role="toolbar" aria-label="Luyện ngữ pháp">
+            {examples[0] && (
+              <AudioButton text={examples[0].japanese} size="sm" ariaLabel="Nghe ví dụ tiêu biểu" />
             )}
+            <button
+              type="button"
+              className="icon-btn icon-btn--sm icon-btn--primary"
+              disabled={!canFlashcard}
+              title="Luyện Flashcard ngữ pháp"
+              aria-label="Flashcard ngữ pháp"
+              onClick={onOpenFlashcard}
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <rect x="7" y="6" width="14" height="15" rx="2" />
+                <path d="M17 6V4a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h2" />
+              </svg>
+            </button>
+            <button
+              type="button"
+              className="icon-btn icon-btn--sm"
+              disabled={!canGame}
+              title="Chơi trò chơi Dojo ngữ pháp"
+              aria-label="Chơi trò chơi ngữ pháp"
+              onClick={onOpenGame}
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
+                <rect x="2" y="7" width="20" height="12" rx="4" />
+                <line x1="6" y1="13" x2="10" y2="13" />
+                <line x1="8" y1="11" x2="8" y2="15" />
+                <circle cx="15.5" cy="12" r="1" fill="currentColor" />
+                <circle cx="18" cy="14" r="1" fill="currentColor" />
+              </svg>
+            </button>
           </div>
         </div>
 
-        <div style={{ display: "flex", gap: 6, alignItems: "center", flexShrink: 0 }} role="toolbar" aria-label="Luyện ngữ pháp">
-          {examples[0] && <AudioButton text={examples[0].japanese} size="md" ariaLabel="Nghe ví dụ tiêu biểu" />}
-          <button
-            type="button"
-            className="icon-btn"
-            disabled={!canFlashcard}
-            title="Flashcard các mẫu ngữ pháp này"
-            aria-label="Flashcard ngữ pháp"
-            onClick={onOpenFlashcard}
-          >
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
-              <rect x="7" y="6" width="14" height="15" rx="2" />
-              <path d="M17 6V4a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h2" />
-            </svg>
-          </button>
-          <button
-            type="button"
-            className="icon-btn"
-            disabled={!canGame}
-            title="Mở trò chơi Dojo với ngữ pháp đang học"
-            aria-label="Chơi trò chơi ngữ pháp đang học"
-            onClick={onOpenGame}
-          >
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
-              <rect x="2" y="7" width="20" height="12" rx="4" />
-              <line x1="6" y1="13" x2="10" y2="13" />
-              <line x1="8" y1="11" x2="8" y2="15" />
-              <circle cx="15.5" cy="12" r="1" fill="currentColor" />
-              <circle cx="18" cy="14" r="1" fill="currentColor" />
-            </svg>
-          </button>
-        </div>
-      </div>
-
-      {/* TIER 2: Visual 2-Clause / Structure Flow Diagram + Concise Yellow Tip */}
-      <div className="grammar-t3-diagram">
-        <div className="grammar-t3-diagram-head">
-          <span className="eyebrow">
-            {diagram.kind === "two-clause"
-              ? "Sơ đồ tách 2 vế câu · Nhìn nhanh hiểu ngay cách nối"
-              : "Sơ đồ cấu trúc · Nhìn nhanh hiểu ngay cách ghép"}
-          </span>
-
-          {formulaLines.length > 0 && (
-            <div style={{ display: "flex", alignItems: "center", gap: 6, flexWrap: "wrap" }}>
-              {formulaLines[0].tokens.map((tok, idx) => {
-                const isLast = idx === formulaLines[0].tokens.length - 1 && formulaLines[0].tokens.length > 1;
-                return (
-                  <span key={idx} style={{ display: "inline-flex", alignItems: "center", gap: 5 }}>
-                    {idx > 0 && <strong style={{ color: "var(--info)", fontSize: 12 }}>+</strong>}
-                    <span className={`jp grammar-token ${isLast ? "grammar-token--pattern" : ""}`} style={{ fontSize: 12, padding: "2px 8px" }}>
-                      {localizeFormulaToken(tok)}
-                    </span>
-                  </span>
-                );
-              })}
-            </div>
-          )}
+        <div className="grammar-clean-pattern">
+          <FuriganaWord
+            word={pattern}
+            reading={reading}
+            showFurigana={showFurigana}
+            onKanjiClick={onKanjiClick}
+            uniformHeight={false}
+          />
         </div>
 
-        <div className="grammar-clause-flow">
-          {/* Left Blue Node */}
-          <div className="grammar-clause-box tone-blue">
-            <div className="grammar-clause-label" style={{ color: "var(--info)" }}>
-              {diagram.leftTitle}
-            </div>
-            {diagram.leftExampleText ? (
-              <div className="jp grammar-clause-main">
-                <RubySentence
-                  text={diagram.leftExampleText}
-                  ruby={diagram.leftExampleRuby}
-                  showFurigana={showFurigana}
-                  onKanjiClick={onKanjiClick}
-                />
-              </div>
-            ) : (
-              <div className="grammar-clause-main" style={{ fontSize: 14 }}>
-                {diagram.leftFormulaTokens.join(" + ")}
-              </div>
-            )}
-            <div className="grammar-clause-sub">{diagram.leftFormulaTokens.join(" + ")}</div>
-          </div>
-
-          {/* Center Coral Connector Pill */}
-          <div className="grammar-clause-bridge" aria-hidden="true">
-            <span className="grammar-clause-line" />
-            <span className="jp grammar-clause-pill">{diagram.connector}</span>
-            <span className="grammar-clause-line" />
-          </div>
-
-          {/* Right Green Node */}
-          <div className="grammar-clause-box tone-green">
-            <div className="grammar-clause-label" style={{ color: "var(--success)" }}>
-              {diagram.rightTitle}
-            </div>
-            {diagram.kind === "two-clause" ? (
-              <div className="jp grammar-clause-main">
-                <RubySentence
-                  text={diagram.rightExampleText}
-                  ruby={diagram.rightExampleRuby}
-                  showFurigana={showFurigana}
-                  onKanjiClick={onKanjiClick}
-                />
-              </div>
-            ) : (
-              <div className="grammar-clause-main" style={{ color: "var(--success)", fontSize: 15 }}>
-                {diagram.rightExampleText}
-              </div>
-            )}
-            {diagram.rightMeaning && (
-              <div className="grammar-clause-sub" style={{ color: "var(--success)" }}>
-                {diagram.rightMeaning}
-              </div>
-            )}
-          </div>
-        </div>
-
-        {/* Extra formula variants if pattern has multiple lines */}
-        {formulaLines.length > 1 && (
-          <div style={{ display: "flex", gap: 8, flexWrap: "wrap", marginTop: 10 }}>
-            {formulaLines.slice(1).map((line, lIdx) => (
-              <span
-                key={lIdx}
-                className="jp"
-                style={{
-                  fontSize: 12,
-                  fontWeight: 600,
-                  padding: "3px 10px",
-                  borderRadius: 8,
-                  background: "var(--surface)",
-                  border: "1px solid var(--line)",
-                  color: "var(--secondary)",
-                }}
-              >
-                {line.tokens.map(localizeFormulaToken).join(" + ")}
-              </span>
-            ))}
+        <div className="grammar-clean-meaning">{meaning}</div>
+        {(romaji || meaningEn) && (
+          <div className="desktop-only grammar-clean-sub">
+            {[romaji, meaningEn].filter(Boolean).join(" · ")}
           </div>
         )}
 
-        {/* Concise Yellow Tip Strip + Contextual Jump to Conjugation Tree */}
-        {(condensedNote.short || relatedConj) && (
-          <div className="mnemonic-strip" style={{ marginTop: 10, justifyContent: "space-between", alignItems: "center", gap: 10, flexWrap: "wrap" }}>
-            <span style={{ whiteSpace: noteExpanded ? "pre-wrap" : "normal", flex: 1, minWidth: 200 }}>
-              {condensedNote.short ? (
-                <>
-                  <strong style={{ color: "var(--warn)" }}>Lưu ý: </strong>
+        {/* Integrated Clean Formation & Concise Usage Note (single calm block, no rainbow clutter) */}
+        {(formulaLines.length > 0 || condensedNote.short || relatedConj) && (
+          <div className="grammar-clean-rules">
+            {formulaLines.length > 0 && (
+              <div className="grammar-clean-formula-block">
+                <span className="grammar-clean-kicker">Cách ghép</span>
+                <div className="grammar-clean-formula-lines">
+                  {formulaLines.map((line, lIdx) => (
+                    <div key={lIdx} className="grammar-clean-formula-row">
+                      {line.tokens.map((tok, tIdx) => {
+                        const isPatternTok = tIdx === line.tokens.length - 1 && line.tokens.length > 1;
+                        return (
+                          <span key={tIdx} className="grammar-clean-tok-wrap">
+                            {tIdx > 0 && <span className="grammar-clean-plus">+</span>}
+                            <span className={`jp grammar-clean-tok ${isPatternTok ? "is-accent" : ""}`}>
+                              {localizeFormulaToken(tok)}
+                            </span>
+                          </span>
+                        );
+                      })}
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {condensedNote.short && (
+              <div className="grammar-clean-note">
+                <span className="grammar-clean-kicker">Ghi nhớ</span>
+                <p style={{ margin: 0, whiteSpace: noteExpanded ? "pre-wrap" : "normal" }}>
                   {noteExpanded ? condensedNote.full : condensedNote.short}
-                </>
-              ) : (
-                <span>Bấm nút bên phải để ôn nhanh sơ đồ chia thể dùng cho mẫu này.</span>
-              )}
-            </span>
-            <div style={{ display: "flex", alignItems: "center", gap: 6, flexShrink: 0 }}>
-              {condensedNote.hasMore && (
-                <button
-                  type="button"
-                  className="btn-link"
-                  style={{ padding: "2px 6px", fontSize: 11.5 }}
-                  onClick={() => setNoteExpanded((v) => !v)}
-                >
-                  {noteExpanded ? "Thu gọn" : "Xem thêm"}
-                </button>
-              )}
+                  {condensedNote.hasMore && (
+                    <>
+                      {" "}
+                      <button
+                        type="button"
+                        className="btn-link"
+                        style={{ padding: 0, fontSize: 12.5, display: "inline" }}
+                        onClick={() => setNoteExpanded((v) => !v)}
+                      >
+                        {noteExpanded ? "Thu gọn" : "Xem thêm"}
+                      </button>
+                    </>
+                  )}
+                </p>
+              </div>
+            )}
+
+            {/* Optional subtle actions: Expand 2-clause diagram or Jump to Conjugation */}
+            <div className="grammar-clean-links">
+              <button
+                type="button"
+                className={`grammar-clean-toggle ${diagramOpen ? "is-open" : ""}`}
+                aria-expanded={diagramOpen}
+                onClick={() => setDiagramOpen((v) => !v)}
+              >
+                <span>{diagramOpen ? "Ẩn sơ đồ tách câu" : "Xem sơ đồ tách câu"}</span>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round">
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+
               {relatedConj && (
                 <button
                   type="button"
                   className="btn-link"
-                  style={{ padding: "2px 8px", fontSize: 12, fontWeight: 700 }}
+                  style={{ padding: "2px 6px", fontSize: 12.5, fontWeight: 700 }}
                   onClick={() => onJumpToConjugation(relatedConj)}
                 >
                   {relatedConj.label} →
                 </button>
               )}
             </div>
+
+            {diagramOpen && (
+              <div className="grammar-clean-diagram">
+                <div className="grammar-clean-clause">
+                  <span className="grammar-clean-kicker">{diagram.leftTitle}</span>
+                  <div className="jp grammar-clean-clause-text">
+                    {diagram.leftExampleText ? (
+                      <RubySentence
+                        text={diagram.leftExampleText}
+                        ruby={diagram.leftExampleRuby}
+                        showFurigana={showFurigana}
+                        onKanjiClick={onKanjiClick}
+                      />
+                    ) : (
+                      diagram.leftFormulaTokens.join(" + ")
+                    )}
+                  </div>
+                </div>
+
+                <div className="grammar-clean-connector jp">{diagram.connector}</div>
+
+                <div className="grammar-clean-clause">
+                  <span className="grammar-clean-kicker">{diagram.rightTitle}</span>
+                  <div className="jp grammar-clean-clause-text">
+                    {diagram.kind === "two-clause" ? (
+                      <RubySentence
+                        text={diagram.rightExampleText}
+                        ruby={diagram.rightExampleRuby}
+                        showFurigana={showFurigana}
+                        onKanjiClick={onKanjiClick}
+                      />
+                    ) : (
+                      <span style={{ color: "var(--success)" }}>{diagram.rightExampleText}</span>
+                    )}
+                  </div>
+                  {diagram.rightMeaning && (
+                    <div style={{ fontSize: 12.5, color: "var(--success)", fontWeight: 600 }}>
+                      {diagram.rightMeaning}
+                    </div>
+                  )}
+                </div>
+              </div>
+            )}
           </div>
         )}
-      </div>
+      </section>
 
-      {/* TIER 3: Spacious 2-Column Examples Grid (odd final card spans full width cleanly) */}
+      {/* BLOCK 2: Clean, Airy Example Cards */}
       {examples.length > 0 && (
-        <div>
-          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8, flexWrap: "wrap", marginBottom: 8 }}>
-            <div style={{ display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap" }}>
-              <span className="eyebrow">Ví dụ thực tế ({examples.length})</span>
-              {complexityTier === "complex" ? (
-                <span className="badge badge-danger" style={{ fontSize: 11 }}>
-                  Phức tạp · Phân tách rạch ròi
-                </span>
-              ) : complexityTier === "medium" ? (
-                <span className="badge badge-info" style={{ fontSize: 11 }}>
-                  Đa dạng cách ghép
-                </span>
-              ) : (
-                <span className="badge badge-success" style={{ fontSize: 11 }}>
-                  Cơ bản
-                </span>
-              )}
-            </div>
-            <span style={{ fontSize: 11, color: "var(--muted)" }}>Rê chuột vào Kanji để xem từ ghép đang gắn</span>
+        <section className="grammar-clean-examples-section">
+          <div className="eyebrow" style={{ paddingLeft: 2, marginBottom: 8 }}>
+            Ví dụ ({examples.length})
           </div>
           <div className="grammar-examples-grid--2col">
             {examples.map((ex, idx) => {
               const span = findPatternSpanInSentence(ex.japanese, pattern);
               const isOddLast = examples.length > 1 && examples.length % 2 === 1 && idx === examples.length - 1;
-              const toneClass = ["tone-blue", "tone-coral", "tone-green", "tone-purple", "tone-warn"][idx % 5];
-              const numGlyph = ["①", "②", "③", "④", "⑤", "⑥", "⑦", "⑧"][idx] ?? `${idx + 1}.`;
               return (
-                <div key={idx} className={`grammar-example-tile ${isOddLast ? "is-wide-span" : ""}`}>
+                <div key={idx} className={`card grammar-clean-ex-card ${isOddLast ? "is-wide-span" : ""}`}>
                   <div style={{ minWidth: 0, flex: 1 }}>
                     {ex.label && (
-                      <div style={{ marginBottom: 5 }}>
-                        <span className={`grammar-example-tag ${toneClass}`}>
-                          <span>{numGlyph}</span>
-                          <span>{ex.label}</span>
-                        </span>
-                      </div>
+                      <div className="grammar-clean-ex-label">{ex.label}</div>
                     )}
-                    <div style={{ fontSize: 16.5, fontWeight: 600, lineHeight: 1.8 }}>
+                    <div className="grammar-clean-ex-jp">
                       <RubySentence
                         text={ex.japanese}
                         ruby={ex.ruby}
@@ -357,60 +308,43 @@ export function GrammarDetailView({
                       />
                     </div>
                     {ex.vietnamese && (
-                      <div style={{ fontSize: 13.5, color: "var(--success)", fontWeight: 600, marginTop: 4 }}>
-                        {ex.vietnamese}
-                      </div>
+                      <div className="grammar-clean-ex-vi">{ex.vietnamese}</div>
                     )}
                     {ex.english && (
-                      <div style={{ fontSize: 12, color: "var(--muted)", marginTop: 2 }}>{ex.english}</div>
+                      <div className={ex.vietnamese ? "desktop-only grammar-clean-ex-en" : "grammar-clean-ex-en"}>
+                        {ex.english}
+                      </div>
                     )}
                   </div>
-                  <AudioButton text={ex.japanese} ariaLabel="Nghe câu ví dụ" />
+                  <AudioButton text={ex.japanese} size="sm" ariaLabel="Nghe câu ví dụ" />
                 </div>
               );
             })}
           </div>
-        </div>
+        </section>
       )}
 
-      {/* TIER 4: Interactive 1-Question Quick Check (Kiểm tra nhanh) */}
+      {/* BLOCK 3: Minimal Quick Check */}
       {miniQuiz && (
-        <div className="grammar-mini-quiz">
-          <div className="grammar-mini-quiz-head">
-            <span className="eyebrow" style={{ color: "var(--accent-text)" }}>
-              ⚡ Kiểm tra nhanh 1 câu
-            </span>
-
-            <div style={{ display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap" }}>
-              <span
-                className="grammar-mini-quiz-status"
-                style={{
-                  color: solved ? "var(--success)" : pickedOpt ? "var(--accent-text)" : "var(--muted)",
-                }}
+        <section className="card grammar-clean-quiz">
+          <div className="grammar-clean-quiz-head">
+            <span className="eyebrow" style={{ color: "var(--accent-text)" }}>Kiểm tra nhanh</span>
+            {miniQuiz.totalCandidates > 1 && (
+              <button
+                type="button"
+                className="btn-link"
+                style={{ padding: "2px 6px", fontSize: 12 }}
+                onClick={handleNextMiniQuestion}
               >
-                {solved
-                  ? `✓ Chính xác! ${miniQuiz.explanationVi}`
-                  : pickedOpt
-                    ? "✗ Chưa đúng — hãy thử chọn đáp án khác nhé!"
-                    : miniQuiz.promptText}
-              </span>
-              {miniQuiz.totalCandidates > 1 && (
-                <button
-                  type="button"
-                  className="btn-link"
-                  style={{ padding: "2px 8px", fontSize: 12 }}
-                  onClick={handleNextMiniQuestion}
-                >
-                  Câu khác ↻
-                </button>
-              )}
-            </div>
+                Câu khác ↻
+              </button>
+            )}
           </div>
 
           {miniQuiz.kind === "fill-blank" ? (
-            <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10, flexWrap: "wrap" }}>
+            <div style={{ display: "flex", alignItems: "flex-start", justifyContent: "space-between", gap: 10 }}>
               <div style={{ minWidth: 0, flex: 1 }}>
-                <div className="jp" style={{ fontSize: 17, fontWeight: 700, lineHeight: 1.85 }}>
+                <div className="jp grammar-clean-ex-jp">
                   <RubySentence
                     text={miniQuiz.beforeText}
                     ruby={miniQuiz.beforeRuby}
@@ -428,8 +362,8 @@ export function GrammarDetailView({
                   />
                 </div>
                 {miniQuiz.cueVi && (
-                  <div style={{ fontSize: 12.5, color: "var(--secondary)", marginTop: 2 }}>
-                    Gợi ý nghĩa: {miniQuiz.cueVi}
+                  <div style={{ fontSize: 13, color: "var(--muted)", marginTop: 4 }}>
+                    {miniQuiz.cueVi}
                   </div>
                 )}
               </div>
@@ -458,7 +392,16 @@ export function GrammarDetailView({
               );
             })}
           </div>
-        </div>
+
+          {(solved || pickedOpt) && (
+            <div
+              className="grammar-clean-quiz-feedback"
+              style={{ color: solved ? "var(--success)" : "var(--accent-text)" }}
+            >
+              {solved ? `✓ Chính xác! ${miniQuiz.explanationVi}` : "✗ Chưa đúng — hãy thử chọn đáp án khác."}
+            </div>
+          )}
+        </section>
       )}
     </div>
   );

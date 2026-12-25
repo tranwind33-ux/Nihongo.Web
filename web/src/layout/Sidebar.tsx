@@ -2,6 +2,7 @@ import type { PageKey } from "../app/navigation";
 import { NAV_ITEMS } from "../app/navigation";
 import { FuriganaIcon } from "../components/FuriganaIcon";
 import { NavIcon } from "../components/NavIcons";
+import type { AuthUser } from "../services";
 
 interface Props {
   page: PageKey;
@@ -11,6 +12,8 @@ interface Props {
   ambientActive: boolean;
   onOpenSettings: () => void;
   onExpand: () => void;
+  user: AuthUser | null;
+  onOpenAuth: () => void;
 }
 
 export function Sidebar({
@@ -21,6 +24,8 @@ export function Sidebar({
   ambientActive,
   onOpenSettings,
   onExpand,
+  user,
+  onOpenAuth,
 }: Props) {
   return (
     <aside className="sidebar">
@@ -46,6 +51,32 @@ export function Sidebar({
           </div>
         ))}
       </nav>
+
+      {/* Account & Sync Trigger */}
+      <div className="sidebar-account-wrap">
+        <button
+          type="button"
+          className={`sidebar-account-btn ${user ? "is-signed-in" : ""}`}
+          onClick={onOpenAuth}
+          title={user ? `Đã đăng nhập: ${user.displayName} (@${user.username})` : "Đăng nhập / Đăng ký để đồng bộ toàn bộ tiến độ"}
+        >
+          <span className="account-avatar-sm" aria-hidden="true">
+            {user ? (
+              user.displayName.trim().slice(0, 1).toUpperCase()
+            ) : (
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                <circle cx="12" cy="7" r="4" />
+              </svg>
+            )}
+          </span>
+          <span className="sidebar-account-text">
+            <strong>{user ? user.displayName : "Đăng nhập / Đăng ký"}</strong>
+            <small>{user ? "Đã đồng bộ" : "Đồng bộ tiến độ"}</small>
+          </span>
+          {user && <span className="sync-dot" aria-hidden="true" />}
+        </button>
+      </div>
 
       {/* Compact Pictographic Dock */}
       <div className="sidebar-dock" role="toolbar" aria-label="Tiện ích nhanh">

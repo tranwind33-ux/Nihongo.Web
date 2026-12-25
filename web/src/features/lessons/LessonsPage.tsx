@@ -4,13 +4,15 @@ import { CelebrationOverlay, type CelebrationPayload } from "../../components/Ce
 import { FuriganaWord } from "../../components/FuriganaWord";
 import { useKanjiHover } from "../../components/KanjiHoverCard";
 import { JpText } from "../../components/JpText";
+import { MobileContextPicker } from "../../components/MobileContextPicker";
 import { RubySentence } from "../../components/RubySentence";
 import { api } from "../../services";
 import { recordDojoOutcome } from "../../services/gameProgression";
-import { condenseGrammarNote } from "../../services/grammarNoteUtils";
+import { condenseGrammarNote, findPatternSpanInSentence } from "../../services/grammarNoteUtils";
 import type { N3CourseOverview, N3LessonDetail, N3Question } from "../../types";
 
 const STAGES = ["Từ & chữ", "Ngữ pháp", "Đọc & nghe", "Kiểm tra"];
+const STAGES_SHORT = ["Từ", "Ngữ pháp", "Đọc", "Test"];
 const OPTION_LETTERS = ["A", "B", "C", "D"];
 
 interface AnswerRecord {
@@ -183,12 +185,12 @@ export function LessonsPage({
   if (!lesson) {
     return (
       <div>
-        <div style={{ display: "flex", gap: 10, marginBottom: 14, flexWrap: "wrap", alignItems: "center" }}>
-          <h1 className="page-title" style={{ fontSize: 22 }}>{course?.title || "Bài học N3"}</h1>
+        <div className="lessons-overview-head" style={{ display: "flex", gap: 10, marginBottom: 12, flexWrap: "wrap", alignItems: "center" }}>
+          <h1 className="page-title mobile-hide-title" style={{ fontSize: 22 }}>{course?.title || "Bài học N3"}</h1>
           <span className="badge badge-info">
             {course ? `${course.completedCount}/${course.totalCount} chương đạt` : "…"}
           </span>
-          <span style={{ fontSize: 12.5, color: "var(--muted)" }}>Từ & chữ → Ngữ pháp → Đọc & nghe → Kiểm tra</span>
+          <span className="desktop-only" style={{ fontSize: 12.5, color: "var(--muted)" }}>Từ & chữ → Ngữ pháp → Đọc & nghe → Kiểm tra</span>
           {expandedActions && <div style={{ marginLeft: "auto" }}>{expandedActions}</div>}
         </div>
         <div className="grid-3">
@@ -229,26 +231,66 @@ export function LessonsPage({
 
   return (
     <div>
-      <div style={{ display: "flex", gap: 10, marginBottom: 12, flexWrap: "wrap", alignItems: "center" }}>
-        <button className="icon-btn" title="Về lộ trình N3" aria-label="Về lộ trình N3" onClick={() => setLesson(null)}>
+      {/* MOBILE AUTO-HIDING TOPBAR CONTEXT PICKER FOR N3 CHAPTER & STAGES */}
+      <MobileContextPicker
+        icon="lessons"
+        label={`Ch.${lesson.order} · ${STAGES_SHORT[stage]}`}
+        sheetTitle={`Chương ${lesson.order}: ${lesson.title}`}
+      >
+        {(close) => (
+          <div className="mobile-picker-body">
+            <div className="mobile-picker-section">
+              <div className="mobile-picker-label">Chọn phần trong chương</div>
+              <div className="mobile-picker-list">
+                {STAGES.map((label, idx) => (
+                  <button
+                    key={label}
+                    type="button"
+                    className={`mobile-picker-option ${stage === idx ? "active" : ""}`}
+                    onClick={() => { setStage(idx); close(); }}
+                  >
+                    <div>
+                      <strong>{idx + 1}. {label}</strong>
+                      <small>{idx === 3 ? `${totalQuestions} câu hỏi kiểm tra` : `Bước ${idx + 1} / 4`}</small>
+                    </div>
+                    {stage === idx && <span>✓</span>}
+                  </button>
+                ))}
+              </div>
+            </div>
+            <button
+              type="button"
+              className="btn btn-secondary btn-compact"
+              style={{ width: "100%" }}
+              onClick={() => { setLesson(null); close(); }}
+            >
+              ← Về danh sách tất cả chương N3
+            </button>
+          </div>
+        )}
+      </MobileContextPicker>
+
+      <div className="lesson-detail-bar" style={{ display: "flex", gap: 8, marginBottom: 10, flexWrap: "wrap", alignItems: "center" }}>
+        <button className="icon-btn icon-btn--sm" title="Về lộ trình N3" aria-label="Về lộ trình N3" onClick={() => setLesson(null)}>
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><polyline points="15 18 9 12 15 6" /></svg>
         </button>
-        <h1 className="page-title" style={{ fontSize: 21 }}>Chương {lesson.order}: {lesson.title}</h1>
+        <h1 className="page-title lesson-detail-title" style={{ fontSize: 21 }}>Chương {lesson.order}: {lesson.title}</h1>
         {stage < 3 && (
-          <button className="btn btn-primary btn-compact" onClick={() => setStage((s) => Math.min(3, s + 1))}>
-            Tiếp theo →
+          <button className="btn btn-primary btn-compact" style={{ marginLeft: "auto" }} onClick={() => setStage((s) => Math.min(3, s + 1))}>
+            Tiếp →
           </button>
         )}
-        {expandedActions && <div style={{ marginLeft: "auto" }}>{expandedActions}</div>}
+        {expandedActions && <div style={{ marginLeft: stage < 3 ? 0 : "auto" }}>{expandedActions}</div>}
       </div>
 
-      <div className="stepper">
+      <div className="stepper lesson-stepper desktop-only">
         {STAGES.map((label, idx) => (
           <button key={label} className={`step-pill ${stage === idx ? "active" : ""}`} onClick={() => setStage(idx)}>
             <span className="step-num">{idx + 1}</span>
-            {label}
+            <span className="desktop-only">{label}</span>
+            <span className="mobile-only">{STAGES_SHORT[idx]}</span>
             {idx === 3 && totalQuestions > 0 && (
-              <span style={{ fontSize: 11, opacity: 0.78 }}>({totalQuestions})</span>
+              <span className="desktop-only" style={{ fontSize: 11, opacity: 0.78 }}>({totalQuestions})</span>
             )}
           </button>
         ))}
@@ -328,11 +370,12 @@ export function LessonsPage({
               {g.examples.slice(0, 2).map((ex, i) => (
                 <div key={i} className="tone-block tone-particle">
                   <div style={{ display: "flex", justifyContent: "space-between", gap: 8 }}>
-                    <div style={{ fontSize: 17, fontWeight: 600, lineHeight: 1.75 }}>
+                    <div style={{ fontSize: 17, fontWeight: 600, lineHeight: 1.85 }}>
                       <RubySentence
                         text={ex.japanese}
                         ruby={ex.ruby}
                         showFurigana={showFurigana}
+                        highlightWord={findPatternSpanInSentence(ex.japanese, g.pattern)?.matched}
                         onKanjiClick={onKanjiClick}
                       />
                     </div>
@@ -592,8 +635,8 @@ export function LessonsPage({
               )}
 
               <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 10, flexWrap: "wrap" }}>
-                <span style={{ fontSize: 12, color: "var(--muted)" }}>Phím tắt: 1–4 chọn đáp án · Enter xác nhận / tiếp</span>
-                <div style={{ display: "flex", gap: 10 }}>
+                <span className="desktop-only" style={{ fontSize: 12, color: "var(--muted)" }}>Phím tắt: 1–4 chọn đáp án · Enter xác nhận / tiếp</span>
+                <div style={{ display: "flex", gap: 10, marginLeft: "auto" }}>
                   {!revealed ? (
                     <button
                       type="button"

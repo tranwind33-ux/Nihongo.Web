@@ -34,6 +34,11 @@ public static class LearningEndpoints
         api.MapPost("/review/add-batch", (AddReviewBatchRequest req, ReviewService review) =>
             Results.Ok(review.AddReviewBatch(req)));
 
+        api.MapPost("/review/add-items", (AddReviewItemsRequest req, ReviewService review) =>
+            TypedResults.Ok(review.AddReviewItems(req)))
+            .WithName("AddReviewItems")
+            .WithSummary("Push specific wrong or weak items directly into the learner's FSRS deck");
+
         api.MapPost("/review/rate", (RateReviewRequest req, ReviewService review) =>
             Results.Ok(review.RateReviewCard(req)));
 

@@ -1,12 +1,14 @@
-import { lazy, Suspense, useCallback, useEffect, useState, type ReactNode } from "react";
+import { lazy, Suspense, useCallback, useEffect, useRef, useState, type ReactNode } from "react";
 import { AtmosphereLayer } from "../components/AtmosphereLayer";
+import { AuthModal } from "../components/AuthModal";
 import { FuriganaIcon } from "../components/FuriganaIcon";
 import { KanjiHoverProvider } from "../components/KanjiHoverCard";
 import { KanjiModal } from "../components/KanjiModal";
 import { SettingsModal } from "../components/SettingsModal";
 import { AppProvider, useApp } from "../contexts/AppContext";
-import { MobileBottomNav, MobileDrawer, MobileTopBar } from "../layout/MobileNav";
-import { Sidebar } from "../layout/Sidebar";
+import { MobileTopBarProvider } from "../contexts/MobileTopBarContext";
+import { MobileBottomNav, MobileTopBar } from "../layout/MobileNav";
+import { TopNav } from "../layout/TopNav";
 import { api } from "../services";
 import type { ProgressResponse } from "../types";
 import { type PageKey } from "./navigation";
@@ -23,18 +25,20 @@ const SentencesPage = lazy(() => import("../features/sentences/SentencesPage").t
 const ReviewPage = lazy(() => import("../features/review/ReviewPage").then((m) => ({ default: m.ReviewPage })));
 const GamePage = lazy(() => import("../features/game/GamePage").then((m) => ({ default: m.GamePage })));
 const ProgressPage = lazy(() => import("../features/progress/ProgressPage").then((m) => ({ default: m.ProgressPage })));
+const AdminPage = lazy(() => import("../features/admin/AdminPage").then((m) => ({ default: m.AdminPage })));
 
 function getInitialRoute() {
   const saved = (localStorage.getItem("nihongo.page") as PageKey) || "overview";
-  return parseHashRoute(window.location.hash, saved);
+  return parseHashRoute(window.location.hash, saved, window.location.pathname);
 }
 
 function AppShell() {
-  const { settings, patchSettings, rehydrateFromServer } = useApp();
+  const { user, authChecked, syncVersion, reviewDueCount, settings, patchSettings, rehydrateFromServer, logout } = useApp();
   const [route, setRoute] = useState(getInitialRoute);
+  const autoAdminLandedRef = useRef(false);
   const [expanded, setExpanded] = useState(() => localStorage.getItem("nihongo.expanded") === "1");
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [settingsOpen, setSettingsOpen] = useState(false);
+  const [authOpen, setAuthOpen] = useState(false);
   const [progress, setProgress] = useState<ProgressResponse | null>(null);
   const [modalKanji, setModalKanji] = useState<string | null>(null);
   const [gameSeed, setGameSeed] = useState<{
@@ -52,16 +56,16 @@ function AppShell() {
       window.location.hash = targetHash;
     }
     setRoute({ page: nextPage, param });
-    setMobileMenuOpen(false);
     if (window.innerWidth <= 860) {
       window.scrollTo({ top: 0, behavior: "instant" as ScrollBehavior });
     }
   }, []);
 
-  // Ensure initial URL has a clean hash & react to browser Back/Forward
+  // Ensure initial URL has a clean hash (also normalize direct paths like /admin -> /#/admin)
   useEffect(() => {
-    if (!window.location.hash) {
-      window.history.replaceState(null, "", buildHashUrl(route.page, route.param));
+    const cleanUrl = `/${buildHashUrl(route.page, route.param)}`;
+    if (!window.location.hash || window.location.pathname !== "/") {
+      window.history.replaceState(null, "", cleanUrl);
     }
     const onHashChange = () => {
       const parsed = parseHashRoute(window.location.hash, "overview");
@@ -74,6 +78,48 @@ function AppShell() {
   useEffect(() => { localStorage.setItem("nihongo.page", page); }, [page]);
   useEffect(() => { localStorage.setItem("nihongo.expanded", expanded ? "1" : "0"); }, [expanded]);
 
+  // If an already-signed-in Admin opens the app root on Desktop, land in Admin Console.
+  // On mobile (<= 860px), System/Admin is omitted so stay in learner views.
+  useEffect(() => {
+    if (!authChecked || autoAdminLandedRef.current) return;
+    autoAdminLandedRef.current = true;
+    const rawHash = window.location.hash.replace(/^#\/?/, "").trim();
+    if (user?.role === "admin" && window.innerWidth > 860 && (rawHash === "" || rawHash === "overview")) {
+      navigate("admin");
+    }
+  }, [authChecked, user, navigate]);
+
+  // Lightweight study-time heartbeat: measures active visible study seconds per page and flushes every 60s or on hide
+  useEffect(() => {
+    if (page === "admin") return;
+    let startedAt = document.visibilityState === "visible" ? Date.now() : 0;
+
+    const flush = (keepalive = false) => {
+      if (!startedAt) return;
+      const elapsedSec = Math.floor((Date.now() - startedAt) / 1000);
+      startedAt = document.visibilityState === "visible" ? Date.now() : 0;
+      if (elapsedSec >= 10) {
+        api.sendStudyHeartbeat(Math.min(elapsedSec, 300), page, keepalive);
+      }
+    };
+
+    const interval = window.setInterval(() => flush(false), 60_000);
+    const onVisibility = () => {
+      if (document.visibilityState === "hidden") flush(true);
+      else startedAt = Date.now();
+    };
+    const onPageHide = () => flush(true);
+
+    document.addEventListener("visibilitychange", onVisibility);
+    window.addEventListener("pagehide", onPageHide);
+    return () => {
+      flush(true);
+      window.clearInterval(interval);
+      document.removeEventListener("visibilitychange", onVisibility);
+      window.removeEventListener("pagehide", onPageHide);
+    };
+  }, [page, user?.id]);
+
   const refreshProgress = useCallback(() => {
     api.progress().then(setProgress).catch(() => {});
   }, []);
@@ -82,18 +128,19 @@ function AppShell() {
     if (page === "overview" || page === "progress" || progress === null) {
       refreshProgress();
     }
-  }, [page, progress, refreshProgress]);
+  }, [page, progress, refreshProgress, syncVersion]);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.key !== "Escape") return;
       if (document.querySelector(".modal-backdrop, .celebration-backdrop")) return;
+      if (authOpen) { setAuthOpen(false); return; }
       if (settingsOpen) { setSettingsOpen(false); return; }
       if (!modalKanji && expanded) setExpanded(false);
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [expanded, modalKanji, settingsOpen]);
+  }, [expanded, modalKanji, settingsOpen, authOpen]);
 
   function startWeakDrill(topic: string | null, level: string | null) {
     const t = topic === "kanji" || topic === "kana" ? topic : "vocabulary";
@@ -104,6 +151,38 @@ function AppShell() {
   // Inline top-right pictographic toolbar when workspace is expanded (aligned straight with N5..N1)
   const expandedActions: ReactNode = expanded ? (
     <div className="expanded-inline-dock" role="toolbar" aria-label="Công cụ nhanh">
+      <button
+        type="button"
+        className={`icon-btn ${user ? "active" : ""}`}
+        title={user ? `Tài khoản: ${user.displayName}` : "Đăng nhập / Đồng bộ"}
+        aria-label="Tài khoản và đồng bộ"
+        onClick={() => setAuthOpen(true)}
+      >
+        {user ? (
+          <span style={{ fontSize: 13, fontWeight: 800, lineHeight: 1 }}>
+            {user.displayName.trim().slice(0, 1).toUpperCase()}
+          </span>
+        ) : (
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+            <circle cx="12" cy="7" r="4" />
+          </svg>
+        )}
+      </button>
+      {user?.role === "admin" && (
+        <button
+          type="button"
+          className={`icon-btn ${page === "admin" ? "active" : ""}`}
+          title="Quản trị hệ thống (Admin)"
+          aria-label="Quản trị hệ thống"
+          onClick={() => navigate("admin")}
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            <path d="M9 12l2 2 4-4" />
+          </svg>
+        </button>
+      )}
       <button
         type="button"
         className={`icon-btn ${settings.showFurigana ? "active" : ""}`}
@@ -162,30 +241,31 @@ function AppShell() {
         <AtmosphereLayer effect={settings.effect} />
 
         {!expanded && (
-          <Sidebar
+          <TopNav
             page={page}
+            reviewDueCount={reviewDueCount}
             onSelectPage={(p) => navigate(p)}
-            showFurigana={settings.showFurigana}
-            onToggleFurigana={() => patchSettings({ showFurigana: !settings.showFurigana })}
-            ambientActive={settings.ambient !== "off"}
+            settings={settings}
+            onPatchSettings={patchSettings}
             onOpenSettings={() => setSettingsOpen(true)}
             onExpand={() => setExpanded(true)}
+            user={user}
+            onOpenAuth={() => setAuthOpen(true)}
           />
         )}
 
         <div className="main-area">
           <MobileTopBar
             page={page}
-            menuOpen={mobileMenuOpen}
             showFurigana={settings.showFurigana}
-            ambientActive={settings.ambient !== "off"}
-            onToggleMenu={() => setMobileMenuOpen((v) => !v)}
+            user={user}
             onToggleFurigana={() => patchSettings({ showFurigana: !settings.showFurigana })}
-            onOpenSettings={() => setSettingsOpen(true)}
+            onOpenAuth={() => setAuthOpen(true)}
           />
 
           <main className="main-content">
             <Suspense fallback={<div className="card" style={{ textAlign: "center", padding: 36, color: "var(--muted)" }}>Đang tải không gian học…</div>}>
+              <div key={syncVersion}>
               {page === "overview" && (
                 <OverviewPage
                   progress={progress}
@@ -244,20 +324,36 @@ function AppShell() {
                 />
               )}
               {page === "progress" && <ProgressPage onStartWeakDrill={startWeakDrill} expandedActions={expandedActions} />}
+              {page === "admin" && (
+                <AdminPage
+                  onOpenAuth={() => setAuthOpen(true)}
+                  onOpenLearnerView={() => navigate("overview")}
+                  expandedActions={expandedActions}
+                />
+              )}
+              </div>
             </Suspense>
           </main>
 
-          <MobileBottomNav page={page} onSelectPage={(p) => navigate(p)} />
+          <MobileBottomNav
+            page={page}
+            reviewDueCount={reviewDueCount}
+            ambientActive={settings.ambient !== "off"}
+            user={user}
+            onSelectPage={(p) => navigate(p)}
+            onOpenSettings={() => setSettingsOpen(true)}
+            onLogout={() => { void logout(); }}
+          />
         </div>
 
-        <MobileDrawer
-          open={mobileMenuOpen}
-          page={page}
-          showFurigana={settings.showFurigana}
-          onSelectPage={(p) => navigate(p)}
-          onToggleFurigana={() => patchSettings({ showFurigana: !settings.showFurigana })}
-          onOpenSettings={() => setSettingsOpen(true)}
-          onClose={() => setMobileMenuOpen(false)}
+        <AuthModal
+          open={authOpen}
+          onClose={() => setAuthOpen(false)}
+          onSynced={refreshProgress}
+          onOpenAdmin={() => {
+            setAuthOpen(false);
+            navigate("admin");
+          }}
         />
 
         <KanjiModal
@@ -285,7 +381,9 @@ function AppShell() {
 export function App() {
   return (
     <AppProvider>
-      <AppShell />
+      <MobileTopBarProvider>
+        <AppShell />
+      </MobileTopBarProvider>
     </AppProvider>
   );
 }

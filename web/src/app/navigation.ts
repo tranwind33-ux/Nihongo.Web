@@ -8,12 +8,14 @@ export type PageKey =
   | "sentences"
   | "review"
   | "game"
-  | "progress";
+  | "progress"
+  | "admin";
 
 export interface NavItem {
   section?: string;
   key: PageKey;
   label: string;
+  adminOnly?: boolean;
 }
 
 export const NAV_ITEMS: NavItem[] = [
@@ -27,4 +29,5 @@ export const NAV_ITEMS: NavItem[] = [
   { section: "LUYỆN", key: "review", label: "Ôn tập FSRS" },
   { key: "game", label: "Trò chơi" },
   { section: "THEO DÕI", key: "progress", label: "Tiến độ & Điểm yếu" },
+  { section: "QUẢN TRỊ", key: "admin", label: "Quản trị hệ thống", adminOnly: true },
 ];

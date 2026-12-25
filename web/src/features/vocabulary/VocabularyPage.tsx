@@ -2,8 +2,8 @@ import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { AudioButton } from "../../components/AudioButton";
 import { FuriganaWord } from "../../components/FuriganaWord";
 import { isKanjiChar } from "../../components/JpText";
+import { MobileContextPicker } from "../../components/MobileContextPicker";
 import { QuickDrillModal, type QuickDrillItem } from "../../components/QuickDrillModal";
-import { QuizletEmbedModal } from "../../components/QuizletEmbedModal";
 import { SearchInput } from "../../components/SearchInput";
 import { StudyGameModal } from "../../components/StudyGameModal";
 import { useApp } from "../../contexts/AppContext";
@@ -41,7 +41,6 @@ export function VocabularyPage({
   const [selected, setSelected] = useState<VocabularyItem | null>(null);
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [drillMode, setDrillMode] = useState<"flashcard" | "game" | null>(null);
-  const [quizletOpen, setQuizletOpen] = useState(false);
 
   useEffect(() => {
     api.minnaVocabLessons().then(setMinnaLessons).catch(() => {});
@@ -175,10 +174,21 @@ export function VocabularyPage({
 
   const minnaN5 = useMemo(() => minnaLessons.filter((m) => m.level === "N5"), [minnaLessons]);
   const minnaN4 = useMemo(() => minnaLessons.filter((m) => m.level === "N4"), [minnaLessons]);
-  const activeQuizletId = useMemo(() => {
-    if (!sourceId.startsWith("minna:")) return null;
-    return minnaLessons.find((m) => m.id === sourceId.slice(6))?.quizletSetId ?? null;
-  }, [sourceId, minnaLessons]);
+
+  const mobilePillLabel = useMemo(() => {
+    if (sourceId.startsWith("minna:")) {
+      const m = minnaLessons.find((x) => x.id === sourceId.slice(6));
+      return m ? m.title : "Minna";
+    }
+    if (sourceId.startsWith("n3:")) {
+      const l = n3Lessons.find((x) => x.id === sourceId.slice(3));
+      return l ? `N3 · Ch.${l.order}` : "Khóa N3";
+    }
+    if (sourceId.startsWith("unit:")) {
+      return `${level || "JLPT"} · Bài ${sourceId.slice(5)}`;
+    }
+    return `OpenJLPT · ${level || "Tất cả"}`;
+  }, [sourceId, level, minnaLessons, n3Lessons]);
 
   const gameSession = useMemo(() => {
     const badge = sourceId.startsWith("minna:") ? "Minna" : sourceId.startsWith("n3:") ? "N3" : level || "JLPT";
@@ -218,14 +228,163 @@ export function VocabularyPage({
 
   return (
     <div>
-      {/* Mẫu 1 Single-Row Unified Toolbar */}
-      <div className="vocab-toolbar">
+      {/* MOBILE AUTO-HIDING TOPBAR CONTEXT PICKER (<= 860px) */}
+      <MobileContextPicker
+        icon="vocabulary"
+        label={mobilePillLabel}
+        sheetTitle="Chọn bài & lọc Từ vựng"
+      >
+        {(close) => (
+          <div className="mobile-picker-body">
+            <SearchInput
+              placeholder="Tìm từ Nhật, Hán Việt, nghĩa…"
+              value={query}
+              onChange={(v) => { setQuery(v); setPage(1); }}
+            />
+
+            <div className="mobile-picker-section">
+              <div className="mobile-picker-label">Nguồn &amp; Bài học</div>
+              <select
+                className="search-input"
+                style={{ width: "100%", minHeight: 40 }}
+                value={sourceId}
+                onChange={(e) => {
+                  setSourceId(e.target.value);
+                  setPage(1);
+                  setOnlyUnremembered(false);
+                  close();
+                }}
+                aria-label="Chọn bài từ vựng"
+              >
+                {minnaN5.length > 0 && (
+                  <optgroup label="Minna N5 (Bài 1–25)">
+                    {minnaN5.map((m) => (
+                      <option key={m.id} value={`minna:${m.id}`}>{m.title} ({m.count} từ)</option>
+                    ))}
+                  </optgroup>
+                )}
+                {minnaN4.length > 0 && (
+                  <optgroup label="Minna N4 (Bài 26–50)">
+                    {minnaN4.map((m) => (
+                      <option key={m.id} value={`minna:${m.id}`}>{m.title} ({m.count} từ)</option>
+                    ))}
+                  </optgroup>
+                )}
+                {n3Lessons.length > 0 && (
+                  <optgroup label="Khóa N3 (24 chương)">
+                    {n3Lessons.map((l) => (
+                      <option key={l.id} value={`n3:${l.id}`}>N3 · Ch.{l.order}: {l.title}</option>
+                    ))}
+                  </optgroup>
+                )}
+                <optgroup label={`OpenJLPT (${level || "Tất cả"})`}>
+                  <option value="all">OpenJLPT · Tất cả ({level || "JLPT"})</option>
+                  {Array.from({ length: jlptUnitCount }, (_, i) => i + 1).map((num) => (
+                    <option key={num} value={`unit:${num}`}>OpenJLPT {level || "JLPT"} · Bài {num}</option>
+                  ))}
+                </optgroup>
+              </select>
+            </div>
+
+            <div className="mobile-picker-section">
+              <div className="mobile-picker-label">Chuyển nhanh cấp OpenJLPT</div>
+              <div className="mobile-picker-chips">
+                {LEVELS.map((lv) => {
+                  const active = !isCustomLesson && level === lv;
+                  return (
+                    <button
+                      key={lv || "all"}
+                      type="button"
+                      className={`mobile-picker-chip ${active ? "active" : ""}`}
+                      onClick={() => {
+                        setLevel(lv);
+                        setSourceId("all");
+                        setPage(1);
+                        setOnlyUnremembered(false);
+                        close();
+                      }}
+                    >
+                      {lv || "Tất cả"}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
+            <div className="mobile-picker-section">
+              <button
+                type="button"
+                className={`mobile-picker-option ${onlyUnremembered ? "active" : ""}`}
+                onClick={() => {
+                  setOnlyUnremembered((v) => !v);
+                  setPage(1);
+                  close();
+                }}
+              >
+                <div>
+                  <strong>{onlyUnremembered ? "Hiện lại tất cả từ" : "Chỉ hiện từ chưa nhớ"}</strong>
+                  <small>Đã nhớ {rememberedInScope}/{scopePool.length} từ trong mục này</small>
+                </div>
+                {onlyUnremembered && <span>✓</span>}
+              </button>
+            </div>
+          </div>
+        )}
+      </MobileContextPicker>
+
+      {/* MOBILE ULTRA-CLEAN 1-ROW QUICK ACTION STRIP (Progress + Icon-only Flashcard & Game, no Quizlet) */}
+      <div className="mobile-only mobile-vocab-strip">
+        <button
+          type="button"
+          className={`vocab-progress-pill ${onlyUnremembered ? "is-filtering" : ""}`}
+          aria-pressed={onlyUnremembered}
+          onClick={() => { setOnlyUnremembered((v) => !v); setPage(1); }}
+        >
+          {onlyUnremembered
+            ? `Chưa nhớ (${Math.max(0, scopePool.length - rememberedInScope)})`
+            : `Đã nhớ ${rememberedInScope}/${scopePool.length}`}
+        </button>
+
+        <div className="mobile-vocab-strip-actions" role="toolbar" aria-label="Luyện từ vựng">
+          <button
+            type="button"
+            className="icon-btn icon-btn--sm icon-btn--primary"
+            disabled={drillItems.length === 0}
+            title="Luyện Flashcard 3D"
+            aria-label="Luyện Flashcard từ vựng"
+            onClick={() => setDrillMode("flashcard")}
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <rect x="7" y="6" width="14" height="15" rx="2" />
+              <path d="M17 6V4a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h2" />
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            className="icon-btn icon-btn--sm"
+            disabled={gameSession.pairs.length < 2}
+            title="Chơi trò chơi Dojo"
+            aria-label="Chơi trò chơi từ vựng"
+            onClick={() => setDrillMode("game")}
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
+              <rect x="2" y="7" width="20" height="12" rx="4" />
+              <line x1="6" y1="13" x2="10" y2="13" /><line x1="8" y1="11" x2="8" y2="15" />
+              <circle cx="15.5" cy="12" r="1" fill="currentColor" /><circle cx="18" cy="14" r="1" fill="currentColor" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      {/* DESKTOP Mẫu 1 Single-Row Unified Toolbar */}
+      <div className="vocab-toolbar desktop-only">
         <h1 className="page-title" style={{ fontSize: 22, marginRight: 2 }}>
           Từ vựng
         </h1>
 
         <select
-          className="search-input"
+          className="search-input vocab-lesson-select"
           style={{ width: "auto", maxWidth: 235, minHeight: 36 }}
           value={sourceId}
           onChange={(e) => {
@@ -302,39 +461,44 @@ export function VocabularyPage({
         />
 
         {!isCustomLesson && (
-          <div className="chip-row" style={{ gap: 5 }}>
-            {LEVELS.map((lv) => (
-              <button
-                key={lv || "all"}
-                type="button"
-                className={`chip ${level === lv ? "active" : ""}`}
-                onClick={() => {
-                  setLevel(lv);
-                  setSourceId("all");
-                  setPage(1);
-                }}
-              >
-                {lv || "Tất cả"}
-              </button>
-            ))}
-          </div>
+          <>
+            <select
+              className="mobile-only mobile-mini-select mobile-mini-select--xs"
+              value={level}
+              aria-label="Chọn cấp JLPT"
+              onChange={(e) => {
+                setLevel(e.target.value);
+                setSourceId("all");
+                setPage(1);
+              }}
+            >
+              {LEVELS.map((lv) => (
+                <option key={lv || "all"} value={lv}>{lv || "Tất cả"}</option>
+              ))}
+            </select>
+            <div className="chip-row desktop-only" style={{ gap: 5 }}>
+              {LEVELS.map((lv) => (
+                <button
+                  key={lv || "all"}
+                  type="button"
+                  className={`chip ${level === lv ? "active" : ""}`}
+                  onClick={() => {
+                    setLevel(lv);
+                    setSourceId("all");
+                    setPage(1);
+                  }}
+                >
+                  {lv || "Tất cả"}
+                </button>
+              ))}
+            </div>
+          </>
         )}
 
         <div className="vocab-toolbar-actions" role="toolbar" aria-label="Công cụ luyện từ vựng">
-          {activeQuizletId && (
-            <button
-              type="button"
-              className="icon-btn active"
-              title="Mở Quizlet nhúng trực tiếp (Flashcards · Match · Learn · Test)"
-              aria-label="Mở Quizlet nhúng trực tiếp"
-              onClick={() => setQuizletOpen(true)}
-            >
-              <span style={{ fontWeight: 800, fontSize: 15, lineHeight: 1 }}>Q</span>
-            </button>
-          )}
           <button
             type="button"
-            className="icon-btn"
+            className="icon-btn icon-btn--primary"
             disabled={drillItems.length === 0}
             title="Luyện Flashcard 3D bài đang mở"
             aria-label="Luyện Flashcard từ vựng"
@@ -380,7 +544,10 @@ export function VocabularyPage({
                   tabIndex={0}
                   aria-pressed={isSelected}
                   className={`vocab-card ${isSelected ? "is-selected" : ""} ${isRemembered ? "is-remembered" : ""}`}
-                  onClick={() => setSelected(item)}
+                  onClick={() => {
+                    setSelected(item);
+                    if (window.innerWidth <= 640) setDrawerOpen(true);
+                  }}
                   onDoubleClick={() => {
                     setSelected(item);
                     setDrawerOpen(true);
@@ -427,13 +594,7 @@ export function VocabularyPage({
 
                   <div className="vocab-card-bottom">
                     <span className={`vocab-card-meaning ${isRemembered ? "is-remembered" : ""}`}>{meaning}</span>
-                    {item.hanViet ? (
-                      <span className="vocab-card-hv">{item.hanViet}</span>
-                    ) : item.romaji ? (
-                      <span className="vocab-card-meta">{item.romaji}</span>
-                    ) : (
-                      <span className="vocab-card-meta">{item.level}</span>
-                    )}
+                    {item.level && <span className="vocab-card-level">{item.level}</span>}
                   </div>
                 </div>
               );
@@ -497,9 +658,9 @@ export function VocabularyPage({
           </div>
         )}
 
-        {/* Contextual Bottom Detail Strip (updates instantly on card click) */}
+        {/* Contextual Bottom Detail Strip (Desktop — on mobile tapping any card opens the bottom sheet directly!) */}
         {selected && (
-          <div className="vocab-context-strip">
+          <div className="vocab-context-strip desktop-only">
             <div style={{ minWidth: 0, flex: 1 }}>
               <div className="vocab-context-head">
                 <span className="eyebrow">
@@ -599,13 +760,11 @@ export function VocabularyPage({
           total={displayedItems.length}
           showFurigana={showFurigana}
           remembered={vocabRemembered.has(selected.id)}
-          hasQuizlet={Boolean(activeQuizletId)}
           canFlashcard={drillItems.length > 0}
           canGame={gameSession.pairs.length >= 2}
           onToggleRemember={toggleVocabRemembered}
           onNavigate={navigateSelected}
           onKanjiClick={onKanjiClick}
-          onOpenQuizlet={() => setQuizletOpen(true)}
           onOpenFlashcard={() => setDrillMode("flashcard")}
           onOpenGame={() => setDrillMode("game")}
           onClose={() => setDrawerOpen(false)}
@@ -624,14 +783,6 @@ export function VocabularyPage({
 
       {drillMode === "game" && gameSession.pairs.length >= 2 && (
         <StudyGameModal session={gameSession} onClose={() => setDrillMode(null)} />
-      )}
-
-      {quizletOpen && activeQuizletId && (
-        <QuizletEmbedModal
-          title={activeSourceLabel}
-          setId={activeQuizletId}
-          onClose={() => setQuizletOpen(false)}
-        />
       )}
     </div>
   );

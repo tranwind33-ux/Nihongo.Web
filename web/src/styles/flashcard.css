@@ -210,6 +210,19 @@
   white-space: nowrap;
 }
 
+.fc3d-back-front-word {
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 1.25;
+  color: var(--text);
+  padding: 4px 14px;
+  border-radius: 12px;
+  background: var(--page);
+  border: 1px solid var(--line);
+  max-width: 100%;
+  word-break: break-word;
+}
+
 .fc3d-back-eyebrow {
   font-size: 12px;
   font-weight: 800;

@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { AudioButton } from "../../components/AudioButton";
 import { FuriganaWord } from "../../components/FuriganaWord";
 import { JpText } from "../../components/JpText";
+import { MobileContextPicker } from "../../components/MobileContextPicker";
 import { QuickDrillModal, type QuickDrillItem } from "../../components/QuickDrillModal";
 import { SearchInput } from "../../components/SearchInput";
 import { StudyGameModal } from "../../components/StudyGameModal";
@@ -189,8 +190,80 @@ export function SentencesPage({
 
   return (
     <div>
-      {/* Single-row Kanji-Studio Top Toolbar */}
-      <div style={{ display: "flex", gap: 10, marginBottom: 12, flexWrap: "wrap", alignItems: "center" }}>
+      {/* MOBILE AUTO-HIDING TOPBAR CONTEXT PICKER */}
+      <MobileContextPicker
+        icon="sentences"
+        label={selected ? `${level || "All"} · ${selected.title}` : `Tập dịch · ${level || "Tất cả"}`}
+        sheetTitle="Chọn bài & cấp độ Tập dịch"
+      >
+        {(close) => (
+          <div className="mobile-picker-body">
+            <SearchInput
+              placeholder="Tìm bài, từ Nhật, nghĩa…"
+              value={query}
+              onChange={setQuery}
+            />
+
+            <div className="mobile-picker-section">
+              <div className="mobile-picker-label">Cấp độ JLPT</div>
+              <div className="mobile-picker-chips">
+                {LEVELS.map((lv) => (
+                  <button
+                    key={lv || "all"}
+                    type="button"
+                    className={`mobile-picker-chip ${level === lv ? "active" : ""}`}
+                    onClick={() => { setLevel(lv); close(); }}
+                  >
+                    {lv || "Tất cả"}
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            {topics.length > 1 && (
+              <div className="mobile-picker-section">
+                <div className="mobile-picker-label">Chuyên đề</div>
+                <select
+                  className="search-input"
+                  style={{ width: "100%", minHeight: 40 }}
+                  value={topic}
+                  onChange={(e) => { setTopic(e.target.value); close(); }}
+                  aria-label="Lọc theo chuyên đề"
+                >
+                  <option value="">Tất cả chuyên đề ({levelLessons.length})</option>
+                  {topics.map(([name, count]) => (
+                    <option key={name} value={name}>{name} ({count})</option>
+                  ))}
+                </select>
+              </div>
+            )}
+
+            <div className="mobile-picker-section">
+              <div className="mobile-picker-label">Chọn bài ({filteredLessons.length})</div>
+              <select
+                className="search-input"
+                style={{ width: "100%", minHeight: 40 }}
+                value={selected?.id ?? ""}
+                aria-label="Chọn bài dịch câu"
+                onChange={(e) => { setSelectedId(e.target.value); close(); }}
+              >
+                {filteredLessons.length === 0 ? (
+                  <option value="">Không có bài phù hợp</option>
+                ) : (
+                  filteredLessons.map((item, idx) => (
+                    <option key={item.id} value={item.id}>
+                      {doneIds.has(item.id) ? "✓ " : ""}{idx + 1}. {item.title}
+                    </option>
+                  ))
+                )}
+              </select>
+            </div>
+          </div>
+        )}
+      </MobileContextPicker>
+
+      {/* DESKTOP Single-row Kanji-Studio Top Toolbar */}
+      <div className="desktop-only" style={{ display: "flex", gap: 10, marginBottom: 12, flexWrap: "wrap", alignItems: "center" }}>
         <button
           type="button"
           className={`icon-btn ${listCollapsed ? "" : "active"}`}
@@ -253,9 +326,9 @@ export function SentencesPage({
       </div>
 
       <div className={`split-workspace ${listCollapsed ? "list-collapsed" : ""}`}>
-        {/* Left Lesson List Pane */}
+        {/* Left Lesson List Pane (Desktop only — mobile uses compact dropdown above!) */}
         {!listCollapsed && (
-          <div className="card kanji-list-pane" style={{ padding: 10 }}>
+          <div className="card kanji-list-pane desktop-only" style={{ padding: 10 }}>
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 8 }}>
               <span className="eyebrow">Danh sách ({filteredLessons.length})</span>
               <span style={{ fontSize: 11, color: "var(--muted)" }}>
@@ -690,7 +763,7 @@ export function SentencesPage({
                     <div className="sentence-draft-pane">
                       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 6 }}>
                         <span className="eyebrow">Bản dịch của bạn</span>
-                        <span style={{ fontSize: 11, color: "var(--muted)" }}>Ctrl + Enter để đối chiếu</span>
+                        <span className="desktop-only" style={{ fontSize: 11, color: "var(--muted)" }}>Ctrl + Enter để đối chiếu</span>
                       </div>
                       <textarea
                         className="search-input"
@@ -776,7 +849,7 @@ export function SentencesPage({
                     <div style={{ marginTop: 14 }}>
                       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 8 }}>
                         <span className="eyebrow">Cụm từ & Cấu tạo quan trọng ({selected.parts.length})</span>
-                        <span style={{ fontSize: 11, color: "var(--muted)" }}>Bấm vào cụm từ để nghe & xem giải thích</span>
+                        <span className="desktop-only" style={{ fontSize: 11, color: "var(--muted)" }}>Bấm vào cụm từ để nghe & xem giải thích</span>
                       </div>
                       <div className="sentence-parts-grid">
                         {selected.parts.map((p, idx) => {

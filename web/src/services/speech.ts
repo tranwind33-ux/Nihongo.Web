@@ -5,7 +5,7 @@ export function setSpeechRate(rate: number) {
 }
 
 /** Web Speech API helper for natural Japanese pronunciation with active state callbacks. */
-export function speakJa(text: string, onStart?: () => void, onEnd?: () => void) {
+export function speakJa(text: string, onStart?: () => void, onEnd?: () => void, rateOverride?: number) {
   if (typeof window === "undefined" || !("speechSynthesis" in window) || !text.trim()) {
     onEnd?.();
     return;
@@ -14,7 +14,7 @@ export function speakJa(text: string, onStart?: () => void, onEnd?: () => void) 
   window.speechSynthesis.cancel();
   const utterance = new SpeechSynthesisUtterance(text);
   utterance.lang = "ja-JP";
-  utterance.rate = globalSpeechRate;
+  utterance.rate = rateOverride !== undefined ? Math.max(0.5, Math.min(1.5, rateOverride)) : globalSpeechRate;
 
   const voices = window.speechSynthesis.getVoices();
   const jaVoice =

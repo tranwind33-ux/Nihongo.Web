@@ -93,15 +93,7 @@ export function Flashcard3D({
             <div className="fc3d-ribbon fc3d-ribbon--back" aria-hidden="true" />
 
             <div className="fc3d-top-row">
-              <div
-                style={{ display: "flex", alignItems: "center", gap: 8, minWidth: 0 }}
-                onClick={(e) => { if (onKanjiClick) e.stopPropagation(); }}
-              >
-                <span className="jp fc3d-back-mini-jp">
-                  {onKanjiClick ? <JpText text={frontMain} onKanjiClick={onKanjiClick} /> : frontMain}
-                </span>
-                {badge && <span className="badge badge-success">{badge}</span>}
-              </div>
+              {badge ? <span className="badge badge-success">{badge}</span> : <span />}
               <div onClick={(e) => e.stopPropagation()}>
                 <AudioButton
                   text={speakText || frontMain}
@@ -112,6 +104,13 @@ export function Flashcard3D({
             </div>
 
             <div className="fc3d-center fc3d-center--back">
+              {/* Front word prominently kept on the back face for instant recall pairing */}
+              <div
+                className="jp fc3d-back-front-word"
+                onClick={(e) => { if (onKanjiClick) e.stopPropagation(); }}
+              >
+                {onKanjiClick ? <JpText text={frontMain} onKanjiClick={onKanjiClick} /> : frontMain}
+              </div>
               {backEyebrow && <div className="fc3d-back-eyebrow">{backEyebrow}</div>}
               {backReading && backReading !== frontMain && (
                 <div className="jp fc3d-back-reading">{backReading}</div>

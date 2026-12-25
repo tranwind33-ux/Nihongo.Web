@@ -1,9 +1,16 @@
 import { createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from "react";
 import type { AtmosphereEffect } from "../components/AtmosphereLayer";
 import type { AppSettings, AppTheme } from "../components/SettingsModal";
-import { api } from "../services";
+import { api, type AuthUser } from "../services";
 import { ambientAudio, type AmbientPreset } from "../services/ambientAudio";
-import { loadDojoProgress, mergeDojoProgress, saveDojoProgress, type DojoProgress } from "../services/gameProgression";
+import {
+  loadDojoProgress,
+  mergeDojoProgress,
+  normalizeDojoProgress,
+  saveDojoProgress,
+  type DojoProgress,
+} from "../services/gameProgression";
+import { getAuthToken, invalidateCache, setAuthToken } from "../services/http";
 import { setSpeechRate } from "../services/speech";
 
 const SENTENCES_DONE_KEY = "nihongo.sentences.done.v1";
@@ -46,7 +53,22 @@ function loadLocalStringSet(storageKey: string): Set<string> {
   }
 }
 
+function saveLocalStringSet(storageKey: string, items: Set<string>) {
+  try {
+    localStorage.setItem(storageKey, JSON.stringify([...items]));
+  } catch {
+    // ignore storage errors
+  }
+}
+
 export interface AppContextValue {
+  user: AuthUser | null;
+  authChecked: boolean;
+  syncVersion: number;
+  lastSyncedAt: Date | null;
+  syncing: boolean;
+  reviewDueCount: number;
+  setReviewDueCount: (count: number) => void;
   settings: AppSettings;
   patchSettings: (patch: Partial<AppSettings>) => void;
   dojo: DojoProgress;
@@ -55,17 +77,29 @@ export interface AppContextValue {
   markSentenceDone: (id: string) => void;
   vocabRemembered: Set<string>;
   toggleVocabRemembered: (id: string) => void;
-  rehydrateFromServer: () => Promise<void>;
+  rehydrateFromServer: (mode?: "merge" | "replace") => Promise<void>;
+  login: (username: string, password: string) => Promise<AuthUser>;
+  register: (username: string, password: string, displayName?: string, importGuestData?: boolean) => Promise<AuthUser>;
+  logout: () => Promise<void>;
+  syncNow: () => Promise<void>;
 }
 
 const AppContext = createContext<AppContextValue | null>(null);
 
 export function AppProvider({ children }: { children: ReactNode }) {
+  const [user, setUser] = useState<AuthUser | null>(null);
+  const [authChecked, setAuthChecked] = useState(false);
+  const [syncVersion, setSyncVersion] = useState(0);
+  const [lastSyncedAt, setLastSyncedAt] = useState<Date | null>(null);
+  const [syncing, setSyncing] = useState(false);
+  const [reviewDueCount, setReviewDueCount] = useState(0);
+
   const [settings, setSettings] = useState<AppSettings>(loadInitialSettings);
   const [dojo, setDojo] = useState<DojoProgress>(loadDojoProgress);
   const [sentencesDone, setSentencesDone] = useState<Set<string>>(() => loadLocalStringSet(SENTENCES_DONE_KEY));
   const [vocabRemembered, setVocabRemembered] = useState<Set<string>>(() => loadLocalStringSet(VOCAB_REMEMBERED_KEY));
   const hydratedRef = useRef(false);
+  const lastFocusSyncRef = useRef(0);
 
   const patchSettings = useCallback((patch: Partial<AppSettings>) => {
     setSettings((prev) => {
@@ -77,13 +111,8 @@ export function AppProvider({ children }: { children: ReactNode }) {
   }, []);
 
   const persistSentences = useCallback((next: Set<string>) => {
-    const list = [...next];
-    try {
-      localStorage.setItem(SENTENCES_DONE_KEY, JSON.stringify(list));
-    } catch {
-      // ignore
-    }
-    api.saveUserState("sentences-done", list).catch(() => {});
+    saveLocalStringSet(SENTENCES_DONE_KEY, next);
+    api.saveUserState("sentences-done", [...next]).catch(() => {});
   }, []);
 
   const toggleSentenceDone = useCallback((id: string) => {
@@ -107,13 +136,8 @@ export function AppProvider({ children }: { children: ReactNode }) {
   }, [persistSentences]);
 
   const persistVocabRemembered = useCallback((next: Set<string>) => {
-    const list = [...next];
-    try {
-      localStorage.setItem(VOCAB_REMEMBERED_KEY, JSON.stringify(list));
-    } catch {
-      // ignore
-    }
-    api.saveUserState("vocab-remembered", list).catch(() => {});
+    saveLocalStringSet(VOCAB_REMEMBERED_KEY, next);
+    api.saveUserState("vocab-remembered", [...next]).catch(() => {});
   }, []);
 
   const toggleVocabRemembered = useCallback((id: string) => {
@@ -126,55 +150,66 @@ export function AppProvider({ children }: { children: ReactNode }) {
     });
   }, [persistVocabRemembered]);
 
-  const rehydrateFromServer = useCallback(async () => {
+  const rehydrateFromServer = useCallback(async (mode: "merge" | "replace" = "merge") => {
     try {
       const state = await api.getUserState();
 
-      // 1) Merge Dojo progress monotonically (higher XP / tier / union of milestones wins)
-      const localDojo = loadDojoProgress();
-      const mergedDojo = mergeDojoProgress(localDojo, state["dojo-progress"] as Partial<DojoProgress> | null);
-      const localChanged = JSON.stringify(mergedDojo) !== JSON.stringify(localDojo);
-      const remoteNeedsPush = !state["dojo-progress"] || JSON.stringify(mergedDojo) !== JSON.stringify(state["dojo-progress"]);
-      saveDojoProgress(mergedDojo, remoteNeedsPush);
-      if (localChanged) setDojo(mergedDojo);
+      // 1) Dojo progress
+      const remoteDojo = state["dojo-progress"] as Partial<DojoProgress> | null | undefined;
+      if (mode === "replace") {
+        const nextDojo = normalizeDojoProgress(remoteDojo);
+        saveDojoProgress(nextDojo, false);
+        setDojo(nextDojo);
+      } else {
+        const localDojo = loadDojoProgress();
+        const mergedDojo = mergeDojoProgress(localDojo, remoteDojo);
+        const localChanged = JSON.stringify(mergedDojo) !== JSON.stringify(localDojo);
+        const remoteNeedsPush = !remoteDojo || JSON.stringify(mergedDojo) !== JSON.stringify(remoteDojo);
+        saveDojoProgress(mergedDojo, remoteNeedsPush);
+        if (localChanged) setDojo(mergedDojo);
+      }
 
-      // 2) Merge completed sentence IDs (union)
+      // 2) Completed sentence IDs
       const remoteDone = Array.isArray(state["sentences-done"])
         ? state["sentences-done"].filter((x): x is string => typeof x === "string")
         : [];
-      const localDone = loadLocalStringSet(SENTENCES_DONE_KEY);
-      const unionDone = new Set<string>([...localDone, ...remoteDone]);
-      if (unionDone.size !== localDone.size) {
-        try {
-          localStorage.setItem(SENTENCES_DONE_KEY, JSON.stringify([...unionDone]));
-        } catch {
-          // ignore
+      if (mode === "replace") {
+        const nextDone = new Set<string>(remoteDone);
+        saveLocalStringSet(SENTENCES_DONE_KEY, nextDone);
+        setSentencesDone(nextDone);
+      } else {
+        const localDone = loadLocalStringSet(SENTENCES_DONE_KEY);
+        const unionDone = new Set<string>([...localDone, ...remoteDone]);
+        if (unionDone.size !== localDone.size) {
+          saveLocalStringSet(SENTENCES_DONE_KEY, unionDone);
+          setSentencesDone(unionDone);
         }
-        setSentencesDone(unionDone);
-      }
-      if (unionDone.size > remoteDone.length) {
-        api.saveUserState("sentences-done", [...unionDone]).catch(() => {});
+        if (unionDone.size > remoteDone.length) {
+          api.saveUserState("sentences-done", [...unionDone]).catch(() => {});
+        }
       }
 
-      // 2b) Merge remembered vocabulary IDs (union)
+      // 3) Remembered vocabulary IDs
       const remoteVocab = Array.isArray(state["vocab-remembered"])
         ? state["vocab-remembered"].filter((x): x is string => typeof x === "string")
         : [];
-      const localVocab = loadLocalStringSet(VOCAB_REMEMBERED_KEY);
-      const unionVocab = new Set<string>([...localVocab, ...remoteVocab]);
-      if (unionVocab.size !== localVocab.size) {
-        try {
-          localStorage.setItem(VOCAB_REMEMBERED_KEY, JSON.stringify([...unionVocab]));
-        } catch {
-          // ignore
+      if (mode === "replace") {
+        const nextVocab = new Set<string>(remoteVocab);
+        saveLocalStringSet(VOCAB_REMEMBERED_KEY, nextVocab);
+        setVocabRemembered(nextVocab);
+      } else {
+        const localVocab = loadLocalStringSet(VOCAB_REMEMBERED_KEY);
+        const unionVocab = new Set<string>([...localVocab, ...remoteVocab]);
+        if (unionVocab.size !== localVocab.size) {
+          saveLocalStringSet(VOCAB_REMEMBERED_KEY, unionVocab);
+          setVocabRemembered(unionVocab);
         }
-        setVocabRemembered(unionVocab);
-      }
-      if (unionVocab.size > remoteVocab.length) {
-        api.saveUserState("vocab-remembered", [...unionVocab]).catch(() => {});
+        if (unionVocab.size > remoteVocab.length) {
+          api.saveUserState("vocab-remembered", [...unionVocab]).catch(() => {});
+        }
       }
 
-      // 3) Hydrate settings from SQL Server if present
+      // 4) Settings
       const remoteSettings = state["app-settings"] as Partial<AppSettings> | null | undefined;
       if (remoteSettings && typeof remoteSettings === "object") {
         setSettings((prev) => {
@@ -183,16 +218,109 @@ export function AppProvider({ children }: { children: ReactNode }) {
           return merged;
         });
       }
+
+      setLastSyncedAt(new Date());
+      api.review().then((deck) => setReviewDueCount(deck.dueCount ?? 0)).catch(() => {});
     } catch {
       // keep local cache silently if server is temporarily unreachable
     }
   }, []);
 
+  const login = useCallback(async (username: string, password: string): Promise<AuthUser> => {
+    setSyncing(true);
+    try {
+      const session = await api.login(username, password);
+      setAuthToken(session.token);
+      setUser(session.user);
+      invalidateCache();
+      await rehydrateFromServer("replace");
+      setSyncVersion((v) => v + 1);
+      return session.user;
+    } finally {
+      setSyncing(false);
+    }
+  }, [rehydrateFromServer]);
+
+  const register = useCallback(
+    async (username: string, password: string, displayName?: string, importGuestData = true): Promise<AuthUser> => {
+      setSyncing(true);
+      try {
+        const session = await api.register(username, password, displayName, importGuestData);
+        setAuthToken(session.token);
+        setUser(session.user);
+        invalidateCache();
+        await rehydrateFromServer(importGuestData ? "merge" : "replace");
+        setSyncVersion((v) => v + 1);
+        return session.user;
+      } finally {
+        setSyncing(false);
+      }
+    },
+    [rehydrateFromServer]
+  );
+
+  const logout = useCallback(async () => {
+    setSyncing(true);
+    try {
+      await api.logout().catch(() => {});
+      setAuthToken(null);
+      setUser(null);
+      invalidateCache();
+      await rehydrateFromServer("replace");
+      setSyncVersion((v) => v + 1);
+    } finally {
+      setSyncing(false);
+    }
+  }, [rehydrateFromServer]);
+
+  const syncNow = useCallback(async () => {
+    setSyncing(true);
+    try {
+      invalidateCache();
+      await rehydrateFromServer("merge");
+      setSyncVersion((v) => v + 1);
+    } finally {
+      setSyncing(false);
+    }
+  }, [rehydrateFromServer]);
+
+  // Initial startup: verify saved session token (if any) and hydrate synced state
   useEffect(() => {
     if (hydratedRef.current) return;
     hydratedRef.current = true;
-    rehydrateFromServer();
+    (async () => {
+      try {
+        const me = await api.me();
+        if (me.authenticated && me.user) {
+          setUser(me.user);
+          await rehydrateFromServer("replace");
+        } else {
+          if (getAuthToken()) setAuthToken(null);
+          setUser(null);
+          await rehydrateFromServer("merge");
+        }
+      } catch {
+        await rehydrateFromServer("merge");
+      } finally {
+        setAuthChecked(true);
+      }
+    })();
   }, [rehydrateFromServer]);
+
+  // Auto-sync when returning to the app tab (e.g. after studying on phone/PC), throttled to 30s
+  useEffect(() => {
+    if (!user) return;
+    const onVisible = () => {
+      if (document.visibilityState !== "visible") return;
+      const now = Date.now();
+      if (now - lastFocusSyncRef.current < 30_000) return;
+      lastFocusSyncRef.current = now;
+      invalidateCache();
+      rehydrateFromServer("merge").catch(() => {});
+    };
+    document.addEventListener("visibilitychange", onVisible);
+    return () => document.removeEventListener("visibilitychange", onVisible);
+  }, [user, rehydrateFromServer]);
 
   useEffect(() => {
     const onDojoUpdate = (e: Event) => {
@@ -221,6 +349,13 @@ export function AppProvider({ children }: { children: ReactNode }) {
   return (
     <AppContext.Provider
       value={{
+        user,
+        authChecked,
+        syncVersion,
+        lastSyncedAt,
+        syncing,
+        reviewDueCount,
+        setReviewDueCount,
         settings,
         patchSettings,
         dojo,
@@ -230,6 +365,10 @@ export function AppProvider({ children }: { children: ReactNode }) {
         vocabRemembered,
         toggleVocabRemembered,
         rehydrateFromServer,
+        login,
+        register,
+        logout,
+        syncNow,
       }}
     >
       {children}

@@ -35,9 +35,14 @@ public sealed class NihongoDatabase
     public static readonly string[] Levels = ["N5", "N4", "N3", "N2", "N1"];
     public static readonly JsonSerializerOptions JsonOpts = new() { PropertyNameCaseInsensitive = true };
 
+    private static readonly AsyncLocal<string?> RequestProfileId = new();
+
     private readonly ConcurrentDictionary<string, Dictionary<string, int>> _levelCountsCache = new(StringComparer.Ordinal);
     private readonly ConcurrentDictionary<string, string?> _userDocsCache = new(StringComparer.Ordinal);
     private readonly object _lookupLock = new();
+    private readonly object _userSchemaLock = new();
+    private bool _userSqliteReady;
+    private bool _authSqlServerReady;
     private StaticLookupMaps? _lookups;
     private HealthResponse? _healthCache;
 
@@ -74,16 +79,293 @@ public sealed class NihongoDatabase
     }
 
     public bool IsSqlServer => _useSqlServer;
-    public string ProfileId => _profileId;
+    public string DefaultProfileId => _profileId;
+    public string ProfileId => RequestProfileId.Value ?? _profileId;
     public string BackendName => _useSqlServer ? "SQL Server" : "SQLite ngoại tuyến";
     public string DatabaseName => _databaseName;
     public string DataRoot { get; }
+    public string UserDataDir => _userDataDir;
+
+    public static IDisposable UseProfileScope(string? profileId)
+    {
+        var previous = RequestProfileId.Value;
+        RequestProfileId.Value = string.IsNullOrWhiteSpace(profileId) ? null : profileId;
+        return new ProfileScope(previous);
+    }
+
+    private sealed class ProfileScope(string? previous) : IDisposable
+    {
+        public void Dispose() => RequestProfileId.Value = previous;
+    }
 
     public SqlConnection OpenSqlServer()
     {
         var con = new SqlConnection(_connectionString);
         con.Open();
         return con;
+    }
+
+    public SqliteConnection OpenUserSqlite()
+    {
+        Directory.CreateDirectory(_userDataDir);
+        var dbPath = Path.Combine(_userDataDir, "nihongo_users.sqlite");
+        var con = new SqliteConnection(new SqliteConnectionStringBuilder
+        {
+            DataSource = dbPath,
+            Mode = SqliteOpenMode.ReadWriteCreate,
+        }.ToString());
+        con.Open();
+        EnsureUserSqliteSchema(con);
+        return con;
+    }
+
+    public void EnsureAuthSqlServerSchema(SqlConnection con)
+    {
+        if (_authSqlServerReady) return;
+        lock (_userSchemaLock)
+        {
+            if (_authSqlServerReady) return;
+            using var cmd = con.CreateCommand();
+            cmd.CommandText = """
+                IF OBJECT_ID(N'dbo.users', N'U') IS NULL
+                CREATE TABLE dbo.users (
+                    id NVARCHAR(64) NOT NULL PRIMARY KEY,
+                    username NVARCHAR(64) NOT NULL,
+                    username_norm NVARCHAR(64) NOT NULL UNIQUE,
+                    display_name NVARCHAR(80) NOT NULL,
+                    password_hash NVARCHAR(256) NOT NULL,
+                    role NVARCHAR(24) NOT NULL DEFAULT N'user',
+                    is_disabled BIT NOT NULL DEFAULT 0,
+                    last_login_at_utc DATETIME2 NULL,
+                    created_at_utc DATETIME2 NOT NULL DEFAULT SYSUTCDATETIME()
+                );
+
+                IF COL_LENGTH(N'dbo.users', N'role') IS NULL
+                    ALTER TABLE dbo.users ADD role NVARCHAR(24) NOT NULL CONSTRAINT DF_users_role DEFAULT N'user';
+                IF COL_LENGTH(N'dbo.users', N'is_disabled') IS NULL
+                    ALTER TABLE dbo.users ADD is_disabled BIT NOT NULL CONSTRAINT DF_users_disabled DEFAULT 0;
+                IF COL_LENGTH(N'dbo.users', N'last_login_at_utc') IS NULL
+                    ALTER TABLE dbo.users ADD last_login_at_utc DATETIME2 NULL;
+
+                IF OBJECT_ID(N'dbo.user_sessions', N'U') IS NULL
+                CREATE TABLE dbo.user_sessions (
+                    token_hash NVARCHAR(128) NOT NULL PRIMARY KEY,
+                    user_id NVARCHAR(64) NOT NULL,
+                    created_at_utc DATETIME2 NOT NULL DEFAULT SYSUTCDATETIME(),
+                    expires_at_utc DATETIME2 NOT NULL
+                );
+
+                IF OBJECT_ID(N'dbo.user_documents', N'U') IS NULL
+                CREATE TABLE dbo.user_documents (
+                    profile_id NVARCHAR(64) NOT NULL,
+                    document_key NVARCHAR(128) NOT NULL,
+                    payload_json NVARCHAR(MAX) NOT NULL,
+                    updated_at_utc DATETIME2 NOT NULL DEFAULT SYSUTCDATETIME(),
+                    CONSTRAINT PK_user_documents PRIMARY KEY (profile_id, document_key)
+                );
+
+                IF OBJECT_ID(N'dbo.admin_audit_logs', N'U') IS NULL
+                CREATE TABLE dbo.admin_audit_logs (
+                    id BIGINT IDENTITY(1,1) NOT NULL PRIMARY KEY,
+                    admin_username NVARCHAR(64) NOT NULL,
+                    action NVARCHAR(64) NOT NULL,
+                    target NVARCHAR(128) NOT NULL,
+                    detail NVARCHAR(400) NOT NULL,
+                    created_at_utc DATETIME2 NOT NULL DEFAULT SYSUTCDATETIME()
+                );
+
+                IF OBJECT_ID(N'dbo.user_jlpt_exams', N'U') IS NULL
+                CREATE TABLE dbo.user_jlpt_exams (
+                    id NVARCHAR(64) NOT NULL PRIMARY KEY,
+                    profile_id NVARCHAR(64) NOT NULL,
+                    level NVARCHAR(8) NOT NULL,
+                    mode NVARCHAR(16) NOT NULL DEFAULT N'standard',
+                    total_score INT NOT NULL,
+                    max_score INT NOT NULL DEFAULT 180,
+                    pass_score INT NOT NULL,
+                    passed BIT NOT NULL,
+                    correct_count INT NOT NULL,
+                    total_questions INT NOT NULL,
+                    duration_seconds INT NOT NULL DEFAULT 0,
+                    sections_json NVARCHAR(MAX) NOT NULL,
+                    completed_at_utc DATETIME2 NOT NULL DEFAULT SYSUTCDATETIME(),
+                    focus_section NVARCHAR(24) NOT NULL DEFAULT N'',
+                    strict_mode BIT NOT NULL DEFAULT 0,
+                    focus_violations INT NOT NULL DEFAULT 0,
+                    focus_away_seconds INT NOT NULL DEFAULT 0,
+                    review_json NVARCHAR(MAX) NOT NULL DEFAULT N''
+                );
+
+                IF COL_LENGTH(N'dbo.user_jlpt_exams', N'focus_section') IS NULL
+                    ALTER TABLE dbo.user_jlpt_exams ADD focus_section NVARCHAR(24) NOT NULL CONSTRAINT DF_jlpt_focus_section DEFAULT N'';
+                IF COL_LENGTH(N'dbo.user_jlpt_exams', N'strict_mode') IS NULL
+                    ALTER TABLE dbo.user_jlpt_exams ADD strict_mode BIT NOT NULL CONSTRAINT DF_jlpt_strict_mode DEFAULT 0;
+                IF COL_LENGTH(N'dbo.user_jlpt_exams', N'focus_violations') IS NULL
+                    ALTER TABLE dbo.user_jlpt_exams ADD focus_violations INT NOT NULL CONSTRAINT DF_jlpt_focus_violations DEFAULT 0;
+                IF COL_LENGTH(N'dbo.user_jlpt_exams', N'focus_away_seconds') IS NULL
+                    ALTER TABLE dbo.user_jlpt_exams ADD focus_away_seconds INT NOT NULL CONSTRAINT DF_jlpt_focus_away DEFAULT 0;
+                IF COL_LENGTH(N'dbo.user_jlpt_exams', N'review_json') IS NULL
+                    ALTER TABLE dbo.user_jlpt_exams ADD review_json NVARCHAR(MAX) NOT NULL CONSTRAINT DF_jlpt_review_json DEFAULT N'';
+
+                IF OBJECT_ID(N'dbo.user_jlpt_sessions', N'U') IS NULL
+                CREATE TABLE dbo.user_jlpt_sessions (
+                    exam_id NVARCHAR(64) NOT NULL PRIMARY KEY,
+                    profile_id NVARCHAR(64) NOT NULL,
+                    level NVARCHAR(8) NOT NULL,
+                    mode NVARCHAR(16) NOT NULL,
+                    focus_section NVARCHAR(24) NOT NULL DEFAULT N'',
+                    strict_mode BIT NOT NULL DEFAULT 0,
+                    paper_json NVARCHAR(MAX) NOT NULL,
+                    created_at_utc DATETIME2 NOT NULL DEFAULT SYSUTCDATETIME(),
+                    expires_at_utc DATETIME2 NOT NULL
+                );
+                """;
+            cmd.ExecuteNonQuery();
+            _authSqlServerReady = true;
+        }
+    }
+
+    private void EnsureUserSqliteSchema(SqliteConnection con)
+    {
+        if (_userSqliteReady) return;
+        lock (_userSchemaLock)
+        {
+            if (_userSqliteReady) return;
+            using var cmd = con.CreateCommand();
+            cmd.CommandText = """
+                PRAGMA journal_mode = WAL;
+
+                CREATE TABLE IF NOT EXISTS users (
+                    id TEXT PRIMARY KEY,
+                    username TEXT NOT NULL,
+                    username_norm TEXT NOT NULL UNIQUE,
+                    display_name TEXT NOT NULL,
+                    password_hash TEXT NOT NULL,
+                    role TEXT NOT NULL DEFAULT 'user',
+                    is_disabled INTEGER NOT NULL DEFAULT 0,
+                    last_login_at_utc TEXT,
+                    created_at_utc TEXT NOT NULL
+                );
+
+                CREATE TABLE IF NOT EXISTS user_sessions (
+                    token_hash TEXT PRIMARY KEY,
+                    user_id TEXT NOT NULL,
+                    created_at_utc TEXT NOT NULL,
+                    expires_at_utc TEXT NOT NULL
+                );
+
+                CREATE TABLE IF NOT EXISTS user_documents (
+                    profile_id TEXT NOT NULL,
+                    document_key TEXT NOT NULL,
+                    payload_json TEXT NOT NULL,
+                    updated_at_utc TEXT NOT NULL,
+                    PRIMARY KEY (profile_id, document_key)
+                );
+
+                CREATE TABLE IF NOT EXISTS user_weakness_items (
+                    profile_id TEXT NOT NULL,
+                    item_key TEXT NOT NULL,
+                    topic TEXT NOT NULL,
+                    item_id TEXT NOT NULL,
+                    prompt TEXT NOT NULL,
+                    hint TEXT NOT NULL,
+                    answer TEXT NOT NULL,
+                    level TEXT NOT NULL,
+                    correct_count INTEGER NOT NULL,
+                    wrong_count INTEGER NOT NULL,
+                    consecutive_wrongs INTEGER NOT NULL,
+                    last_seen_at_utc TEXT NOT NULL,
+                    last_wrong_at_utc TEXT,
+                    PRIMARY KEY (profile_id, item_key)
+                );
+
+                CREATE TABLE IF NOT EXISTS user_quiz_attempts (
+                    id TEXT PRIMARY KEY,
+                    profile_id TEXT NOT NULL,
+                    level TEXT NOT NULL,
+                    started_at_utc TEXT NOT NULL,
+                    completed_at_utc TEXT NOT NULL,
+                    correct INTEGER NOT NULL,
+                    total INTEGER NOT NULL
+                );
+
+                CREATE TABLE IF NOT EXISTS admin_audit_logs (
+                    id INTEGER PRIMARY KEY AUTOINCREMENT,
+                    admin_username TEXT NOT NULL,
+                    action TEXT NOT NULL,
+                    target TEXT NOT NULL,
+                    detail TEXT NOT NULL,
+                    created_at_utc TEXT NOT NULL
+                );
+
+                CREATE TABLE IF NOT EXISTS user_jlpt_exams (
+                    id TEXT PRIMARY KEY,
+                    profile_id TEXT NOT NULL,
+                    level TEXT NOT NULL,
+                    mode TEXT NOT NULL DEFAULT 'standard',
+                    total_score INTEGER NOT NULL,
+                    max_score INTEGER NOT NULL DEFAULT 180,
+                    pass_score INTEGER NOT NULL,
+                    passed INTEGER NOT NULL,
+                    correct_count INTEGER NOT NULL,
+                    total_questions INTEGER NOT NULL,
+                    duration_seconds INTEGER NOT NULL DEFAULT 0,
+                    sections_json TEXT NOT NULL,
+                    completed_at_utc TEXT NOT NULL,
+                    focus_section TEXT NOT NULL DEFAULT '',
+                    strict_mode INTEGER NOT NULL DEFAULT 0,
+                    focus_violations INTEGER NOT NULL DEFAULT 0,
+                    focus_away_seconds INTEGER NOT NULL DEFAULT 0,
+                    review_json TEXT NOT NULL DEFAULT ''
+                );
+
+                CREATE TABLE IF NOT EXISTS user_jlpt_sessions (
+                    exam_id TEXT PRIMARY KEY,
+                    profile_id TEXT NOT NULL,
+                    level TEXT NOT NULL,
+                    mode TEXT NOT NULL,
+                    focus_section TEXT NOT NULL DEFAULT '',
+                    strict_mode INTEGER NOT NULL DEFAULT 0,
+                    paper_json TEXT NOT NULL,
+                    created_at_utc TEXT NOT NULL,
+                    expires_at_utc TEXT NOT NULL
+                );
+                """;
+            cmd.ExecuteNonQuery();
+            EnsureSqliteColumn(con, "users", "role", "TEXT NOT NULL DEFAULT 'user'");
+            EnsureSqliteColumn(con, "users", "is_disabled", "INTEGER NOT NULL DEFAULT 0");
+            EnsureSqliteColumn(con, "users", "last_login_at_utc", "TEXT");
+            EnsureSqliteColumn(con, "user_jlpt_exams", "focus_section", "TEXT NOT NULL DEFAULT ''");
+            EnsureSqliteColumn(con, "user_jlpt_exams", "strict_mode", "INTEGER NOT NULL DEFAULT 0");
+            EnsureSqliteColumn(con, "user_jlpt_exams", "focus_violations", "INTEGER NOT NULL DEFAULT 0");
+            EnsureSqliteColumn(con, "user_jlpt_exams", "focus_away_seconds", "INTEGER NOT NULL DEFAULT 0");
+            EnsureSqliteColumn(con, "user_jlpt_exams", "review_json", "TEXT NOT NULL DEFAULT ''");
+            _userSqliteReady = true;
+        }
+    }
+
+    private static void EnsureSqliteColumn(SqliteConnection con, string table, string col, string definition)
+    {
+        var exists = false;
+        using (var info = con.CreateCommand())
+        {
+            info.CommandText = $"PRAGMA table_info({table})";
+            using var r = info.ExecuteReader();
+            while (r.Read())
+                if (string.Equals(r.GetString(1), col, StringComparison.OrdinalIgnoreCase)) { exists = true; break; }
+        }
+        if (exists) return;
+        using var alter = con.CreateCommand();
+        alter.CommandText = $"ALTER TABLE {table} ADD COLUMN {col} {definition}";
+        alter.ExecuteNonQuery();
+    }
+
+    public void InvalidateProfileCache(string profileId)
+    {
+        var prefix = profileId + "\0";
+        foreach (var k in _userDocsCache.Keys)
+            if (k.StartsWith(prefix, StringComparison.Ordinal))
+                _userDocsCache.TryRemove(k, out _);
     }
 
     public DbConnection OpenCore()
@@ -275,9 +557,12 @@ public sealed class NihongoDatabase
         SaveUserDocumentJson(docKey, payload);
     }
 
-    public string? ReadUserDocumentJson(string docKey)
+    public string? ReadUserDocumentJson(string docKey) => ReadUserDocumentJsonForProfile(ProfileId, docKey);
+
+    public string? ReadUserDocumentJsonForProfile(string profileId, string docKey)
     {
-        if (_userDocsCache.TryGetValue(docKey, out var cached)) return cached;
+        var cacheKey = $"{profileId}\0{docKey}";
+        if (_userDocsCache.TryGetValue(cacheKey, out var cached)) return cached;
         string? loaded = null;
         if (_useSqlServer)
         {
@@ -286,27 +571,45 @@ public sealed class NihongoDatabase
                 using var con = OpenSqlServer();
                 using var cmd = con.CreateCommand();
                 cmd.CommandText = "SELECT payload_json FROM dbo.user_documents WHERE profile_id = @p AND document_key = @k";
-                cmd.Parameters.AddWithValue("@p", _profileId);
+                cmd.Parameters.AddWithValue("@p", profileId);
                 cmd.Parameters.AddWithValue("@k", docKey);
                 if (cmd.ExecuteScalar() is string s) loaded = s;
             }
             catch { }
         }
-        if (loaded is null)
+        else
+        {
+            try
+            {
+                using var con = OpenUserSqlite();
+                using var cmd = con.CreateCommand();
+                cmd.CommandText = "SELECT payload_json FROM user_documents WHERE profile_id = @p AND document_key = @k";
+                cmd.Parameters.AddWithValue("@p", profileId);
+                cmd.Parameters.AddWithValue("@k", docKey);
+                if (cmd.ExecuteScalar() is string s) loaded = s;
+            }
+            catch { }
+        }
+
+        if (loaded is null && string.Equals(profileId, _profileId, StringComparison.Ordinal))
         {
             var local = Path.Combine(_userDataDir, docKey + ".json");
             if (File.Exists(local)) loaded = File.ReadAllText(local);
         }
-        _userDocsCache[docKey] = loaded;
+        _userDocsCache[cacheKey] = loaded;
         return loaded;
     }
 
-    public void SaveUserDocumentJson(string docKey, string payload)
+    public void SaveUserDocumentJson(string docKey, string payload) => SaveUserDocumentJsonForProfile(ProfileId, docKey, payload);
+
+    public void SaveUserDocumentJsonForProfile(string profileId, string docKey, string payload)
     {
-        _userDocsCache[docKey] = payload;
+        var cacheKey = $"{profileId}\0{docKey}";
+        _userDocsCache[cacheKey] = payload;
         if (_useSqlServer)
         {
             using var con = OpenSqlServer();
+            EnsureAuthSqlServerSchema(con);
             using var cmd = con.CreateCommand();
             cmd.CommandText = """
                 MERGE dbo.user_documents AS t
@@ -315,14 +618,27 @@ public sealed class NihongoDatabase
                 WHEN MATCHED THEN UPDATE SET payload_json = @json, updated_at_utc = SYSUTCDATETIME()
                 WHEN NOT MATCHED THEN INSERT (profile_id, document_key, payload_json, updated_at_utc) VALUES (@p, @k, @json, SYSUTCDATETIME());
                 """;
-            cmd.Parameters.AddWithValue("@p", _profileId);
+            cmd.Parameters.AddWithValue("@p", profileId);
             cmd.Parameters.AddWithValue("@k", docKey);
             cmd.Parameters.AddWithValue("@json", payload);
             cmd.ExecuteNonQuery();
             return;
         }
-        Directory.CreateDirectory(_userDataDir);
-        File.WriteAllText(Path.Combine(_userDataDir, docKey + ".json"), payload);
+
+        using (var con = OpenUserSqlite())
+        {
+            using var cmd = con.CreateCommand();
+            cmd.CommandText = """
+                INSERT INTO user_documents (profile_id, document_key, payload_json, updated_at_utc)
+                VALUES (@p, @k, @json, @ts)
+                ON CONFLICT(profile_id, document_key) DO UPDATE SET payload_json = excluded.payload_json, updated_at_utc = excluded.updated_at_utc;
+                """;
+            cmd.Parameters.AddWithValue("@p", profileId);
+            cmd.Parameters.AddWithValue("@k", docKey);
+            cmd.Parameters.AddWithValue("@json", payload);
+            cmd.Parameters.AddWithValue("@ts", DateTimeOffset.UtcNow.ToString("O"));
+            cmd.ExecuteNonQuery();
+        }
     }
 
     // Shared static helpers

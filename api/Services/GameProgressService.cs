@@ -86,67 +86,137 @@ public sealed class GameProgressService(NihongoDatabase db, CatalogService catal
 
     public void RecordWeakness(RecordWeaknessRequest req)
     {
-        if (!db.IsSqlServer || string.IsNullOrWhiteSpace(req.ItemId) || string.IsNullOrWhiteSpace(req.Prompt)) return;
+        if (string.IsNullOrWhiteSpace(req.ItemId) || string.IsNullOrWhiteSpace(req.Prompt)) return;
         var topic = req.Topic.Trim().ToLowerInvariant();
         var itemKey = $"{topic}:{req.ItemId}";
-        using var con = db.OpenSqlServer();
-        using var cmd = con.CreateCommand();
-        cmd.CommandText = """
-            MERGE dbo.user_weakness_items AS t
-            USING (SELECT @p AS profile_id, @k AS item_key) AS s
-            ON t.profile_id = s.profile_id AND t.item_key = s.item_key
-            WHEN MATCHED THEN UPDATE SET
-                prompt = @prompt, hint = @hint, answer = @answer, level = @level,
-                correct_count = t.correct_count + @cInc,
-                wrong_count = t.wrong_count + @wInc,
-                consecutive_wrongs = CASE WHEN @cInc = 1 THEN 0 ELSE t.consecutive_wrongs + 1 END,
-                last_seen_at_utc = SYSUTCDATETIME(),
-                last_wrong_at_utc = CASE WHEN @wInc = 1 THEN SYSUTCDATETIME() ELSE t.last_wrong_at_utc END
-            WHEN NOT MATCHED THEN INSERT
-                (profile_id, item_key, topic, item_id, prompt, hint, answer, level,
-                 correct_count, wrong_count, consecutive_wrongs, last_seen_at_utc, last_wrong_at_utc)
-            VALUES (@p, @k, @topic, @itemId, @prompt, @hint, @answer, @level,
-                    @cInc, @wInc, @wInc, SYSUTCDATETIME(), CASE WHEN @wInc = 1 THEN SYSUTCDATETIME() ELSE NULL END);
-            """;
-        cmd.Parameters.AddWithValue("@p", db.ProfileId);
-        cmd.Parameters.AddWithValue("@k", itemKey);
-        cmd.Parameters.AddWithValue("@topic", topic);
-        cmd.Parameters.AddWithValue("@itemId", req.ItemId);
-        cmd.Parameters.AddWithValue("@prompt", req.Prompt);
-        cmd.Parameters.AddWithValue("@hint", req.Hint ?? "");
-        cmd.Parameters.AddWithValue("@answer", req.Answer ?? "");
-        cmd.Parameters.AddWithValue("@level", req.Level ?? "");
-        cmd.Parameters.AddWithValue("@cInc", req.IsCorrect ? 1 : 0);
-        cmd.Parameters.AddWithValue("@wInc", req.IsCorrect ? 0 : 1);
-        cmd.ExecuteNonQuery();
+        if (db.IsSqlServer)
+        {
+            using var con = db.OpenSqlServer();
+            using var cmd = con.CreateCommand();
+            cmd.CommandText = """
+                MERGE dbo.user_weakness_items AS t
+                USING (SELECT @p AS profile_id, @k AS item_key) AS s
+                ON t.profile_id = s.profile_id AND t.item_key = s.item_key
+                WHEN MATCHED THEN UPDATE SET
+                    prompt = @prompt, hint = @hint, answer = @answer, level = @level,
+                    correct_count = t.correct_count + @cInc,
+                    wrong_count = t.wrong_count + @wInc,
+                    consecutive_wrongs = CASE WHEN @cInc = 1 THEN 0 ELSE t.consecutive_wrongs + 1 END,
+                    last_seen_at_utc = SYSUTCDATETIME(),
+                    last_wrong_at_utc = CASE WHEN @wInc = 1 THEN SYSUTCDATETIME() ELSE t.last_wrong_at_utc END
+                WHEN NOT MATCHED THEN INSERT
+                    (profile_id, item_key, topic, item_id, prompt, hint, answer, level,
+                     correct_count, wrong_count, consecutive_wrongs, last_seen_at_utc, last_wrong_at_utc)
+                VALUES (@p, @k, @topic, @itemId, @prompt, @hint, @answer, @level,
+                        @cInc, @wInc, @wInc, SYSUTCDATETIME(), CASE WHEN @wInc = 1 THEN SYSUTCDATETIME() ELSE NULL END);
+                """;
+            cmd.Parameters.AddWithValue("@p", db.ProfileId);
+            cmd.Parameters.AddWithValue("@k", itemKey);
+            cmd.Parameters.AddWithValue("@topic", topic);
+            cmd.Parameters.AddWithValue("@itemId", req.ItemId);
+            cmd.Parameters.AddWithValue("@prompt", req.Prompt);
+            cmd.Parameters.AddWithValue("@hint", req.Hint ?? "");
+            cmd.Parameters.AddWithValue("@answer", req.Answer ?? "");
+            cmd.Parameters.AddWithValue("@level", req.Level ?? "");
+            cmd.Parameters.AddWithValue("@cInc", req.IsCorrect ? 1 : 0);
+            cmd.Parameters.AddWithValue("@wInc", req.IsCorrect ? 0 : 1);
+            cmd.ExecuteNonQuery();
+            return;
+        }
+
+        using (var con = db.OpenUserSqlite())
+        {
+            var now = DateTimeOffset.UtcNow.ToString("O");
+            using var cmd = con.CreateCommand();
+            cmd.CommandText = """
+                INSERT INTO user_weakness_items
+                    (profile_id, item_key, topic, item_id, prompt, hint, answer, level,
+                     correct_count, wrong_count, consecutive_wrongs, last_seen_at_utc, last_wrong_at_utc)
+                VALUES (@p, @k, @topic, @itemId, @prompt, @hint, @answer, @level,
+                        @cInc, @wInc, @wInc, @now, CASE WHEN @wInc = 1 THEN @now ELSE NULL END)
+                ON CONFLICT(profile_id, item_key) DO UPDATE SET
+                    prompt = excluded.prompt, hint = excluded.hint, answer = excluded.answer, level = excluded.level,
+                    correct_count = user_weakness_items.correct_count + @cInc,
+                    wrong_count = user_weakness_items.wrong_count + @wInc,
+                    consecutive_wrongs = CASE WHEN @cInc = 1 THEN 0 ELSE user_weakness_items.consecutive_wrongs + 1 END,
+                    last_seen_at_utc = @now,
+                    last_wrong_at_utc = CASE WHEN @wInc = 1 THEN @now ELSE user_weakness_items.last_wrong_at_utc END;
+                """;
+            cmd.Parameters.AddWithValue("@p", db.ProfileId);
+            cmd.Parameters.AddWithValue("@k", itemKey);
+            cmd.Parameters.AddWithValue("@topic", topic);
+            cmd.Parameters.AddWithValue("@itemId", req.ItemId);
+            cmd.Parameters.AddWithValue("@prompt", req.Prompt);
+            cmd.Parameters.AddWithValue("@hint", req.Hint ?? "");
+            cmd.Parameters.AddWithValue("@answer", req.Answer ?? "");
+            cmd.Parameters.AddWithValue("@level", req.Level ?? "");
+            cmd.Parameters.AddWithValue("@cInc", req.IsCorrect ? 1 : 0);
+            cmd.Parameters.AddWithValue("@wInc", req.IsCorrect ? 0 : 1);
+            cmd.Parameters.AddWithValue("@now", now);
+            cmd.ExecuteNonQuery();
+        }
     }
 
     public void DismissWeakness(string itemKey)
     {
-        if (!db.IsSqlServer || string.IsNullOrWhiteSpace(itemKey)) return;
-        using var con = db.OpenSqlServer();
-        using var cmd = con.CreateCommand();
-        cmd.CommandText = "DELETE FROM dbo.user_weakness_items WHERE profile_id = @p AND item_key = @k";
-        cmd.Parameters.AddWithValue("@p", db.ProfileId);
-        cmd.Parameters.AddWithValue("@k", itemKey);
-        cmd.ExecuteNonQuery();
+        if (string.IsNullOrWhiteSpace(itemKey)) return;
+        if (db.IsSqlServer)
+        {
+            using var con = db.OpenSqlServer();
+            using var cmd = con.CreateCommand();
+            cmd.CommandText = "DELETE FROM dbo.user_weakness_items WHERE profile_id = @p AND item_key = @k";
+            cmd.Parameters.AddWithValue("@p", db.ProfileId);
+            cmd.Parameters.AddWithValue("@k", itemKey);
+            cmd.ExecuteNonQuery();
+            return;
+        }
+        using (var con = db.OpenUserSqlite())
+        {
+            using var cmd = con.CreateCommand();
+            cmd.CommandText = "DELETE FROM user_weakness_items WHERE profile_id = @p AND item_key = @k";
+            cmd.Parameters.AddWithValue("@p", db.ProfileId);
+            cmd.Parameters.AddWithValue("@k", itemKey);
+            cmd.ExecuteNonQuery();
+        }
     }
 
     public void RecordQuizAttempt(RecordQuizAttemptRequest req)
     {
-        if (!db.IsSqlServer) return;
-        using var con = db.OpenSqlServer();
-        using var cmd = con.CreateCommand();
-        cmd.CommandText = """
-            INSERT INTO dbo.user_quiz_attempts (id, profile_id, level, started_at_utc, completed_at_utc, correct, total)
-            VALUES (@id, @p, @lv, SYSUTCDATETIME(), SYSUTCDATETIME(), @c, @t)
-            """;
-        cmd.Parameters.AddWithValue("@id", Guid.NewGuid());
-        cmd.Parameters.AddWithValue("@p", db.ProfileId);
-        cmd.Parameters.AddWithValue("@lv", NihongoDatabase.NormalizeLevel(req.Level) ?? "N5");
-        cmd.Parameters.AddWithValue("@c", Math.Clamp(req.Correct, 0, Math.Max(1, req.Total)));
-        cmd.Parameters.AddWithValue("@t", Math.Max(1, req.Total));
-        cmd.ExecuteNonQuery();
+        var lv = NihongoDatabase.NormalizeLevel(req.Level) ?? "N5";
+        var c = Math.Clamp(req.Correct, 0, Math.Max(1, req.Total));
+        var t = Math.Max(1, req.Total);
+        if (db.IsSqlServer)
+        {
+            using var con = db.OpenSqlServer();
+            using var cmd = con.CreateCommand();
+            cmd.CommandText = """
+                INSERT INTO dbo.user_quiz_attempts (id, profile_id, level, started_at_utc, completed_at_utc, correct, total)
+                VALUES (@id, @p, @lv, SYSUTCDATETIME(), SYSUTCDATETIME(), @c, @t)
+                """;
+            cmd.Parameters.AddWithValue("@id", Guid.NewGuid());
+            cmd.Parameters.AddWithValue("@p", db.ProfileId);
+            cmd.Parameters.AddWithValue("@lv", lv);
+            cmd.Parameters.AddWithValue("@c", c);
+            cmd.Parameters.AddWithValue("@t", t);
+            cmd.ExecuteNonQuery();
+            return;
+        }
+        using (var con = db.OpenUserSqlite())
+        {
+            var now = DateTimeOffset.UtcNow.ToString("O");
+            using var cmd = con.CreateCommand();
+            cmd.CommandText = """
+                INSERT INTO user_quiz_attempts (id, profile_id, level, started_at_utc, completed_at_utc, correct, total)
+                VALUES (@id, @p, @lv, @now, @now, @c, @t)
+                """;
+            cmd.Parameters.AddWithValue("@id", Guid.NewGuid().ToString("N"));
+            cmd.Parameters.AddWithValue("@p", db.ProfileId);
+            cmd.Parameters.AddWithValue("@lv", lv);
+            cmd.Parameters.AddWithValue("@now", now);
+            cmd.Parameters.AddWithValue("@c", c);
+            cmd.Parameters.AddWithValue("@t", t);
+            cmd.ExecuteNonQuery();
+        }
     }
 
     public ProgressResponse GetProgress()
@@ -186,18 +256,35 @@ public sealed class GameProgressService(NihongoDatabase db, CatalogService catal
             {
                 while (r.Read())
                 {
-                    weakTracked++;
-                    int c = r.GetInt32(7), w = r.GetInt32(8), consec = r.GetInt32(9);
-                    weakTotalCorrect += c;
-                    weakTotalAttempts += c + w;
-                    if (w <= 0 || (consec == 0 && (double)c / (c + w) >= 0.80)) continue;
-                    var acc = (int)Math.Round(100.0 * c / (c + w));
-                    var sev = consec >= 2 || acc < 40 ? "Rất yếu" : acc < 65 ? "Hay nhầm" : "Cần củng cố";
-                    var topic = r.GetString(1);
-                    var lv = r.GetString(6);
-                    var topicLabel = topic switch { "kanji" => "Kanji", "kana" => "Bảng chữ cái", _ => "Từ vựng" };
-                    if (topic != "kana" && lv.Length > 0) topicLabel += " · " + lv;
-                    weakItems.Add(new(r.GetString(0), topic, r.GetString(2), r.GetString(3), r.GetString(4), r.GetString(5), lv, c, w, acc, sev, topicLabel));
+                    AppendWeakItem(r.GetString(0), r.GetString(1), r.GetString(2), r.GetString(3), r.GetString(4), r.GetString(5), r.GetString(6),
+                        r.GetInt32(7), r.GetInt32(8), r.GetInt32(9), weakItems, ref weakTracked, ref weakTotalCorrect, ref weakTotalAttempts);
+                }
+            }
+        }
+        else
+        {
+            using var con = db.OpenUserSqlite();
+            using (var cmd = con.CreateCommand())
+            {
+                cmd.CommandText = "SELECT COUNT(*), COALESCE(SUM(correct),0), COALESCE(SUM(total),0) FROM user_quiz_attempts WHERE profile_id = @p";
+                cmd.Parameters.AddWithValue("@p", db.ProfileId);
+                using var r = cmd.ExecuteReader();
+                if (r.Read()) { quizCount = Convert.ToInt32(r.GetValue(0)); quizCorrect = Convert.ToInt32(r.GetValue(1)); quizTotal = Convert.ToInt32(r.GetValue(2)); }
+            }
+            using (var cmd = con.CreateCommand())
+            {
+                cmd.CommandText = """
+                    SELECT item_key, topic, item_id, prompt, hint, answer, level, correct_count, wrong_count, consecutive_wrongs
+                    FROM user_weakness_items
+                    WHERE profile_id = @p
+                    ORDER BY (consecutive_wrongs * 2.4 + wrong_count * 1.2) DESC, wrong_count DESC
+                    """;
+                cmd.Parameters.AddWithValue("@p", db.ProfileId);
+                using var r = cmd.ExecuteReader();
+                while (r.Read())
+                {
+                    AppendWeakItem(r.GetString(0), r.GetString(1), r.GetString(2), r.GetString(3), r.GetString(4), r.GetString(5), r.GetString(6),
+                        r.GetInt32(7), r.GetInt32(8), r.GetInt32(9), weakItems, ref weakTracked, ref weakTotalCorrect, ref weakTotalAttempts);
                 }
             }
         }
@@ -281,28 +368,66 @@ public sealed class GameProgressService(NihongoDatabase db, CatalogService catal
         return new($"{script}:{ch}", ch, script, romaji, "", inputs, romaji);
     }
 
+    private static void AppendWeakItem(
+        string key, string topic, string itemId, string prompt, string hint, string answer, string lv,
+        int c, int w, int consec,
+        List<WeakItemResponse> weakItems, ref int weakTracked, ref int weakTotalCorrect, ref int weakTotalAttempts)
+    {
+        weakTracked++;
+        weakTotalCorrect += c;
+        weakTotalAttempts += c + w;
+        if (w <= 0 || (consec == 0 && (double)c / (c + w) >= 0.80)) return;
+        var acc = (int)Math.Round(100.0 * c / (c + w));
+        var sev = consec >= 2 || acc < 40 ? "Rất yếu" : acc < 65 ? "Hay nhầm" : "Cần củng cố";
+        var topicLabel = topic switch { "kanji" => "Kanji", "kana" => "Bảng chữ cái", _ => "Từ vựng" };
+        if (topic != "kana" && lv.Length > 0) topicLabel += " · " + lv;
+        weakItems.Add(new(key, topic, itemId, prompt, hint, answer, lv, c, w, acc, sev, topicLabel));
+    }
+
     private Dictionary<string, double> LoadWeaknessWeights(string topic, string? level)
     {
         var map = new Dictionary<string, double>(StringComparer.Ordinal);
-        if (!db.IsSqlServer) return map;
         try
         {
-            using var con = db.OpenSqlServer();
-            using var cmd = con.CreateCommand();
-            cmd.CommandText = """
-                SELECT item_id, correct_count, wrong_count, consecutive_wrongs
-                FROM dbo.user_weakness_items
-                WHERE profile_id = @p AND topic = @t AND (@lv IS NULL OR level = '' OR level = @lv)
-                """;
-            cmd.Parameters.AddWithValue("@p", db.ProfileId);
-            cmd.Parameters.AddWithValue("@t", topic);
-            cmd.Parameters.AddWithValue("@lv", (object?)level ?? DBNull.Value);
-            using var r = cmd.ExecuteReader();
-            while (r.Read())
+            if (db.IsSqlServer)
             {
-                int c = r.GetInt32(1), w = r.GetInt32(2), consec = r.GetInt32(3);
-                double weight = w == 0 ? (c >= 3 ? 0.35 : 0.7) : 1.5 + ((w + 0.75) / (c + w + 1.5)) * 6.0 + consec * 2.4 + Math.Min(w, 10) * 0.55;
-                map[r.GetString(0)] = weight;
+                using var con = db.OpenSqlServer();
+                using var cmd = con.CreateCommand();
+                cmd.CommandText = """
+                    SELECT item_id, correct_count, wrong_count, consecutive_wrongs
+                    FROM dbo.user_weakness_items
+                    WHERE profile_id = @p AND topic = @t AND (@lv IS NULL OR level = '' OR level = @lv)
+                    """;
+                cmd.Parameters.AddWithValue("@p", db.ProfileId);
+                cmd.Parameters.AddWithValue("@t", topic);
+                cmd.Parameters.AddWithValue("@lv", (object?)level ?? DBNull.Value);
+                using var r = cmd.ExecuteReader();
+                while (r.Read())
+                {
+                    int c = r.GetInt32(1), w = r.GetInt32(2), consec = r.GetInt32(3);
+                    double weight = w == 0 ? (c >= 3 ? 0.35 : 0.7) : 1.5 + ((w + 0.75) / (c + w + 1.5)) * 6.0 + consec * 2.4 + Math.Min(w, 10) * 0.55;
+                    map[r.GetString(0)] = weight;
+                }
+            }
+            else
+            {
+                using var con = db.OpenUserSqlite();
+                using var cmd = con.CreateCommand();
+                cmd.CommandText = """
+                    SELECT item_id, correct_count, wrong_count, consecutive_wrongs
+                    FROM user_weakness_items
+                    WHERE profile_id = @p AND topic = @t AND (@lv IS NULL OR level = '' OR level = @lv)
+                    """;
+                cmd.Parameters.AddWithValue("@p", db.ProfileId);
+                cmd.Parameters.AddWithValue("@t", topic);
+                cmd.Parameters.AddWithValue("@lv", (object?)level ?? DBNull.Value);
+                using var r = cmd.ExecuteReader();
+                while (r.Read())
+                {
+                    int c = r.GetInt32(1), w = r.GetInt32(2), consec = r.GetInt32(3);
+                    double weight = w == 0 ? (c >= 3 ? 0.35 : 0.7) : 1.5 + ((w + 0.75) / (c + w + 1.5)) * 6.0 + consec * 2.4 + Math.Min(w, 10) * 0.55;
+                    map[r.GetString(0)] = weight;
+                }
             }
         }
         catch { }

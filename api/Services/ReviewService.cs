@@ -52,6 +52,43 @@ public sealed class ReviewService(NihongoDatabase db, CatalogService catalog, Ga
         return GetReviewDeck();
     }
 
+    public AddReviewItemsResponse AddReviewItems(AddReviewItemsRequest req)
+    {
+        var deck = LoadReviewDeck();
+        var existingIds = deck.Cards.Select(c => c.Id).ToHashSet(StringComparer.Ordinal);
+        var now = DateTimeOffset.UtcNow;
+        var added = 0;
+        var existed = 0;
+
+        if (req.Items is not null)
+        {
+            foreach (var item in req.Items.Take(50))
+            {
+                if (string.IsNullOrWhiteSpace(item.Word) || string.IsNullOrWhiteSpace(item.MeaningVi))
+                    continue;
+                var kind = (item.Kind ?? "vocabulary").Trim().ToLowerInvariant();
+                if (kind is not ("vocabulary" or "kanji" or "grammar"))
+                    kind = "vocabulary";
+                var prefix = kind == "kanji" ? "kanji" : kind == "grammar" ? "grammar" : "vocab";
+                var keyPart = !string.IsNullOrWhiteSpace(item.ItemId) ? item.ItemId.Trim() : item.Word.Trim();
+                var id = $"{prefix}:{keyPart}";
+                if (!existingIds.Add(id))
+                {
+                    existed++;
+                    continue;
+                }
+                var level = NihongoDatabase.NormalizeLevel(item.Level) ?? "N5";
+                deck.Cards.Add(new(id, kind, item.Word.Trim(), (item.Reading ?? "").Trim(), item.MeaningVi.Trim(), level, 1.0, 5.0, 0, 0, now));
+                added++;
+            }
+        }
+
+        if (added > 0)
+            SaveReviewDeck(deck);
+
+        return new(added, existed, GetReviewDeck());
+    }
+
     public ReviewDeckResponse RateReviewCard(RateReviewRequest req)
     {
         var deck = LoadReviewDeck();

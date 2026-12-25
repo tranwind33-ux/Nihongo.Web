@@ -3,9 +3,53 @@ interface CacheEntry {
   expiresAt: number;
 }
 
+export const AUTH_TOKEN_STORAGE_KEY = "nihongo.auth.token";
+
 const MAX_CACHE_ENTRIES = 260;
 const responseCache = new Map<string, CacheEntry>();
 const inflightRequests = new Map<string, Promise<unknown>>();
+
+export function getAuthToken(): string | null {
+  try {
+    return typeof localStorage !== "undefined" ? localStorage.getItem(AUTH_TOKEN_STORAGE_KEY) : null;
+  } catch {
+    return null;
+  }
+}
+
+export function setAuthToken(token: string | null) {
+  try {
+    if (typeof localStorage === "undefined") return;
+    if (token) localStorage.setItem(AUTH_TOKEN_STORAGE_KEY, token);
+    else localStorage.removeItem(AUTH_TOKEN_STORAGE_KEY);
+  } catch {
+    // ignore storage errors
+  }
+}
+
+function buildHeaders(extra?: HeadersInit, hasJsonBody = false): Headers {
+  const headers = new Headers(extra);
+  if (hasJsonBody && !headers.has("Content-Type")) {
+    headers.set("Content-Type", "application/json");
+  }
+  const token = getAuthToken();
+  if (token && !headers.has("Authorization")) {
+    headers.set("Authorization", `Bearer ${token}`);
+  }
+  return headers;
+}
+
+async function extractErrorMessage(res: Response): Promise<string> {
+  try {
+    const data = (await res.json()) as { error?: string; detail?: string; title?: string };
+    if (data?.error) return data.error;
+    if (data?.detail) return data.detail;
+    if (data?.title) return data.title;
+  } catch {
+    // ignore non-JSON body
+  }
+  return `HTTP ${res.status}`;
+}
 
 function putCache(url: string, data: unknown, ttlMs: number) {
   if (responseCache.size >= MAX_CACHE_ENTRIES) {
@@ -28,8 +72,11 @@ export function invalidateCache(...prefixes: string[]) {
 }
 
 export async function getJson<T>(url: string, init?: RequestInit): Promise<T> {
-  const res = await fetch(url, init);
-  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const res = await fetch(url, {
+    ...init,
+    headers: buildHeaders(init?.headers, typeof init?.body === "string"),
+  });
+  if (!res.ok) throw new Error(await extractErrorMessage(res));
   return (await res.json()) as T;
 }
 
@@ -65,7 +112,6 @@ export async function getCachedJson<T>(url: string, ttlMs = 120_000, signal?: Ab
 export async function postJson<T>(url: string, body?: unknown): Promise<T> {
   return getJson<T>(url, {
     method: "POST",
-    headers: body !== undefined ? { "Content-Type": "application/json" } : undefined,
     body: body !== undefined ? JSON.stringify(body) : undefined,
   });
 }
@@ -73,22 +119,25 @@ export async function postJson<T>(url: string, body?: unknown): Promise<T> {
 export async function postVoid(url: string, body?: unknown): Promise<void> {
   const res = await fetch(url, {
     method: "POST",
-    headers: body !== undefined ? { "Content-Type": "application/json" } : undefined,
+    headers: buildHeaders(undefined, body !== undefined),
     body: body !== undefined ? JSON.stringify(body) : undefined,
   });
-  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  if (!res.ok) throw new Error(await extractErrorMessage(res));
 }
 
 export async function putVoid(url: string, body?: unknown): Promise<void> {
   const res = await fetch(url, {
     method: "PUT",
-    headers: body !== undefined ? { "Content-Type": "application/json" } : undefined,
+    headers: buildHeaders(undefined, body !== undefined),
     body: body !== undefined ? JSON.stringify(body) : undefined,
   });
-  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  if (!res.ok) throw new Error(await extractErrorMessage(res));
 }
 
 export async function deleteVoid(url: string): Promise<void> {
-  const res = await fetch(url, { method: "DELETE" });
-  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const res = await fetch(url, {
+    method: "DELETE",
+    headers: buildHeaders(),
+  });
+  if (!res.ok) throw new Error(await extractErrorMessage(res));
 }

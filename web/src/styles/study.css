@@ -250,19 +250,39 @@
 }
 
 .kanji-hero-strip {
-  display: flex;
-  gap: 18px;
-  align-items: flex-start;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-areas:
+    "stroke head"
+    "stroke meta"
+    "stroke mnemonic";
+  gap: 8px 18px;
+  align-items: start;
   padding-bottom: 14px;
   border-bottom: 1px solid var(--line);
-  flex-wrap: wrap;
 }
 
 .kanji-stroke-box {
+  grid-area: stroke;
   display: flex;
   flex-direction: column;
   align-items: center;
   flex-shrink: 0;
+}
+
+.kanji-hero-head {
+  grid-area: head;
+  min-width: 0;
+}
+
+.kanji-hero-meta {
+  grid-area: meta;
+  min-width: 0;
+}
+
+.kanji-hero-mnemonic {
+  grid-area: mnemonic;
+  margin-top: 2px;
 }
 
 .kanji-svg-frame {
@@ -384,9 +404,9 @@
 }
 
 .compound-example {
-  font-size: 12px;
-  color: var(--muted);
-  line-height: 1.7;
+  font-size: 12.5px;
+  color: var(--secondary);
+  line-height: 1.9;
   white-space: normal;
   word-break: break-word;
   display: block;
@@ -394,6 +414,28 @@
 
 .compound-example strong {
   color: var(--text);
+  font-weight: 700;
+}
+
+.ruby-sentence {
+  line-height: 1.9;
+}
+
+/* Prominent highlight for target vocabulary / compound / grammar inside example sentences (0px vertical shift) */
+.jp-highlight {
+  display: inline;
+  background: var(--accent-soft);
+  color: var(--accent-text);
+  font-weight: 800;
+  padding: 0 4px;
+  border-radius: 5px;
+  border-bottom: 1.5px solid var(--accent);
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.jp-highlight .jp-ruby rt {
+  color: var(--accent-text);
   font-weight: 700;
 }
 
@@ -416,7 +458,8 @@
   font-weight: 600;
   color: var(--muted);
   letter-spacing: 0;
-  line-height: 1.1;
+  line-height: 1.05;
+  white-space: nowrap;
   text-align: center;
   transition: opacity 0.14s ease;
 }
@@ -426,6 +469,11 @@
   opacity: 0;
   user-select: none;
   pointer-events: none;
+}
+
+.furigana-word {
+  display: inline;
+  line-height: 1.6;
 }
 
 .kanji-hover-card {
@@ -486,7 +534,7 @@
 }
 
 .kanji-list-pane {
-  max-height: calc(100vh - 140px);
+  max-height: calc(100vh - 172px);
   overflow-y: auto;
   overflow-x: hidden;
 }
@@ -1347,6 +1395,276 @@
   justify-content: flex-end;
   gap: 8px;
   flex-wrap: wrap;
+}
+
+.vocab-card-level {
+  font-size: 11px;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--info-soft);
+  color: var(--info);
+  letter-spacing: 0.03em;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+/* ==========================================================================
+   CLEAN MINIMAL GRAMMAR STUDIO (CALM HERO + FORMULA + SPACIOUS EXAMPLES)
+   ========================================================================== */
+.grammar-clean-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.grammar-clean-hero {
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.grammar-clean-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.grammar-clean-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.grammar-clean-pattern {
+  font-size: 27px;
+  font-weight: 800;
+  color: var(--accent-text);
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+}
+
+.grammar-clean-meaning {
+  font-size: 17.5px;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.4;
+}
+
+.grammar-clean-sub {
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+.grammar-clean-rules {
+  margin-top: 6px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.grammar-clean-kicker {
+  display: block;
+  font-size: 10.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+
+.grammar-clean-formula-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.grammar-clean-formula-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.grammar-clean-tok-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.grammar-clean-plus {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--muted);
+}
+
+.grammar-clean-tok {
+  padding: 3px 9px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: var(--page);
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.grammar-clean-tok.is-accent {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+
+.grammar-clean-note p {
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--secondary);
+}
+
+.grammar-clean-links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 2px;
+}
+
+.grammar-clean-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--page);
+  color: var(--secondary);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: border-color 0.14s ease, color 0.14s ease;
+}
+
+.grammar-clean-toggle:hover,
+.grammar-clean-toggle.is-open {
+  border-color: var(--accent);
+  color: var(--accent-text);
+}
+
+.grammar-clean-toggle svg {
+  transition: transform 0.16s ease;
+}
+
+.grammar-clean-toggle.is-open svg {
+  transform: rotate(180deg);
+}
+
+.grammar-clean-diagram {
+  padding: 12px;
+  border-radius: 12px;
+  background: var(--page);
+  border: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 10px;
+}
+
+.grammar-clean-clause {
+  padding: 9px 11px;
+  border-radius: 10px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  min-width: 0;
+}
+
+.grammar-clean-clause-text {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.75;
+}
+
+.grammar-clean-connector {
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  border: 1px solid var(--accent);
+  color: var(--accent-text);
+  font-size: 14px;
+  font-weight: 800;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.grammar-clean-ex-card {
+  padding: 13px 15px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.grammar-clean-ex-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+
+.grammar-clean-ex-jp {
+  font-size: 16.5px;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.9;
+}
+
+.grammar-clean-ex-vi {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--success);
+  margin-top: 4px;
+  line-height: 1.45;
+}
+
+.grammar-clean-ex-en {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+.grammar-clean-quiz {
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.grammar-clean-quiz-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.grammar-clean-quiz-feedback {
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+@media (max-width: 820px) {
+  .grammar-clean-diagram {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .grammar-clean-connector {
+    justify-self: start;
+  }
 }
 
 /* ==========================================================================

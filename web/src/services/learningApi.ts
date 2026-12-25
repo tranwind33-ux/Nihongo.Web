@@ -8,6 +8,21 @@ import type {
 } from "../types";
 import { getCachedJson, invalidateCache, postJson, postVoid } from "./http";
 
+export interface AddReviewCardItem {
+  kind: string;
+  itemId: string;
+  word: string;
+  reading: string;
+  meaningVi: string;
+  level: string;
+}
+
+export interface AddReviewItemsResponse {
+  addedCount: number;
+  alreadyExistedCount: number;
+  deck: ReviewDeckResponse;
+}
+
 const STATIC_TTL = 10 * 60_000;
 const COURSE_TTL = 2 * 60_000;
 const USER_TTL = 15_000;
@@ -25,6 +40,11 @@ export const learningApi = {
   review: () => getCachedJson<ReviewDeckResponse>("/api/review", USER_TTL),
   addReviewBatch: async (kind: string, level: string, count = 10) => {
     const res = await postJson<ReviewDeckResponse>("/api/review/add-batch", { kind, level, count });
+    invalidateCache("/api/review");
+    return res;
+  },
+  addReviewItems: async (items: AddReviewCardItem[]) => {
+    const res = await postJson<AddReviewItemsResponse>("/api/review/add-items", { items });
     invalidateCache("/api/review");
     return res;
   },
