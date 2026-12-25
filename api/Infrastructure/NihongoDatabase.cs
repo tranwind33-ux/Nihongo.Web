@@ -1,13 +1,34 @@
 using System.Collections.Concurrent;
+using System.Data;
 using System.Data.Common;
 using System.Globalization;
 using System.Text;
 using System.Text.Json;
 using Microsoft.Data.SqlClient;
 using Microsoft.Data.Sqlite;
+using Npgsql;
 using Nihongo.Api.Contracts;
 
 namespace Nihongo.Api.Infrastructure;
+
+public static class DbCommandExtensions
+{
+    public static void AddParam(this DbCommand cmd, string name, object? value)
+    {
+        var p = cmd.CreateParameter();
+        p.ParameterName = name;
+        if (value is null || value is DBNull)
+        {
+            p.Value = DBNull.Value;
+            p.DbType = DbType.String;
+        }
+        else
+        {
+            p.Value = value;
+        }
+        cmd.Parameters.Add(p);
+    }
+}
 
 public sealed record GrammarEnrichmentEntry(
     string ComplexityTier,
@@ -42,13 +63,16 @@ public sealed class NihongoDatabase
     private readonly object _lookupLock = new();
     private readonly object _userSchemaLock = new();
     private bool _userSqliteReady;
+    private bool _userPostgresReady;
     private bool _authSqlServerReady;
     private StaticLookupMaps? _lookups;
     private HealthResponse? _healthCache;
 
     private readonly string _connectionString;
+    private readonly string _postgresConnectionString;
     private readonly string _profileId;
     private readonly bool _useSqlServer;
+    private readonly bool _usePostgres;
     private readonly string _databaseName;
     private readonly string? _openJlptSqlite;
     private readonly string? _catalogSqlite;
@@ -56,6 +80,13 @@ public sealed class NihongoDatabase
 
     public NihongoDatabase(IConfiguration config)
     {
+        var pgEnv = Environment.GetEnvironmentVariable("NIHONGO_POSTGRES_CONNECTION")
+            ?? Environment.GetEnvironmentVariable("DATABASE_URL");
+        var rawPg = !string.IsNullOrWhiteSpace(pgEnv) && !pgEnv.Equals("off", StringComparison.OrdinalIgnoreCase)
+            ? pgEnv
+            : config["Database:PostgresConnectionString"] ?? "";
+        _postgresConnectionString = NormalizePostgresConnectionString(rawPg);
+
         var env = Environment.GetEnvironmentVariable("NIHONGO_SQLSERVER_CONNECTION");
         _connectionString = !string.IsNullOrWhiteSpace(env) && !env.Equals("off", StringComparison.OrdinalIgnoreCase)
             ? env
@@ -69,19 +100,26 @@ public sealed class NihongoDatabase
             ? customUserDir
             : Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Nihongo");
 
-        var wantSql = !string.Equals(env, "off", StringComparison.OrdinalIgnoreCase)
+        var pgDbName = "postgres";
+        _usePostgres = !string.IsNullOrWhiteSpace(_postgresConnectionString)
+            && !string.Equals(pgEnv, "off", StringComparison.OrdinalIgnoreCase)
+            && ProbePostgres(_postgresConnectionString, out pgDbName);
+
+        var wantSql = !_usePostgres
+            && !string.Equals(env, "off", StringComparison.OrdinalIgnoreCase)
             && string.Equals(config["Database:Provider"] ?? "SqlServer", "SqlServer", StringComparison.OrdinalIgnoreCase)
             && !string.IsNullOrWhiteSpace(_connectionString);
 
         var dbName = "NihongoDb";
         _useSqlServer = wantSql && ProbeSqlServer(_connectionString, out dbName);
-        _databaseName = _useSqlServer ? dbName : "catalog.sqlite";
+        _databaseName = _usePostgres ? pgDbName : _useSqlServer ? dbName : "nihongo_users.sqlite";
     }
 
     public bool IsSqlServer => _useSqlServer;
+    public bool IsPostgres => _usePostgres;
     public string DefaultProfileId => _profileId;
     public string ProfileId => RequestProfileId.Value ?? _profileId;
-    public string BackendName => _useSqlServer ? "SQL Server" : "SQLite ngoại tuyến";
+    public string BackendName => _usePostgres ? "Supabase PostgreSQL" : _useSqlServer ? "SQL Server" : "SQLite ngoại tuyến";
     public string DatabaseName => _databaseName;
     public string DataRoot { get; }
     public string UserDataDir => _userDataDir;
@@ -104,6 +142,17 @@ public sealed class NihongoDatabase
         con.Open();
         return con;
     }
+
+    public NpgsqlConnection OpenPostgres()
+    {
+        var con = new NpgsqlConnection(_postgresConnectionString);
+        con.Open();
+        EnsureUserPostgresSchema(con);
+        return con;
+    }
+
+    /// <summary>Opens the active user-data store (Supabase PostgreSQL when configured, otherwise local SQLite).</summary>
+    public DbConnection OpenUserDb() => _usePostgres ? OpenPostgres() : OpenUserSqlite();
 
     public SqliteConnection OpenUserSqlite()
     {
@@ -360,6 +409,161 @@ public sealed class NihongoDatabase
         alter.ExecuteNonQuery();
     }
 
+    private void EnsureUserPostgresSchema(NpgsqlConnection con)
+    {
+        if (_userPostgresReady) return;
+        lock (_userSchemaLock)
+        {
+            if (_userPostgresReady) return;
+            using var cmd = con.CreateCommand();
+            cmd.CommandText = """
+                CREATE TABLE IF NOT EXISTS public.users (
+                    id TEXT PRIMARY KEY,
+                    username TEXT NOT NULL,
+                    username_norm TEXT NOT NULL UNIQUE,
+                    display_name TEXT NOT NULL,
+                    password_hash TEXT NOT NULL,
+                    role TEXT NOT NULL DEFAULT 'user',
+                    is_disabled INTEGER NOT NULL DEFAULT 0,
+                    last_login_at_utc TEXT,
+                    created_at_utc TEXT NOT NULL
+                );
+                CREATE TABLE IF NOT EXISTS public.user_sessions (
+                    token_hash TEXT PRIMARY KEY,
+                    user_id TEXT NOT NULL REFERENCES public.users(id) ON DELETE CASCADE,
+                    created_at_utc TEXT NOT NULL,
+                    expires_at_utc TEXT NOT NULL
+                );
+                CREATE TABLE IF NOT EXISTS public.user_documents (
+                    profile_id TEXT NOT NULL,
+                    document_key TEXT NOT NULL,
+                    payload_json TEXT NOT NULL,
+                    updated_at_utc TEXT NOT NULL,
+                    PRIMARY KEY (profile_id, document_key)
+                );
+                CREATE TABLE IF NOT EXISTS public.user_weakness_items (
+                    profile_id TEXT NOT NULL,
+                    item_key TEXT NOT NULL,
+                    topic TEXT NOT NULL,
+                    item_id TEXT NOT NULL,
+                    prompt TEXT NOT NULL,
+                    hint TEXT NOT NULL,
+                    answer TEXT NOT NULL,
+                    level TEXT NOT NULL,
+                    correct_count INTEGER NOT NULL,
+                    wrong_count INTEGER NOT NULL,
+                    consecutive_wrongs INTEGER NOT NULL,
+                    last_seen_at_utc TEXT NOT NULL,
+                    last_wrong_at_utc TEXT,
+                    PRIMARY KEY (profile_id, item_key)
+                );
+                CREATE TABLE IF NOT EXISTS public.user_quiz_attempts (
+                    id TEXT PRIMARY KEY,
+                    profile_id TEXT NOT NULL,
+                    level TEXT NOT NULL,
+                    started_at_utc TEXT NOT NULL,
+                    completed_at_utc TEXT NOT NULL,
+                    correct INTEGER NOT NULL,
+                    total INTEGER NOT NULL
+                );
+                CREATE TABLE IF NOT EXISTS public.admin_audit_logs (
+                    id BIGSERIAL PRIMARY KEY,
+                    admin_username TEXT NOT NULL,
+                    action TEXT NOT NULL,
+                    target TEXT NOT NULL,
+                    detail TEXT NOT NULL,
+                    created_at_utc TEXT NOT NULL
+                );
+                CREATE TABLE IF NOT EXISTS public.user_jlpt_exams (
+                    id TEXT PRIMARY KEY,
+                    profile_id TEXT NOT NULL,
+                    level TEXT NOT NULL,
+                    mode TEXT NOT NULL DEFAULT 'standard',
+                    total_score INTEGER NOT NULL,
+                    max_score INTEGER NOT NULL DEFAULT 180,
+                    pass_score INTEGER NOT NULL,
+                    passed INTEGER NOT NULL,
+                    correct_count INTEGER NOT NULL,
+                    total_questions INTEGER NOT NULL,
+                    duration_seconds INTEGER NOT NULL DEFAULT 0,
+                    sections_json TEXT NOT NULL,
+                    completed_at_utc TEXT NOT NULL,
+                    focus_section TEXT NOT NULL DEFAULT '',
+                    strict_mode INTEGER NOT NULL DEFAULT 0,
+                    focus_violations INTEGER NOT NULL DEFAULT 0,
+                    focus_away_seconds INTEGER NOT NULL DEFAULT 0,
+                    review_json TEXT NOT NULL DEFAULT ''
+                );
+                CREATE TABLE IF NOT EXISTS public.user_jlpt_sessions (
+                    exam_id TEXT PRIMARY KEY,
+                    profile_id TEXT NOT NULL,
+                    level TEXT NOT NULL,
+                    mode TEXT NOT NULL,
+                    focus_section TEXT NOT NULL DEFAULT '',
+                    strict_mode INTEGER NOT NULL DEFAULT 0,
+                    paper_json TEXT NOT NULL,
+                    created_at_utc TEXT NOT NULL,
+                    expires_at_utc TEXT NOT NULL
+                );
+                """;
+            cmd.ExecuteNonQuery();
+            _userPostgresReady = true;
+        }
+    }
+
+    public static string NormalizePostgresConnectionString(string raw)
+    {
+        var trimmed = (raw ?? "").Trim();
+        if (trimmed.Length == 0) return "";
+        if (!trimmed.StartsWith("postgres://", StringComparison.OrdinalIgnoreCase) &&
+            !trimmed.StartsWith("postgresql://", StringComparison.OrdinalIgnoreCase))
+        {
+            return trimmed;
+        }
+
+        try
+        {
+            var uri = new Uri(trimmed);
+            var userInfo = uri.UserInfo.Split(':', 2);
+            var csb = new NpgsqlConnectionStringBuilder
+            {
+                Host = uri.Host,
+                Port = uri.Port > 0 ? uri.Port : 5432,
+                Database = uri.AbsolutePath.Trim('/'),
+                Username = userInfo.Length > 0 ? Uri.UnescapeDataString(userInfo[0]) : "",
+                Password = userInfo.Length > 1 ? Uri.UnescapeDataString(userInfo[1]) : "",
+                SslMode = SslMode.Require,
+                Timeout = 8,
+            };
+            if (string.IsNullOrWhiteSpace(csb.Database)) csb.Database = "postgres";
+            return csb.ConnectionString;
+        }
+        catch
+        {
+            return trimmed;
+        }
+    }
+
+    private static bool ProbePostgres(string connStr, out string dbName)
+    {
+        dbName = "postgres";
+        try
+        {
+            var csb = new NpgsqlConnectionStringBuilder(connStr);
+            if (csb.Timeout <= 0 || csb.Timeout > 8) csb.Timeout = 8;
+            using var con = new NpgsqlConnection(csb.ConnectionString);
+            con.Open();
+            using var cmd = con.CreateCommand();
+            cmd.CommandText = "SELECT current_database()";
+            if (cmd.ExecuteScalar() is string name && name.Length > 0) dbName = name;
+            return true;
+        }
+        catch
+        {
+            return false;
+        }
+    }
+
     public void InvalidateProfileCache(string profileId)
     {
         var prefix = profileId + "\0";
@@ -581,11 +785,11 @@ public sealed class NihongoDatabase
         {
             try
             {
-                using var con = OpenUserSqlite();
+                using var con = OpenUserDb();
                 using var cmd = con.CreateCommand();
                 cmd.CommandText = "SELECT payload_json FROM user_documents WHERE profile_id = @p AND document_key = @k";
-                cmd.Parameters.AddWithValue("@p", profileId);
-                cmd.Parameters.AddWithValue("@k", docKey);
+                cmd.AddParam("@p", profileId);
+                cmd.AddParam("@k", docKey);
                 if (cmd.ExecuteScalar() is string s) loaded = s;
             }
             catch { }
@@ -625,7 +829,7 @@ public sealed class NihongoDatabase
             return;
         }
 
-        using (var con = OpenUserSqlite())
+        using (var con = OpenUserDb())
         {
             using var cmd = con.CreateCommand();
             cmd.CommandText = """
@@ -633,10 +837,10 @@ public sealed class NihongoDatabase
                 VALUES (@p, @k, @json, @ts)
                 ON CONFLICT(profile_id, document_key) DO UPDATE SET payload_json = excluded.payload_json, updated_at_utc = excluded.updated_at_utc;
                 """;
-            cmd.Parameters.AddWithValue("@p", profileId);
-            cmd.Parameters.AddWithValue("@k", docKey);
-            cmd.Parameters.AddWithValue("@json", payload);
-            cmd.Parameters.AddWithValue("@ts", DateTimeOffset.UtcNow.ToString("O"));
+            cmd.AddParam("@p", profileId);
+            cmd.AddParam("@k", docKey);
+            cmd.AddParam("@json", payload);
+            cmd.AddParam("@ts", DateTimeOffset.UtcNow.ToString("O"));
             cmd.ExecuteNonQuery();
         }
     }

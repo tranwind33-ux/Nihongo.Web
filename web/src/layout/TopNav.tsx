@@ -334,7 +334,7 @@ export function TopNav({
               setOpenMenu(null);
               onOpenAuth();
             }}
-            title={user ? `Đã đồng bộ: ${user.displayName} (@${user.username})` : "Đăng nhập / Đăng ký để đồng bộ tiến độ"}
+            title={user ? `Đã đăng nhập: ${user.displayName} (@${user.username})` : "Đăng nhập / Đăng ký"}
           >
             <span className="topnav-avatar" aria-hidden="true">
               {user ? (

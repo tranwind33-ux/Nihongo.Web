@@ -44,12 +44,13 @@ public sealed class AuthAndSyncTests
             Assert.IsNull(auth.Register(new("ab", "123456")).Session);
             Assert.IsNull(auth.Register(new("valid_user", "123")).Session);
 
-            // Valid register succeeds
+            // Valid register succeeds and normal first user is NOT promoted to admin
             var (session, err) = auth.Register(new("Phong_N3", "secret123", "Phong", ImportGuestData: false));
             Assert.IsNull(err);
             Assert.IsNotNull(session);
             Assert.AreEqual("Phong_N3", session.User.Username);
             Assert.AreEqual("Phong", session.User.DisplayName);
+            Assert.AreEqual("user", session.User.Role, "Normal registered users must default to 'user', even when first.");
 
             // Duplicate username (case-insensitive) rejected
             var (dup, dupErr) = auth.Register(new("phong_n3", "otherpass", "Clone", ImportGuestData: false));
@@ -139,7 +140,7 @@ public sealed class AuthAndSyncTests
     }
 
     [TestMethod]
-    public void AdminService_GrantsFirstUserAdmin_EnforcesGuards_AndTracksAuditLogs()
+    public void AdminService_LocksAdminToConfiguredAccount_EnforcesGuards_AndTracksAuditLogs()
     {
         var (db, dir) = CreateTempSqliteDb();
         try
@@ -153,11 +154,17 @@ public sealed class AuthAndSyncTests
             var jlpt = new JlptExamService(db, reference, game, state);
             var admin = new AdminService(db, auth, course, reference, jlpt);
 
-            // First registered user becomes admin; second becomes standard user
-            var (first, err1) = auth.Register(new("owner_admin", "pass1234", "Owner", ImportGuestData: false));
+            // First ordinary registered user MUST remain standard 'user' (no auto-admin promotion)
+            var (studentFirst, err0) = auth.Register(new("student_first", "pass1234", "Student 0", ImportGuestData: false));
+            Assert.IsNull(err0);
+            Assert.IsNotNull(studentFirst);
+            Assert.AreEqual("user", studentFirst.User.Role);
+
+            // Only the configured admin account (default: "admin") receives admin role automatically
+            var (owner, err1) = auth.Register(new("admin", "pass1234", "Owner", ImportGuestData: false));
             Assert.IsNull(err1);
-            Assert.IsNotNull(first);
-            Assert.AreEqual("admin", first.User.Role);
+            Assert.IsNotNull(owner);
+            Assert.AreEqual("admin", owner.User.Role);
 
             var (second, err2) = auth.Register(new("student_one", "pass1234", "Student 1", ImportGuestData: false));
             Assert.IsNull(err2);
@@ -165,40 +172,54 @@ public sealed class AuthAndSyncTests
             Assert.AreEqual("user", second.User.Role);
 
             // Cannot demote or lock the last remaining admin / self
-            Assert.IsFalse(admin.UpdateUserRole(first.User, first.User.Id, "user").Ok);
-            Assert.IsFalse(admin.SetUserDisabled(first.User, first.User.Id, true).Ok);
-            Assert.IsFalse(admin.DeleteUser(first.User, first.User.Id).Ok);
+            Assert.IsFalse(admin.UpdateUserRole(owner.User, owner.User.Id, "user").Ok);
+            Assert.IsFalse(admin.SetUserDisabled(owner.User, owner.User.Id, true).Ok);
+            Assert.IsFalse(admin.DeleteUser(owner.User, owner.User.Id).Ok);
 
             // Lock student -> immediately revokes session and blocks login
-            Assert.IsTrue(admin.SetUserDisabled(first.User, second.User.Id, true).Ok);
+            Assert.IsTrue(admin.SetUserDisabled(owner.User, second.User.Id, true).Ok);
             Assert.IsNull(auth.ValidateToken(second.Token), "Locked user token must be immediately invalidated.");
             Assert.IsNull(auth.Login(new("student_one", "pass1234")).Session, "Locked user must not be able to log in.");
 
             // Unlock & reset password -> new password works
-            Assert.IsTrue(admin.SetUserDisabled(first.User, second.User.Id, false).Ok);
-            Assert.IsTrue(admin.ResetUserPassword(first.User, second.User.Id, "newpass99").Ok);
+            Assert.IsTrue(admin.SetUserDisabled(owner.User, second.User.Id, false).Ok);
+            Assert.IsTrue(admin.ResetUserPassword(owner.User, second.User.Id, "newpass99").Ok);
             Assert.IsNull(auth.Login(new("student_one", "pass1234")).Session);
             var (reLogin, reErr) = auth.Login(new("student_one", "newpass99"));
             Assert.IsNull(reErr);
             Assert.IsNotNull(reLogin);
 
             // Promote & verify users list + audit logs
-            Assert.IsTrue(admin.UpdateUserRole(first.User, second.User.Id, "admin").Ok);
+            Assert.IsTrue(admin.UpdateUserRole(owner.User, second.User.Id, "admin").Ok);
             var usersResp = admin.GetUsers(null, null, null);
-            Assert.AreEqual(2, usersResp.Users.Count);
-            Assert.IsTrue(usersResp.Users.All(u => u.Role == "admin"));
+            Assert.AreEqual(3, usersResp.Users.Count);
+            Assert.AreEqual(2, usersResp.Users.Count(u => u.Role == "admin"));
+            Assert.AreEqual(1, usersResp.Users.Count(u => u.Role == "user"));
 
             var logs = admin.GetAuditLogs(20);
             Assert.IsTrue(logs.Count >= 4, "Admin actions must be recorded in audit log.");
 
             // Delete second user cleans up cleanly
-            Assert.IsTrue(admin.DeleteUser(first.User, second.User.Id).Ok);
-            Assert.AreEqual(1, admin.GetUsers(null, null, null).Users.Count);
+            Assert.IsTrue(admin.DeleteUser(owner.User, second.User.Id).Ok);
+            Assert.AreEqual(2, admin.GetUsers(null, null, null).Users.Count);
         }
         finally
         {
             CleanupTempDir(dir);
         }
+    }
+
+    [TestMethod]
+    public void NormalizePostgresConnectionString_ConvertsSupabasePoolerUri()
+    {
+        var uri = "postgresql://postgres.hoahdtqxprreylookpoa:my%23pass%40123@aws-0-ap-southeast-1.pooler.supabase.com:5432/postgres";
+        var cs = NihongoDatabase.NormalizePostgresConnectionString(uri);
+        Assert.IsTrue(cs.Contains("Host=aws-0-ap-southeast-1.pooler.supabase.com", StringComparison.OrdinalIgnoreCase));
+        Assert.IsTrue(cs.Contains("Port=5432", StringComparison.OrdinalIgnoreCase));
+        Assert.IsTrue(cs.Contains("Username=postgres.hoahdtqxprreylookpoa", StringComparison.OrdinalIgnoreCase));
+        Assert.IsTrue(cs.Contains("Password=my#pass@123", StringComparison.Ordinal));
+        Assert.IsTrue(cs.Contains("Database=postgres", StringComparison.OrdinalIgnoreCase));
+        Assert.IsTrue(cs.Contains("SSL Mode=Require", StringComparison.OrdinalIgnoreCase));
     }
 
     [TestMethod]
@@ -216,10 +237,12 @@ public sealed class AuthAndSyncTests
             var jlpt = new JlptExamService(db, reference, game, state);
             var admin = new AdminService(db, auth, course, reference, jlpt);
 
-            var (owner, _) = auth.Register(new("boss_admin", "pass1234", "Boss", ImportGuestData: false));
+            var (owner, _) = auth.Register(new("admin", "pass1234", "Boss", ImportGuestData: false));
             var (learner, _) = auth.Register(new("hoc_vien_1", "pass1234", "Học Viên 1", ImportGuestData: false));
             Assert.IsNotNull(owner);
             Assert.IsNotNull(learner);
+            Assert.AreEqual("admin", owner.User.Role);
+            Assert.AreEqual("user", learner.User.Role);
 
             using (NihongoDatabase.UseProfileScope($"user:{learner.User.Id}"))
             {

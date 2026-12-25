@@ -154,8 +154,8 @@ function AppShell() {
       <button
         type="button"
         className={`icon-btn ${user ? "active" : ""}`}
-        title={user ? `Tài khoản: ${user.displayName}` : "Đăng nhập / Đồng bộ"}
-        aria-label="Tài khoản và đồng bộ"
+        title={user ? `Tài khoản: ${user.displayName}` : "Đăng nhập / Đăng ký"}
+        aria-label={user ? "Tài khoản" : "Đăng nhập / Đăng ký"}
         onClick={() => setAuthOpen(true)}
       >
         {user ? (

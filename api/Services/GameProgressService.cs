@@ -124,7 +124,7 @@ public sealed class GameProgressService(NihongoDatabase db, CatalogService catal
             return;
         }
 
-        using (var con = db.OpenUserSqlite())
+        using (var con = db.OpenUserDb())
         {
             var now = DateTimeOffset.UtcNow.ToString("O");
             using var cmd = con.CreateCommand();
@@ -142,17 +142,17 @@ public sealed class GameProgressService(NihongoDatabase db, CatalogService catal
                     last_seen_at_utc = @now,
                     last_wrong_at_utc = CASE WHEN @wInc = 1 THEN @now ELSE user_weakness_items.last_wrong_at_utc END;
                 """;
-            cmd.Parameters.AddWithValue("@p", db.ProfileId);
-            cmd.Parameters.AddWithValue("@k", itemKey);
-            cmd.Parameters.AddWithValue("@topic", topic);
-            cmd.Parameters.AddWithValue("@itemId", req.ItemId);
-            cmd.Parameters.AddWithValue("@prompt", req.Prompt);
-            cmd.Parameters.AddWithValue("@hint", req.Hint ?? "");
-            cmd.Parameters.AddWithValue("@answer", req.Answer ?? "");
-            cmd.Parameters.AddWithValue("@level", req.Level ?? "");
-            cmd.Parameters.AddWithValue("@cInc", req.IsCorrect ? 1 : 0);
-            cmd.Parameters.AddWithValue("@wInc", req.IsCorrect ? 0 : 1);
-            cmd.Parameters.AddWithValue("@now", now);
+            cmd.AddParam("@p", db.ProfileId);
+            cmd.AddParam("@k", itemKey);
+            cmd.AddParam("@topic", topic);
+            cmd.AddParam("@itemId", req.ItemId);
+            cmd.AddParam("@prompt", req.Prompt);
+            cmd.AddParam("@hint", req.Hint ?? "");
+            cmd.AddParam("@answer", req.Answer ?? "");
+            cmd.AddParam("@level", req.Level ?? "");
+            cmd.AddParam("@cInc", req.IsCorrect ? 1 : 0);
+            cmd.AddParam("@wInc", req.IsCorrect ? 0 : 1);
+            cmd.AddParam("@now", now);
             cmd.ExecuteNonQuery();
         }
     }
@@ -170,12 +170,12 @@ public sealed class GameProgressService(NihongoDatabase db, CatalogService catal
             cmd.ExecuteNonQuery();
             return;
         }
-        using (var con = db.OpenUserSqlite())
+        using (var con = db.OpenUserDb())
         {
             using var cmd = con.CreateCommand();
             cmd.CommandText = "DELETE FROM user_weakness_items WHERE profile_id = @p AND item_key = @k";
-            cmd.Parameters.AddWithValue("@p", db.ProfileId);
-            cmd.Parameters.AddWithValue("@k", itemKey);
+            cmd.AddParam("@p", db.ProfileId);
+            cmd.AddParam("@k", itemKey);
             cmd.ExecuteNonQuery();
         }
     }
@@ -201,7 +201,7 @@ public sealed class GameProgressService(NihongoDatabase db, CatalogService catal
             cmd.ExecuteNonQuery();
             return;
         }
-        using (var con = db.OpenUserSqlite())
+        using (var con = db.OpenUserDb())
         {
             var now = DateTimeOffset.UtcNow.ToString("O");
             using var cmd = con.CreateCommand();
@@ -209,12 +209,12 @@ public sealed class GameProgressService(NihongoDatabase db, CatalogService catal
                 INSERT INTO user_quiz_attempts (id, profile_id, level, started_at_utc, completed_at_utc, correct, total)
                 VALUES (@id, @p, @lv, @now, @now, @c, @t)
                 """;
-            cmd.Parameters.AddWithValue("@id", Guid.NewGuid().ToString("N"));
-            cmd.Parameters.AddWithValue("@p", db.ProfileId);
-            cmd.Parameters.AddWithValue("@lv", lv);
-            cmd.Parameters.AddWithValue("@now", now);
-            cmd.Parameters.AddWithValue("@c", c);
-            cmd.Parameters.AddWithValue("@t", t);
+            cmd.AddParam("@id", Guid.NewGuid().ToString("N"));
+            cmd.AddParam("@p", db.ProfileId);
+            cmd.AddParam("@lv", lv);
+            cmd.AddParam("@now", now);
+            cmd.AddParam("@c", c);
+            cmd.AddParam("@t", t);
             cmd.ExecuteNonQuery();
         }
     }
@@ -263,11 +263,11 @@ public sealed class GameProgressService(NihongoDatabase db, CatalogService catal
         }
         else
         {
-            using var con = db.OpenUserSqlite();
+            using var con = db.OpenUserDb();
             using (var cmd = con.CreateCommand())
             {
                 cmd.CommandText = "SELECT COUNT(*), COALESCE(SUM(correct),0), COALESCE(SUM(total),0) FROM user_quiz_attempts WHERE profile_id = @p";
-                cmd.Parameters.AddWithValue("@p", db.ProfileId);
+                cmd.AddParam("@p", db.ProfileId);
                 using var r = cmd.ExecuteReader();
                 if (r.Read()) { quizCount = Convert.ToInt32(r.GetValue(0)); quizCorrect = Convert.ToInt32(r.GetValue(1)); quizTotal = Convert.ToInt32(r.GetValue(2)); }
             }
@@ -279,7 +279,7 @@ public sealed class GameProgressService(NihongoDatabase db, CatalogService catal
                     WHERE profile_id = @p
                     ORDER BY (consecutive_wrongs * 2.4 + wrong_count * 1.2) DESC, wrong_count DESC
                     """;
-                cmd.Parameters.AddWithValue("@p", db.ProfileId);
+                cmd.AddParam("@p", db.ProfileId);
                 using var r = cmd.ExecuteReader();
                 while (r.Read())
                 {
@@ -411,16 +411,22 @@ public sealed class GameProgressService(NihongoDatabase db, CatalogService catal
             }
             else
             {
-                using var con = db.OpenUserSqlite();
+                using var con = db.OpenUserDb();
                 using var cmd = con.CreateCommand();
-                cmd.CommandText = """
-                    SELECT item_id, correct_count, wrong_count, consecutive_wrongs
-                    FROM user_weakness_items
-                    WHERE profile_id = @p AND topic = @t AND (@lv IS NULL OR level = '' OR level = @lv)
-                    """;
-                cmd.Parameters.AddWithValue("@p", db.ProfileId);
-                cmd.Parameters.AddWithValue("@t", topic);
-                cmd.Parameters.AddWithValue("@lv", (object?)level ?? DBNull.Value);
+                cmd.CommandText = level is null
+                    ? """
+                      SELECT item_id, correct_count, wrong_count, consecutive_wrongs
+                      FROM user_weakness_items
+                      WHERE profile_id = @p AND topic = @t
+                      """
+                    : """
+                      SELECT item_id, correct_count, wrong_count, consecutive_wrongs
+                      FROM user_weakness_items
+                      WHERE profile_id = @p AND topic = @t AND (level = '' OR level = @lv)
+                      """;
+                cmd.AddParam("@p", db.ProfileId);
+                cmd.AddParam("@t", topic);
+                if (level is not null) cmd.AddParam("@lv", level);
                 using var r = cmd.ExecuteReader();
                 while (r.Read())
                 {

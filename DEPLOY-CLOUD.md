@@ -38,9 +38,29 @@ git push -u origin main
 
 ---
 
-## Bước 3 — Cập nhật sau này & Lưu tiến độ học
+## Bước 3 — Đồng bộ dữ liệu người dùng tập trung bằng Supabase PostgreSQL (Miễn phí, không mất khi Render ngủ)
+
+Project Supabase đã được tạo sẵn: **`nihongo-studio`** (Project Ref: `hoahdtqxprreylookpoa`, khu vực Singapore `ap-southeast-1`, đã tạo đầy đủ 8 bảng người dùng & bật RLS).
+
+1. Vào Supabase Dashboard: [https://supabase.com/dashboard/project/hoahdtqxprreylookpoa](https://supabase.com/dashboard/project/hoahdtqxprreylookpoa).
+2. Bấm nút **Connect** trên thanh trên cùng → chọn tab **Session Pooler** (cổng `5432`, hỗ trợ IPv4 cho cả Render Free và Windows) → sao chép chuỗi `postgresql://postgres.hoahdtqxprreylookpoa:[YOUR-PASSWORD]@aws-0-ap-southeast-1.pooler.supabase.com:5432/postgres` (nếu quên mật khẩu DB, vào **Settings → Database → Reset database password**).
+3. **Trên Render.com**: vào Service `nihongo-studio` → **Environment** → thêm (hoặc điền) 2 biến:
+   - `NIHONGO_POSTGRES_CONNECTION` = *(dán chuỗi Session Pooler vừa sao chép)*
+   - `NIHONGO_ADMIN_USERNAME` = `admin`
+   → bấm **Save Changes** để Render tự khởi động lại.
+4. **Trên máy tính local (nếu muốn máy tính dùng chung DB với bản Cloud)**:
+   - Đặt biến môi trường PowerShell hoặc User Env Variable:
+     ```powershell
+     [Environment]::SetEnvironmentVariable("NIHONGO_POSTGRES_CONNECTION", "postgresql://postgres.hoahdtqxprreylookpoa:<MAT_KHAU>@aws-0-ap-southeast-1.pooler.supabase.com:5432/postgres", "User")
+     ```
+   - *(Không commit mật khẩu DB thật vào `appsettings.json` hoặc Git.)*
+5. **Tài khoản Quản trị viên duy nhất**:
+   - Chỉ tài khoản có tên đăng nhập trùng `NIHONGO_ADMIN_USERNAME` (mặc định là **`admin`**) mới có quyền Quản trị viên.
+   - Mọi tài khoản đăng ký khác (kể cả người đầu tiên) luôn có vai trò `user` (học viên).
+
+---
+
+## Bước 4 — Cập nhật sau này
 
 - **Tự động cập nhật**: Mỗi khi bạn sửa code trên máy, chỉ cần chạy `git add . ; git commit -m "update" ; git push` — Render sẽ tự build và cập nhật bản web mới.
-- **Lưu tiến độ học trên gói Free**:
-  - Gói **Render Free** dùng ổ đĩa tạm (sẽ reset file trên server mỗi lần redeploy hoặc ngủ sau 15 phút không dùng), nhưng ứng dụng **đã tự lưu song song vào `localStorage` của trình duyệt** và có sẵn nút **Cài đặt (⚙) → Xuất / Nhập file sao lưu JSON** để bạn đồng bộ tiến độ giữa máy tính & điện thoại chỉ với 1 bấm!
-  - Nếu sau này muốn lưu tiến độ vĩnh viễn trên server, bạn chỉ cần gắn thêm **Persistent Disk** mount vào `/app/userdata` (hoặc cấp biến `NIHONGO_SQLSERVER_CONNECTION` trỏ tới Azure SQL Database).
+- **Kiểm tra backend đang kết nối**: Mở `https://<ten-app>.onrender.com/api/health` — trường `"backend"` sẽ hiển thị **`"Supabase PostgreSQL"`** khi kết nối thành công.

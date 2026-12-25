@@ -357,7 +357,7 @@ public sealed class AdminService(
             }
             else
             {
-                using var con = db.OpenUserSqlite();
+                using var con = db.OpenUserDb();
                 using (var cmd = con.CreateCommand())
                 {
                     cmd.CommandText = $"""
@@ -460,11 +460,11 @@ public sealed class AdminService(
         }
         else
         {
-            using var con = db.OpenUserSqlite();
+            using var con = db.OpenUserDb();
             using var cmd = con.CreateCommand();
             cmd.CommandText = "UPDATE users SET role = @r WHERE id = @id";
-            cmd.Parameters.AddWithValue("@r", role);
-            cmd.Parameters.AddWithValue("@id", targetUserId);
+            cmd.AddParam("@r", role);
+            cmd.AddParam("@id", targetUserId);
             cmd.ExecuteNonQuery();
         }
 
@@ -496,11 +496,11 @@ public sealed class AdminService(
         }
         else
         {
-            using var con = db.OpenUserSqlite();
+            using var con = db.OpenUserDb();
             using var cmd = con.CreateCommand();
             cmd.CommandText = "UPDATE users SET is_disabled = @d WHERE id = @id";
-            cmd.Parameters.AddWithValue("@d", isDisabled ? 1 : 0);
-            cmd.Parameters.AddWithValue("@id", targetUserId);
+            cmd.AddParam("@d", isDisabled ? 1 : 0);
+            cmd.AddParam("@id", targetUserId);
             cmd.ExecuteNonQuery();
         }
 
@@ -533,11 +533,11 @@ public sealed class AdminService(
         }
         else
         {
-            using var con = db.OpenUserSqlite();
+            using var con = db.OpenUserDb();
             using var cmd = con.CreateCommand();
             cmd.CommandText = "UPDATE users SET password_hash = @h WHERE id = @id";
-            cmd.Parameters.AddWithValue("@h", hash);
-            cmd.Parameters.AddWithValue("@id", targetUserId);
+            cmd.AddParam("@h", hash);
+            cmd.AddParam("@id", targetUserId);
             cmd.ExecuteNonQuery();
         }
 
@@ -588,19 +588,23 @@ public sealed class AdminService(
         }
         else
         {
-            using var con = db.OpenUserSqlite();
-            using var cmd = con.CreateCommand();
-            cmd.CommandText = """
-                DELETE FROM user_sessions WHERE user_id = @id;
-                DELETE FROM user_documents WHERE profile_id = @p;
-                DELETE FROM user_weakness_items WHERE profile_id = @p;
-                DELETE FROM user_quiz_attempts WHERE profile_id = @p;
-                DELETE FROM user_jlpt_exams WHERE profile_id = @p;
-                DELETE FROM users WHERE id = @id;
-                """;
-            cmd.Parameters.AddWithValue("@id", targetUserId);
-            cmd.Parameters.AddWithValue("@p", profileId);
-            cmd.ExecuteNonQuery();
+            using var con = db.OpenUserDb();
+            foreach (var (sql, paramName, paramValue) in new (string, string, string)[]
+            {
+                ("DELETE FROM user_sessions WHERE user_id = @id", "@id", targetUserId),
+                ("DELETE FROM user_documents WHERE profile_id = @p", "@p", profileId),
+                ("DELETE FROM user_weakness_items WHERE profile_id = @p", "@p", profileId),
+                ("DELETE FROM user_quiz_attempts WHERE profile_id = @p", "@p", profileId),
+                ("DELETE FROM user_jlpt_exams WHERE profile_id = @p", "@p", profileId),
+                ("DELETE FROM user_jlpt_sessions WHERE profile_id = @p", "@p", profileId),
+                ("DELETE FROM users WHERE id = @id", "@id", targetUserId),
+            })
+            {
+                using var cmd = con.CreateCommand();
+                cmd.CommandText = sql;
+                cmd.AddParam(paramName, paramValue);
+                cmd.ExecuteNonQuery();
+            }
         }
 
         db.InvalidateProfileCache(profileId);
@@ -636,7 +640,7 @@ public sealed class AdminService(
             }
             else
             {
-                using var con = db.OpenUserSqlite();
+                using var con = db.OpenUserDb();
                 using var cmd = con.CreateCommand();
                 cmd.CommandText = $"SELECT id, admin_username, action, target, detail, created_at_utc FROM admin_audit_logs ORDER BY id DESC LIMIT {limit}";
                 using var r = cmd.ExecuteReader();
@@ -675,17 +679,17 @@ public sealed class AdminService(
             }
             else
             {
-                using var con = db.OpenUserSqlite();
+                using var con = db.OpenUserDb();
                 using var cmd = con.CreateCommand();
                 cmd.CommandText = """
                     INSERT INTO admin_audit_logs (admin_username, action, target, detail, created_at_utc)
                     VALUES (@a, @act, @t, @d, @ts)
                     """;
-                cmd.Parameters.AddWithValue("@a", adminUsername);
-                cmd.Parameters.AddWithValue("@act", action);
-                cmd.Parameters.AddWithValue("@t", target);
-                cmd.Parameters.AddWithValue("@d", detail);
-                cmd.Parameters.AddWithValue("@ts", now.ToString("O"));
+                cmd.AddParam("@a", adminUsername);
+                cmd.AddParam("@act", action);
+                cmd.AddParam("@t", target);
+                cmd.AddParam("@d", detail);
+                cmd.AddParam("@ts", now.ToString("O"));
                 cmd.ExecuteNonQuery();
             }
         }
@@ -780,7 +784,7 @@ public sealed class AdminService(
             }
             else
             {
-                using var con = db.OpenUserSqlite();
+                using var con = db.OpenUserDb();
                 using (var cmd = con.CreateCommand())
                 {
                     cmd.CommandText = "SELECT COUNT(*), COALESCE(SUM(correct), 0), COALESCE(SUM(total), 0) FROM user_quiz_attempts";
@@ -883,11 +887,11 @@ public sealed class AdminService(
             }
             else
             {
-                using var con = db.OpenUserSqlite();
+                using var con = db.OpenUserDb();
                 using (var cmd = con.CreateCommand())
                 {
                     cmd.CommandText = "SELECT LOWER(topic), COUNT(*) FROM user_weakness_items WHERE profile_id = @p AND wrong_count > 0 GROUP BY LOWER(topic)";
-                    cmd.Parameters.AddWithValue("@p", profileId);
+                    cmd.AddParam("@p", profileId);
                     using var r = cmd.ExecuteReader();
                     while (r.Read()) byTopic[r.GetString(0)] = Convert.ToInt32(r.GetValue(1));
                 }
@@ -900,7 +904,7 @@ public sealed class AdminService(
                         ORDER BY consecutive_wrongs DESC, wrong_count DESC, last_wrong_at_utc DESC
                         LIMIT 20
                         """;
-                    cmd.Parameters.AddWithValue("@p", profileId);
+                    cmd.AddParam("@p", profileId);
                     using var r = cmd.ExecuteReader();
                     while (r.Read())
                     {
@@ -941,10 +945,10 @@ public sealed class AdminService(
             }
             else
             {
-                using var con = db.OpenUserSqlite();
+                using var con = db.OpenUserDb();
                 using var cmd = con.CreateCommand();
                 cmd.CommandText = $"SELECT id, level, correct, total, completed_at_utc FROM user_quiz_attempts WHERE profile_id = @p ORDER BY completed_at_utc DESC LIMIT {limit}";
-                cmd.Parameters.AddWithValue("@p", profileId);
+                cmd.AddParam("@p", profileId);
                 using var r = cmd.ExecuteReader();
                 while (r.Read())
                 {
@@ -974,10 +978,10 @@ public sealed class AdminService(
                 cmd.Parameters.AddWithValue("@now", now.UtcDateTime);
                 return Convert.ToInt32(cmd.ExecuteScalar());
             }
-            using var sCon = db.OpenUserSqlite();
+            using var sCon = db.OpenUserDb();
             using var sCmd = sCon.CreateCommand();
             sCmd.CommandText = "SELECT COUNT(*) FROM user_sessions WHERE expires_at_utc > @now";
-            sCmd.Parameters.AddWithValue("@now", now.ToString("O"));
+            sCmd.AddParam("@now", now.ToString("O"));
             return Convert.ToInt32(sCmd.ExecuteScalar());
         }
         catch { return 0; }
@@ -993,7 +997,7 @@ public sealed class AdminService(
             cmd.CommandText = "SELECT COUNT(*) FROM dbo.users WHERE role = N'admin' AND is_disabled = 0";
             return Convert.ToInt32(cmd.ExecuteScalar());
         }
-        using var sCon = db.OpenUserSqlite();
+        using var sCon = db.OpenUserDb();
         using var sCmd = sCon.CreateCommand();
         sCmd.CommandText = "SELECT COUNT(*) FROM users WHERE role = 'admin' AND is_disabled = 0";
         return Convert.ToInt32(sCmd.ExecuteScalar());
@@ -1022,7 +1026,7 @@ public sealed class AdminService(
             }
             else
             {
-                using var con = db.OpenUserSqlite();
+                using var con = db.OpenUserDb();
                 using var cmd = con.CreateCommand();
                 cmd.CommandText = "SELECT id, username, display_name, role, is_disabled, created_at_utc, last_login_at_utc FROM users ORDER BY created_at_utc DESC";
                 using var r = cmd.ExecuteReader();
@@ -1058,10 +1062,10 @@ public sealed class AdminService(
             }
             else
             {
-                using var con = db.OpenUserSqlite();
+                using var con = db.OpenUserDb();
                 using var cmd = con.CreateCommand();
                 cmd.CommandText = "SELECT user_id, COUNT(*) FROM user_sessions WHERE expires_at_utc > @now GROUP BY user_id";
-                cmd.Parameters.AddWithValue("@now", now.ToString("O"));
+                cmd.AddParam("@now", now.ToString("O"));
                 using var r = cmd.ExecuteReader();
                 while (r.Read()) map[r.GetString(0)] = Convert.ToInt32(r.GetValue(1));
             }
@@ -1114,7 +1118,7 @@ public sealed class AdminService(
             }
             else
             {
-                using var con = db.OpenUserSqlite();
+                using var con = db.OpenUserDb();
                 using (var cmd = con.CreateCommand())
                 {
                     cmd.CommandText = "SELECT profile_id, LOWER(topic), COUNT(*), COALESCE(SUM(wrong_count), 0) FROM user_weakness_items WHERE wrong_count > 0 GROUP BY profile_id, LOWER(topic)";
@@ -1229,7 +1233,7 @@ public sealed class AdminService(
             }
             else
             {
-                using var con = db.OpenUserSqlite();
+                using var con = db.OpenUserDb();
                 using var cmd = con.CreateCommand();
                 cmd.CommandText = "SELECT profile_id, document_key, payload_json FROM user_documents";
                 using var r = cmd.ExecuteReader();

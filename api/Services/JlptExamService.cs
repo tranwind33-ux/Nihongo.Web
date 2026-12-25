@@ -407,7 +407,7 @@ public sealed partial class JlptExamService(
             }
             else
             {
-                using var con = db.OpenUserSqlite();
+                using var con = db.OpenUserDb();
                 using var cmd = con.CreateCommand();
                 cmd.CommandText = """
                     SELECT id, level, mode, total_score, max_score, pass_score, passed,
@@ -416,8 +416,8 @@ public sealed partial class JlptExamService(
                     FROM user_jlpt_exams
                     WHERE id = @id AND profile_id = @p
                     """;
-                cmd.Parameters.AddWithValue("@id", attemptId);
-                cmd.Parameters.AddWithValue("@p", db.ProfileId);
+                cmd.AddParam("@id", attemptId);
+                cmd.AddParam("@p", db.ProfileId);
                 using var r = cmd.ExecuteReader();
                 if (r.Read())
                 {
@@ -483,7 +483,7 @@ public sealed partial class JlptExamService(
             }
             else
             {
-                using var con = db.OpenUserSqlite();
+                using var con = db.OpenUserDb();
                 using var cmd = con.CreateCommand();
                 cmd.CommandText = $"""
                     SELECT id, level, mode, total_score, max_score, pass_score, passed,
@@ -495,7 +495,7 @@ public sealed partial class JlptExamService(
                     ORDER BY completed_at_utc DESC
                     LIMIT {limit}
                     """;
-                cmd.Parameters.AddWithValue("@p", profileId);
+                cmd.AddParam("@p", profileId);
                 using var r = cmd.ExecuteReader();
                 while (r.Read())
                 {
@@ -593,25 +593,40 @@ public sealed partial class JlptExamService(
             }
             else
             {
-                using var con = db.OpenUserSqlite();
-                using var cmd = con.CreateCommand();
-                cmd.CommandText = """
-                    DELETE FROM user_jlpt_sessions WHERE expires_at_utc < @now;
-                    INSERT OR REPLACE INTO user_jlpt_sessions
-                        (exam_id, profile_id, level, mode, focus_section, strict_mode, paper_json, created_at_utc, expires_at_utc)
-                    VALUES (@id, @p, @lv, @mode, @fs, @sm, @pj, @cr, @ex)
-                    """;
-                cmd.Parameters.AddWithValue("@now", DateTimeOffset.UtcNow.ToString("O"));
-                cmd.Parameters.AddWithValue("@id", session.ExamId);
-                cmd.Parameters.AddWithValue("@p", session.ProfileId);
-                cmd.Parameters.AddWithValue("@lv", session.Level);
-                cmd.Parameters.AddWithValue("@mode", session.Mode);
-                cmd.Parameters.AddWithValue("@fs", session.FocusSection);
-                cmd.Parameters.AddWithValue("@sm", session.StrictMode ? 1 : 0);
-                cmd.Parameters.AddWithValue("@pj", paperJson);
-                cmd.Parameters.AddWithValue("@cr", session.CreatedAtUtc.ToString("O"));
-                cmd.Parameters.AddWithValue("@ex", session.ExpiresAtUtc.ToString("O"));
-                cmd.ExecuteNonQuery();
+                using var con = db.OpenUserDb();
+                using (var del = con.CreateCommand())
+                {
+                    del.CommandText = "DELETE FROM user_jlpt_sessions WHERE expires_at_utc < @now";
+                    del.AddParam("@now", DateTimeOffset.UtcNow.ToString("O"));
+                    del.ExecuteNonQuery();
+                }
+                using (var cmd = con.CreateCommand())
+                {
+                    cmd.CommandText = """
+                        INSERT INTO user_jlpt_sessions
+                            (exam_id, profile_id, level, mode, focus_section, strict_mode, paper_json, created_at_utc, expires_at_utc)
+                        VALUES (@id, @p, @lv, @mode, @fs, @sm, @pj, @cr, @ex)
+                        ON CONFLICT (exam_id) DO UPDATE SET
+                            profile_id = excluded.profile_id,
+                            level = excluded.level,
+                            mode = excluded.mode,
+                            focus_section = excluded.focus_section,
+                            strict_mode = excluded.strict_mode,
+                            paper_json = excluded.paper_json,
+                            created_at_utc = excluded.created_at_utc,
+                            expires_at_utc = excluded.expires_at_utc
+                        """;
+                    cmd.AddParam("@id", session.ExamId);
+                    cmd.AddParam("@p", session.ProfileId);
+                    cmd.AddParam("@lv", session.Level);
+                    cmd.AddParam("@mode", session.Mode);
+                    cmd.AddParam("@fs", session.FocusSection);
+                    cmd.AddParam("@sm", session.StrictMode ? 1 : 0);
+                    cmd.AddParam("@pj", paperJson);
+                    cmd.AddParam("@cr", session.CreatedAtUtc.ToString("O"));
+                    cmd.AddParam("@ex", session.ExpiresAtUtc.ToString("O"));
+                    cmd.ExecuteNonQuery();
+                }
             }
         }
         catch { }
@@ -641,11 +656,11 @@ public sealed partial class JlptExamService(
             }
             else
             {
-                using var con = db.OpenUserSqlite();
+                using var con = db.OpenUserDb();
                 using var cmd = con.CreateCommand();
                 cmd.CommandText = "SELECT paper_json FROM user_jlpt_sessions WHERE exam_id = @id AND expires_at_utc >= @now";
-                cmd.Parameters.AddWithValue("@id", examId);
-                cmd.Parameters.AddWithValue("@now", now.ToString("O"));
+                cmd.AddParam("@id", examId);
+                cmd.AddParam("@now", now.ToString("O"));
                 paperJson = cmd.ExecuteScalar() as string;
             }
 
@@ -676,10 +691,10 @@ public sealed partial class JlptExamService(
             }
             else
             {
-                using var con = db.OpenUserSqlite();
+                using var con = db.OpenUserDb();
                 using var cmd = con.CreateCommand();
                 cmd.CommandText = "DELETE FROM user_jlpt_sessions WHERE exam_id = @id";
-                cmd.Parameters.AddWithValue("@id", examId);
+                cmd.AddParam("@id", examId);
                 cmd.ExecuteNonQuery();
             }
         }
@@ -739,7 +754,7 @@ public sealed partial class JlptExamService(
         }
         else
         {
-            using var con = db.OpenUserSqlite();
+            using var con = db.OpenUserDb();
             using var cmd = con.CreateCommand();
             cmd.CommandText = """
                 INSERT INTO user_jlpt_exams
@@ -749,24 +764,24 @@ public sealed partial class JlptExamService(
                 VALUES (@id, @p, @lv, @mode, @sc, @ms, @ps, @pass, @cc, @tq, @dur, @sj, @ts,
                         @fs, @sm, @fv, @fa, @rj)
                 """;
-            cmd.Parameters.AddWithValue("@id", id);
-            cmd.Parameters.AddWithValue("@p", profileId);
-            cmd.Parameters.AddWithValue("@lv", level);
-            cmd.Parameters.AddWithValue("@mode", mode);
-            cmd.Parameters.AddWithValue("@sc", totalScore);
-            cmd.Parameters.AddWithValue("@ms", maxScore);
-            cmd.Parameters.AddWithValue("@ps", passScore);
-            cmd.Parameters.AddWithValue("@pass", passed ? 1 : 0);
-            cmd.Parameters.AddWithValue("@cc", correctCount);
-            cmd.Parameters.AddWithValue("@tq", totalQuestions);
-            cmd.Parameters.AddWithValue("@dur", durationSeconds);
-            cmd.Parameters.AddWithValue("@sj", sectionsJson);
-            cmd.Parameters.AddWithValue("@ts", completedAtUtc.ToString("O"));
-            cmd.Parameters.AddWithValue("@fs", focusSection);
-            cmd.Parameters.AddWithValue("@sm", strictMode ? 1 : 0);
-            cmd.Parameters.AddWithValue("@fv", focusViolations);
-            cmd.Parameters.AddWithValue("@fa", focusAwaySeconds);
-            cmd.Parameters.AddWithValue("@rj", reviewJson);
+            cmd.AddParam("@id", id);
+            cmd.AddParam("@p", profileId);
+            cmd.AddParam("@lv", level);
+            cmd.AddParam("@mode", mode);
+            cmd.AddParam("@sc", totalScore);
+            cmd.AddParam("@ms", maxScore);
+            cmd.AddParam("@ps", passScore);
+            cmd.AddParam("@pass", passed ? 1 : 0);
+            cmd.AddParam("@cc", correctCount);
+            cmd.AddParam("@tq", totalQuestions);
+            cmd.AddParam("@dur", durationSeconds);
+            cmd.AddParam("@sj", sectionsJson);
+            cmd.AddParam("@ts", completedAtUtc.ToString("O"));
+            cmd.AddParam("@fs", focusSection);
+            cmd.AddParam("@sm", strictMode ? 1 : 0);
+            cmd.AddParam("@fv", focusViolations);
+            cmd.AddParam("@fa", focusAwaySeconds);
+            cmd.AddParam("@rj", reviewJson);
             cmd.ExecuteNonQuery();
         }
     }
@@ -796,7 +811,7 @@ public sealed partial class JlptExamService(
             }
             else
             {
-                using var con = db.OpenUserSqlite();
+                using var con = db.OpenUserDb();
                 using var cmd = con.CreateCommand();
                 cmd.CommandText = """
                     SELECT level, COUNT(*)
@@ -804,12 +819,12 @@ public sealed partial class JlptExamService(
                     WHERE profile_id = @p AND wrong_count > 0 AND topic IN ('vocabulary', 'grammar')
                     GROUP BY level
                     """;
-                cmd.Parameters.AddWithValue("@p", profileId);
+                cmd.AddParam("@p", profileId);
                 using var r = cmd.ExecuteReader();
                 while (r.Read())
                 {
                     var lv = r.IsDBNull(0) ? "" : r.GetString(0).Trim().ToUpperInvariant();
-                    if (lv.Length > 0) counts[lv] = r.GetInt32(1);
+                    if (lv.Length > 0) counts[lv] = Convert.ToInt32(r.GetValue(1));
                 }
             }
         }
@@ -840,7 +855,7 @@ public sealed partial class JlptExamService(
             }
             else
             {
-                using var con = db.OpenUserSqlite();
+                using var con = db.OpenUserDb();
                 using var cmd = con.CreateCommand();
                 cmd.CommandText = """
                     SELECT topic, item_id
@@ -849,8 +864,8 @@ public sealed partial class JlptExamService(
                     ORDER BY consecutive_wrongs DESC, wrong_count DESC, last_wrong_at_utc DESC
                     LIMIT 40
                     """;
-                cmd.Parameters.AddWithValue("@p", profileId);
-                cmd.Parameters.AddWithValue("@lv", level);
+                cmd.AddParam("@p", profileId);
+                cmd.AddParam("@lv", level);
                 using var r = cmd.ExecuteReader();
                 while (r.Read())
                     items.Add((r.GetString(0), r.GetString(1)));

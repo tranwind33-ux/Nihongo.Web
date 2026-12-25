@@ -65,11 +65,11 @@ export function AuthModal({ open, onClose, onSynced, onOpenAdmin }: Props) {
         setPassword("");
         setConfirmPassword("");
         onSynced?.();
-        if (createdUser.role === "admin" && onOpenAdmin) {
+        if (createdUser.role === "admin" && onOpenAdmin && window.innerWidth > 860) {
           onOpenAdmin();
           return;
         }
-        setNotice("Đã tạo tài khoản và đồng bộ toàn bộ tiến độ học!");
+        setNotice("Đăng ký thành công!");
       } catch (err) {
         setError(err instanceof Error ? err.message : "Đăng ký thất bại.");
       }
@@ -80,11 +80,11 @@ export function AuthModal({ open, onClose, onSynced, onOpenAdmin }: Props) {
       const signedIn = await login(u, password);
       setPassword("");
       onSynced?.();
-      if (signedIn.role === "admin" && onOpenAdmin) {
+      if (signedIn.role === "admin" && onOpenAdmin && window.innerWidth > 860) {
         onOpenAdmin();
         return;
       }
-      setNotice("Đăng nhập thành công! Toàn bộ dữ liệu học đã đồng bộ.");
+      setNotice("Đăng nhập thành công!");
     } catch (err) {
       setError(err instanceof Error ? err.message : "Đăng nhập thất bại.");
     }
@@ -111,15 +111,18 @@ export function AuthModal({ open, onClose, onSynced, onOpenAdmin }: Props) {
     : null;
 
   return (
-    <div className="modal-backdrop" onClick={onClose} role="dialog" aria-modal="true" aria-label="Tài khoản & Đồng bộ">
+    <div
+      className="modal-backdrop"
+      onClick={onClose}
+      role="dialog"
+      aria-modal="true"
+      aria-label={user ? "Tài khoản" : tab === "login" ? "Đăng nhập" : "Đăng ký"}
+    >
       <div className="modal-sheet auth-modal-sheet" onClick={(e) => e.stopPropagation()}>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 14 }}>
-          <div>
-            <div className="eyebrow">Tài khoản &amp; Đồng bộ</div>
-            <h2 style={{ margin: "2px 0 0", fontSize: 20 }}>
-              {user ? "Hồ sơ đang đồng bộ" : tab === "login" ? "Đăng nhập Nihongo" : "Tạo tài khoản mới"}
-            </h2>
-          </div>
+          <h2 style={{ margin: 0, fontSize: 20 }}>
+            {user ? "Tài khoản" : tab === "login" ? "Đăng nhập" : "Đăng ký"}
+          </h2>
           <button type="button" className="modal-close-btn" title="Đóng (Esc)" aria-label="Đóng" onClick={onClose}>
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
               <line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" />
@@ -163,7 +166,7 @@ export function AuthModal({ open, onClose, onSynced, onOpenAdmin }: Props) {
             {user.role === "admin" && onOpenAdmin && (
               <button
                 type="button"
-                className="btn btn-primary"
+                className="btn btn-primary desktop-only"
                 style={{ width: "100%" }}
                 onClick={onOpenAdmin}
               >
@@ -210,18 +213,17 @@ export function AuthModal({ open, onClose, onSynced, onOpenAdmin }: Props) {
                 className={`auth-tab-btn ${tab === "register" ? "active" : ""}`}
                 onClick={() => { setTab("register"); setError(null); setNotice(null); }}
               >
-                Đăng ký mới
+                Đăng ký
               </button>
             </div>
 
             <form onSubmit={handleSubmit} style={{ display: "grid", gap: 11, marginTop: 14 }}>
               <label className="auth-field">
-                <span className="auth-label">Tên đăng nhập hoặc email</span>
+                <span className="auth-label">Tên đăng nhập</span>
                 <input
                   type="text"
                   className="search-input"
                   autoComplete="username"
-                  placeholder="vd: phong_n3"
                   value={username}
                   onChange={(e) => setUsername(e.target.value)}
                   required
@@ -235,7 +237,6 @@ export function AuthModal({ open, onClose, onSynced, onOpenAdmin }: Props) {
                     type="text"
                     className="search-input"
                     autoComplete="name"
-                    placeholder="vd: Phong"
                     value={displayName}
                     onChange={(e) => setDisplayName(e.target.value)}
                   />
@@ -250,7 +251,6 @@ export function AuthModal({ open, onClose, onSynced, onOpenAdmin }: Props) {
                     className="search-input"
                     style={{ paddingRight: 42 }}
                     autoComplete={tab === "login" ? "current-password" : "new-password"}
-                    placeholder="Tối thiểu 6 ký tự"
                     value={password}
                     onChange={(e) => setPassword(e.target.value)}
                     required
@@ -274,7 +274,6 @@ export function AuthModal({ open, onClose, onSynced, onOpenAdmin }: Props) {
                       type={showPass ? "text" : "password"}
                       className="search-input"
                       autoComplete="new-password"
-                      placeholder="Nhập lại mật khẩu"
                       value={confirmPassword}
                       onChange={(e) => setConfirmPassword(e.target.value)}
                       required
@@ -287,7 +286,7 @@ export function AuthModal({ open, onClose, onSynced, onOpenAdmin }: Props) {
                       checked={importGuestData}
                       onChange={(e) => setImportGuestData(e.target.checked)}
                     />
-                    <span>Giữ lại toàn bộ tiến độ đang học trên thiết bị này vào tài khoản mới</span>
+                    <span>Giữ tiến độ hiện tại vào tài khoản mới</span>
                   </label>
                 </>
               )}
@@ -297,16 +296,12 @@ export function AuthModal({ open, onClose, onSynced, onOpenAdmin }: Props) {
 
               <button type="submit" className="btn btn-primary" disabled={syncing} style={{ width: "100%", marginTop: 4 }}>
                 {syncing
-                  ? "Đang xử lý & đồng bộ…"
+                  ? "Đang xử lý…"
                   : tab === "login"
-                    ? "Đăng nhập & Đồng bộ ngay"
-                    : "Tạo tài khoản & Đồng bộ"}
+                    ? "Đăng nhập"
+                    : "Đăng ký"}
               </button>
             </form>
-
-            <p style={{ fontSize: 12, color: "var(--muted)", margin: "12px 0 0", textAlign: "center", lineHeight: 1.5 }}>
-              Đăng nhập cùng một tài khoản trên máy tính và điện thoại để đồng bộ Kanji, từ vựng, FSRS, bài học N3 và XP Võ đường.
-            </p>
           </div>
         )}
       </div>

@@ -58,7 +58,7 @@ export function Sidebar({
           type="button"
           className={`sidebar-account-btn ${user ? "is-signed-in" : ""}`}
           onClick={onOpenAuth}
-          title={user ? `Đã đăng nhập: ${user.displayName} (@${user.username})` : "Đăng nhập / Đăng ký để đồng bộ toàn bộ tiến độ"}
+          title={user ? `Đã đăng nhập: ${user.displayName} (@${user.username})` : "Đăng nhập / Đăng ký"}
         >
           <span className="account-avatar-sm" aria-hidden="true">
             {user ? (
@@ -72,7 +72,7 @@ export function Sidebar({
           </span>
           <span className="sidebar-account-text">
             <strong>{user ? user.displayName : "Đăng nhập / Đăng ký"}</strong>
-            <small>{user ? "Đã đồng bộ" : "Đồng bộ tiến độ"}</small>
+            {user && <small>Đã đồng bộ</small>}
           </span>
           {user && <span className="sync-dot" aria-hidden="true" />}
         </button>

@@ -8,6 +8,10 @@ services:
     envVars:
       - key: ASPNETCORE_ENVIRONMENT
         value: Production
+      - key: NIHONGO_POSTGRES_CONNECTION
+        sync: false
+      - key: NIHONGO_ADMIN_USERNAME
+        value: admin
       - key: NIHONGO_SQLSERVER_CONNECTION
         value: "off"
       - key: NIHONGO_DATA_ROOT
