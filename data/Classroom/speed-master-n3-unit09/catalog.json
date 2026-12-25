@@ -1,0 +1,1557 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "sm-n3-u9",
+  "title": "Speed Master N3 - Unit 9: Xã hội · Bài 1 (社会)",
+  "sourceFileName": "Sách chữ hán Speed Master N3.pdf",
+  "sourceSha256": "e3fbbfb38c27c25bdab102a17f53db464a02953891e8d2f577f3f4e0f01f0e8e",
+  "kanji": [
+    {
+      "item": {
+        "character": "産",
+        "level": "N3",
+        "strokes": 11,
+        "radical": "生",
+        "radicalNumber": 100,
+        "onyomi": [
+          "サン"
+        ],
+        "kunyomi": [
+          "う.む",
+          "う.まれる",
+          "うぶ-",
+          "む.す"
+        ],
+        "nanori": [
+          "もと"
+        ],
+        "meanings": [
+          "products",
+          "bear",
+          "give birth",
+          "yield",
+          "childbirth",
+          "native",
+          "property"
+        ],
+        "words": [
+          "産業",
+          "生産",
+          "お土産",
+          "財産",
+          "破産",
+          "土産",
+          "原産",
+          "産地"
+        ]
+      },
+      "hanViet": "SẢN",
+      "mnemonic": "9-1 産業 · Công nghiệp (trang sách 122). Nghĩa gốc trong sách: create, birth.",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "製",
+        "level": "N1",
+        "strokes": 14,
+        "radical": "衣",
+        "radicalNumber": 145,
+        "onyomi": [
+          "セイ"
+        ],
+        "kunyomi": [],
+        "nanori": [],
+        "meanings": [
+          "made in...",
+          "manufacture"
+        ],
+        "words": [
+          "製造",
+          "製品",
+          "作製",
+          "製作",
+          "製",
+          "製鉄",
+          "製法"
+        ]
+      },
+      "hanViet": "CHẾ",
+      "mnemonic": "9-1 産業 · Công nghiệp (trang sách 122). Nghĩa gốc trong sách: manufacture, make.",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "造",
+        "level": "N2",
+        "strokes": 10,
+        "radical": "辵",
+        "radicalNumber": 162,
+        "onyomi": [
+          "ゾウ"
+        ],
+        "kunyomi": [
+          "つく.る",
+          "つく.り",
+          "-づく.り"
+        ],
+        "nanori": [
+          "ずくり",
+          "づくり",
+          "み"
+        ],
+        "meanings": [
+          "create",
+          "make",
+          "structure",
+          "physique"
+        ],
+        "words": [
+          "製造",
+          "改造",
+          "構造",
+          "人造",
+          "造船",
+          "偽造",
+          "創造",
+          "造り"
+        ]
+      },
+      "hanViet": "TẠO",
+      "mnemonic": "9-1 産業 · Công nghiệp (trang sách 122). Nghĩa gốc trong sách: produce, mass production.",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "労",
+        "level": "N3",
+        "strokes": 7,
+        "radical": "力",
+        "radicalNumber": 19,
+        "onyomi": [
+          "ロウ"
+        ],
+        "kunyomi": [
+          "ろう.する",
+          "いたわ.る",
+          "いた.ずき",
+          "ねぎら",
+          "つか.れる",
+          "ねぎら.う"
+        ],
+        "nanori": [],
+        "meanings": [
+          "labor",
+          "thank for",
+          "reward for",
+          "toil",
+          "trouble"
+        ],
+        "words": [
+          "苦労",
+          "労働",
+          "労る",
+          "過労",
+          "勤労",
+          "疲労",
+          "労力"
+        ]
+      },
+      "hanViet": "LAO",
+      "mnemonic": "9-1 産業 · Công nghiệp (trang sách 122). Nghĩa gốc trong sách: labor.",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "働",
+        "level": "N3",
+        "strokes": 13,
+        "radical": "人",
+        "radicalNumber": 9,
+        "onyomi": [
+          "ドウ"
+        ],
+        "kunyomi": [
+          "はたら.く"
+        ],
+        "nanori": [],
+        "meanings": [
+          "work",
+          "(kokuji)"
+        ],
+        "words": [
+          "働く",
+          "働き",
+          "労働",
+          "共働き"
+        ]
+      },
+      "hanViet": "ĐỘNG",
+      "mnemonic": "9-1 産業 · Công nghiệp (trang sách 122). Nghĩa gốc trong sách: work.",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "商",
+        "level": "N3",
+        "strokes": 11,
+        "radical": "口",
+        "radicalNumber": 30,
+        "onyomi": [
+          "ショウ"
+        ],
+        "kunyomi": [
+          "あきな.う"
+        ],
+        "nanori": [
+          "あき"
+        ],
+        "meanings": [
+          "make a deal",
+          "selling",
+          "dealing in",
+          "merchant"
+        ],
+        "words": [
+          "商人",
+          "商売",
+          "商品",
+          "商業",
+          "商社",
+          "商店",
+          "商"
+        ]
+      },
+      "hanViet": "THƯƠNG",
+      "mnemonic": "9-1 産業 · Công nghiệp (trang sách 122). Nghĩa gốc trong sách: merchant, commerical.",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "首",
+        "level": "N3",
+        "strokes": 9,
+        "radical": "首",
+        "radicalNumber": 185,
+        "onyomi": [
+          "シュ"
+        ],
+        "kunyomi": [
+          "くび"
+        ],
+        "nanori": [
+          "おびと",
+          "こべ",
+          "す"
+        ],
+        "meanings": [
+          "neck",
+          "counter for songs and poems"
+        ],
+        "words": [
+          "首",
+          "首相",
+          "首都",
+          "手首",
+          "部首",
+          "首輪",
+          "元首",
+          "自首"
+        ]
+      },
+      "hanViet": "THỦ",
+      "mnemonic": "9-1 産業 · Công nghiệp (trang sách 122). Nghĩa gốc trong sách: neck, head, main.",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "都",
+        "level": "N3",
+        "strokes": 11,
+        "radical": "邑",
+        "radicalNumber": 163,
+        "onyomi": [
+          "ト",
+          "ツ"
+        ],
+        "kunyomi": [
+          "みやこ"
+        ],
+        "nanori": [
+          "くに",
+          "ず",
+          "ち",
+          "づめ",
+          "みや"
+        ],
+        "meanings": [
+          "metropolis",
+          "capital",
+          "all",
+          "everything"
+        ],
+        "words": [
+          "都",
+          "都合",
+          "首都",
+          "都会",
+          "都市",
+          "都心"
+        ]
+      },
+      "hanViet": "ĐÔ",
+      "mnemonic": "9-1 産業 · Công nghiệp (trang sách 122). Nghĩa gốc trong sách: capital, metropolis.",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "平",
+        "level": "N3",
+        "strokes": 5,
+        "radical": "干",
+        "radicalNumber": 51,
+        "onyomi": [
+          "ヘイ",
+          "ビョウ",
+          "ヒョウ"
+        ],
+        "kunyomi": [
+          "たい.ら",
+          "たい.らげる",
+          "ひら"
+        ],
+        "nanori": [
+          "たいら",
+          "たら",
+          "はち",
+          "ひ",
+          "ひとし",
+          "へ",
+          "へん"
+        ],
+        "meanings": [
+          "even",
+          "flat",
+          "peace"
+        ],
+        "words": [
+          "公平",
+          "平ら",
+          "平等",
+          "不平",
+          "平均",
+          "平和",
+          "地平線",
+          "水平"
+        ]
+      },
+      "hanViet": "BÌNH",
+      "mnemonic": "9-1 産業 · Công nghiệp (trang sách 122). Nghĩa gốc trong sách: level, even, flat.",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "item": {
+        "id": "28faf8f7a3",
+        "word": "産業",
+        "reading": "さんぎょう",
+        "romaji": "sangyou",
+        "level": "N4",
+        "meanings": [
+          "industry"
+        ],
+        "examples": [
+          {
+            "japanese": "日本は産業国である。",
+            "english": "Japan is an industrial country."
+          },
+          {
+            "japanese": "その国は産業によって支えられている。",
+            "english": "The country is supported by industry."
+          }
+        ]
+      },
+      "kanjiCharacter": "産",
+      "kanjiCharacters": [
+        "産"
+      ],
+      "hanViet": "SẢN NGHIỆP",
+      "meaningVi": "công nghiệp",
+      "sourceFurigana": "さんぎょう",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-74aade8efa32b184e049fbe0",
+        "word": "フランス産",
+        "reading": "ふらんすさん",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Product in France"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "産",
+      "kanjiCharacters": [
+        "産"
+      ],
+      "hanViet": "SẢN",
+      "meaningVi": "sản xuất tại Pháp",
+      "sourceFurigana": "フランスさん",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "75acde1d68",
+        "word": "生産",
+        "reading": "せいさん",
+        "romaji": "seisan",
+        "level": "N4",
+        "meanings": [
+          "to produce"
+        ],
+        "examples": [
+          {
+            "japanese": "この工場はＣＤプレーヤーを生産している。",
+            "english": "This factory produces CD players."
+          },
+          {
+            "japanese": "この自動車の生産は１９８０年に始まった。",
+            "english": "Production of this automobile started in 1980."
+          }
+        ]
+      },
+      "kanjiCharacter": "産",
+      "kanjiCharacters": [
+        "産"
+      ],
+      "hanViet": "SINH SẢN",
+      "meaningVi": "sản xuất",
+      "sourceFurigana": "せいさん",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "beaa5599c2",
+        "word": "産地",
+        "reading": "さんち",
+        "romaji": "sanchi",
+        "level": "N2",
+        "meanings": [
+          "producing area"
+        ],
+        "examples": [
+          {
+            "japanese": "その地方はお茶の産地です。",
+            "english": "The region is a production center for tea leaves."
+          }
+        ]
+      },
+      "kanjiCharacter": "産",
+      "kanjiCharacters": [
+        "産"
+      ],
+      "hanViet": "SẢN ĐỊA",
+      "meaningVi": "xuất xứ",
+      "sourceFurigana": "さんち",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "8fb52e4502",
+        "word": "土産",
+        "reading": "みやげ",
+        "romaji": "miyage",
+        "level": "N3",
+        "meanings": [
+          "present",
+          "souvenir"
+        ],
+        "examples": [
+          {
+            "japanese": "これは友人への土産です。",
+            "english": "These are gifts for my friends."
+          },
+          {
+            "japanese": "旅行から帰るときの土産のことを考えておきなさい。",
+            "english": "Make allowance for souvenirs on the return trip."
+          }
+        ]
+      },
+      "kanjiCharacter": "産",
+      "kanjiCharacters": [
+        "産"
+      ],
+      "hanViet": "THỔ SẢN",
+      "meaningVi": "quà lưu niệm",
+      "sourceFurigana": "みやげ",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "e0b3c0db0c",
+        "word": "製品",
+        "reading": "せいひん",
+        "romaji": "seihin",
+        "level": "N3",
+        "meanings": [
+          "manufactured goods",
+          "finished goods"
+        ],
+        "examples": [
+          {
+            "japanese": "この製品は美しく仕上がっている。",
+            "english": "This work is beautifully finished."
+          },
+          {
+            "japanese": "こちらの製品は同じ品質になります。",
+            "english": "These products are of the same quality."
+          }
+        ]
+      },
+      "kanjiCharacter": "製",
+      "kanjiCharacters": [
+        "製"
+      ],
+      "hanViet": "CHẾ PHẨM",
+      "meaningVi": "sản phẩm",
+      "sourceFurigana": "せいひん",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-84150191344d953141fd1f2c",
+        "word": "日本製",
+        "reading": "にほんせい",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Made in Japanese"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "製",
+      "kanjiCharacters": [
+        "製"
+      ],
+      "hanViet": "NHẬT BẢN CHẾ",
+      "meaningVi": "sản xuất tại Nhật",
+      "sourceFurigana": "にほんせい",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "6686f635d7",
+        "word": "造る",
+        "reading": "つくる",
+        "romaji": "tsukuru",
+        "level": "N1",
+        "meanings": [
+          "to make",
+          "to create",
+          "to manufacture",
+          "to draw up",
+          "to write",
+          "to compose",
+          "to build",
+          "to coin",
+          "to cultivate"
+        ],
+        "examples": [
+          {
+            "japanese": "例外は作るべきではないと思います。",
+            "english": "I insist that exceptions not be made."
+          },
+          {
+            "japanese": "たまごを割らずにオムレツは作れない。",
+            "english": "You can't make an omelet without breaking eggs."
+          }
+        ]
+      },
+      "kanjiCharacter": "造",
+      "kanjiCharacters": [
+        "造"
+      ],
+      "hanViet": "TẠO",
+      "meaningVi": "làm, chế tạo",
+      "sourceFurigana": "つくる",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "b79aa00dea",
+        "word": "製造",
+        "reading": "せいぞう",
+        "romaji": "seizou",
+        "level": "N3",
+        "meanings": [
+          "manufacture",
+          "production"
+        ],
+        "examples": [
+          {
+            "japanese": "その時計はスイスで製造されている。",
+            "english": "The watch is manufactured in Switzerland."
+          },
+          {
+            "japanese": "この会社はテレビを製造しています。",
+            "english": "This company manufactures televisions."
+          }
+        ]
+      },
+      "kanjiCharacter": "造",
+      "kanjiCharacters": [
+        "造",
+        "製"
+      ],
+      "hanViet": "CHẾ TẠO",
+      "meaningVi": "sản xuất, chế tạo",
+      "sourceFurigana": "せいぞう",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "08ca0a613f",
+        "word": "苦労",
+        "reading": "くろう",
+        "romaji": "kurou",
+        "level": "N3",
+        "meanings": [
+          "troubles",
+          "hardships"
+        ],
+        "examples": [
+          {
+            "japanese": "せっかくの苦労もあだになった。",
+            "english": "All my pains went for nothing."
+          },
+          {
+            "japanese": "彼は苦労して働いて財産をためた。",
+            "english": "He accumulated his fortune by hard work."
+          }
+        ]
+      },
+      "kanjiCharacter": "労",
+      "kanjiCharacters": [
+        "労"
+      ],
+      "hanViet": "KHỔ LAO",
+      "meaningVi": "vất vả",
+      "sourceFurigana": "くろう",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "9168af0619",
+        "word": "疲労",
+        "reading": "ひろう",
+        "romaji": "hirou",
+        "level": "N1",
+        "meanings": [
+          "fatigue",
+          "weariness"
+        ],
+        "examples": [
+          {
+            "japanese": "疲労が彼の健康をむしばんでいる。",
+            "english": "Fatigue is undermining his health."
+          },
+          {
+            "japanese": "夜眠れなくて彼は疲労して顔色が悪かった。",
+            "english": "He was pale with fatigue after his sleepless night."
+          }
+        ]
+      },
+      "kanjiCharacter": "労",
+      "kanjiCharacters": [
+        "労"
+      ],
+      "hanViet": "BÌ LAO",
+      "meaningVi": "lao lực",
+      "sourceFurigana": "ひろう",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "9ea671262d",
+        "word": "働く",
+        "reading": "はたらく",
+        "romaji": "hataraku",
+        "level": "N5",
+        "meanings": [
+          "to work"
+        ],
+        "examples": [
+          {
+            "japanese": "スイッチは時間通りに働かなかった。",
+            "english": "The switch didn't work on time."
+          },
+          {
+            "japanese": "先生はここで働いているのだろう。",
+            "english": "I wonder if the teacher works here."
+          }
+        ]
+      },
+      "kanjiCharacter": "働",
+      "kanjiCharacters": [
+        "働"
+      ],
+      "hanViet": "ĐỘNG",
+      "meaningVi": "làm việc",
+      "sourceFurigana": "はたらく",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "7e15214f9a",
+        "word": "労働",
+        "reading": "ろうどう",
+        "romaji": "roudou",
+        "level": "N3",
+        "meanings": [
+          "manual labor",
+          "toil",
+          "work"
+        ],
+        "examples": [
+          {
+            "japanese": "彼は労働の給料を何ももらわなかった。",
+            "english": "He wasn't given any reward for his service."
+          },
+          {
+            "japanese": "むかしのような激しい日雇い労働はできやしない。",
+            "english": "I can't work as hard as I used to."
+          }
+        ]
+      },
+      "kanjiCharacter": "働",
+      "kanjiCharacters": [
+        "働",
+        "労"
+      ],
+      "hanViet": "LAO ĐỘNG",
+      "meaningVi": "lao động",
+      "sourceFurigana": "ろうどう",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-a621ab734bd3c98c888c82cd",
+        "word": "労働者",
+        "reading": "ろうどうしゃ",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "laborer"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "働",
+      "kanjiCharacters": [
+        "働",
+        "労"
+      ],
+      "hanViet": "LAO ĐỘNG GIẢ",
+      "meaningVi": "người lao động",
+      "sourceFurigana": "ろうどうしゃ",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "76ca545a40",
+        "word": "商品",
+        "reading": "しょうひん",
+        "romaji": "shouhin",
+        "level": "N3",
+        "meanings": [
+          "commodity",
+          "article of commerce",
+          "goods",
+          "stock",
+          "merchandise"
+        ],
+        "examples": [
+          {
+            "japanese": "商人は商品を売り買いする人だ。",
+            "english": "A merchant is a person who buys and sells goods."
+          },
+          {
+            "japanese": "私はその商品の予約を解約した。",
+            "english": "I canceled my order for the commodities."
+          }
+        ]
+      },
+      "kanjiCharacter": "商",
+      "kanjiCharacters": [
+        "商"
+      ],
+      "hanViet": "THƯƠNG PHẨM",
+      "meaningVi": "sản phẩm, hàng hóa",
+      "sourceFurigana": "しょうひん",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "6f30a26ebe",
+        "word": "商業",
+        "reading": "しょうぎょう",
+        "romaji": "shougyou",
+        "level": "N2",
+        "meanings": [
+          "commerce",
+          "trade",
+          "business"
+        ],
+        "examples": [
+          {
+            "japanese": "英語は商業において役に立つ。",
+            "english": "English is useful in commerce."
+          },
+          {
+            "japanese": "その手紙は商業用語で書かれた。",
+            "english": "The letter was written using business terms."
+          }
+        ]
+      },
+      "kanjiCharacter": "商",
+      "kanjiCharacters": [
+        "商"
+      ],
+      "hanViet": "THƯƠNG NGHIỆP",
+      "meaningVi": "ngành thương mại, buôn bán",
+      "sourceFurigana": "しょうぎょう",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "6a34d83a67",
+        "word": "商売",
+        "reading": "しょうばい",
+        "romaji": "shoubai",
+        "level": "N3",
+        "meanings": [
+          "trade",
+          "business",
+          "commerce",
+          "transaction",
+          "occupation"
+        ],
+        "examples": [
+          {
+            "japanese": "彼は商売がうまくいったのを喜んだ。",
+            "english": "He rejoiced at the successful business transaction."
+          },
+          {
+            "japanese": "彼はその商売を都心に集中した。",
+            "english": "He centered his business on the metropolitan area."
+          }
+        ]
+      },
+      "kanjiCharacter": "商",
+      "kanjiCharacters": [
+        "商"
+      ],
+      "hanViet": "THƯƠNG MẠI",
+      "meaningVi": "buôn bán",
+      "sourceFurigana": "しょうばい",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "78c6412e35",
+        "word": "首",
+        "reading": "くび",
+        "romaji": "kubi",
+        "level": "N4",
+        "meanings": [
+          "neck"
+        ],
+        "examples": [
+          {
+            "japanese": "あなたの首は風前のともし火だ。",
+            "english": "Your job hangs by a thread."
+          },
+          {
+            "japanese": "その首と頭部はとてもやわらかかった。",
+            "english": "Its neck and head were very soft."
+          }
+        ]
+      },
+      "kanjiCharacter": "首",
+      "kanjiCharacters": [
+        "首"
+      ],
+      "hanViet": "THỦ",
+      "meaningVi": "cổ",
+      "sourceFurigana": "くび",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "ad6b662376",
+        "word": "手首",
+        "reading": "てくび",
+        "romaji": "tekubi",
+        "level": "N2",
+        "meanings": [
+          "wrist"
+        ],
+        "examples": [
+          {
+            "japanese": "転んで手首を痛めました。",
+            "english": "I fell down and hurt my wrist."
+          },
+          {
+            "japanese": "その男は少女の手首をつかんだ。",
+            "english": "The man caught the girl by the wrist."
+          }
+        ]
+      },
+      "kanjiCharacter": "首",
+      "kanjiCharacters": [
+        "首"
+      ],
+      "hanViet": "THỦ THỦ",
+      "meaningVi": "cổ tay",
+      "sourceFurigana": "てくび",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "070d8af6f7",
+        "word": "首都",
+        "reading": "しゅと",
+        "romaji": "shuto",
+        "level": "N3",
+        "meanings": [
+          "capital city"
+        ],
+        "examples": [
+          {
+            "japanese": "東京は日本の首都です。",
+            "english": "Tokyo is the capital of Japan."
+          },
+          {
+            "japanese": "ベルギーの首都を知っていますか。",
+            "english": "Do you know the capital of Belgium?"
+          }
+        ]
+      },
+      "kanjiCharacter": "首",
+      "kanjiCharacters": [
+        "首",
+        "都"
+      ],
+      "hanViet": "THỦ ĐÔ",
+      "meaningVi": "thủ đô",
+      "sourceFurigana": "しゅと",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "4886c70b26",
+        "word": "首相",
+        "reading": "しゅしょう",
+        "romaji": "shushou",
+        "level": "N3",
+        "meanings": [
+          "Prime Minister"
+        ],
+        "examples": [
+          {
+            "japanese": "首相の留守中は外務大臣が代理を務める。",
+            "english": "The foreign minister will act for the Prime Minister in his absence."
+          },
+          {
+            "japanese": "彼は首相を辞めざるを得なかった。",
+            "english": "He was forced to resign as prime minister."
+          }
+        ]
+      },
+      "kanjiCharacter": "首",
+      "kanjiCharacters": [
+        "首"
+      ],
+      "hanViet": "THỦ TƯƠNG",
+      "meaningVi": "thủ tướng",
+      "sourceFurigana": "しゅしょう",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "142b45f619",
+        "word": "都市",
+        "reading": "とし",
+        "romaji": "toshi",
+        "level": "N3",
+        "meanings": [
+          "town",
+          "city",
+          "municipal",
+          "urban"
+        ],
+        "examples": [
+          {
+            "japanese": "この都市の面積はどれくらいか。",
+            "english": "What is the area of this city?"
+          },
+          {
+            "japanese": "私は年に一度その都市を訪れます。",
+            "english": "I visit the city yearly."
+          }
+        ]
+      },
+      "kanjiCharacter": "都",
+      "kanjiCharacters": [
+        "都"
+      ],
+      "hanViet": "ĐÔ THỊ",
+      "meaningVi": "thành phố",
+      "sourceFurigana": "とし",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "bba3ad9899",
+        "word": "都会",
+        "reading": "とかい",
+        "romaji": "tokai",
+        "level": "N3",
+        "meanings": [
+          "city"
+        ],
+        "examples": [
+          {
+            "japanese": "あの人達は都会の生活にあこがれている。",
+            "english": "They are longing for city life."
+          },
+          {
+            "japanese": "彼は都会よりいなかの方が好きだ。",
+            "english": "He prefers the country to the town."
+          }
+        ]
+      },
+      "kanjiCharacter": "都",
+      "kanjiCharacters": [
+        "都"
+      ],
+      "hanViet": "ĐÔ HỘI",
+      "meaningVi": "nơi đô thị",
+      "sourceFurigana": "とかい",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-67e274b9d7c84675b89c9eb0",
+        "word": "東京都",
+        "reading": "とうきょうと",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Tokyo metropolitan area"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "都",
+      "kanjiCharacters": [
+        "都"
+      ],
+      "hanViet": "ĐÔNG KINH ĐÔ",
+      "meaningVi": "thành phố Tokyo",
+      "sourceFurigana": "とうきょうと",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-c703ba1715289d6f769d8ad0",
+        "word": "都道府県",
+        "reading": "とどうふけん",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "administrative divisions of Japan"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "都",
+      "kanjiCharacters": [
+        "都"
+      ],
+      "hanViet": "ĐÔ ĐẠO PHỦ HUYỆN",
+      "meaningVi": "đơn vị hành chính của Nhật",
+      "sourceFurigana": "とどうふけん",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "7d940762d2",
+        "word": "都合",
+        "reading": "つごう",
+        "romaji": "tsugou",
+        "level": "N4",
+        "meanings": [
+          "circumstances",
+          "convenience"
+        ],
+        "examples": [
+          {
+            "japanese": "何時がご都合よいでしょうか。",
+            "english": "What time will be right for you?"
+          },
+          {
+            "japanese": "昼食後ではご都合いただけますか。",
+            "english": "Would after lunch be convenient for you?"
+          }
+        ]
+      },
+      "kanjiCharacter": "都",
+      "kanjiCharacters": [
+        "都"
+      ],
+      "hanViet": "ĐÔ HỢP",
+      "meaningVi": "điều kiện",
+      "sourceFurigana": "つごう",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "98a4d36edd",
+        "word": "平和",
+        "reading": "へいわ",
+        "romaji": "heiwa",
+        "level": "N3",
+        "meanings": [
+          "peace",
+          "harmony"
+        ],
+        "examples": [
+          {
+            "japanese": "ハトは平和のシンボルである。",
+            "english": "The dove is a symbol of peace."
+          },
+          {
+            "japanese": "世界はまだ平和を見出していない。",
+            "english": "The world still has not found peace."
+          }
+        ]
+      },
+      "kanjiCharacter": "平",
+      "kanjiCharacters": [
+        "平"
+      ],
+      "hanViet": "BÌNH HÒA",
+      "meaningVi": "hòa bình",
+      "sourceFurigana": "へいわ",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "744459cac8",
+        "word": "平日",
+        "reading": "へいじつ",
+        "romaji": "heijitsu",
+        "level": "N2",
+        "meanings": [
+          "weekday",
+          "ordinary days"
+        ],
+        "examples": [
+          {
+            "japanese": "平日料金と休日料金で、１万円も違うんだ。",
+            "english": "You have to pay 10,000 yen extra on holidays."
+          },
+          {
+            "japanese": "私は平日は白いシャツを着ている。",
+            "english": "I wear white shirts on weekdays."
+          }
+        ]
+      },
+      "kanjiCharacter": "平",
+      "kanjiCharacters": [
+        "平"
+      ],
+      "hanViet": "BÌNH NHẬT",
+      "meaningVi": "ngày thường",
+      "sourceFurigana": "へいじつ",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "5874850a67",
+        "word": "平均",
+        "reading": "へいきん",
+        "romaji": "heikin",
+        "level": "N3",
+        "meanings": [
+          "equilibrium",
+          "balance",
+          "average",
+          "mean"
+        ],
+        "examples": [
+          {
+            "japanese": "今年の冬は気温が平均以上だ。",
+            "english": "The temperature is above average this winter."
+          },
+          {
+            "japanese": "彼は日に平均１０時間は勉強した。",
+            "english": "He studies ten hours a day on average."
+          }
+        ]
+      },
+      "kanjiCharacter": "平",
+      "kanjiCharacters": [
+        "平"
+      ],
+      "hanViet": "BÌNH QUÂN",
+      "meaningVi": "trung bình",
+      "sourceFurigana": "へいきん",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "41ad5f20ad",
+        "word": "公平",
+        "reading": "こうへい",
+        "romaji": "kouhei",
+        "level": "N3",
+        "meanings": [
+          "fairness",
+          "impartial",
+          "justice"
+        ],
+        "examples": [
+          {
+            "japanese": "法が常に公平であるとは限らない。",
+            "english": "The law is not always fair."
+          },
+          {
+            "japanese": "先生は生徒に公平でなければならない。",
+            "english": "A teacher must be fair with his students."
+          }
+        ]
+      },
+      "kanjiCharacter": "平",
+      "kanjiCharacters": [
+        "平"
+      ],
+      "hanViet": "CÔNG BÌNH",
+      "meaningVi": "công bằng",
+      "sourceFurigana": "こうへい",
+      "pages": [
+        47
+      ],
+      "imageAssetIds": [
+        "page-047-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    }
+  ],
+  "images": [
+    {
+      "assetId": "page-047-left",
+      "relativePath": "pages/page-47-left.png",
+      "sha256": "21cb93e07ebc99ba22330b961e7789c964f430a245cb0bf45a7aef7965a894f4",
+      "caption": "9-1 産業 · Công nghiệp · Bảng chữ Hán (trang sách 122, PDF trang 47)",
+      "page": 47,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Sách chữ hán Speed Master N3.pdf · Trang sách gốc do người dùng cung cấp",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-047-right",
+      "relativePath": "pages/page-47-right.png",
+      "sha256": "dc545e855602d7aa42ba95dbe74afdf7ec425ad7bb7de699a7a0c079ba7afae6",
+      "caption": "9-1 産業 · Công nghiệp · Bài tập (trang sách 123, PDF trang 47)",
+      "page": 47,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Sách chữ hán Speed Master N3.pdf · Trang sách gốc do người dùng cung cấp",
+      "needsReview": false
+    }
+  ],
+  "referenceOnly": false,
+  "importNote": "Trích trực tiếp từ bản scan Sách chữ hán Speed Master N3.pdf (NotebookLM N3 Kanji · trang sách 122–123, PDF trang 47–47). 9 chữ Kanji và 30 từ vựng; 25 từ khớp chính xác OpenJLPT để thêm vào FSRS, 5 từ giữ mức Bài học cần đối chiếu trước khi ôn FSRS. (PDF nguồn chỉ chứa Bài 9-1; các bài 9-2..9-5 không có trong bản scan.)"
+}

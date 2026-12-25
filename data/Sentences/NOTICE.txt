@@ -1,0 +1,21 @@
+Sentence Debugger — Nihongo
+
+The 10 Japanese practice sentences, Vietnamese translations, contextual explanations and annotations in lessons.json are original project content, authored for this feature. N5/N4 are approximate teaching labels. No curriculum, illustrations, video transcript or website content is bundled from the reference tools.
+
+Morphological analysis uses unmodified LibNMeCab 0.10.2 by Tsuyoshi Komuta, based on MeCab by Taku Kudo and Nippon Telegraph and Telephone Corporation. Nihongo elects LGPL 2.1 or later for this library. See licenses/NMeCab-COPYING and NMeCab-LGPL. The library remains a separate replaceable LibNMeCab.dll; no binary patching or static embedding is used.
+Corresponding upstream source for this library: https://github.com/komutan/NMeCab/tree/1a79a4fb7ac60dacce770b76a2a6c7e74a89098d
+Source archive: https://github.com/komutan/NMeCab/archive/1a79a4fb7ac60dacce770b76a2a6c7e74a89098d.zip
+
+IPADIC dictionary files are redistributed unmodified through LibNMeCab.IpaDicBin 0.10.0. Copyright Nara Institute of Science and Technology; includes ICOT-derived entries. See licenses/IPADIC-COPYING and IPADIC-AUTHORS, also retained inside the IpaDic directory.
+Package/build source: https://github.com/komutan/NMeCab/tree/9b64ce74d6c431c2555edc07786bc96ba949ddd3
+
+Method and UX references (links only):
+https://jp-grammar.com/blog/how-to-analyse-japanese-sentences/
+https://learnjapaneseonline.info/
+https://www.youtube.com/watch?v=pSvH9vH60Ig
+https://benkyoumashou.com/tools/japanese-sentence-analyzer/
+https://www.gyanmirai.com/tools/japanese-sentence-structure
+https://www.japandict.com/sentence
+https://bunpo-check.com/
+
+Morphological tags and automatic predicate/clause hints are not a verified dependency parse or translation. Authored examples keep their contextual annotations separate. Omitted subjects are not automatically replaced with 'I'. Multiple Vietnamese renderings may be valid; no exact-string correctness grading is performed. Typed sentences and learner drafts are not sent to external services. Drafts and notes remain only in the current app session.

@@ -1,0 +1,2316 @@
+{
+  "version": 1,
+  "source": "Chuyên đề Đọc hiểu JLPT N3 — Đoản văn (Bài 1–32)",
+  "lessons": [
+    {
+      "id": "n3-doc-01",
+      "level": "N3",
+      "topic": "Mail · Thư · Thông báo",
+      "sourceRef": "Bài 1 · Chuyên đề 1",
+      "title": "Email hẹn trao đổi văn phòng phẩm",
+      "context": "Email cô Suzuki (Trung tâm thương mại Kawamura) gửi anh Wada (Phòng Kinh doanh, Công ty Nihon Note).",
+      "japanese": "いつもお世話になっております。\n先日送っていただきました「新学期向け文房具」のカタログを拝見しました。\nぜひ一度、お話をうかがいたいので、こちらに来ていただけますでしょうか。ご都合のよい日をお知らせください。\nよろしくお願いいたします。",
+      "translation": "Cảm ơn quý công ty đã luôn quan tâm, hỗ trợ chúng tôi.\nTôi đã xem cuốn danh mục “Văn phòng phẩm dành cho học kỳ mới” mà quý công ty gửi hôm trước.\nVì rất muốn được nghe trao đổi trực tiếp một lần nên anh có thể đến chỗ chúng tôi được không? Xin vui lòng cho biết ngày thuận tiện của anh.\nXin chân thành cảm ơn và rất mong được hợp tác.",
+      "predicate": {
+        "dictionaryForm": "来ていただけますでしょうか / お知らせください",
+        "explanation": "Cụm yêu cầu lịch sự thương mại: 〜ていただけますでしょうか (nhờ ai làm gì một cách nhã nhặn) và お〜ください (xin vui lòng…)."
+      },
+      "core": "Cô Suzuki đã xem catalog và muốn mời anh Wada sang trao đổi trực tiếp, đề nghị anh báo ngày thuận tiện.",
+      "sentences": [
+        {
+          "japanese": "いつもお世話になっております。",
+          "reading": "いつもおせわになっております。",
+          "translation": "Cảm ơn quý công ty đã luôn quan tâm và giúp đỡ chúng tôi.",
+          "grammar": "Lời chào mở đầu chuẩn mực trong email công việc tiếng Nhật (〜ております: khiêm nhường của 〜ています)."
+        },
+        {
+          "japanese": "先日送っていただきました「新学期向け文房具」のカタログを拝見しました。",
+          "reading": "せんじつおくっていただきました「しんがっきむけぶんぼうぐ」のカタログをはいけんしました。",
+          "translation": "Tôi đã xem cuốn danh mục “Văn phòng phẩm dành cho học kỳ mới” mà anh gửi hôm trước.",
+          "grammar": "〜ていただく (nhận được ai làm gì — khiêm nhường); 〜向け (dành cho đối tượng…); 拝見する (khiêm nhường ngữ của 見る)."
+        },
+        {
+          "japanese": "ぜひ一度、お話をうかがいたいので、こちらに来ていただけますでしょうか。",
+          "reading": "ぜひいちど、おはなしをうかがいたいので、こちらにきていただけますでしょうか。",
+          "translation": "Vì tôi rất muốn được nghe trao đổi trực tiếp một lần, nên anh có thể đến chỗ chúng tôi được không?",
+          "grammar": "うかがう (khiêm nhường của 聞く: lắng nghe); 〜ので (nêu lý do lịch sự); こちらに来る (đến phía người viết)."
+        },
+        {
+          "japanese": "ご都合のよい日をお知らせください。",
+          "reading": "ごつごうのよいひをおしらせください。",
+          "translation": "Xin vui lòng cho biết ngày thuận tiện của anh.",
+          "grammar": "ご都合がよい (thuận tiện về lịch trình); お〜ください (kính ngữ đề nghị lịch sự)."
+        }
+      ],
+      "parts": [
+        { "text": "先日", "reading": "せんじつ", "role": "Thời gian", "meaning": "hôm trước, vừa rồi" },
+        { "text": "新学期向け", "reading": "しんがっきむけ", "role": "Bổ nghĩa", "meaning": "dành cho học kỳ mới" },
+        { "text": "文房具", "reading": "ぶんぼうぐ", "role": "Danh từ", "meaning": "văn phòng phẩm" },
+        { "text": "拝見しました", "reading": "はいけんしました", "role": "Khiêm nhường ngữ", "meaning": "đã xem (khiêm nhường của 見る)" },
+        { "text": "お話をうかがいたい", "reading": "おはなしをうかがいたい", "role": "Khiêm nhường ngữ", "meaning": "muốn nghe anh trao đổi" },
+        { "text": "ご都合のよい日", "reading": "ごつごうのよいひ", "role": "Cụm danh từ", "meaning": "ngày thuận tiện của anh" }
+      ],
+      "particles": [
+        { "label": "について", "explanation": "Về (chủ đề email: về văn phòng phẩm cho học kỳ mới)." },
+        { "label": "ので", "explanation": "Vì… nên… (nối lý do khách quan, trang trọng trong thư từ)." }
+      ],
+      "clauses": [
+        { "label": "Mệnh đề bổ nghĩa", "explanation": "「先日送っていただきました」 bổ nghĩa cho 「カタログ」 (cuốn catalog mà anh đã gửi hôm trước)." },
+        { "label": "Lời đề nghị chính", "explanation": "「こちらに来ていただけますでしょうか」 cho biết anh Wada là người đến chỗ cô Suzuki, không phải ngược lại." }
+      ],
+      "checkpoints": [
+        "Xác định đúng chiều di chuyển: anh Wada đến chỗ cô Suzuki (こちらに来ていただけますでしょうか).",
+        "Dịch tự nhiên sắc thái kính ngữ thương mại (拝見する, うかがう, ご都合)."
+      ],
+      "quiz": {
+        "prompt": "鈴木が和田さんにこのメールを送った目的は何か。",
+        "options": [
+          "文房具のカタログを送るように頼むこと",
+          "文房具のカタログを見るように頼むこと",
+          "文房具の説明にいつ来られるかと聞くこと",
+          "文房具の説明にいつ行ったらいいかと聞くこと"
+        ],
+        "correctIndex": 2,
+        "explanation": "Cô Suzuki viết「こちらに来ていただけますでしょうか。ご都合のよい日をお知らせください」→ Hỏi khi nào anh Wada có thể đến để giải thích về văn phòng phẩm (Đáp án 3)."
+      }
+    },
+    {
+      "id": "n3-doc-02",
+      "level": "N3",
+      "topic": "Mail · Thư · Thông báo",
+      "sourceRef": "Bài 2 · Chuyên đề 1",
+      "title": "Thông báo tuyển tranh in tem kỷ niệm",
+      "context": "Thông báo của Bảo tàng mỹ thuật Kawada nhân dịp kỷ niệm 10 năm thành lập.",
+      "japanese": "川田美術館の開館10年を記念して、記念切手を2種類発売します。そこで、切手に使用する絵を募集します。\nテーマは「平和」と「環境」の二つです。どちらかを選んで応募してください。\n紙は指定の大きさ（20×25cm）のものを使ってください。絵の具、色えんぴつなど、何を使ってかいてもかまいません。\n絵が選ばれた方には、5万円を差し上げます。",
+      "translation": "Nhân dịp kỷ niệm 10 năm mở cửa Bảo tàng mỹ thuật Kawada, chúng tôi sẽ phát hành 2 loại tem kỷ niệm. Vì vậy, bảo tàng tuyển chọn tranh để in lên tem.\nCó hai chủ đề là “Hòa bình” và “Môi trường”. Hãy chọn một trong hai chủ đề để đăng ký dự thi.\nVề giấy vẽ, hãy dùng loại có kích thước quy định (20×25cm). Bạn có thể dùng bất cứ chất liệu nào như màu vẽ, bút chì màu… đều được.\nNgười có tranh được chọn sẽ nhận giải thưởng 50.000 yên.",
+      "predicate": {
+        "dictionaryForm": "応募してください / かまいません",
+        "explanation": "〜てもかまいません (làm gì cũng không sao / được phép); 〜を差し上げます (khiêm nhường của あげる: trao tặng)."
+      },
+      "core": "Bảo tàng tuyển tranh in tem với điều kiện: chọn 1 trong 2 chủ đề, dùng giấy đúng kích thước 20×25cm, tự do chất liệu vẽ.",
+      "sentences": [
+        {
+          "japanese": "川田美術館の開館10年を記念して、記念切手を2種類発売します。",
+          "reading": "かわたびじゅつかんのかいかんじゅうねんをきねんして、きねんきってをにしゅるいはつばいします。",
+          "translation": "Nhân dịp kỷ niệm 10 năm mở cửa Bảo tàng mỹ thuật Kawada, chúng tôi phát hành 2 loại tem kỷ niệm.",
+          "grammar": "〜を記念して (nhân dịp kỷ niệm…); 発売する (phát hành, mở bán)."
+        },
+        {
+          "japanese": "そこで、切手に使用する絵を募集します。",
+          "reading": "そこで、きってにしようするえをぼしゅうします。",
+          "translation": "Vì vậy, chúng tôi tuyển chọn tranh để sử dụng in tem.",
+          "grammar": "そこで (vì thế, nhân đó — dẫn sang hành động tiếp theo); 募集する (tuyển, kêu gọi)."
+        },
+        {
+          "japanese": "テーマは「平和」と「環境」の二つです。どちらかを選んで応募してください。",
+          "reading": "テーマは「へいわ」と「かんきょう」のふたつです。どちらかをえらんでおうぼしてください。",
+          "translation": "Có hai chủ đề là “Hòa bình” và “Môi trường”. Hãy chọn một trong hai để dự thi.",
+          "grammar": "どちらか (một trong hai cái); 応募する (nộp đơn, đăng ký dự thi)."
+        },
+        {
+          "japanese": "紙は指定の大きさ（20×25cm）のものを使ってください。",
+          "reading": "かみはしていのおおきさ（20×25cm）のものをつかってください。",
+          "translation": "Giấy vẽ hãy dùng loại có kích thước đã quy định (20×25cm).",
+          "grammar": "指定の〜 (được chỉ định / quy định sẵn)."
+        },
+        {
+          "japanese": "絵の具、色えんぴつなど、何を使ってかいてもかまいません。",
+          "reading": "えのぐ、いろえんぴつなど、なにをつかってかいてもかまいません。",
+          "translation": "Bạn vẽ bằng bất cứ thứ gì như màu vẽ, bút chì màu… đều được.",
+          "grammar": "疑問詞 + てもかまいません (dù làm gì đi nữa cũng được / không sao cả)."
+        },
+        {
+          "japanese": "絵が選ばれた方には、5万円を差し上げます。",
+          "reading": "えがえらばれたかたには、ごまんえんをさしあげます。",
+          "translation": "Những người có tranh được chọn sẽ được trao tặng 50.000 yên.",
+          "grammar": "選ばれる (thể bị động: được chọn); 差し上げる (khiêm nhường ngữ của あげる)."
+        }
+      ],
+      "parts": [
+        { "text": "開館10年", "reading": "かいかんじゅうねん", "role": "Danh từ", "meaning": "10 năm mở cửa (bảo tàng)" },
+        { "text": "記念切手", "reading": "きねんきって", "role": "Danh từ", "meaning": "tem kỷ niệm" },
+        { "text": "募集します", "reading": "ぼしゅうします", "role": "Động từ", "meaning": "tuyển chọn, kêu gọi tham gia" },
+        { "text": "どちらか", "reading": "どちらか", "role": "Đại từ", "meaning": "một trong hai" },
+        { "text": "指定の大きさ", "reading": "していのおおきさ", "role": "Cụm danh từ", "meaning": "kích thước quy định" },
+        { "text": "絵の具", "reading": "えのぐ", "role": "Danh từ", "meaning": "màu vẽ" }
+      ],
+      "particles": [
+        { "label": "どちらか", "explanation": "Chỉ chọn 1 trong 2 chủ đề (không phải gộp cả hai)." },
+        { "label": "〜てもかまいません", "explanation": "Cho phép tự do chất liệu vẽ." }
+      ],
+      "clauses": [
+        { "label": "Mục đích", "explanation": "「開館10年を記念して」 nêu lý do phát hành tem và tuyển tranh." },
+        { "label": "Điều kiện dự thi", "explanation": "Bắt buộc chọn 1 chủ đề và giấy đúng 20×25cm; còn dụng cụ vẽ thì tự do." }
+      ],
+      "checkpoints": [
+        "Dịch chính xác どちらか là “một trong hai”, tránh nhầm thành vẽ cả hai chủ đề.",
+        "Phân biệt quy định bắt buộc (kích thước giấy) và phần tự do (chất liệu màu vẽ)."
+      ],
+      "quiz": {
+        "prompt": "応募する人は、どうしなければならないか。",
+        "options": [
+          "「平和と環境」というテーマで絵をかいて送る。",
+          "二つのテーマから一つ選んで絵をかいて送る。",
+          "好きな大きさの紙に絵をかいて送る。",
+          "決められた絵の具で絵をかいて送る。"
+        ],
+        "correctIndex": 1,
+        "explanation": "Thông báo nêu「テーマは『平和』と『環境』の二つです。どちらかを選んで応募してください」→ Chọn 1 trong 2 chủ đề rồi vẽ gửi đi (Đáp án 2). Giấy phải đúng cỡ quy định, chất liệu thì tự do."
+      }
+    },
+    {
+      "id": "n3-doc-03",
+      "level": "N3",
+      "topic": "Mail · Thư · Thông báo",
+      "sourceRef": "Bài 3 · Chuyên đề 1",
+      "title": "Lời nhắn chuẩn bị buổi hội thảo ngữ pháp",
+      "context": "Lời nhắn cô/anh Murayama để lại cho Nam vào thứ Tư ngày 20/3 về buổi hội thảo tuần sau.",
+      "japanese": "来週の「会話の文法研究会」ですが、申し込みが予想より増えています。参加者は60名くらいになりそうですから、資料をあと20部お願いします。\nそれから、今日、大学の事務所で、教室の予約を304から201に変えてもらいました。研究会の会員にはメールでお知らせしておきますが、当日も304のドアに、教室が変わったことを知らせる紙をはったほうがいいと思うので、作っておいてください。",
+      "translation": "Về buổi “Hội thảo ngữ pháp hội thoại” tuần tới, số người đăng ký đang tăng hơn dự kiến. Có vẻ số người tham gia sẽ lên khoảng 60 người, nên nhờ bạn chuẩn bị thêm 20 bộ tài liệu nữa.\nNgoài ra, hôm nay tôi đã nhờ văn phòng trường đổi lịch đặt phòng từ 304 sang 201 rồi. Tôi sẽ gửi email thông báo trước cho các hội viên, nhưng hôm đó cũng nên dán tờ giấy báo đổi phòng ở cửa phòng 304 nên bạn hãy làm sẵn giúp tôi nhé.",
+      "predicate": {
+        "dictionaryForm": "お願いします / 作っておいてください",
+        "explanation": "〜ておく (làm sẵn để chuẩn bị trước); 〜てもらいました (đã nhờ ai làm giúp); 〜そうです (trông có vẻ / dự đoán)."
+      },
+      "core": "Nam được nhờ 2 việc: chuẩn bị THÊM 20 bộ tài liệu và làm sẵn tờ giấy thông báo đổi phòng để dán lên cửa phòng 304.",
+      "sentences": [
+        {
+          "japanese": "来週の「会話の文法研究会」ですが、申し込みが予想より増えています。",
+          "reading": "らいしゅうの「かいわのぶんぽうけんきゅうかい」ですが、もうしこみがよそうよりふえています。",
+          "translation": "Về buổi “Hội thảo ngữ pháp hội thoại” tuần sau, số đơn đăng ký đang tăng nhiều hơn dự kiến.",
+          "grammar": "Nですが (mào đầu nêu chủ đề); 予想より (hơn so với dự đoán)."
+        },
+        {
+          "japanese": "参加者は60名くらいになりそうですから、資料をあと20部お願いします。",
+          "reading": "さんかしゃはろくじゅうめいくらいになりそうですから、しりょうをあとにじゅうぶおねがいします。",
+          "translation": "Có vẻ người tham gia sẽ khoảng 60 người, nên nhờ bạn chuẩn bị thêm 20 bộ tài liệu nữa.",
+          "grammar": "Vます + そうです (dự đoán sắp đạt tới); あと20部 (thêm 20 bản nữa — không phải tất cả 60 bản)."
+        },
+        {
+          "japanese": "それから、今日、大学の事務所で、教室の予約を304から201に変えてもらいました。",
+          "reading": "それから、きょう、だいがくのじむしょで、きょうしつのよやくをさんまるよんからにーまるいちにかえてもらいました。",
+          "translation": "Ngoài ra, hôm nay tôi đã nhờ văn phòng trường đổi đặt phòng học từ phòng 304 sang 201 rồi.",
+          "grammar": "〜てもらいました (nhờ bên văn phòng đổi giúp — việc này Murayama đã tự làm xong)."
+        },
+        {
+          "japanese": "研究会の会員にはメールでお知らせしておきますが、当日も304のドアに、教室が変わったことを知らせる紙をはったほうがいいと思うので、作っておいてください。",
+          "reading": "けんきゅうかいのかいいんにはメールでおしらせしておきますが、とうじつもさんまるよんのドアに、きょうしつがかわったことをしらせるかみをはったほうがいいとおもうので、つくっておいてください。",
+          "translation": "Tôi sẽ gửi email báo trước cho các thành viên hội thảo, nhưng hôm đó cũng nên dán tờ giấy báo đã đổi phòng ở cửa phòng 304 nên nhờ bạn làm sẵn giúp tôi nhé.",
+          "grammar": "〜ておきます (người viết tự làm trước); 〜たほうがいい (nên làm); 〜ておいてください (nhờ người nhận làm sẵn)."
+        }
+      ],
+      "parts": [
+        { "text": "予想より", "reading": "よそうより", "role": "So sánh", "meaning": "hơn dự kiến" },
+        { "text": "あと20部", "reading": "あとにじゅうぶ", "role": "Số lượng", "meaning": "thêm 20 bộ nữa" },
+        { "text": "変えてもらいました", "reading": "かえてもらいました", "role": "Cho nhận", "meaning": "đã nhờ đổi rồi" },
+        { "text": "お知らせしておきます", "reading": "おしらせしておきます", "role": "Hành động người viết", "meaning": "tôi sẽ báo trước" },
+        { "text": "紙をはったほうがいい", "reading": "かみをはったほうがいい", "role": "Khuyên/Đề xuất", "meaning": "nên dán tờ giấy" },
+        { "text": "作っておいてください", "reading": "つくっておいてください", "role": "Yêu cầu", "meaning": "hãy làm sẵn giúp" }
+      ],
+      "particles": [
+        { "label": "あと", "explanation": "Còn thêm nữa (あと20部 = tăng thêm 20 bản so với trước, tránh nhầm thành chuẩn bị tổng 60 bản)." },
+        { "label": "が", "explanation": "Nối 2 vế đối lập chủ thể: việc Murayama tự làm (gửi email) vs việc nhờ Nam (làm giấy dán)." }
+      ],
+      "clauses": [
+        { "label": "Phân chia trách nhiệm", "explanation": "Murayama đã đổi phòng và sẽ gửi mail; Nam chỉ cần chuẩn bị thêm 20 bộ tài liệu và làm sẵn giấy dán cửa 304." }
+      ],
+      "checkpoints": [
+        "Phân biệt rõ ai làm việc nào: Murayama gửi mail & đã đổi phòng; Nam tăng thêm 20 bộ tài liệu & làm giấy dán.",
+        "Giữ chính xác nghĩa của あと20部 (thêm 20 bộ) và 作っておいてください (làm sẵn, chưa phải dán ngay)."
+      ],
+      "quiz": {
+        "prompt": "ナムさんがこのメモで頼まれていることは何か。",
+        "options": [
+          "資料を60部準備することと、教室が変わったことを会員にメールでお知らせること",
+          "準備する資料を20部増やすことと、304のドアにはる紙を作っておくこと",
+          "教室の予約を304から201に変えることと、304のドアに紙をはること",
+          "教室が変わったことを会員にメールでお知らせることと、304のドアにはる紙を作っておくこと"
+        ],
+        "correctIndex": 1,
+        "explanation": "Murayama nhờ Nam 2 việc: 「資料をあと20部お願いします」(tăng thêm 20 bộ tài liệu) và 「304のドアに…紙を…作っておいてください」(làm sẵn giấy dán cửa 304) → Đáp án 2."
+      }
+    },
+    {
+      "id": "n3-doc-04",
+      "level": "N3",
+      "topic": "Mail · Thư · Thông báo",
+      "sourceRef": "Bài 4 · Chuyên đề 1",
+      "title": "Email thông báo khả năng hoãn họp do bão",
+      "context": "Email chị Nomura Maria (Phòng Kinh doanh số 1) gửi những người dự kiến tham dự cuộc họp trưởng phòng.",
+      "japanese": "あさって12日（金）の部長会議について、ご連絡します。\n天気予報では、明日の夜、台風が東京の近くを通ることが予想されています。そのため、あさってまで交通機関に影響が残る可能性があります。明日の予報で台風が東京を通ることが確実になった場合は、来週に会議を延期することにします。\n最終的なご連絡は、11日（木）の15時にメールでいたします。",
+      "translation": "Tôi xin liên lạc về cuộc họp trưởng phòng vào ngày kia, thứ Sáu ngày 12.\nTheo dự báo thời tiết, tối mai bão được dự đoán sẽ đi qua gần Tokyo. Vì vậy, có khả năng giao thông công cộng vẫn còn chịu ảnh hưởng cho tới ngày kia. Nếu dự báo ngày mai xác định chắc chắn bão đi qua Tokyo, chúng tôi sẽ quyết định hoãn cuộc họp sang tuần sau.\nThông báo cuối cùng sẽ được gửi qua email vào lúc 15 giờ ngày mai, thứ Năm ngày 11.",
+      "predicate": {
+        "dictionaryForm": "延期することにします / ご連絡いたします",
+        "explanation": "〜ことにする (quyết định làm gì); 〜可能性があります (có khả năng); いたします (khiêm nhường của します)."
+      },
+      "core": "Chưa hoãn họp ngay — 15h ngày mai (11/thứ Năm) sẽ gửi email báo quyết định cuối cùng có hoãn hay không.",
+      "sentences": [
+        {
+          "japanese": "あさって12日（金）の部長会議について、ご連絡します。",
+          "reading": "あさってじゅうににち（きん）のぶちょうかいぎについて、ごれんらくします。",
+          "translation": "Tôi xin liên hệ về cuộc họp trưởng phòng vào ngày kia, thứ Sáu ngày 12.",
+          "grammar": "〜について (về việc…); ご連絡します (liên lạc — lịch sự)."
+        },
+        {
+          "japanese": "天気予報では、明日の夜、台風が東京の近くを通ることが予想されています。",
+          "reading": "てんきよほうでは、あしたのよる、たいふうがとうきょうのちかくをとることがよそうされています。",
+          "translation": "Theo dự báo thời tiết, tối mai bão được dự báo sẽ đi qua gần Tokyo.",
+          "grammar": "〜ことが予想されている (được dự đoán rằng… — bị động trạng thái)."
+        },
+        {
+          "japanese": "そのため、あさってまで交通機関に影響が残る可能性があります。",
+          "reading": "そのため、あさってまでこうつうきかんにえいきょうがのこるかのうせいがあります。",
+          "translation": "Vì thế, có khả năng ảnh hưởng đến các phương tiện giao thông vẫn còn kéo dài đến ngày kia.",
+          "grammar": "そのため (vì lý do đó); 〜可能性があります (có khả năng…)."
+        },
+        {
+          "japanese": "明日の予報で台風が東京を通ることが確実になった場合は、来週に会議を延期することにします。",
+          "reading": "あしたのよほうでたいふうがとうきょうをとることがかくじつになったばあいは、らいしゅうにかいぎをえんきすることにします。",
+          "translation": "Trong trường hợp dự báo ngày mai cho thấy chắc chắn bão sẽ đi qua Tokyo, chúng tôi sẽ quyết định hoãn họp sang tuần sau.",
+          "grammar": "〜場合は (trong trường hợp…); 〜ことにします (quyết định làm…)."
+        },
+        {
+          "japanese": "最終的なご連絡は、11日（木）の15時にメールでいたします。",
+          "reading": "さいしゅうてきなごれんらくは、じゅういちにち（もく）のじゅうごじにメールでいたします。",
+          "translation": "Thông báo cuối cùng sẽ được gửi qua email vào lúc 15 giờ ngày thứ Năm 11 (ngày mai).",
+          "grammar": "最終的な (cuối cùng, chốt); いたします (khiêm nhường ngữ của します)."
+        }
+      ],
+      "parts": [
+        { "text": "部長会議", "reading": "ぶちょうかいぎ", "role": "Danh từ", "meaning": "cuộc họp trưởng phòng" },
+        { "text": "予想されています", "reading": "よそうされています", "role": "Bị động", "meaning": "được dự báo" },
+        { "text": "交通機関", "reading": "こうつうきかん", "role": "Danh từ", "meaning": "phương tiện giao thông công cộng" },
+        { "text": "確実になった場合", "reading": "かくじつになったばあい", "role": "Điều kiện", "meaning": "nếu trở nên chắc chắn" },
+        { "text": "延期する", "reading": "えんきする", "role": "Động từ", "meaning": "hoãn lại" },
+        { "text": "最終的なご連絡", "reading": "さいしゅうてきなごれんらく", "role": "Danh từ", "meaning": "thông báo cuối cùng" }
+      ],
+      "particles": [
+        { "label": "では", "explanation": "「天気予報では」: Theo dự báo thời tiết thì…" },
+        { "label": "まで", "explanation": "Cho tới tận ngày kia (ảnh hưởng còn kéo dài đến ngày kia)." }
+      ],
+      "clauses": [
+        { "label": "Mốc thời gian", "explanation": "Ngày kia là 12 (thứ Sáu) → Ngày mai chính là 11 (thứ Năm) → 15h ngày mai báo có hoãn hay không." }
+      ],
+      "checkpoints": [
+        "Nhận ra đây mới là điều kiện giả định (〜場合は), chưa chốt hoãn ngay lúc gửi mail.",
+        "Xác định đúng ngày 11 (thứ Năm) là “ngày mai” (vì ngày 12 là あさって)."
+      ],
+      "quiz": {
+        "prompt": "野村さんがこのメールで知らせたいことは何か。",
+        "options": [
+          "部長会議は、来週に延期する。",
+          "部長会議は、明日の15時から行う。",
+          "部長会議は天気に関係なく、あさって行う。",
+          "部長会議を延期するかどうか、明日の15時に連絡する。"
+        ],
+        "correctIndex": 3,
+        "explanation": "Cuộc họp chưa chắc chắn hoãn mà tùy dự báo ngày mai; thông báo cuối cùng gửi lúc 15h ngày mai (ngày 11) → Đáp án 4."
+      }
+    },
+    {
+      "id": "n3-doc-05",
+      "level": "N3",
+      "topic": "Mail · Thư · Thông báo",
+      "sourceRef": "Bài 5 · Chuyên đề 1",
+      "title": "Thông báo cuộc thi karaoke tiếng Nhật",
+      "context": "Thông báo của Phòng Lưu học sinh dán trên bảng tin trường đại học.",
+      "japanese": "5月29日（土）の13時から、大教室（A103）で「留学生日本語カラオケ大会」を行います。\n参加したい人は、歌いたい日本語の歌を決めて、5月7日（金）までに留学生課で申し込んでください。\nなお、当日の集合時間は12時ですが、希望者は午前中に会場のA103で練習することができます。その場合の集合時間は10時になります。希望者は、参加の申し込みのときに、練習も申し込んでください。",
+      "translation": "Cuộc thi “Karaoke tiếng Nhật dành cho lưu học sinh” sẽ được tổ chức từ 13 giờ thứ Bảy ngày 29/5 tại giảng đường lớn (A103).\nNhững bạn muốn tham gia hãy chọn bài hát tiếng Nhật muốn hát rồi đăng ký tại Phòng Lưu học sinh trước thứ Sáu ngày 7/5.\nNgoài ra, giờ tập trung trong ngày thi là 12 giờ, nhưng người có nguyện vọng có thể tập luyện vào buổi sáng tại hội trường A103. Khi đó giờ tập trung sẽ là 10 giờ. Ai muốn tập hãy đăng ký luôn việc tập luyện vào lúc đăng ký tham gia.",
+      "predicate": {
+        "dictionaryForm": "申し込んでください / 練習することができます",
+        "explanation": "〜までに (hạn chót trước ngày…); なお (ngoài ra, lưu ý thêm); 〜ことができます (có thể…)."
+      },
+      "core": "Người muốn tập trước tại hội trường ngày thi phải đăng ký CẢ tham gia lẫn tập luyện trước 7/5 và có mặt lúc 10h ngày 29/5.",
+      "sentences": [
+        {
+          "japanese": "5月29日（土）の13時から、大教室（A103）で「留学生日本語カラオケ大会」を行います。",
+          "reading": "ごがつにじゅうくにち（ど）のじゅうさんじから、だいきょうしつ（A103）で「りゅうがくせいにほんごカラオケたいかい」をおこないます。",
+          "translation": "Từ 13 giờ thứ Bảy ngày 29/5, cuộc thi “Karaoke tiếng Nhật cho lưu học sinh” sẽ diễn ra tại phòng lớn (A103).",
+          "grammar": "行う (tổ chức, tiến hành — trang trọng hơn する)."
+        },
+        {
+          "japanese": "参加したい人は、歌いたい日本語の歌を決めて、5月7日（金）までに留学生課で申し込んでください。",
+          "reading": "さんかしたいひとは、うたいたいにほんごのうたをきめて、ごがつなのか（きん）までにりゅうがくせいかでもうしこんでください。",
+          "translation": "Người muốn tham gia hãy quyết định bài hát tiếng Nhật muốn hát và đăng ký tại Phòng Lưu học sinh hạn chót là thứ Sáu ngày 7/5.",
+          "grammar": "Vて + Vてください (làm A rồi làm B); までに (chậm nhất là trước hạn…)."
+        },
+        {
+          "japanese": "なお、当日の集合時間は12時ですが、希望者は午前中に会場のA103で練習することができます。",
+          "reading": "なお、とうじつのしゅうごうじかんはじゅうにじですが、きぼうしゃはごぜんちゅうにかいじょうのA103でれんしゅうすることができます。",
+          "translation": "Lưu ý thêm, giờ tập trung ngày hôm đó là 12 giờ, nhưng ai có nguyện vọng có thể luyện tập vào buổi sáng tại hội trường A103.",
+          "grammar": "なお (thêm vào đó / lưu ý thêm); 当日 (ngay ngày hôm đó); 希望者 (người có nguyện vọng)."
+        },
+        {
+          "japanese": "その場合の集合時間は10時になります。希望者は、参加の申し込みのときに、練習も申し込んでください。",
+          "reading": "そのばあいのしゅうごうじかんはじゅうじになります。きぼうしゃは、さんかのもうしこみのときに、れんしゅうももうしこんでください。",
+          "translation": "Giờ tập trung trong trường hợp đó sẽ là 10 giờ. Người muốn tập hãy đăng ký luôn phần tập luyện khi đăng ký tham gia.",
+          "grammar": "その場合 (trong trường hợp đó); 練習も (cả việc tập luyện nữa)."
+        }
+      ],
+      "parts": [
+        { "text": "行います", "reading": "おこないます", "role": "Động từ", "meaning": "tổ chức, tiến hành" },
+        { "text": "5月7日までに", "reading": "ごがつなのかまでに", "role": "Hạn chót", "meaning": "chậm nhất là ngày 7/5" },
+        { "text": "当日", "reading": "とうじつ", "role": "Thời gian", "meaning": "ngày diễn ra sự kiện" },
+        { "text": "集合時間", "reading": "しゅうごうじかん", "role": "Danh từ", "meaning": "giờ tập trung" },
+        { "text": "希望者", "reading": "きぼうしゃ", "role": "Danh từ", "meaning": "người có nguyện vọng" }
+      ],
+      "particles": [
+        { "label": "までに", "explanation": "Chỉ hạn chót hoàn thành đăng ký (khác với まで chỉ khoảng kéo dài)." },
+        { "label": "も", "explanation": "「練習も申し込んでください」: phải đăng ký THÊM cả phần luyện tập, không chỉ đăng ký thi." }
+      ],
+      "clauses": [
+        { "label": "Hai nhóm giờ tập trung", "explanation": "Người chỉ thi: 12h; Người có tập sáng: 10h và phải đăng ký kèm lúc nộp đơn trước 7/5." }
+      ],
+      "checkpoints": [
+        "Phân biệt 3 mốc giờ: 13h (thi), 12h (tập trung thường), 10h (tập trung nếu tập sáng).",
+        "Không bỏ sót yêu cầu đăng ký cả 2 mục (tham gia + luyện tập) trước 7/5."
+      ],
+      "quiz": {
+        "prompt": "カラオケ大会に参加したい人で、当日、会場で練習したい人はどうしなければならないか。",
+        "options": [
+          "5月7日までに留学生課で参加と練習の申し込みをして、29日の10時に会場へ行く。",
+          "5月7日までに留学生課で参加と練習の申し込みをして、29日の12時に会場へ行く。",
+          "5月7日までに留学生課で参加の申し込みだけして、29日の10時に会場へ行く。",
+          "5月29日の10時までに留学生課で参加と練習の申し込みをして、12時に会場へ行く。"
+        ],
+        "correctIndex": 0,
+        "explanation": "Phải đăng ký cả tham gia và luyện tập hạn chót 7/5, đồng thời ngày 29 tập trung lúc 10h tại hội trường → Đáp án 1."
+      }
+    },
+    {
+      "id": "n3-doc-06",
+      "level": "N3",
+      "topic": "Mail · Thư · Thông báo",
+      "sourceRef": "Bài 6 · Chuyên đề 1",
+      "title": "Email xác nhận tiệc cưới tại nhà hàng",
+      "context": "Email quản lý nhà hàng “Hana” (ông Yamaguchi) gửi anh Tanaka Shinichi.",
+      "japanese": "今回は、ご結婚祝いのパーティー会場に、レストラン「はな」をご予約いただき、ありがとうございました。\n日時とだいたいのご出席人数は伺っておりますが、一度お料理、お飲み物の内容について、ご相談したいと存じます。申し訳ございませんが、こちらにいらっしゃる日を知らせていただけないでしょうか。\nなお、最終的な人数については、パーティー当日の3日前までにご連絡くださいますようお願いいたします。",
+      "translation": "Xin chân thành cảm ơn quý khách đã đặt nhà hàng “Hana” làm địa điểm tổ chức tiệc mừng đám cưới lần này.\nChúng tôi đã nắm được ngày giờ và số khách tham dự ước tính, nhưng xin được trao đổi trực tiếp một lần về thực đơn món ăn và đồ uống. Thành thật xin lỗi vì sự bất tiện, nhưng quý khách có thể báo cho chúng tôi ngày quý khách có thể ghé qua đây được không?\nNgoài ra, về số lượng khách chốt cuối cùng, xin quý khách vui lòng liên hệ cho chúng tôi chậm nhất 3 ngày trước ngày tổ chức tiệc.",
+      "predicate": {
+        "dictionaryForm": "ご相談したいと存じます / 知らせていただけないでしょうか",
+        "explanation": "〜と存じます (khiêm nhường của 〜と思います); いらっしゃる (tôn kính của 来る); 〜ていただけないでしょうか (đề nghị rất lịch sự)."
+      },
+      "core": "Nhà hàng đã biết ngày giờ và số người dự kiến; việc anh Tanaka cần báo TRƯỚC TIÊN là ngày có thể đến nhà hàng bàn món ăn, đồ uống.",
+      "sentences": [
+        {
+          "japanese": "今回は、ご結婚祝いのパーティー会場に、レストラン「はな」をご予約いただき、ありがとうございました。",
+          "reading": "こんかいは、ごけっこんいわいのパーティーかいじょうに、レストラン「はな」をごよやくいただき、ありがとうございました。",
+          "translation": "Xin cảm ơn quý khách lần này đã đặt nhà hàng “Hana” làm địa điểm tổ chức tiệc mừng cưới.",
+          "grammar": "ご〜いただき (nhận được sự… từ quý khách — kính ngữ trang trọng)."
+        },
+        {
+          "japanese": "日時とだいたいのご出席人数は伺っておりますが、一度お料理、お飲み物の内容について、ご相談したいと存じます。",
+          "reading": "にちじとだいたいのごしゅっせきにんずうはうかがっておりますが、いちどおりょうり、おのみもののないようについて、ごそうだんしたいとぞんじます。",
+          "translation": "Ngày giờ và số lượng khách tham dự ước tính chúng tôi đã nghe qua rồi, nhưng chúng tôi muốn trao đổi trực tiếp một lần về nội dung món ăn và đồ uống.",
+          "grammar": "伺っております (đã lắng nghe — khiêm nhường của 聞いています); と存じます (khiêm nhường của と思います)."
+        },
+        {
+          "japanese": "申し訳ございませんが、こちらにいらっしゃる日を知らせていただけないでしょうか。",
+          "reading": "もうしわけございませんが、こちらにいらっしゃるひをしらせていただけないでしょうか。",
+          "translation": "Xin thứ lỗi làm phiền, nhưng quý khách có thể cho biết ngày quý khách đến đây được không ạ?",
+          "grammar": "いらっしゃる (tôn kính ngữ của 来る); 〜ていただけないでしょうか (lời nhờ vả cực kỳ lịch sự)."
+        },
+        {
+          "japanese": "なお、最終的な人数については、パーティー当日の3日前までにご連絡くださいますようお願いいたします。",
+          "reading": "なお、さいしゅうてきなにんずうについては、パーティーとうじつのみっかまえまでにごれんらくくださいますようおねがいいたします。",
+          "translation": "Ngoài ra, về số người cuối cùng, xin quý khách vui lòng báo lại chậm nhất là 3 ngày trước ngày tổ chức tiệc.",
+          "grammar": "〜くださいますようお願いいたします (kính đề nghị quý khách vui lòng…)."
+        }
+      ],
+      "parts": [
+        { "text": "日時", "reading": "にちじ", "role": "Danh từ", "meaning": "ngày giờ" },
+        { "text": "出席人数", "reading": "しゅっせきにんずう", "role": "Danh từ", "meaning": "số người tham dự" },
+        { "text": "伺っております", "reading": "うかがっております", "role": "Khiêm nhường ngữ", "meaning": "đã được nghe biết" },
+        { "text": "存じます", "reading": "ぞんじます", "role": "Khiêm nhường ngữ", "meaning": "nghĩ rằng (của 思う)" },
+        { "text": "いらっしゃる日", "reading": "いらっしゃるひ", "role": "Tôn kính ngữ", "meaning": "ngày quý khách đến" }
+      ],
+      "particles": [
+        { "label": "が", "explanation": "Đã biết ngày giờ và số người dự kiến NHƯNG muốn bàn thêm về thực đơn." },
+        { "label": "なお", "explanation": "Bổ sung yêu cầu phụ sau này (chốt số lượng khách trước tiệc 3 ngày)." }
+      ],
+      "clauses": [
+        { "label": "Thứ tự việc cần báo", "explanation": "1) Trước tiên báo ngày có thể đến nhà hàng để bàn tiệc; 2) Sau này mới chốt số khách cuối cùng trước tiệc 3 ngày." }
+      ],
+      "checkpoints": [
+        "Hiểu đúng 3 kính ngữ quan trọng: 伺う (nghe), 存じる (nghĩ), いらっしゃる (đến).",
+        "Phân biệt điều cần báo ngay (ngày ghé nhà hàng) với điều báo sau (số khách chốt)."
+      ],
+      "quiz": {
+        "prompt": "このメールを見て、田中さんがまずレストランに知らせなければならないことは何か。",
+        "options": [
+          "パーティーを行う日時とだいたいの出席者の数",
+          "パーティーで客に出す料理や飲み物などの内容",
+          "パーティーの相談をするためにレストランに行ける日",
+          "パーティーに出席することができる人の最終的な数"
+        ],
+        "correctIndex": 2,
+        "explanation": "Nhà hàng đã biết ngày giờ & số người ước tính; việc đầu tiên (まず) cần báo là ngày có thể đến nhà hàng để bàn món ăn/đồ uống → Đáp án 3."
+      }
+    },
+    {
+      "id": "n3-doc-07",
+      "level": "N3",
+      "topic": "Mail · Thư · Thông báo",
+      "sourceRef": "Bài 7 · Chuyên đề 1",
+      "title": "Giấy nhắn 4 đầu việc văn phòng",
+      "context": "Ở công ty, trên bàn anh Onishi có đặt tờ ghi chú của anh Takagi kèm cuốn sách “Kế toán học tập 1”.",
+      "japanese": "以下のことを、よろしくお願いします。\n1. 買い物（領収書もお願いします。）クリップ（中）3箱、赤のボールペン8本、ホッチキスの針2箱\n2. 会議用資料の準備：箱の中の資料（7枚）を30部コピーしホッチキスでとめて、1部ずつ会社の封筒に入れる。\n3. この本を資料室へ返し、予約してある「会計学第2巻」を借りてくる。\n4. 時間があれば、お願いします。エアコンの調子が悪いので、ビルの管理人に連絡して、修理の必要があるかどうか見に来てもらってください。",
+      "translation": "Nhờ anh làm giúp những việc sau đây nhé.\n1. Mua đồ (nhớ lấy cả hóa đơn nhé): 3 hộp kẹp giấy (cỡ vừa), 8 cây bút bi đỏ, 2 hộp kim bấm.\n2. Chuẩn bị tài liệu họp: Photo tài liệu trong hộp (7 tờ) thành 30 bộ, bấm ghim lại rồi cho từng bộ vào phong bì của công ty.\n3. Trả cuốn sách này về phòng tư liệu, rồi mượn về cuốn “Kế toán học tập 2” đã đặt trước.\n4. Nếu có thời gian thì nhờ anh giúp luôn: Vì điều hòa có vấn đề, hãy liên hệ quản lý tòa nhà nhờ họ đến xem có cần sửa chữa hay không.",
+      "predicate": {
+        "dictionaryForm": "借りてくる / 見に来てもらってください",
+        "explanation": "〜てある (trạng thái đã làm sẵn: đã đặt trước); 〜かどうか (có… hay không); 〜てもらってください (nhờ ai làm giúp)."
+      },
+      "core": "Chú ý chi tiết dễ bẫy ở cả 4 mục: mua đồ + lấy hóa đơn; tài liệu ở trong HỘP (không phải trong phong bì); mượn 1 cuốn tập 2 (không phải 2 cuốn); nhờ quản lý đến XEM có cần sửa không (chưa chắc đã sửa ngay).",
+      "sentences": [
+        {
+          "japanese": "1. 買い物（領収書もお願いします。）クリップ（中）3箱、赤のボールペン8本、ホッチキスの針2箱",
+          "reading": "1. かいもの（りょうしゅうしょもおねがいします。）クリップ（ちゅう）さんはこ、あかのボールペンはっぽん、ホッチキスのはりにはこ",
+          "translation": "1. Mua đồ (nhớ xin cả hóa đơn): 3 hộp kẹp giấy cỡ trung, 8 bút bi đỏ, 2 hộp kim bấm.",
+          "grammar": "領収書 (biên lai, hóa đơn đỏ); ホッチキスの針 (ghim bấm — chú ý từ 針)."
+        },
+        {
+          "japanese": "2. 箱の中の資料（7枚）を30部コピーしホッチキスでとめて、1部ずつ会社の封筒に入れる。",
+          "reading": "2. はこのなかのしりょう（ななまい）をさんじゅうぶコピーしホッチキスでとめて、いちぶずつかいしゃのふうとうにいれる。",
+          "translation": "2. Photo tài liệu trong hộp (7 tờ) thành 30 bộ, ghim lại rồi cho mỗi bộ một chiếc vào phong bì công ty.",
+          "grammar": "〜ずつ (từng một, mỗi lần một); ホッチキスでとめる (bấm ghim lại)."
+        },
+        {
+          "japanese": "3. この本を資料室へ返し、予約してある「会計学第2巻」を借りてくる。",
+          "reading": "3. このほんをしりょうしつへかえし、よやくしてある「かいけいがくだいにかん」をかりてくる。",
+          "translation": "3. Trả cuốn sách này về phòng tư liệu và mượn cuốn “Kế toán học tập 2” đã đặt sẵn.",
+          "grammar": "予約してある (đã được đặt trước sẵn rồi); 第2巻 (tập 2 — là 1 cuốn sách, tránh nhầm thành 2 cuốn)."
+        },
+        {
+          "japanese": "4. エアコンの調子が悪いので、ビルの管理人に連絡して、修理の必要があるかどうか見に来てもらってください。",
+          "reading": "4. エアコンのちょうしがわるいので、ビルのかんりにんにれんらくして、しゅうりのひつようがあるかどうかみにきてもらってください。",
+          "translation": "4. Vì điều hòa trục trặc nên hãy báo quản lý tòa nhà nhờ họ đến kiểm tra xem có cần sửa không.",
+          "grammar": "調子が悪い (máy móc trục trặc / sức khỏe không tốt); 〜かどうか (có… hay không); 〜てもらう (nhờ ai làm)."
+        }
+      ],
+      "parts": [
+        { "text": "領収書", "reading": "りょうしゅうしょ", "role": "Danh từ", "meaning": "hóa đơn, biên lai" },
+        { "text": "ホッチキスの針", "reading": "ホッチキスのはり", "role": "Danh từ", "meaning": "kim bấm" },
+        { "text": "封筒", "reading": "ふうとう", "role": "Danh từ", "meaning": "phong bì" },
+        { "text": "資料室", "reading": "しりょうしつ", "role": "Danh từ", "meaning": "phòng tư liệu" },
+        { "text": "予約してある", "reading": "よやくしてある", "role": "Ngữ pháp N4/N3", "meaning": "đã đặt trước sẵn" },
+        { "text": "管理人", "reading": "かんりにん", "role": "Danh từ", "meaning": "người quản lý tòa nhà" }
+      ],
+      "particles": [
+        { "label": "ずつ", "explanation": "Chia đều từng bộ một vào phong bì (1部ずつ)." },
+        { "label": "かどうか", "explanation": "Chỉ kiểm tra XEM có cần sửa hay không, chứ không phải nhờ sửa luôn." }
+      ],
+      "clauses": [
+        { "label": "3 cái bẫy đọc hiểu kinh điển", "explanation": "Bẫy 1: tài liệu trong hộp → sau đó mới bỏ phong bì. Bẫy 2: 第2巻 là tập 2 (1 cuốn), không phải 2冊. Bẫy 3: nhờ đến XEM, không phải nhờ SỬA." }
+      ],
+      "checkpoints": [
+        "Dịch rõ từng chi tiết của 4 đầu việc, nhất là 領収書, 1部ずつ, 第2巻, 必要があるかどうか."
+      ],
+      "quiz": {
+        "prompt": "このメモで、大西さんが頼まれていることはどれか。",
+        "options": [
+          "クリップとボールペンとホッチキスの針を買い、領収書をもらってくる。",
+          "会社の封筒に入っている資料を30部コピーして、ホッチキスでとめる。",
+          "机の上に置いてある本を資料室に返し、本を2冊借りてくる。",
+          "時間があれば、ビルの管理人にエアコンの修理をしてもらう。"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mục 1 khớp hoàn toàn: mua kẹp giấy, bút bi, kim bấm và lấy hóa đơn (領収書). Các đáp án 2, 3, 4 đều bị đánh tráo chi tiết → Đáp án 1."
+      }
+    },
+    {
+      "id": "n3-doc-08",
+      "level": "N3",
+      "topic": "Mail · Thư · Thông báo",
+      "sourceRef": "Bài 8 · Chuyên đề 1",
+      "title": "Email thông báo lịch họp linh kiện mới",
+      "context": "Email ông Noguchi (Công ty Iwamaru Kogyo) gửi ông Yamada (Công ty Kita Denki Kogyo) về lịch họp sản phẩm mới.",
+      "japanese": "いつもお世話になっております。\n先週お電話いたしました、新製品に使用する部品についての会議日程が、以下のように決まりました。ご確認ください。\n日時：12月11日（火）14〜16時 / 場所：岩丸工業ビル3階会議室\nなお、部品のサンプルを郵送しましたので、届きましたらお知らせください。\nよろしくお願いいたします。",
+      "translation": "Cảm ơn quý công ty đã luôn hỗ trợ chúng tôi.\nLịch cuộc họp về linh kiện dùng cho sản phẩm mới mà tôi đã gọi điện trao đổi tuần trước đã được ấn định như dưới đây. Xin vui lòng xác nhận giúp.\nNgày giờ: Thứ Ba 11/12, 14–16h / Địa điểm: Phòng họp tầng 3 tòa nhà Iwamaru Kogyo.\nNgoài ra, tôi đã gửi mẫu linh kiện qua đường bưu điện, nên khi nhận được xin vui lòng báo lại cho tôi biết.\nXin chân thành cảm ơn.",
+      "predicate": {
+        "dictionaryForm": "ご確認ください / 届きましたらお知らせください",
+        "explanation": "〜たら (khi/sau khi hoàn thành hành động); 以下のように (như dưới đây); ご確認ください (xin vui lòng xác nhận)."
+      },
+      "core": "Ông Yamada cần làm 2 việc: xác nhận lịch họp (会議日程) và báo lại khi mẫu linh kiện (部品のサンプル) gửi tới.",
+      "sentences": [
+        {
+          "japanese": "先週お電話いたしました、新製品に使用する部品についての会議日程が、以下のように決まりました。",
+          "reading": "せんしゅうおでんわいたしました、しんせいひんにしようするぶひんについてのかいぎにっていが、いかのようにきまりました。",
+          "translation": "Lịch họp về linh kiện dùng cho sản phẩm mới mà tuần trước tôi đã gọi điện trao đổi đã được ấn định như dưới đây.",
+          "grammar": "以下のように (như sau đây); 決まりました (đã được quyết định — tự động từ)."
+        },
+        {
+          "japanese": "ご確認ください。",
+          "reading": "ごかくにんください。",
+          "translation": "Xin anh vui lòng xác nhận giúp.",
+          "grammar": "ご + Danh động từ + ください (kính ngữ đề nghị lịch sự)."
+        },
+        {
+          "japanese": "なお、部品のサンプルを郵送しましたので、届きましたらお知らせください。",
+          "reading": "なお、ぶひんのサンプルをゆうそうしましたので、とどきましたらおしらせください。",
+          "translation": "Ngoài ra, vì tôi đã gửi mẫu linh kiện qua bưu điện rồi nên khi hàng đến xin anh báo cho tôi biết.",
+          "grammar": "郵送する (gửi qua bưu điện); 届きましたら (ngay khi đến nơi — lịch sự của 届いたら)."
+        }
+      ],
+      "parts": [
+        { "text": "新製品", "reading": "しんせいひん", "role": "Danh từ", "meaning": "sản phẩm mới" },
+        { "text": "部品", "reading": "ぶひん", "role": "Danh từ", "meaning": "linh kiện, phụ tùng" },
+        { "text": "会議日程", "reading": "かいぎにってい", "role": "Danh từ", "meaning": "lịch trình cuộc họp" },
+        { "text": "以下のように", "reading": "いかのように", "role": "Phó từ", "meaning": "như dưới đây" },
+        { "text": "郵送しました", "reading": "ゆうそうしました", "role": "Động từ", "meaning": "đã gửi qua bưu điện" },
+        { "text": "届きましたら", "reading": "とどきましたら", "role": "Điều kiện", "meaning": "khi nhận được / hàng tới" }
+      ],
+      "particles": [
+        { "label": "について", "explanation": "Lịch họp VỀ linh kiện dùng cho sản phẩm mới." },
+        { "label": "ので", "explanation": "Nêu lý do đã gửi bưu điện mẫu linh kiện → nhờ báo lại khi tới." }
+      ],
+      "clauses": [
+        { "label": "Cẩn thận bẫy từ ngữ", "explanation": "Gửi đi là「部品のサンプル」(mẫu linh kiện), không phải「新製品」(sản phẩm mới); cần xác nhận「会議日程」(lịch họp), không phải nội dung đã quyết trong họp." }
+      ],
+      "checkpoints": [
+        "Tách đúng cụm định ngữ dài: 先週お電話いたしました → bổ nghĩa cho 会議日程.",
+        "Phân biệt 部品のサンプル (mẫu linh kiện) với 新製品 (sản phẩm mới)."
+      ],
+      "quiz": {
+        "prompt": "このメールを読んで、山田さんがしなければならないことは何か。",
+        "options": [
+          "会議日程を確認し、新製品が到着したら連絡する。",
+          "会議日程を確認し、部品のサンプルが到着したら連絡する。",
+          "会議で決まった内容を確認し、新製品が到着したら連絡する。",
+          "会議で決まった内容を確認し、部品のサンプルが到着したら連絡する。"
+        ],
+        "correctIndex": 1,
+        "explanation": "Email yêu cầu: 1) 会議日程…ご確認ください và 2) 部品のサンプル…届きましたらお知らせください → Đáp án 2."
+      }
+    },
+    {
+      "id": "n3-doc-09",
+      "level": "N3",
+      "topic": "Mail · Thư · Thông báo",
+      "sourceRef": "Bài 9 · Chuyên đề 1",
+      "title": "Email xác nhận đặt vé xem phim online",
+      "context": "Email từ dịch vụ đặt vé trực tuyến rạp chiếu phim Toou gửi anh Murata Shinichi.",
+      "japanese": "チケット代金を支払っていただき、ありがとうございました。\n・ご予約はキャンセルできませんので、ご注意ください。\n・当日は、映画館でチケットを発券していただく必要がございます。券売機に＜予約番号＞と＜電話番号＞をご入力ください。\n・映画開始から15分を過ぎますと、券売機での発券はできなくなります。それ以降は、チケットオフィスで発券いたします。",
+      "translation": "Xin cảm ơn quý khách đã thanh toán tiền vé.\n・Xin lưu ý rằng vé đã đặt không thể hủy.\n・Vào ngày chiếu, quý khách cần in vé tại rạp chiếu phim. Vui lòng nhập <Mã đặt chỗ> và <Số điện thoại> vào máy bán vé tự động.\n・Nếu quá 15 phút tính từ lúc phim bắt đầu, máy bán vé tự động sẽ không thể xuất vé được nữa. Sau thời điểm đó, quầy vé sẽ hỗ trợ xuất vé cho quý khách.",
+      "predicate": {
+        "dictionaryForm": "発券していただく必要がございます / できなくなります",
+        "explanation": "〜必要がございます (kính ngữ của 必要があります: cần phải); 〜なくなります (trở nên không thể… nữa); それ以降 (sau thời điểm đó)."
+      },
+      "core": "Tiền vé ĐÃ thanh toán xong; muốn in vé ở máy tự động thì nhập mã đặt chỗ & SĐT trong vòng 15 phút SAU khi phim bắt đầu.",
+      "sentences": [
+        {
+          "japanese": "チケット代金を支払っていただき、ありがとうございました。",
+          "reading": "チケットだいきんをしはらっていただき、ありがとうございました。",
+          "translation": "Cảm ơn quý khách đã thanh toán tiền vé.",
+          "grammar": "代金 (tiền hàng, tiền vé); 〜ていただく (nhận được việc quý khách đã trả tiền xong)."
+        },
+        {
+          "japanese": "ご予約はキャンセルできませんので、ご注意ください。",
+          "reading": "ごよやくはキャンセルできませんので、ごちゅういください。",
+          "translation": "Xin lưu ý rằng đơn đặt vé không thể hủy được.",
+          "grammar": "ご注意ください (xin vui lòng chú ý)."
+        },
+        {
+          "japanese": "当日は、映画館でチケットを発券していただく必要がございます。券売機に＜予約番号＞と＜電話番号＞をご入力ください。",
+          "reading": "とうじつは、えいがかんでチケットをはっけんしていただくひつようがございます。けんばいきに＜よやくばんごう＞と＜でんわばんごう＞をごにゅうりょくください。",
+          "translation": "Ngày chiếu, quý khách cần xuất vé tại rạp. Vui lòng nhập <Mã đặt vé> và <Số điện thoại> vào máy bán vé tự động.",
+          "grammar": "発券する (xuất vé, in vé); 〜必要がございます (cần thiết phải…); 券売機 (máy bán/in vé tự động)."
+        },
+        {
+          "japanese": "映画開始から15分を過ぎますと、券売機での発券はできなくなります。それ以降は、チケットオフィスで発券いたします。",
+          "reading": "えいがかいしからじゅうごふんをすぎますと、けんばいきでのはっけんはできなくなります。それいこうは、チケットオフィスではっけんいたします。",
+          "translation": "Nếu quá 15 phút kể từ khi phim bắt đầu thì không thể xuất vé ở máy tự động được nữa. Sau đó, quầy vé sẽ xuất vé cho quý khách.",
+          "grammar": "〜から15分を過ぎる (quá 15 phút SAU giờ bắt đầu — không phải 15 phút trước!); それ以降 (từ thời điểm đó trở đi)."
+        }
+      ],
+      "parts": [
+        { "text": "代金", "reading": "だいきん", "role": "Danh từ", "meaning": "tiền vé, giá tiền" },
+        { "text": "発券する", "reading": "はっけんする", "role": "Động từ", "meaning": "xuất vé, in vé" },
+        { "text": "券売機", "reading": "けんばいき", "role": "Danh từ", "meaning": "máy bán/in vé tự động" },
+        { "text": "映画開始から15分", "reading": "えいがかいしからじゅうごふん", "role": "Thời điểm", "meaning": "15 phút sau khi phim bắt đầu" },
+        { "text": "それ以降", "reading": "それいこう", "role": "Thời gian", "meaning": "từ lúc đó trở đi" }
+      ],
+      "particles": [
+        { "label": "から〜を過ぎますと", "explanation": "Quá 15 phút TÍNH TỪ lúc bắt đầu phim = hạn chót ở máy tự động là 15 phút SAU giờ chiếu." },
+        { "label": "での", "explanation": "「券売機での発券」: việc xuất vé TẠI máy bán vé." }
+      ],
+      "clauses": [
+        { "label": "2 cái bẫy cực dễ nhầm", "explanation": "1) Đã trả tiền rồi (支払っていただき), không phải ra máy trả tiền. 2) 開始から15分 = 15分後 (15 phút sau khi bắt đầu), không phải 15分前!" }
+      ],
+      "checkpoints": [
+        "Dịch chuẩn xác 「映画開始から15分を過ぎますと」 là “quá 15 phút kể từ lúc phim bắt đầu”.",
+        "Nhận ra khách hàng đã thanh toán online trước rồi."
+      ],
+      "quiz": {
+        "prompt": "当日、予約したチケットを券売機で発券したい場合、どうしなければならないか。",
+        "options": [
+          "映画開始時間の15分前までに、券売機に必要な情報を入力する。",
+          "映画開始時間の15分前までに、券売機でお金を払う。",
+          "映画開始時間の15分後までに、券売機に必要な情報を入力する。",
+          "映画開始時間の15分後までに、券売機でお金を払う。"
+        ],
+        "correctIndex": 2,
+        "explanation": "Tiền đã trả online rồi; quá 15 phút kể từ lúc phim bắt đầu (tức sau 15分後) mới không in ở máy được nữa → Cần nhập thông tin vào máy chậm nhất là 15 phút sau giờ chiếu (Đáp án 3)."
+      }
+    },
+    {
+      "id": "n3-doc-10",
+      "level": "N3",
+      "topic": "Mail · Thư · Thông báo",
+      "sourceRef": "Bài 10 · Chuyên đề 1",
+      "title": "Lời nhắn trên bàn ăn của bạn cùng phòng",
+      "context": "Khi Arisa về nhà, trên bàn có tờ giấy nhắn của Harumi (người sống cùng nhà).",
+      "japanese": "大学の事務所に今日中に出さなければならない書類があるのを忘れていたので、ちょっと行ってきます。\nカレーとスープはできたんだけど、サラダがまだできていないので、お願いできますか。冷蔵庫にトマトやレタスがあるから、適当に使ってください。\n今日は私が晩ご飯を作ると言ったのに、ごめんなさい。帰りに何か甘いものを買ってきますね。",
+      "translation": "Mình quên mất là hôm nay phải nộp giấy tờ ở văn phòng trường đại học, nên mình chạy ra ngoài một chút rồi về.\nCà ri và súp mình đã nấu xong rồi, nhưng salad vẫn chưa làm kịp, cậu làm giúp mình được không? Trong tủ lạnh có cà chua và rau xà lách nên cậu cứ tùy ý dùng nhé.\nHôm nay mình đã bảo là mình nấu cơm tối mà lại thành ra thế này, xin lỗi nhé. Lúc về mình sẽ mua chút đồ ngọt về ăn nha.",
+      "predicate": {
+        "dictionaryForm": "お願いできますか / 適当に使ってください",
+        "explanation": "〜なければならない (phải làm); 〜んだけど (trình bày bối cảnh mềm mại); 〜のに (mặc dù… vậy mà — sắc thái áy náy)."
+      },
+      "core": "Harumi đã nấu cà ri & súp và đang đi nộp giấy tờ, lát về sẽ mua đồ ngọt; việc Harumi nhờ Arisa chỉ là làm món salad.",
+      "sentences": [
+        {
+          "japanese": "大学の事務所に今日中に出さなければならない書類があるのを忘れていたので、ちょっと行ってきます。",
+          "reading": "だいがくのじむしょにきょうじゅうにださなければならないしょるいがあるのをわすれていたので、ちょっといってきます。",
+          "translation": "Vì quên khuấy đi mất là có giấy tờ phải nộp ở văn phòng trường trong hôm nay, nên mình đi một lát rồi về.",
+          "grammar": "今日中に (trong nội ngày hôm nay); 〜なければならない (phải); 〜のを忘れていた (đã quên mất việc…)."
+        },
+        {
+          "japanese": "カレーとスープはできたんだけど、サラダがまだできていないので、お願いできますか。",
+          "reading": "カレーとスープはできたんだけど、サラダがまだできていないので、おねがいできますか。",
+          "translation": "Cà ri và súp thì xong rồi nhưng salad vẫn chưa làm, cậu giúp mình được không?",
+          "grammar": "〜んだけど (văn nói của 〜のですが); まだ〜ていない (vẫn chưa hoàn thành)."
+        },
+        {
+          "japanese": "冷蔵庫にトマトやレタスがあるから、適当に使ってください。",
+          "reading": "れいぞうこにトマトやレタスがあるから、てきとうにつかってください。",
+          "translation": "Trong tủ lạnh có cà chua, xà lách nên cậu cứ dùng tùy lượng hợp lý nhé.",
+          "grammar": "適当に (vừa phải, tùy ý cho hợp lý — ở đây mang nghĩa tích cực, không phải “qua loa”)."
+        },
+        {
+          "japanese": "今日は私が晩ご飯を作ると言ったのに、ごめんなさい。帰りに何か甘いものを買ってきますね。",
+          "reading": "きょうはわたしがばんごはんをつくるといったのに、ごめんなさい。かえりになにかあまいものをかってきますね。",
+          "translation": "Hôm nay mình đã nói sẽ nấu bữa tối thế mà lại vậy, xin lỗi cậu nhé. Trên đường về mình sẽ mua chút đồ ngọt nhé.",
+          "grammar": "〜のに (dù đã… thế mà — diễn tả sự hối lỗi); 〜てくる (mua rồi mang về)."
+        }
+      ],
+      "parts": [
+        { "text": "今日中に", "reading": "きょうじゅうに", "role": "Thời hạn", "meaning": "trong ngày hôm nay" },
+        { "text": "書類", "reading": "しょるい", "role": "Danh từ", "meaning": "giấy tờ, hồ sơ" },
+        { "text": "できたんだけど", "reading": "できたんだけど", "role": "Khẩu ngữ", "meaning": "đã làm xong rồi nhưng…" },
+        { "text": "冷蔵庫", "reading": "れいぞうこ", "role": "Danh từ", "meaning": "tủ lạnh" },
+        { "text": "適当に", "reading": "てきとうに", "role": "Phó từ", "meaning": "tùy ý sao cho hợp lý" },
+        { "text": "帰りに", "reading": "かえりに", "role": "Thời điểm", "meaning": "trên đường về" }
+      ],
+      "particles": [
+        { "label": "のに", "explanation": "Thể hiện sự tiếc nuối/áy náy: rõ ràng đã hứa nấu tối nay mà lại phải nhờ bạn." },
+        { "label": "や", "explanation": "Liệt kê không đầy đủ: cà chua, rau xà lách và những thứ khác." }
+      ],
+      "clauses": [
+        { "label": "Mệnh đề định ngữ dài", "explanation": "「大学の事務所に今日中に出さなければならない」 bổ nghĩa cho 「書類」." }
+      ],
+      "checkpoints": [
+        "Dịch đúng sắc thái tự nhiên của 適当に (dùng lượng vừa phải tùy ý).",
+        "Phân tách đúng việc đã xong (cà ri, súp), việc Harumi làm (nộp giấy, mua đồ ngọt), và việc nhờ Arisa (làm salad)."
+      ],
+      "quiz": {
+        "prompt": "アリサさんがこのメモで頼まれていることは何か。",
+        "options": [
+          "大学の事務所に行って、書類を出すこと",
+          "カレーとスープを作ること",
+          "サラダを作ること",
+          "甘いものを買うこと"
+        ],
+        "correctIndex": 2,
+        "explanation": "Harumi viết「サラダがまだできていないので、お願いできますか」→ Nhờ Arisa làm salad (Đáp án 3)."
+      }
+    },
+    {
+      "id": "n3-doc-11",
+      "level": "N3",
+      "topic": "Mail · Thư · Thông báo",
+      "sourceRef": "Bài 11 · Chuyên đề 1",
+      "title": "Email tư vấn chỗ ở cho hậu bối mới vào công ty",
+      "context": "Email anh Imagawa gửi hậu bối Miguel (sắp làm việc cùng công ty) để tư vấn nơi thuê nhà.",
+      "japanese": "メールをありがとう。同じ会社で働くことになって、うれしいです。\n住む所についてアドバイスをくださいと書いてあったので、お答えします。\n会社まで歩いて行きたいと書いてありましたが、会社の周りはオフィスばかりで、アパートはほとんどありません。電車通勤になりますが、私が以前住んでいた緑野という町はいいですよ。緑野駅から会社のある北園駅まで電車で15分だし、いろいろなお店があって便利です。\nいい所が見つかるといいですね。会えるのを楽しみにしています。",
+      "translation": "Cảm ơn email của cậu. Anh rất vui khi biết chúng ta sẽ làm việc cùng một công ty.\nTrong thư cậu có viết xin lời khuyên về chỗ ở nên anh trả lời nhé.\nCậu viết rằng muốn đi bộ đến công ty, nhưng xung quanh công ty toàn là văn phòng, hầu như không có chung cư/nhà trọ đâu. Tuy sẽ phải đi làm bằng tàu điện, nhưng thị trấn Midorino nơi anh từng sống rất ổn đấy. Từ ga Midorino đến ga Kitazono nơi có công ty chỉ mất 15 phút đi tàu, lại có nhiều cửa hàng nên rất tiện lợi.\nChúc cậu tìm được chỗ ở tốt nhé. Anh rất mong được gặp cậu.",
+      "predicate": {
+        "dictionaryForm": "〜はいいですよ / 楽しみにしています",
+        "explanation": "〜ことになって (được quyết định là…); 〜ばかり (toàn là…); 〜し、〜し (liệt kê nhiều lý do)."
+      },
+      "core": "Quanh công ty toàn văn phòng không có nhà thuê; Imagawa khuyên Miguel chọn thị trấn Midorino vì chỉ cách ga Kitazono 15 phút tàu và có nhiều cửa hàng tiện lợi.",
+      "sentences": [
+        {
+          "japanese": "メールをありがとう。同じ会社で働くことになって、うれしいです。",
+          "reading": "メールをありがとう。おなじかいしゃではたらくことになって、うれしいです。",
+          "translation": "Cảm ơn email nhé. Mình rất vui khi biết chúng ta sẽ làm cùng một công ty.",
+          "grammar": "〜ことになる (việc gì đó được quyết định theo khách quan)."
+        },
+        {
+          "japanese": "住む所についてアドバイスをくださいと書いてあったので、お答えします。",
+          "reading": "すむところについてアドバイスをくださいとかいてあったので、おこたえします。",
+          "translation": "Vì trong thư có viết nhờ tư vấn về chỗ ở nên mình xin trả lời.",
+          "grammar": "〜と書いてある (có viết rằng…)."
+        },
+        {
+          "japanese": "会社まで歩いて行きたいと書いてありましたが、会社の周りはオフィスばかりで、アパートはほとんどありません。",
+          "reading": "かいしゃまであるいていきたいとかいてありましたが、かいしゃのまわりはオフィスばかりで、アパートはほとんどありません。",
+          "translation": "Cậu có viết muốn đi bộ đến công ty, nhưng xung quanh công ty toàn văn phòng nên hầu như không có nhà trọ.",
+          "grammar": "N + ばかり (toàn là N); ほとんど〜ない (hầu như không)."
+        },
+        {
+          "japanese": "電車通勤になりますが、私が以前住んでいた緑野という町はいいですよ。",
+          "reading": "でんしゃつうきんになりますが、わたしがいぜんすんでいたみどりのというまちはいいですよ。",
+          "translation": "Tuy sẽ thành đi làm bằng tàu điện, nhưng thị trấn tên Midorino mà anh từng sống trước đây rất tốt đấy.",
+          "grammar": "電車通勤 (đi làm bằng tàu điện); 以前 (trước đây); 〜という (gọi là…)."
+        },
+        {
+          "japanese": "緑野駅から会社のある北園駅まで電車で15分だし、いろいろなお店があって便利です。",
+          "reading": "みどりのえきからかいしゃのあるきたぞのえきまででんしゃでじゅうごぶんだし、いろいろなおみせがあってべんりです。",
+          "translation": "Từ ga Midorino tới ga Kitazono nơi đặt công ty đi tàu chỉ 15 phút, lại có đủ loại cửa hàng rất tiện.",
+          "grammar": "〜し、〜 (liệt kê các ưu điểm/lý do)."
+        }
+      ],
+      "parts": [
+        { "text": "働くことになって", "reading": "はたらくことになって", "role": "Ngữ pháp N3", "meaning": "được quyết định sẽ làm việc" },
+        { "text": "オフィスばかり", "reading": "オフィスばかり", "role": "Ngữ pháp N4/N3", "meaning": "toàn là văn phòng" },
+        { "text": "ほとんどありません", "reading": "ほとんどありません", "role": "Phó từ", "meaning": "hầu như không có" },
+        { "text": "電車通勤", "reading": "でんしゃつうきん", "role": "Danh từ", "meaning": "đi làm bằng tàu điện" },
+        { "text": "以前", "reading": "いぜん", "role": "Thời gian", "meaning": "trước đây" }
+      ],
+      "particles": [
+        { "label": "ばかり", "explanation": "Nhấn mạnh toàn là văn phòng (mang hàm ý khó tìm nhà ở)." },
+        { "label": "し", "explanation": "Liệt kê hai ưu điểm song song của Midorino: gần (15 phút tàu) và nhiều cửa hàng tiện lợi." }
+      ],
+      "clauses": [
+        { "label": "Quan hệ hai địa danh", "explanation": "Công ty ở gần ga 北園 (Kitazono), còn thị trấn khuyên ở là 緑野 (Midorino) — cách 15 phút đi tàu." }
+      ],
+      "checkpoints": [
+        "Không nhầm lẫn giữa ga 北園 (nơi có công ty) và thị trấn 緑野 (nơi được khuyên ở).",
+        "Dịch rõ ý phủ định mềm của ほとんどありません (hầu như không có)."
+      ],
+      "quiz": {
+        "prompt": "今川さんは、ミゲルさんの住むところについて、どんなアドバイスをしているか。",
+        "options": [
+          "生活に便利な所より、通勤のしやすい所にしたらどうか。",
+          "会社に歩いて行きたいなら、緑野にしたらどうか。",
+          "北園駅まで電車で15分で行けるし、店も多いので、緑野にしたらどうか。",
+          "いろいろな店があって便利なので、北園駅の近くにしたらどうか。"
+        ],
+        "correctIndex": 2,
+        "explanation": "Imagawa gợi ý thị trấn Midorino (緑野) vì đi tàu tới ga Kitazono chỉ 15 phút và có nhiều cửa hàng tiện lợi → Đáp án 3."
+      }
+    },
+    {
+      "id": "n3-doc-12",
+      "level": "N3",
+      "topic": "Mail · Thư · Thông báo",
+      "sourceRef": "Bài 12 · Chuyên đề 1",
+      "title": "Lời nhắn của trưởng phòng xin về sớm",
+      "context": "Ở công ty, khi Minh quay lại chỗ ngồi thì thấy tờ giấy nhắn của Trưởng phòng Haraguchi đặt trên bàn (12:10 ngày 8/9).",
+      "japanese": "子どもが熱を出したので、早退します。午後、明日の会議の進行について確認する約束だったのに、すみません。\n午後の話し合いのために、予約していた小会議室はキャンセルしてくれますか。席に戻ったら、すぐお願いします。\n会議の進行については、明日の朝、最初に確認して、そのあとに会議室の準備をしましょう。\nそれから、ミンさんの作った資料ですが、問題ないので、今日中に8人分印刷しておいてください。",
+      "translation": "Vì con tôi bị sốt nên tôi xin về sớm. Chiều nay chúng ta đã hẹn trao đổi xác nhận tiến trình cuộc họp ngày mai mà lại lỡ hẹn, xin lỗi cậu nhé.\nPhòng họp nhỏ đã đặt cho buổi trao đổi chiều nay cậu hủy giúp tôi được không? Quay về chỗ thì cậu làm ngay giúp nhé.\nVề tiến trình cuộc họp, sáng mai chúng ta sẽ xác nhận đầu tiên, sau đó sẽ chuẩn bị phòng họp.\nNgoài ra, tài liệu cậu làm không có vấn đề gì đâu, nên trong hôm nay cậu hãy in sẵn ra 8 bộ (cho 8 người) nhé.",
+      "predicate": {
+        "dictionaryForm": "キャンセルしてくれますか / 印刷しておいてください",
+        "explanation": "〜てくれますか (nhờ làm giúp); 席に戻ったら、すぐ (ngay khi về chỗ ngồi); 〜ておいてください (in sẵn trước)."
+      },
+      "core": "Minh có 2 việc cần làm hôm nay, nhưng việc phải làm NGAY LẬP TỨC (まず) khi về chỗ là hủy phòng họp nhỏ (小会議室).",
+      "sentences": [
+        {
+          "japanese": "子どもが熱を出したので、早退します。",
+          "reading": "こどもがねつをだしたので、そうたいします。",
+          "translation": "Vì con bị sốt nên tôi xin về sớm.",
+          "grammar": "熱を出す (bị sốt); 早退する (xin về sớm trước giờ tan làm)."
+        },
+        {
+          "japanese": "午後、明日の会議の進行について確認する約束だったのに、すみません。",
+          "reading": "ごご、あしたのかいぎのしんこうについてかくにんするやくそくだったのに、すみません。",
+          "translation": "Xin lỗi vì chiều nay vốn đã hẹn cùng kiểm tra tiến trình cuộc họp ngày mai.",
+          "grammar": "〜約束だったのに (đã hẹn là… thế mà lại không được)."
+        },
+        {
+          "japanese": "午後の話し合いのために、予約していた小会議室はキャンセルしてくれますか。席に戻ったら、すぐお願いします。",
+          "reading": "ごごのはなしあいのために、よやくしていたしょうかいぎしつはキャンセルしてくれますか。せきにもどったら、すぐおねがいします。",
+          "translation": "Cậu hủy giúp tôi phòng họp nhỏ đã đặt cho buổi trao đổi chiều nay được không? Về tới chỗ thì làm ngay nhé.",
+          "grammar": "〜のために (cho mục đích…); 〜たら、すぐ (ngay khi về chỗ thì làm liền → việc ưu tiên số 1)."
+        },
+        {
+          "japanese": "会議の進行については、明日の朝、最初に確認して、そのあとに会議室の準備をしましょう。",
+          "reading": "かいぎのしんこうについては、あしたのあさ、さいしょにかくにんして、そのあとにかいぎしつのじゅんびをしましょう。",
+          "translation": "Về tiến trình cuộc họp thì sáng mai xác nhận trước tiên, rồi sau đó mới chuẩn bị phòng họp.",
+          "grammar": "Vて、そのあとに (làm A rồi sau đó mới làm B — cả 2 việc này đều để sáng mai)."
+        },
+        {
+          "japanese": "それから、ミンさんの作った資料ですが、問題ないので、今日中に8人分印刷しておいてください。",
+          "reading": "それから、ミンさんのつくったしりょうですが、もんだいないので、きょうじゅうにはちにんぶんいんさつしておいてください。",
+          "translation": "Ngoài ra, tài liệu cậu làm không có vấn đề gì nên trong hôm nay hãy in sẵn 8 phần nhé.",
+          "grammar": "8人分 (phần cho 8 người); 今日中に (trong ngày hôm nay — không gấp bằng すぐ)."
+        }
+      ],
+      "parts": [
+        { "text": "早退します", "reading": "そうたいします", "role": "Động từ", "meaning": "về sớm (nghỉ nửa buổi)" },
+        { "text": "進行", "reading": "しんこう", "role": "Danh từ", "meaning": "tiến trình, trình tự" },
+        { "text": "小会議室", "reading": "しょうかいぎしつ", "role": "Danh từ", "meaning": "phòng họp nhỏ" },
+        { "text": "席に戻ったら、すぐ", "reading": "せきにもどったら、すぐ", "role": "Thứ tự ưu tiên", "meaning": "ngay khi quay về chỗ" },
+        { "text": "8人分", "reading": "はちにんぶん", "role": "Số lượng", "meaning": "phần cho 8 người" }
+      ],
+      "particles": [
+        { "label": "たら、すぐ", "explanation": "Từ khóa chốt thứ tự hành động đầu tiên (まず): hủy phòng họp nhỏ ngay lập tức." }
+      ],
+      "clauses": [
+        { "label": "Sắp xếp dòng thời gian", "explanation": "Ngay lập tức: hủy phòng họp nhỏ → Trong hôm nay: in 8 bộ tài liệu → Sáng mai: xác nhận tiến trình → chuẩn bị phòng họp." }
+      ],
+      "checkpoints": [
+        "Xếp đúng thứ tự ưu tiên thời gian: すぐ (hủy phòng) → 今日中に (in tài liệu) → 明日の朝 (xác nhận & chuẩn bị phòng)."
+      ],
+      "quiz": {
+        "prompt": "このメモを読んで、ミンさんはまず何をしなければならないか。",
+        "options": [
+          "会議の進行について原口課長と確認する。",
+          "小会議室をキャンセルする。",
+          "会議室の準備をする。",
+          "会議の資料を8人分印刷する。"
+        ],
+        "correctIndex": 1,
+        "explanation": "Trưởng phòng ghi rõ「小会議室はキャンセルしてくれますか。席に戻ったら、すぐお願いします」→ Việc đầu tiên (まず) là hủy phòng họp nhỏ (Đáp án 2)."
+      }
+    },
+    {
+      "id": "n3-doc-13",
+      "level": "N3",
+      "topic": "Nguyên nhân · Lý do",
+      "sourceRef": "Bài 13 · Chuyên đề 2",
+      "title": "Vì sao nến ngày càng được ưa chuộng?",
+      "context": "Đoản văn phân tích nguyên nhân xu hướng thắp nến thư giãn trong xã hội hiện đại.",
+      "japanese": "最近ろうそくが一年中売れていて、その明かりを楽しむ人が増えている。なぜ今、ろうそくに人気が集まっているのだろうか。\n蛍光灯の白い光は、人を活動的にさせるが、緊張を解くことはできないそうだ。ろうそくなどのオレンジ色の光は、心を落ち着かせ、ストレスや体の疲れを取ってくれるらしい。不安の多い社会の中で、こういう効果に期待してろうそくに火をつける人が増えているようである。",
+      "translation": "Gần đây nến bán chạy quanh năm và ngày càng nhiều người thích tận hưởng ánh sáng của nó. Vì sao hiện nay nến lại thu hút sự yêu thích đến vậy?\nNghe nói ánh sáng trắng của đèn huỳnh quang giúp con người năng động hơn nhưng lại không thể giải tỏa căng thẳng. Còn ánh sáng màu cam của nến dường như giúp làm dịu tâm hồn, xua tan căng thẳng và mệt mỏi cơ thể. Giữa một xã hội nhiều bất an, có vẻ ngày càng nhiều người thắp nến vì kỳ vọng vào tác dụng này.",
+      "predicate": {
+        "dictionaryForm": "〜させる / 〜てくれるらしい / 増えているようである",
+        "explanation": "Thể sai khiến (活動的にさせる, 落ち着かせる: làm cho…); 〜らしい / 〜ようである (nghe nói / dường như — suy đoán khách quan)."
+      },
+      "core": "Ánh sáng cam của nến giúp dịu tâm trí và giảm stress/mệt mỏi, nên trong xã hội nhiều lo âu ngày càng nhiều người dùng nến để thư giãn.",
+      "sentences": [
+        {
+          "japanese": "最近ろうそくが一年中売れていて、その明かりを楽しむ人が増えている。",
+          "reading": "さいきんろうそくがいちねんじゅううれていて、そのあかりをたのしむひとがふえている。",
+          "translation": "Gần đây nến bán chạy quanh năm và số người thưởng thức ánh sáng nến đang tăng lên.",
+          "grammar": "一年中 (suốt cả năm); 売れる (tự động từ: bán chạy)."
+        },
+        {
+          "japanese": "なぜ今、ろうそくに人気が集まっているのだろうか。",
+          "reading": "なぜいま、ろうそくににんきがあつまっているのだろうか。",
+          "translation": "Tại sao hiện nay nến lại đang được yêu thích đến vậy nhỉ?",
+          "grammar": "人気が集まる (thu hút sự yêu thích); 〜のだろうか (câu hỏi tu từ đặt vấn đề)."
+        },
+        {
+          "japanese": "蛍光灯の白い光は、人を活動的にさせるが、緊張を解くことはできないそうだ。",
+          "reading": "けいこうとうのしろいひかりは、ひとをかつどうてきにさせるが、きんちょうをとくことはできないそうだ。",
+          "translation": "Nghe nói ánh sáng trắng của đèn huỳnh quang khiến người ta năng động nhưng không thể giải tỏa căng thẳng.",
+          "grammar": "活動的にさせる (làm cho năng động); 緊張を解く (giải tỏa căng thẳng); 〜そうだ (nghe nói)."
+        },
+        {
+          "japanese": "ろうそくなどのオレンジ色の光は、心を落ち着かせ、ストレスや体の疲れを取ってくれるらしい。",
+          "reading": "ろうそくなどのオレンジいろのひかりは、こころをおちつかせ、ストレスやからだのつかれをとってくれるらしい。",
+          "translation": "Ánh sáng cam của nến dường như giúp làm lắng dịu tâm trí và xua tan căng thẳng cũng như mệt mỏi cơ thể.",
+          "grammar": "心を落ち着かせる (làm dịu tâm hồn); 疲れを取る (làm hết mệt mỏi); 〜てくれる (mang lại lợi ích cho con người)."
+        },
+        {
+          "japanese": "不安の多い社会の中で、こういう効果に期待してろうそくに火をつける人が増えているようである。",
+          "reading": "ふあんのおおいしゃかいのなかで、こういうこうかにきたいしてろうそくにひをつけるひとがふえているようである。",
+          "translation": "Giữa xã hội nhiều bất an, dường như ngày càng có nhiều người thắp nến với kỳ vọng vào hiệu quả này.",
+          "grammar": "〜に期待して (kỳ vọng vào…); 火をつける (châm lửa, thắp nến); 〜ようである (có vẻ như)."
+        }
+      ],
+      "parts": [
+        { "text": "ろうそく", "reading": "ろうそく", "role": "Danh từ", "meaning": "cây nến" },
+        { "text": "蛍光灯", "reading": "けいこうとう", "role": "Danh từ", "meaning": "đèn huỳnh quang" },
+        { "text": "活動的にさせる", "reading": "かつどうてきにさせる", "role": "Sai khiến", "meaning": "làm cho năng động" },
+        { "text": "緊張を解く", "reading": "きんちょうをとく", "role": "Cụm động từ", "meaning": "giải tỏa căng thẳng" },
+        { "text": "心を落ち着かせ", "reading": "こころをおちつかせ", "role": "Sai khiến", "meaning": "làm dịu tâm trí" },
+        { "text": "効果に期待して", "reading": "こうかにきたいして", "role": "Cụm động từ", "meaning": "kỳ vọng vào hiệu quả" }
+      ],
+      "particles": [
+        { "label": "が", "explanation": "Đối chiếu 2 tác dụng của đèn huỳnh quang: giúp năng động NHƯNG không giải tỏa căng thẳng." },
+        { "label": "に", "explanation": "「効果に期待して」: kỳ vọng VÀO hiệu quả thư giãn của ánh nến." }
+      ],
+      "clauses": [
+        { "label": "Đối lập 2 loại ánh sáng", "explanation": "Ánh trắng đèn huỳnh quang (năng động, không giải căng thẳng) ↔ Ánh cam của nến (dịu tâm hồn, giảm stress và mệt mỏi)." }
+      ],
+      "checkpoints": [
+        "Dịch tự nhiên hai cụm sai khiến: 活動的にさせる (khiến năng động) và 心を落ち着かせる (làm dịu tâm hồn).",
+        "Gắn rõ lý do chính ở câu cuối: こういう効果 = thư giãn tinh thần và cơ thể."
+      ],
+      "quiz": {
+        "prompt": "「ろうそくに人気が集まっている」とあるが、その理由は、何だと言っているか。",
+        "options": [
+          "ろうそくの明かりを楽しむ人が増えて、一年中売れるようになってきたから",
+          "ろうそくの明かりに、人を活動的にさせる効果があることが分かってきたから",
+          "ろうそくの光で、不安の多い社会を明るくしようとする人がふえているから",
+          "ろうそくの光によって、心や体を休ませようとする人が多くなっているから"
+        ],
+        "correctIndex": 3,
+        "explanation": "Ánh nến cam giúp dịu tâm hồn, giảm stress và mệt mỏi cơ thể → Ngày càng nhiều người muốn dùng ánh nến để thư giãn tinh thần và cơ thể (Đáp án 4)."
+      }
+    },
+    {
+      "id": "n3-doc-14",
+      "level": "N3",
+      "topic": "Nguyên nhân · Lý do",
+      "sourceRef": "Bài 14 · Chuyên đề 2",
+      "title": "Bí quyết nhớ 500 chữ Kanji nhờ dán mục tiêu",
+      "context": "Trải nghiệm của một học viên trường tiếng Nhật khi đặt mục tiêu học 500 chữ Kanji trong một học kỳ.",
+      "japanese": "日本語学校の新学期が始まったとき、クラス全員がそれぞれ、学期の目標を紙に書いて教室にはっておくことになった。私は漢字を500字覚えることにしたが、やってみると、大変だった。\nでも、教室に入ると、自分で書いた目標が目に入るし、クラスのみんなも知っているから、簡単にはやめられない。そのおかげで、学期末には、目標の500字を覚えることができた。目標を心の中で決めるだけでなく、紙に書いて教室にはったのがよかったのだ。",
+      "translation": "Khi học kỳ mới ở trường tiếng Nhật bắt đầu, cả lớp được quy định mỗi người viết mục tiêu học kỳ của mình ra giấy rồi dán lên lớp. Tôi quyết định sẽ nhớ 500 chữ Kanji, nhưng khi bắt tay vào làm thì rất vất vả.\nTuy nhiên, cứ bước vào lớp là mục tiêu tự tay viết lại đập vào mắt, hơn nữa cả lớp đều biết nên không thể dễ dàng bỏ cuộc được. Nhờ vậy mà đến cuối học kỳ tôi đã thuộc được 500 chữ như mục tiêu. Không chỉ đặt mục tiêu trong lòng, việc viết ra giấy dán lên lớp quả thật đã rất hiệu quả.",
+      "predicate": {
+        "dictionaryForm": "〜おかげで / 〜だけでなく / 〜のがよかったのだ",
+        "explanation": "〜おかげで (nhờ vào — kết quả tích cực); 〜だけでなく (không chỉ… mà còn); 〜のだ (nhấn mạnh nguyên nhân)."
+      },
+      "core": "Tác giả đạt mục tiêu 500 Kanji vì viết ra giấy dán lên lớp khiến cả bản thân lẫn bạn cùng lớp đều thấy nên không dễ bỏ cuộc.",
+      "sentences": [
+        {
+          "japanese": "日本語学校の新学期が始まったとき、クラス全員がそれぞれ、学期の目標を紙に書いて教室にはっておくことになった。",
+          "reading": "にほんごがっこうのしんがっきがはじまったとき、クラスぜんいんがそれぞれ、がっきのもくひょうをかみにかいてきょうしつにはっておくことになった。",
+          "translation": "Khi học kỳ mới của trường tiếng Nhật bắt đầu, cả lớp được quy định mỗi người tự viết mục tiêu học kỳ lên giấy rồi dán sẵn trong lớp.",
+          "grammar": "それぞれ (mỗi người một cái); 〜ておく (dán sẵn để đó); 〜ことになった (theo quy định lớp học)."
+        },
+        {
+          "japanese": "私は漢字を500字覚えることにしたが、やってみると、大変だった。",
+          "reading": "わたしはかんじをごひゃくじおぼえることにしたが、やってみると、たいへんだった。",
+          "translation": "Tôi quyết định sẽ học thuộc 500 chữ Kanji, nhưng làm thử rồi mới thấy thật vất vả.",
+          "grammar": "〜ことにする (tự bản thân quyết định); Vてみると (khi thử làm thì nhận ra…)."
+        },
+        {
+          "japanese": "でも、教室に入ると、自分で書いた目標が目に入るし、クラスのみんなも知っているから、簡単にはやめられない。",
+          "reading": "でも、きょうしつにはいると、じぶんでかいたもくひょうがめにはいるし、クラスのみんなもしっているから、かんたんにはやめられない。",
+          "translation": "Thế nhưng cứ vào lớp là lại nhìn thấy mục tiêu mình tự viết, mà mọi người trong lớp cũng biết nên không thể dễ dàng bỏ cuộc.",
+          "grammar": "目に入る (đập vào mắt, tự nhiên nhìn thấy); やめられない (khả năng phủ định: không thể bỏ được)."
+        },
+        {
+          "japanese": "そのおかげで、学期末には、目標の500字を覚えることができた。",
+          "reading": "そのおかげで、がっきまつには、もくひょうのごひゃくじをおぼえることができた。",
+          "translation": "Nhờ vậy mà vào cuối học kỳ, tôi đã có thể ghi nhớ đủ 500 chữ mục tiêu.",
+          "grammar": "そのおかげで (nhờ vào điều đó); 学期末 (cuối học kỳ)."
+        },
+        {
+          "japanese": "目標を心の中で決めるだけでなく、紙に書いて教室にはったのがよかったのだ。",
+          "reading": "もくひょうをこころのなかできめるだけでなく、かみにかいてきょうしつにはったのがよかったのだ。",
+          "translation": "Không chỉ tự nhủ trong lòng, chính việc viết mục tiêu ra giấy dán trong lớp đã mang lại hiệu quả.",
+          "grammar": "〜だけでなく (không chỉ… mà còn); 〜のがよかったのだ (nhấn mạnh nguyên nhân thành công)."
+        }
+      ],
+      "parts": [
+        { "text": "それぞれ", "reading": "それぞれ", "role": "Phó từ", "meaning": "mỗi người, từng người" },
+        { "text": "目標", "reading": "もくひょう", "role": "Danh từ", "meaning": "mục tiêu" },
+        { "text": "やってみると", "reading": "やってみると", "role": "Ngữ pháp N4/N3", "meaning": "làm thử thì mới thấy" },
+        { "text": "目に入る", "reading": "めにはいる", "role": "Quán dụng ngữ", "meaning": "đập vào mắt, nhìn thấy" },
+        { "text": "そのおかげで", "reading": "そのおかげで", "role": "Liên từ", "meaning": "nhờ vậy mà" },
+        { "text": "学期末", "reading": "がっきまつ", "role": "Danh từ", "meaning": "cuối học kỳ" }
+      ],
+      "particles": [
+        { "label": "ことになった vs ことにした", "explanation": "Phân biệt rõ cặp ngữ pháp N3: ことになった (quy định của lớp) và ことにした (tác giả tự chọn mục tiêu 500 chữ)." }
+      ],
+      "clauses": [
+        { "label": "2 yếu tố giúp không bỏ cuộc", "explanation": "1) Bản thân nhìn thấy (目に入る) và 2) Cả lớp đều biết (みんなも知っている) → Không thể bỏ cuộc giữa chừng." }
+      ],
+      "checkpoints": [
+        "Phân biệt cặp ことになった (quy định) và ことにした (tự quyết định).",
+        "Dịch tự nhiên quán dụng ngữ 目に入る (đập vào mắt / nhìn thấy ngay)."
+      ],
+      "quiz": {
+        "prompt": "「私」は、どうして目標の500字を覚えることができたと考えているか。",
+        "options": [
+          "私にとって、簡単な目標だったから",
+          "クラス全員で話し合って、同じ目標に決めたから",
+          "簡単にあきらめないようにしようと、心の中で決めていたから",
+          "決めた目標が、自分にもほかの人にも見えるようにしてあったから"
+        ],
+        "correctIndex": 3,
+        "explanation": "Viết mục tiêu ra giấy dán lên lớp giúp cả bản thân nhìn thấy (目に入る) lẫn mọi người đều biết (クラスのみんなも知っている) → Đáp án 4."
+      }
+    },
+    {
+      "id": "n3-doc-15",
+      "level": "N3",
+      "topic": "Nguyên nhân · Lý do",
+      "sourceRef": "Bài 15 · Chuyên đề 2",
+      "title": "Ngạc nhiên vì E-sports cũng gọi là thể thao",
+      "context": "Người ông/bà kể lại cảm giác ngạc nhiên khi nghe đứa cháu cấp 3 nói sắp tham gia giải đấu E-sports.",
+      "japanese": "高校生の孫が「来週、Eスポーツ大会に出るんだ」と言った。コンピューターゲームの大会だと説明され、私は不思議な気がした。なぜ、それがスポーツの大会なのだろうか。\n聞いてみると、英語の「スポーツ」には、ルールを守りながら勝ったり負けたりすることを楽しむものという意味があるそうだ。それで、最近ではコンピューターゲームもスポーツと言うらしい。\n体を動かすことをスポーツだと思っていた私は驚いた。",
+      "translation": "Đứa cháu học cấp 3 của tôi bảo: “Tuần sau cháu sẽ tham gia giải đấu E-sports đấy”. Khi được giải thích đó là giải đấu trò chơi máy tính, tôi cảm thấy rất lạ. Tại sao cái đó lại là giải đấu thể thao được nhỉ?\nHỏi ra mới biết, nghe nói từ “sports” trong tiếng Anh có nghĩa là trò vui tuân thủ luật lệ và tận hưởng chuyện thắng thua. Vì thế gần đây người ta dường như gọi cả trò chơi máy tính là thể thao.\nVốn cứ nghĩ thể thao là phải vận động cơ thể, tôi đã vô cùng ngạc nhiên.",
+      "predicate": {
+        "dictionaryForm": "不思議な気がした / 驚いた",
+        "explanation": "〜気がした (cảm thấy có cảm giác…); 説明され (bị động nối câu: được giải thích); それで (vì thế nên)."
+      },
+      "core": "Tác giả vốn nghĩ thể thao là phải vận động cơ thể nên thấy lạ khi trò chơi máy tính lại được gọi là thể thao.",
+      "sentences": [
+        {
+          "japanese": "高校生の孫が「来週、Eスポーツ大会に出るんだ」と言った。",
+          "reading": "こうこうせいのまごが「らいしゅう、Eスポーツたいかいにでるんだ」といった。",
+          "translation": "Đứa cháu học cấp 3 của tôi nói: “Tuần sau cháu sẽ dự giải đấu E-sports đấy”.",
+          "grammar": "大会に出る (tham dự giải đấu); 〜んだ (khẩu ngữ giải thích/khoe)."
+        },
+        {
+          "japanese": "コンピューターゲームの大会だと説明され、私は不思議な気がした。なぜ、それがスポーツの大会なのだろうか。",
+          "reading": "コンピューターゲームのたいかいだとせつめいされ、わたしはふしぎなきがした。なぜ、それがスポーツのたいかいなのだろうか。",
+          "translation": "Được giải thích đó là giải đấu game máy tính, tôi cảm thấy thật kỳ lạ. Tại sao nó lại là giải đấu thể thao cơ chứ?",
+          "grammar": "説明され (thể bị động dạng bỏ て nối vế); 不思議な気がする (cảm thấy kỳ lạ)."
+        },
+        {
+          "japanese": "聞いてみると、英語の「スポーツ」には、ルールを守りながら勝ったり負けたりすることを楽しむものという意味があるそうだ。",
+          "reading": "きいてみると、えいごの「スポーツ」には、ルールをまもりながらかったりまけたりすることをたのしむものといういみがあるそうだ。",
+          "translation": "Hỏi thử thì nghe nói từ “sports” trong tiếng Anh có nghĩa là thứ để tận hưởng việc thắng thua trong khi tuân thủ luật chơi.",
+          "grammar": "〜ながら (vừa… vừa…); 〜たり〜たりする (thắng rồi thua); 〜という意味がある (có ý nghĩa rằng…)."
+        },
+        {
+          "japanese": "それで、最近ではコンピューターゲームもスポーツと言うらしい。",
+          "reading": "それで、さいきんではコンピューターゲームもスポーツというらしい。",
+          "translation": "Vì vậy mà gần đây người ta dường như gọi cả trò chơi máy tính là thể thao.",
+          "grammar": "それで (do đó, vì thế); 〜らしい (nghe đâu / dường như)."
+        },
+        {
+          "japanese": "体を動かすことをスポーツだと思っていた私は驚いた。",
+          "reading": "からだをうごかすことをスポーツだとおもっていたわたしはおどろいた。",
+          "translation": "Tôi, người vốn luôn nghĩ thể thao là vận động cơ thể, đã hết sức bất ngờ.",
+          "grammar": "Mệnh đề định ngữ dài bổ nghĩa cho 私: người vốn nghĩ vận động cơ thể mới là thể thao."
+        }
+      ],
+      "parts": [
+        { "text": "孫", "reading": "まご", "role": "Danh từ", "meaning": "cháu (của ông bà)" },
+        { "text": "説明され", "reading": "せつめいされ", "role": "Bị động", "meaning": "được giải thích" },
+        { "text": "不思議な気がした", "reading": "ふしぎなきがした", "role": "Cụm từ", "meaning": "cảm thấy kỳ lạ" },
+        { "text": "ルールを守りながら", "reading": "ルールをまもりながら", "role": "Hành động song song", "meaning": "vừa tuân thủ luật lệ" },
+        { "text": "勝ったり負けたり", "reading": "かったりまけたり", "role": "Liệt kê", "meaning": "thắng rồi thua" },
+        { "text": "体を動かす", "reading": "からだをうごかす", "role": "Cụm động từ", "meaning": "vận động cơ thể" }
+      ],
+      "particles": [
+        { "label": "には", "explanation": "「英語のスポーツには…意味がある」: Trong từ sports tiếng Anh có chứa ý nghĩa là…" }
+      ],
+      "clauses": [
+        { "label": "Nguyên nhân thấy lạ", "explanation": "Câu cuối giải thích trọn vẹn lý do thấy lạ ở đầu đoạn: tác giả nghĩ thể thao phải vận động cơ thể, nhưng game máy tính thì không." }
+      ],
+      "checkpoints": [
+        "Hiểu đúng 孫 (cháu ruột của ông bà), tránh nhầm với trẻ con nói chung.",
+        "Nối câu đầu (不思議な気がした) với câu cuối (体を動かすことをスポーツだと思っていた)."
+      ],
+      "quiz": {
+        "prompt": "「不思議な気がした」とあるが、どうしてか。",
+        "options": [
+          "高校生なのに、孫が有名なEスポーツの大会に出ると言っているから。",
+          "コンピューターゲームにも大会があると聞いたから。",
+          "体を動かさないのに、コンピューターゲームをスポーツと言っているから。",
+          "子供のころからずっとなりたいと思い続けていた先生になれたから。"
+        ],
+        "correctIndex": 2,
+        "explanation": "Tác giả vốn nghĩ thể thao là phải vận động cơ thể (体を動かすこと) nên thấy lạ khi game máy tính không vận động cơ thể vẫn gọi là thể thao → Đáp án 3."
+      }
+    },
+    {
+      "id": "n3-doc-16",
+      "level": "N3",
+      "topic": "Nguyên nhân · Lý do",
+      "sourceRef": "Bài 16 · Chuyên đề 2",
+      "title": "Cách ăn Natto làm mất chất bổ",
+      "context": "Tác giả kể lại điều bất ngờ sau khi xem chương trình truyền hình nói về enzyme trong món đậu tương lên men (natto).",
+      "japanese": "納豆は、体にいいし、おいしいので、私は毎日食べている。そのまま食べる人も多いが、私は卵に混ぜて焼いたり、みそ汁に入れたり、いろいろな料理に使っている。\nしかし、今朝テレビを見て驚いた。納豆には、ほかの食べ物にはない種類の酵素が入っている。これには血液の流れをよくする効果があるが、50度以上の熱で減ってしまうそうなのだ。そうだとすると、私は今まで、とてももったいない食べ方をしていたことになる。",
+      "translation": "Natto vừa tốt cho cơ thể lại vừa ngon nên ngày nào tôi cũng ăn. Nhiều người ăn trực tiếp luôn, còn tôi hay trộn với trứng đem rán hoặc cho vào súp miso, dùng vào đủ loại món ăn.\nThế nhưng sáng nay xem tivi tôi đã giật mình. Trong natto có một loại enzyme không có ở các thực phẩm khác. Chất này có tác dụng giúp lưu thông máu tốt hơn, nhưng nghe nói sẽ bị giảm đi nếu gặp nhiệt độ trên 50 độ. Nếu đúng như vậy, hóa ra từ trước đến nay tôi đã ăn theo cách thật lãng phí.",
+      "predicate": {
+        "dictionaryForm": "減ってしまうそうなのだ / 〜ことになる",
+        "explanation": "〜てしまう (lỡ mất/giảm mất — sắc thái đáng tiếc); そうだとすると (nếu đúng là như vậy thì); 〜ことになる (suy ra / hóa ra là…)."
+      },
+      "core": "Enzyme tốt cho tuần hoàn máu trong natto bị giảm khi gặp nhiệt trên 50°C, mà tác giả toàn đem rán hoặc nấu canh miso nóng nên thấy lãng phí.",
+      "sentences": [
+        {
+          "japanese": "納豆は、体にいいし、おいしいので、私は毎日食べている。",
+          "reading": "なっとうは、からだにいいし、おいしいので、わたしはまいにちたべている。",
+          "translation": "Natto vừa tốt cho sức khỏe vừa ngon nên tôi ăn mỗi ngày.",
+          "grammar": "〜し、〜ので (vì vừa… lại vừa…)."
+        },
+        {
+          "japanese": "そのまま食べる人も多いが、私は卵に混ぜて焼いたり、みそ汁に入れたり、いろいろな料理に使っている。",
+          "reading": "そのままたべるひともおおいが、わたしはたまごにまぜてやいたり、みそしるにいれたり、いろいろなりょうりにつかっている。",
+          "translation": "Nhiều người ăn nguyên như vậy, nhưng tôi thì trộn trứng rán, cho vào canh miso, dùng cho nhiều món ăn.",
+          "grammar": "そのまま (để nguyên như thế không chế biến); 〜たり〜たり (liệt kê cách chế biến có dùng nhiệt)."
+        },
+        {
+          "japanese": "しかし、今朝テレビを見て驚いた。納豆には、ほかの食べ物にはない種類の酵素が入っている。",
+          "reading": "しかし、けさテレビをみておどろいた。なっとうには、ほかのたべものにはないしゅるいのこうそがはいっている。",
+          "translation": "Nhưng sáng nay xem tivi tôi đã bất ngờ. Trong natto có chứa loại enzyme không có ở thực phẩm khác.",
+          "grammar": "ほかの〜にはない (không có ở những thứ khác); 酵素 (enzyme)."
+        },
+        {
+          "japanese": "これには血液の流れをよくする効果があるが、50度以上の熱で減ってしまうそうなのだ。",
+          "reading": "これにはけつえきのながれをよくするこうかがあるが、ごじゅうどいじょうのねつでへってしまうそうなのだ。",
+          "translation": "Chất này có tác dụng giúp máu lưu thông tốt, nhưng nghe nói nó sẽ giảm đi khi gặp nhiệt độ từ 50 độ trở lên.",
+          "grammar": "血液の流れ (sự lưu thông máu); 50度以上の熱で (bởi nhiệt trên 50 độ); 減ってしまう (bị giảm mất)."
+        },
+        {
+          "japanese": "そうだとすると、私は今まで、とてももったいない食べ方をしていたことになる。",
+          "reading": "そうだとすると、わたしはいままで、とてももったいないたべかたをしていたことになる。",
+          "translation": "Nếu đúng là vậy thì hóa ra từ trước đến nay tôi đã ăn theo một cách vô cùng lãng phí.",
+          "grammar": "そうだとすると (nếu giả sử điều đó đúng); もったいない (lãng phí, uổng phí); 〜ことになる (tính ra là / kết luận là)."
+        }
+      ],
+      "parts": [
+        { "text": "納豆", "reading": "なっとう", "role": "Danh từ", "meaning": "đậu tương lên men Natto" },
+        { "text": "そのまま", "reading": "そのまま", "role": "Phó từ", "meaning": "giữ nguyên như vậy" },
+        { "text": "酵素", "reading": "こうそ", "role": "Danh từ", "meaning": "enzyme, men tiêu hóa" },
+        { "text": "血液の流れ", "reading": "けつえきのながれ", "role": "Cụm danh từ", "meaning": "sự lưu thông máu" },
+        { "text": "そうだとすると", "reading": "そうだとすると", "role": "Liên từ N3", "meaning": "nếu đúng như vậy thì" },
+        { "text": "もったいない", "reading": "もったいない", "role": "Tính từ", "meaning": "lãng phí, uổng phí" }
+      ],
+      "particles": [
+        { "label": "で", "explanation": "「50度以上の熱で」: で chỉ nguyên nhân (vì nhiệt độ trên 50 độ mà enzyme giảm đi)." }
+      ],
+      "clauses": [
+        { "label": "Chuỗi suy luận", "explanation": "Trộn trứng rán + nấu canh miso = dùng nhiệt nóng (>50°C) → làm giảm enzyme tốt cho máu → cách nấu làm yếu đi công dụng tốt cho cơ thể." }
+      ],
+      "checkpoints": [
+        "Dịch chuẩn cấu trúc N3: そうだとすると (nếu đúng là vậy thì) và 〜ことになる (hóa ra là / coi như là).",
+        "Liên kết được chi tiết “trộn trứng rán, bỏ canh miso” với “nhiệt độ trên 50°C”."
+      ],
+      "quiz": {
+        "prompt": "「もったいない食べ方をしていた」とあるが、なぜもったいないと思ったのか。",
+        "options": [
+          "体へのよい効果が弱くなってしまう料理のしかたで、納豆を食べていたから",
+          "体へのよい効果が消えるような、たくさんの量の納豆を食べていたから",
+          "おいしさがわからなくなるような料理のしかたで、納豆を食べていたから",
+          "おいしくなる料理方法があるのに、それを知らないで納豆を食べていたから"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tác giả nấu natto bằng cách rán trứng và bỏ canh miso nóng làm giảm enzyme có lợi cho sức khỏe → Đáp án 1."
+      }
+    },
+    {
+      "id": "n3-doc-17",
+      "level": "N3",
+      "topic": "Nguyên nhân · Lý do",
+      "sourceRef": "Bài 17 · Chuyên đề 2",
+      "title": "Bí mật gam màu ấm trong nhà hàng gia đình",
+      "context": "Đoản văn giải thích chiến lược thiết kế nội thất dùng gam màu ấm của các nhà hàng gia đình (family restaurant) ở Nhật.",
+      "japanese": "日本のファミリーレストランは、店の壁やソファーなどに、赤やオレンジ色のような暖かさを感じさせる色、つまり、暖色を使うことが多い。\n暖色には食欲を感じさせる効果があるので、暖色に囲まれていると、料理がおいしそうに見える。また、暖色は、時間を実際より長く感じさせる効果もある。客は、店にいた時間が短くても、ゆっくりできたように感じるのだ。\n暖色を多く使うのは、ファミリーレストランの経営の工夫の一つなのである。",
+      "translation": "Các nhà hàng gia đình ở Nhật thường sử dụng gam màu mang lại cảm giác ấm áp như đỏ hay cam — tức là màu nóng (đoản sắc) — cho tường hay ghế sofa của quán.\nVì gam màu nóng có tác dụng kích thích cảm giác thèm ăn, nên khi ngồi giữa không gian màu nóng, món ăn trông sẽ ngon miệng hơn. Hơn nữa, màu nóng còn có hiệu ứng khiến người ta cảm thấy thời gian trôi lâu hơn thực tế. Khách hàng dù ngồi ở quán không lâu vẫn cảm thấy như mình đã được thư thả nghỉ ngơi.\nViệc dùng nhiều gam màu nóng chính là một trong những bí quyết kinh doanh của nhà hàng gia đình.",
+      "predicate": {
+        "dictionaryForm": "〜させる効果がある / 工夫の一つなのである",
+        "explanation": "つまり (tức là — giải thích thuật ngữ); 〜に囲まれていると (khi được bao quanh bởi…); 〜ように感じる (cảm thấy như là)."
+      },
+      "core": "Dùng gam màu nóng vì 2 hiệu quả: làm món ăn trông ngon hơn (kích thích vị giác) và giúp khách cảm thấy được nghỉ ngơi thoải mái dù thời gian ngắn.",
+      "sentences": [
+        {
+          "japanese": "日本のファミリーレストランは、店の壁やソファーなどに、赤やオレンジ色のような暖かさを感じさせる色、つまり、暖色を使うことが多い。",
+          "reading": "にほんのファミリーレストランは、みせのかべやソファーなどに、あかやオレンジいろのようなあたたかさをかんじさせるいろ、つまり、だんしょくをつかうことがおおい。",
+          "translation": "Nhà hàng gia đình ở Nhật thường dùng các màu tạo cảm giác ấm áp như đỏ, cam — tức là gam màu nóng — cho tường và sofa.",
+          "grammar": "〜ような (như là…); つまり (nói cách khác / tức là); 〜ことが多い (thường hay…)."
+        },
+        {
+          "japanese": "暖色には食欲を感じさせる効果があるので、暖色に囲まれていると、料理がおいしそうに見える。",
+          "reading": "だんしょくにはしょくよくをかんじさせるこうかがあるので、だんしょくにかこまれていると、りょうりがおいしそうにみえる。",
+          "translation": "Vì gam màu nóng có hiệu quả kích thích sự thèm ăn nên khi được bao quanh bởi màu nóng, đồ ăn trông sẽ ngon miệng hơn.",
+          "grammar": "食欲を感じさせる (gợi cảm giác ngon miệng); 囲まれる (bị động: được bao quanh); おいしそうに見える (trông có vẻ ngon)."
+        },
+        {
+          "japanese": "また、暖色は、時間を実際より長く感じさせる効果もある。",
+          "reading": "また、だんしょくは、じかんをじっさいよりながくかんじさせるこうかもある。",
+          "translation": "Ngoài ra, gam màu nóng còn có tác dụng khiến cảm giác về thời gian dài hơn thực tế.",
+          "grammar": "また (hơn nữa — thêm ý thứ 2); 実際より (so với thực tế)."
+        },
+        {
+          "japanese": "客は、店にいた時間が短くても、ゆっくりできたように感じるのだ。",
+          "reading": "きゃくは、みせにいたじかんがみじかくても、ゆっくりできたようにかんじるのだ。",
+          "translation": "Khách hàng dù thời gian ở quán ngắn nhưng vẫn cảm thấy như đã được thong thả nghỉ ngơi.",
+          "grammar": "〜ても (cho dù…); ゆっくりできたように感じる (cảm giác như đã kịp thư giãn)."
+        },
+        {
+          "japanese": "暖色を多く使うのは、ファミリーレストランの経営の工夫の一つなのである。",
+          "reading": "だんしょくをおおくつかうのは、ファミリーレストランのけいえいのくふうのひとつなのである。",
+          "translation": "Việc dùng nhiều màu nóng chính là một trong những sáng kiến kinh doanh của các nhà hàng gia đình.",
+          "grammar": "経営の工夫 (bí quyết/sáng kiến vận hành kinh doanh); 〜なのである (văn viết giải thích, khẳng định)."
+        }
+      ],
+      "parts": [
+        { "text": "暖色", "reading": "だんしょく", "role": "Thuật ngữ", "meaning": "màu nóng, gam màu ấm" },
+        { "text": "つまり", "reading": "つまり", "role": "Liên từ", "meaning": "tức là, nói cách khác" },
+        { "text": "食欲", "reading": "しょくよく", "role": "Danh từ", "meaning": "sự thèm ăn, vị giác" },
+        { "text": "囲まれている", "reading": "かこまれている", "role": "Bị động", "meaning": "được bao quanh" },
+        { "text": "実際より", "reading": "じっさいより", "role": "So sánh", "meaning": "hơn so với thực tế" },
+        { "text": "経営の工夫", "reading": "けいえいのくふう", "role": "Cụm danh từ", "meaning": "bí quyết kinh doanh" }
+      ],
+      "particles": [
+        { "label": "また", "explanation": "Báo hiệu có 2 tác dụng song song (không được bỏ sót ý thứ 2 khi chọn đáp án)." }
+      ],
+      "clauses": [
+        { "label": "Hai hiệu ứng gộp lại", "explanation": "1) Món ăn trông ngon hơn + 2) Cảm thấy được thư thả dù ngồi ngắn → Khách có ấn tượng tốt về cả món ăn lẫn thời gian tại quán." }
+      ],
+      "checkpoints": [
+        "Dịch rõ liên từ つまり (tức là) và cấu trúc sai khiến 感じさせる (khiến cảm nhận thấy).",
+        "Chú ý khách ngồi thời gian NGẮN nhưng CẢM THẤY lâu, không phải muốn khách ngồi lâu!"
+      ],
+      "quiz": {
+        "prompt": "日本のファミリーレストランが、暖色を多く使うのはなぜか。",
+        "options": [
+          "店の暖房にあまりお金がかからないようにするため",
+          "客に、店の料理と店で過ごす時間にいい印象を持ってもらうため",
+          "店をおしゃれに見せて、客に店に入りたいと思ってもらうため",
+          "客に長く店にいてもらって、料理をたくさん注文してもらうため"
+        ],
+        "correctIndex": 1,
+        "explanation": "Gam màu ấm làm món ăn trông ngon hơn VÀ giúp khách thấy thư thả dù ngồi thời gian ngắn → Tạo ấn tượng tốt về món ăn và khoảng thời gian tại quán (Đáp án 2)."
+      }
+    },
+    {
+      "id": "n3-doc-18",
+      "level": "N3",
+      "topic": "Giải thích gạch chân",
+      "sourceRef": "Bài 18 · Chuyên đề 5",
+      "title": "Quà sinh nhật và đa nghĩa của ngôn từ",
+      "context": "Câu chuyện mua quà tàu điện đồ chơi cho cháu trai và bài học về ý nghĩa ẩn sau mỗi câu nói.",
+      "japanese": "「電車が好きだ。」と言っていた孫の誕生日に、デパートで一番人気がある電車のおもちゃをプレゼントした。しかし、そのプレゼントはあまり喜んでもらえなかった。\n孫には好きな電車がいくつかあるが、私の贈った電車はそれではなかったのだそうだ。「電車が好き」と言っても、ある決まった電車だけが好きだという子や、走っている電車を見るのが好きだという子もいる。もちろん、電車なら何でもいい子もいる。「電車が好き」にも、いろいろある。ことばが表す意味は一つではないのだ。",
+      "translation": "Vào sinh nhật đứa cháu vốn hay bảo “Cháu thích tàu điện”, tôi đã tặng một món đồ chơi tàu điện bán chạy nhất ở trung tâm thương mại. Thế nhưng món quà ấy lại không khiến cháu vui lắm.\nNghe đâu cháu có vài loại tàu điện yêu thích riêng, nhưng chiếc tàu tôi tặng lại không nằm trong số đó. Dù cùng nói là “thích tàu điện”, nhưng có bé chỉ thích một mẫu tàu nhất định nào đó, lại có bé thích ngắm tàu chạy. Tất nhiên cũng có bé cứ là tàu điện thì chiếc nào cũng thích. Ngay cả câu “thích tàu điện” cũng có đủ kiểu. Ý nghĩa mà một lời nói biểu đạt không chỉ có một.",
+      "predicate": {
+        "dictionaryForm": "喜んでもらえなかった / 一つではないのだ",
+        "explanation": "〜てもらえなかった (không nhận được sự vui mừng từ cháu); 〜と言っても (tuy nói là… nhưng); 〜なら何でもいい (cứ là… thì cái nào cũng được)."
+      },
+      "core": "Cùng một câu nói “thích tàu điện” nhưng mỗi người lại hàm chứa nhiều nội dung khác nhau → Một lời nói có thể mang nhiều nghĩa.",
+      "sentences": [
+        {
+          "japanese": "「電車が好きだ。」と言っていた孫の誕生日に、デパートで一番人気がある電車のおもちゃをプレゼントした。",
+          "reading": "「でんしゃがすきだ。」といっていたまごのたんじょうびに、デパートでいちばんにんきがあるでんしゃのおもちゃをプレゼントした。",
+          "translation": "Vào sinh nhật đứa cháu từng nói “Cháu thích tàu điện”, tôi đã tặng đồ chơi tàu điện được yêu thích nhất ở trung tâm thương mại.",
+          "grammar": "Hai mệnh đề định ngữ: 「〜と言っていた」 bổ nghĩa cho 孫; 「〜人気がある」 bổ nghĩa cho 電車のおもちゃ."
+        },
+        {
+          "japanese": "しかし、そのプレゼントはあまり喜んでもらえなかった。",
+          "reading": "しかし、そのプレゼントはあまりよろこんでもらえなかった。",
+          "translation": "Thế nhưng món quà đó lại không làm cháu vui lắm.",
+          "grammar": "あまり〜ない (không… lắm); 喜んでもらえなかった (không được đối phương vui mừng đón nhận)."
+        },
+        {
+          "japanese": "孫には好きな電車がいくつかあるが、私の贈った電車はそれではなかったのだそうだ。",
+          "reading": "まごにはすきなでんしゃがいくつかあるが、わたしのおくったでんしゃはそれではなかったのだそうだ。",
+          "translation": "Nghe nói cháu có vài loại tàu yêu thích, nhưng chiếc tôi tặng không phải loại đó.",
+          "grammar": "贈る (tặng quà); 〜のだそうだ (nghe nói là như vậy)."
+        },
+        {
+          "japanese": "「電車が好き」と言っても、ある決まった電車だけが好きだという子や、走っている電車を見るのが好きだという子もいる。",
+          "reading": "「でんしゃがすき」といっても、あるきまったでんしゃだけがすきだというこや、はしっているでんしゃをみるのがすきだというこもいる。",
+          "translation": "Dù nói là “thích tàu điện”, cũng có bé chỉ thích một mẫu tàu nhất định, hay có bé chỉ thích ngắm tàu đang chạy.",
+          "grammar": "〜と言っても (dù nói là… nhưng); ある決まった〜 (một loại nhất định nào đó)."
+        },
+        {
+          "japanese": "もちろん、電車なら何でもいい子もいる。「電車が好き」にも、いろいろある。ことばが表す意味は一つではないのだ。",
+          "reading": "もちろん、でんしゃならなんでもいいこもいる。「でんしゃがすき」にも、いろいろある。ことばがあらわすいみはひとつではないのだ。",
+          "translation": "Tất nhiên cũng có bé cứ là tàu điện thì loại nào cũng được. Ngay cả câu “thích tàu điện” cũng có nhiều kiểu. Ý nghĩa lời nói biểu đạt không chỉ có một.",
+          "grammar": "Nなら何でもいい (cứ là N thì cái gì cũng được); 表す (biểu đạt, thể hiện)."
+        }
+      ],
+      "parts": [
+        { "text": "喜んでもらえなかった", "reading": "よろこんでもらえなかった", "role": "Cho nhận", "meaning": "không được đón nhận vui vẻ" },
+        { "text": "贈った", "reading": "おくった", "role": "Động từ", "meaning": "đã tặng" },
+        { "text": "〜と言っても", "reading": "〜といっても", "role": "Ngữ pháp N3", "meaning": "dù nói là… nhưng" },
+        { "text": "ある決まった", "reading": "あるきまった", "role": "Định ngữ", "meaning": "một loại nhất định nào đó" },
+        { "text": "表す", "reading": "あらわす", "role": "Động từ", "meaning": "biểu đạt, diễn tả" }
+      ],
+      "particles": [
+        { "label": "にも", "explanation": "「『電車が好き』にも、いろいろある」: Ngay trong cụm từ “thích tàu điện” cũng có đủ loại hàm ý." }
+      ],
+      "clauses": [
+        { "label": "Giải thích phần gạch chân", "explanation": "「ことばが表す意味は一つではない」 = Một từ/câu nói có thể chứa đựng nhiều nội dung khác nhau tùy người nói." }
+      ],
+      "checkpoints": [
+        "Dịch tự nhiên sắc thái tủi thân nhẹ của あまり喜んでもらえなかった.",
+        "Nắm chắc mẫu ngữ pháp N3: 〜と言っても (tuy nói vậy nhưng thực tế lại đa dạng)."
+      ],
+      "quiz": {
+        "prompt": "「ことばが表す意味は一つではない」とあるが、どういう意味か。",
+        "options": [
+          "一つのことばは、一つのことしか表せない。",
+          "一つのことばは、さまざまな内容を持っている。",
+          "言いたいことを伝えるのに、さまざまな言い方がある。",
+          "言いたいことを伝えるには、多くのことばが必要だ。"
+        ],
+        "correctIndex": 1,
+        "explanation": "Cùng một câu nói「電車が好き」nhưng có thể hàm ý nhiều kiểu thích khác nhau → Một câu nói/từ ngữ mang nhiều nội dung khác nhau (Đáp án 2)."
+      }
+    },
+    {
+      "id": "n3-doc-19",
+      "level": "N3",
+      "topic": "Giải thích gạch chân",
+      "sourceRef": "Bài 19 · Chuyên đề 5",
+      "title": "Khảo sát về giờ đến điểm hẹn",
+      "context": "Cảm nghĩ của tác giả khi đọc bài khảo sát trên tạp chí về thói quen đi sớm hay đi trễ lúc hẹn bạn bè, gia đình.",
+      "japanese": "雑誌で「友達や家族と待ち合わせるとき、その場所に行く時間」についての調査の記事を読んだ。早めに行く人は、全体の59％で最も多く、次に多かったのが、時間に間に合うように行く人で36％だった。一方で、多少遅れても気にしないという人は、3％しかいなかった。\n私はいつも早めに行くが、友人たちはたいてい遅れて来る。私が珍しいタイプなのかと思っていたが、この結果から、そうではないとわかって、意外だった。",
+      "translation": "Tôi đọc một bài báo khảo sát trên tạp chí về “Thời gian đến điểm hẹn khi hẹn gặp bạn bè hoặc gia đình”. Người đến sớm chiếm 59% tổng số — nhiều nhất; đứng thứ hai là người đi sao cho vừa kịp giờ với 36%. Ngược lại, người không bận tâm dù trễ một chút chỉ có vỏn vẹn 3%.\nBản thân tôi lúc nào cũng đến sớm, nhưng bạn bè tôi thường hay đến muộn. Tôi cứ tưởng mình là kiểu người hiếm gặp, nhưng từ kết quả này mới biết hóa ra không phải vậy nên cảm thấy thật bất ngờ.",
+      "predicate": {
+        "dictionaryForm": "〜しかいなかった / そうではないとわかって、意外だった",
+        "explanation": "一方で (mặt khác / ngược lại); しか〜ない (chỉ có vỏn vẹn); 〜なのかと思っていた (cứ tưởng rằng…)."
+      },
+      "core": "Tác giả thuộc nhóm đi sớm, cứ tưởng mình là thiểu số vì bạn bè hay trễ, nhưng bất ngờ vì nhóm đi sớm giống mình lại chiếm đông nhất (59%).",
+      "sentences": [
+        {
+          "japanese": "雑誌で「友達や家族と待ち合わせるとき、その場所に行く時間」についての調査の記事を読んだ。",
+          "reading": "ざっしで「ともだちやかぞくとまちあわせるとき、そのばしょにいくじかん」についてのちょうさのきじをよんだ。",
+          "translation": "Trên tạp chí, tôi đã đọc bài viết khảo sát về “thời điểm đến chỗ hẹn khi hẹn gặp bạn bè hay gia đình”.",
+          "grammar": "待ち合わせる (hẹn gặp tại một địa điểm); 調査の記事 (bài báo khảo sát)."
+        },
+        {
+          "japanese": "早めに行く人は、全体の59％で最も多く、次に多かったのが、時間に間に合うように行く人で36％だった。",
+          "reading": "はやめにいくひとは、ぜんたいのごじゅうきゅうパーセントでもっともおおく、つぎにおおかったのが、じかんにまにあうようにいくひとでさんじゅうろくパーセントだった。",
+          "translation": "Người đi sớm hơn một chút chiếm 59% — nhiều nhất, nhiều thứ hai là người đi sao cho kịp giờ với 36%.",
+          "grammar": "早め (hơi sớm một chút); 最も (nhất); 間に合うように (sao cho kịp giờ)."
+        },
+        {
+          "japanese": "一方で、多少遅れても気にしないという人は、3％しかいなかった。",
+          "reading": "いっぽうで、たしょうおくれてもきにしないというひとは、さんパーセントしかいなかった。",
+          "translation": "Mặt khác, người bảo rằng trễ một chút cũng không để tâm chỉ chiếm 3%.",
+          "grammar": "一方で (ngược lại / mặt khác); 多少 (ít nhiều, một chút); 気にしない (không bận tâm); しか〜ない (chỉ có)."
+        },
+        {
+          "japanese": "私はいつも早めに行くが、友人たちはたいてい遅れて来る。",
+          "reading": "わたしはいつもはやめにいくが、ゆうじんたちはたいていおくれてくる。",
+          "translation": "Tôi thì luôn đến sớm, còn nhóm bạn thì hầu hết đều đến muộn.",
+          "grammar": "たいてい (thông thường, phần lớn)."
+        },
+        {
+          "japanese": "私が珍しいタイプなのかと思っていたが、この結果から、そうではないとわかって、意外だった。",
+          "reading": "わたしがめずらしいタイプなのかとおもっていたが、このけっかから、そうではないとわかって、いがいだった。",
+          "translation": "Tôi cứ nghĩ mình là kiểu người hiếm thấy, nhưng từ kết quả này biết được không phải thế nên tôi thấy thật bất ngờ.",
+          "grammar": "珍しい (hiếm có); 意外だ (ngoài dự đoán, bất ngờ)."
+        }
+      ],
+      "parts": [
+        { "text": "待ち合わせる", "reading": "まちあわせる", "role": "Động từ", "meaning": "hẹn gặp nhau ở đâu đó" },
+        { "text": "早め", "reading": "はやめ", "role": "Danh từ/Phó từ", "meaning": "sớm hơn một chút" },
+        { "text": "最も多く", "reading": "もっともおおく", "role": "So sánh nhất", "meaning": "nhiều nhất" },
+        { "text": "一方で", "reading": "いっぽうで", "role": "Liên từ N3", "meaning": "mặt khác, trái lại" },
+        { "text": "珍しい", "reading": "めずらしい", "role": "Tính từ", "meaning": "hiếm có, ít gặp" },
+        { "text": "意外だった", "reading": "いがいだった", "role": "Tính từ な", "meaning": "thật bất ngờ" }
+      ],
+      "particles": [
+        { "label": "しか", "explanation": "「3％しかいなかった」: nhấn mạnh con số 3% là cực kỳ ít." }
+      ],
+      "clauses": [
+        { "label": "Mấu chốt của「意外だった」", "explanation": "Tác giả = 早めに行く人 (59%, nhiều nhất) ↔ Trước đó cứ tưởng mình thuộc nhóm 珍しい (hiếm)." }
+      ],
+      "checkpoints": [
+        "Dịch chuẩn sắc thái hậu tố 〜め trong 早め (hơi sớm một chút).",
+        "Xác định đúng「そうではない」= không phải kiểu người hiếm, mà ngược lại là đông nhất."
+      ],
+      "quiz": {
+        "prompt": "「意外だった」とあるが、調査結果のどのような点からそう思ったか。",
+        "options": [
+          "「私」と同じタイプの人が、最も多い点",
+          "「私」と同じタイプの人が、二番目に多い点",
+          "「私」と同じタイプの人が、最も少ない点",
+          "「私」と反対のタイプの人が、最も多い点"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tác giả luôn đi sớm (早めに行く) và theo khảo sát thì nhóm này chiếm 59% — đông nhất → Đáp án 1."
+      }
+    },
+    {
+      "id": "n3-doc-20",
+      "level": "N3",
+      "topic": "Tìm nội dung đúng",
+      "sourceRef": "Bài 20 · Chuyên đề 4",
+      "title": "Ba điều cấm trong quy định mới của thành phố Asahi",
+      "context": "Thông báo tóm tắt nội quy mới do thành phố Asahi ban hành nhằm xây dựng đô thị xanh sạch đẹp.",
+      "japanese": "あさひしは、市民全員が力をあわせて美しい街を作り、気持ちのいい生活が送れるように新しい規則を作った。\nその規則では、次の三つのことを禁止している。1. ゴミ箱などの決められた場所以外にゴミを捨てること、2. 歩きながらタバコを吸うこと、3. 指定の場所以外に自転車をとめること、である。\n守らなかった場合は、お金を払わされることもあるそうだ。",
+      "translation": "Thành phố Asahi đã ban hành một quy định mới để toàn thể công dân cùng chung sức xây dựng thành phố tươi đẹp và tận hưởng cuộc sống dễ chịu.\nQuy định này cấm ba hành vi sau: 1. Vứt rác ngoài những nơi quy định như thùng rác; 2. Vừa đi bộ vừa hút thuốc lá; 3. Đỗ xe đạp ngoài nơi chỉ định.\nNghe nói trong trường hợp không tuân thủ, cũng có khi người vi phạm sẽ bị bắt nộp phạt tiền.",
+      "predicate": {
+        "dictionaryForm": "禁止している / 払わされることもあるそうだ",
+        "explanation": "〜ように (để có thể…); 〜以外に (ngoài… ra); 払わされる (sai khiến bị động: bị bắt trả tiền); 〜こともある (cũng có lúc — không phải 100% mọi trường hợp)."
+      },
+      "core": "Cấm 3 điều: xả rác sai chỗ, vừa đi vừa hút thuốc, đỗ XE ĐẠP (自転車, không phải ô tô 自動車!) sai chỗ; vi phạm CÓ THỂ bị phạt tiền (không phải tất cả đều bị phạt).",
+      "sentences": [
+        {
+          "japanese": "あさひしは、市民全員が力をあわせて美しい街を作り、気持ちのいい生活が送れるように新しい規則を作った。",
+          "reading": "あさひしは、しみんぜんいんがちからをあわせてうつくしいまちをつくり、きもちのいいせいかつがおくれるようにあたらしいきそくをつくった。",
+          "translation": "Thành phố Asahi đã đặt ra quy định mới để toàn bộ công dân chung sức xây dựng đô thị đẹp và có cuộc sống thoải mái.",
+          "grammar": "力を合わせる (chung sức); 生活を送る (trải qua/sống cuộc sống); 〜ように (để đạt mục tiêu)."
+        },
+        {
+          "japanese": "その規則では、次の三つのことを禁止している。",
+          "reading": "そのきそくでは、つぎのみっつのことをきんししている。",
+          "translation": "Trong quy định đó cấm ba điều sau đây.",
+          "grammar": "禁止する (cấm đoán)."
+        },
+        {
+          "japanese": "1. ゴミ箱などの決められた場所以外にゴミを捨てること、2. 歩きながらタバコを吸うこと、3. 指定の場所以外に自転車をとめること、である。",
+          "reading": "1. ゴミばこなどのきめられたばしょいがいにゴミをすてること、2. あるきながらタバコをすうこと、3. していのばしょいがいにじてんしゃをとめること、である。",
+          "translation": "1. Vứt rác ngoài nơi quy định như thùng rác; 2. Vừa đi vừa hút thuốc; 3. Đỗ xe đạp ngoài khu vực chỉ định.",
+          "grammar": "〜以外に (ngoài… ra); Vます + ながら (vừa làm A vừa làm B)."
+        },
+        {
+          "japanese": "守らなかった場合は、お金を払わされることもあるそうだ。",
+          "reading": "まもらなかったばあいは、おかねをはらわされることもあるそうだ。",
+          "translation": "Nghe nói nếu không tuân thủ thì cũng có trường hợp bị bắt nộp tiền phạt.",
+          "grammar": "払わされる (thể bị động sai khiến của 払う: bị buộc phải trả); 〜こともある (cũng có khi — chỉ khả năng, không phải 全員)."
+        }
+      ],
+      "parts": [
+        { "text": "力をあわせて", "reading": "ちからをあわせて", "role": "Thành ngữ", "meaning": "chung sức, hợp lực" },
+        { "text": "規則", "reading": "きそく", "role": "Danh từ", "meaning": "quy định, nội quy" },
+        { "text": "禁止している", "reading": "きんししている", "role": "Động từ", "meaning": "đang nghiêm cấm" },
+        { "text": "場所以外", "reading": "ばしょいがい", "role": "Danh từ", "meaning": "ngoài nơi quy định" },
+        { "text": "払わされる", "reading": "はらわされる", "role": "Bị động sai khiến", "meaning": "bị buộc phải nộp tiền" }
+      ],
+      "particles": [
+        { "label": "こともある", "explanation": "Chỉ tính chất “có trường hợp” (loại đáp án cực đoan 全員 phải đóng tiền)." }
+      ],
+      "clauses": [
+        { "label": "Cảnh giác bẫy chữ Hán", "explanation": "Trong bài là 自転車 (xe đạp) đậu sai chỗ; đáp án 3 đánh tráo thành 自動車 (ô tô) chạy sai chỗ!" }
+      ],
+      "checkpoints": [
+        "Dịch chuẩn thể bị động sai khiến 払わされる (bị bắt nộp tiền).",
+        "Phân biệt 自転車 (xe đạp) với 自動車 (ô tô), và こともある với 全員."
+      ],
+      "quiz": {
+        "prompt": "この規則について、正しいものはどれか。",
+        "options": [
+          "自分の家以外では、ゴミを捨ててはならない。",
+          "道を歩きながら、タバコを吸ってはいけない。",
+          "自動車は、決められた場所以外走ってはいけない。",
+          "規則を守らない人は、全員お金を払わなければならない。"
+        ],
+        "correctIndex": 1,
+        "explanation": "Điều cấm số 2 là「歩きながらタバコを吸うこと」→ Không được vừa đi đường vừa hút thuốc lá (Đáp án 2)."
+      }
+    },
+    {
+      "id": "n3-doc-21",
+      "level": "N3",
+      "topic": "Tìm nội dung đúng",
+      "sourceRef": "Bài 21 · Chuyên đề 4",
+      "title": "Thước đo riêng để chọn một bệnh viện tốt",
+      "context": "Đoản văn bàn về tiêu chí đánh giá và cách tự lựa chọn bệnh viện phù hợp với bản thân.",
+      "japanese": "いい病院とは、どんな病院だろう。医師がよく話を聞いてくれる、最新の機械があるかどうかと、人によって考えは様々だ。結局、自分にとって安心できる病院がいい病院だと言えるだろう。\nでは、どうやっていい病院を見つけるか。人に聞いたり、本や雑誌、インターネットなどで調べたり、いくらでも方法はある。しかし、最終的に選ぶのは自分である。いい病院を選ぶための物差しを、自分の中にしっかり持っていることが重要だ。",
+      "translation": "Bệnh viện tốt là bệnh viện như thế nào nhỉ? Bác sĩ có lắng nghe kỹ không, có máy móc tối tân hay không… mỗi người lại có quan điểm khác nhau. Suy cho cùng, có thể nói bệnh viện mang lại cảm giác yên tâm cho chính bản thân mình mới là bệnh viện tốt.\nVậy làm sao để tìm được bệnh viện tốt? Hỏi người khác, tra cứu trên sách báo hay Internet… có vô vàn cách. Thế nhưng người đưa ra lựa chọn cuối cùng vẫn là chính mình. Điều quan trọng là phải có sẵn một “thước đo” vững chắc bên trong mình để chọn bệnh viện tốt.",
+      "predicate": {
+        "dictionaryForm": "〜と言えるだろう / 持っていることが重要だ",
+        "explanation": "〜とは (định nghĩa); 人によって (tùy từng người); 自分にとって (đối với bản thân); いくらでも〜ある (có bao nhiêu cũng được / vô vàn)."
+      },
+      "core": "Có nhiều cách tham khảo nhưng người chọn cuối cùng là bản thân, nên điều quan trọng là có tiêu chuẩn riêng để tự tin chọn được bệnh viện mình thấy tốt.",
+      "sentences": [
+        {
+          "japanese": "いい病院とは、どんな病院だろう。医師がよく話を聞いてくれる、最新の機械があるかどうかと、人によって考えは様々だ。",
+          "reading": "いいびょういんとは、どんなびょういんだろう。いしがよくはなしをきいてくれる、さいしんのきかいがあるかどうかと、ひとによってかんがえはさまざまだ。",
+          "translation": "Bệnh viện tốt là bệnh viện như thế nào nhỉ? Bác sĩ chịu khó lắng nghe, hay có thiết bị mới nhất không… tùy mỗi người mà suy nghĩ rất đa dạng.",
+          "grammar": "Nとは (khi định nghĩa khái niệm N); 人によって (tùy theo từng người); 様々だ (đa dạng)."
+        },
+        {
+          "japanese": "結局、自分にとって安心できる病院がいい病院だと言えるだろう。",
+          "reading": "けっきょく、じぶんにとってあんしんできるびょういんがいいびょういんだといえるだろう。",
+          "translation": "Suy cho cùng, có thể nói bệnh viện khiến bản thân yên tâm mới là bệnh viện tốt.",
+          "grammar": "結局 (rốt cuộc, suy cho cùng); 自分にとって (đối với bản thân); 〜と言える (có thể nói rằng)."
+        },
+        {
+          "japanese": "では、どうやっていい病院を見つけるか。人に聞いたり、本や雑誌、インターネットなどで調べたり、いくらでも方法はある。",
+          "reading": "では、どうやっていいびょういんをみつけるか。ひとにきいたり、ほんやざっし、インターネットなどでしらべたり、いくらでもほうほうはある。",
+          "translation": "Vậy làm thế nào để tìm ra bệnh viện tốt? Hỏi người khác, tra sách báo hay mạng… có biết bao nhiêu cách.",
+          "grammar": "いくらでも (vô số, bao nhiêu cũng có)."
+        },
+        {
+          "japanese": "しかし、最終的に選ぶのは自分である。いい病院を選ぶための物差しを、自分の中にしっかり持っていることが重要だ。",
+          "reading": "しかし、さいしゅうてきにえらぶのはじぶんである。いいびょういんをえらぶためのものさしを、じぶんのなかにしっかりもっていることがじゅうようだ。",
+          "translation": "Tuy nhiên, người chọn cuối cùng chính là bản thân mình. Điều quan trọng là phải có vững chắc một thước đo chọn bệnh viện tốt trong lòng mình.",
+          "grammar": "物差し (cây thước → nghĩa bóng: tiêu chuẩn đánh giá); しっかり持っている (nắm giữ vững chắc)."
+        }
+      ],
+      "parts": [
+        { "text": "最新の機械", "reading": "さいしんのきかい", "role": "Danh từ", "meaning": "máy móc tối tân nhất" },
+        { "text": "人によって", "reading": "ひとによって", "role": "Ngữ pháp N3", "meaning": "tùy theo từng người" },
+        { "text": "結局", "reading": "けっきょく", "role": "Phó từ", "meaning": "rốt cuộc, suy cho cùng" },
+        { "text": "自分にとって", "reading": "じぶんにとって", "role": "Ngữ pháp N3", "meaning": "đối với bản thân mình" },
+        { "text": "物差し", "reading": "ものさし", "role": "Ẩn dụ", "meaning": "thước đo, tiêu chuẩn riêng" }
+      ],
+      "particles": [
+        { "label": "しかし", "explanation": "Chuyển mạch sang luận điểm trọng tâm: tự bản thân có tiêu chuẩn đánh giá để chọn." }
+      ],
+      "clauses": [
+        { "label": "Nghĩa bóng của「物差し」", "explanation": "Cây thước bên trong bản thân = tiêu chuẩn rõ ràng để chính mình tin chắc bệnh viện đó là tốt." }
+      ],
+      "checkpoints": [
+        "Dịch thoát nghĩa ẩn dụ của 物差し (thước đo / tiêu chuẩn đánh giá).",
+        "Ghi nhớ 2 mẫu ngữ pháp N3: 〜によって (tùy thuộc vào) và 〜にとって (đối với)."
+      ],
+      "quiz": {
+        "prompt": "この文章では、病院を選ぶ時に大切なのはどんなだと言っているか。",
+        "options": [
+          "その病院の医者がよく話を聞いてくれること",
+          "その病院に新しい機械がたくさんおいてあること",
+          "その病院が本や雑誌などで紹介されていること",
+          "その病院がよいと自分で確かに思えること"
+        ],
+        "correctIndex": 3,
+        "explanation": "Đáp án 1, 2, 3 chỉ là ví dụ phụ; câu chốt nêu「最終的に選ぶのは自分…物差しを自分の中にしっかり持っていることが重要だ」→ Chính bản thân chắc chắn thấy bệnh viện đó tốt (Đáp án 4)."
+      }
+    },
+    {
+      "id": "n3-doc-22",
+      "level": "N3",
+      "topic": "Tìm nội dung đúng",
+      "sourceRef": "Bài 22 · Chuyên đề 4",
+      "title": "Câu tục ngữ “Ba ngày, ba tháng, ba năm” của nghệ nhân sushi",
+      "context": "Đoản văn về ông Hayashi — một nghệ nhân đã nắm sushi hơn 20 năm (trích sách “Công việc của nghệ nhân không dạy ở trường”).",
+      "japanese": "「三日、三月、三年」と言う言葉がある。何事も三日我慢できれば三ヶ月、三ヶ月我慢できれば三年、そして三年我慢できればずっと続けられるという意味だ。林さんも三年を過ぎた頃「（　　）」と思えるようになった。",
+      "translation": "Có câu nói rằng “Ba ngày, ba tháng, ba năm”. Ý nghĩa là bất cứ việc gì, nếu kiên trì chịu đựng được ba ngày thì sẽ qua được ba tháng, trụ được ba tháng thì sẽ tới ba năm, và nếu vượt qua được ba năm thì sẽ có thể theo đuổi lâu dài mãi mãi. Ông Hayashi cũng vậy, khoảng sau khi vượt qua năm thứ ba, ông bắt đầu có thể nghĩ rằng “(Đây chính là công việc cả đời mình rồi)”.",
+      "predicate": {
+        "dictionaryForm": "続けられる / 思えるようになった",
+        "explanation": "〜ば (điều kiện: nếu chịu được… thì); 〜ようになる (chuyển biến khả năng: bắt đầu có thể nghĩ rằng…)."
+      },
+      "core": "Mạch tăng tiến: 3 ngày → 3 tháng → 3 năm → theo mãi mãi (ずっと続けられる) → Sau 3 năm, ông Hayashi thấy đây là nghề cả đời (一生の仕事だな).",
+      "sentences": [
+        {
+          "japanese": "「三日、三月、三年」と言う言葉がある。",
+          "reading": "「みっか、みつき、さんねん」ということばがある。",
+          "translation": "Có câu thành ngữ rằng “Ba ngày, ba tháng, ba năm”.",
+          "grammar": "三月 ở đây đọc cổ là みつき (ba tháng), song hành vần với みっか."
+        },
+        {
+          "japanese": "何事も三日我慢できれば三ヶ月、三ヶ月我慢できれば三年、そして三年我慢できればずっと続けられるという意味だ。",
+          "reading": "なにごともみっかがまんできればさんかげつ、さんかげつがまんできればさんねん、そしてさんねんがまんできればずっとつづけられるといういみだ。",
+          "translation": "Câu đó có nghĩa là việc gì cũng vậy, nếu kiên nhẫn chịu đựng được 3 ngày thì trụ được 3 tháng, trụ được 3 tháng thì được 3 năm, còn vượt qua được 3 năm thì sẽ có thể theo đuổi lâu dài mãi mãi.",
+          "grammar": "何事も (bất cứ việc gì); 我慢する (kiên trì chịu đựng); 続けられる (thể khả năng: có thể tiếp tục)."
+        },
+        {
+          "japanese": "林さんも三年を過ぎた頃「一生の仕事だな」と思えるようになった。",
+          "reading": "はやしさんもさんねんをすぎたころ「いっしょうのしごとだな」とおもえるようになった。",
+          "translation": "Ông Hayashi cũng vậy, tầm qua 3 năm ông bắt đầu cảm thấy “Đây đúng là sự nghiệp cả đời mình rồi”.",
+          "grammar": "〜を過ぎた頃 (tầm sau khi qua mốc…); 思えるようになった (đã bắt đầu có thể nghĩ được như vậy)."
+        }
+      ],
+      "parts": [
+        { "text": "何事も", "reading": "なにごとも", "role": "Danh từ", "meaning": "bất cứ việc gì" },
+        { "text": "我慢できれば", "reading": "がまんできれば", "role": "Điều kiện", "meaning": "nếu chịu đựng/kiên trì được" },
+        { "text": "ずっと続けられる", "reading": "ずっとつづけられる", "role": "Khả năng", "meaning": "có thể theo đuổi mãi" },
+        { "text": "過ぎた頃", "reading": "すぎたころ", "role": "Thời điểm", "meaning": "khoảng thời gian sau khi qua" },
+        { "text": "思えるようになった", "reading": "おもえるようになった", "role": "Biến đổi", "meaning": "bắt đầu có thể nghĩ rằng" }
+      ],
+      "particles": [
+        { "label": "も", "explanation": "「林さんも」: Ông Hayashi CŨNG đúng y như câu tục ngữ vừa giải thích ở câu trước!" }
+      ],
+      "clauses": [
+        { "label": "Tương ứng câu trước → chỗ trống", "explanation": "「三年我慢できればずっと続けられる」 tương ứng trực tiếp với suy nghĩ 「一生の仕事だな」(nghề theo cả đời)." }
+      ],
+      "checkpoints": [
+        "Giữ nhịp tăng tiến đẹp của 3 mốc thời gian (3 ngày → 3 tháng → 3 năm → mãi mãi).",
+        "Hiểu sắc thái đã thành tự nhiên của 思えるようになった."
+      ],
+      "quiz": {
+        "prompt": "「（　　）」に入ることばはどれか。",
+        "options": [
+          "お客が増えたな",
+          "20年は続けよう",
+          "一生の仕事だな",
+          "三年間がんばろう"
+        ],
+        "correctIndex": 2,
+        "explanation": "Câu trước giải thích「三年我慢できればずっと続けられる」(qua 3 năm sẽ theo được mãi mãi) → Chỗ trống điền「一生の仕事だな」(công việc cả đời rồi) → Đáp án 3."
+      }
+    },
+    {
+      "id": "n3-doc-23",
+      "level": "N3",
+      "topic": "Tìm nội dung đúng",
+      "sourceRef": "Bài 23 · Chuyên đề 4",
+      "title": "“Bệnh viện đồ chơi” tại thư viện Yamada",
+      "context": "Đoản văn giới thiệu hoạt động sửa chữa đồ chơi miễn phí cho trẻ em vào thứ Bảy tuần thứ 3 hàng tháng tại thư viện Yamada.",
+      "japanese": "山田図書館では、本の貸し出しのほかに毎月第3土曜日に「おもちゃ病院」を開いています。「おもちゃ病院」では、こわれたり動かなくなったりしてしまったおもちゃを、プロが無料で修理します。\n直すのに時間がかかる場合は、預かってゆっくり修理することもあります。大事なおもちゃを渡すのが不安そうなこどもには「ちょっと重い病気だから入院しないとね」と言うと、安心して渡してくれます。",
+      "translation": "Tại thư viện Yamada, ngoài dịch vụ cho mượn sách, vào thứ Bảy tuần thứ 3 hàng tháng còn mở “Bệnh viện đồ chơi”. Ở “Bệnh viện đồ chơi”, các chuyên gia sẽ sửa chữa miễn phí những món đồ chơi bị hỏng hoặc không hoạt động nữa.\nNếu món nào cần nhiều thời gian để sửa, họ cũng có thể giữ lại rồi từ từ sửa. Với những em nhỏ tỏ ra lo lắng khi phải giao món đồ chơi yêu quý, chỉ cần nói “Em ấy bị ốm hơi nặng nên phải nhập viện thôi” là các bé sẽ yên tâm trao lại ngay.",
+      "predicate": {
+        "dictionaryForm": "無料で修理します / 預かってゆっくり修理することもあります",
+        "explanation": "〜のほかに (ngoài… ra còn); 〜てしまった (bị hỏng mất); 〜のに時間がかかる (tốn thời gian để làm gì); 不安そうな (trông có vẻ lo lắng)."
+      },
+      "core": "Thư viện vừa cho mượn sách vừa mở Bệnh viện đồ chơi miễn phí; đồ hỏng nặng sẽ giữ lại (“nhập viện”) sửa từ từ và vẫn hoàn toàn miễn phí.",
+      "sentences": [
+        {
+          "japanese": "山田図書館では、本の貸し出しのほかに毎月第3土曜日に「おもちゃ病院」を開いています。",
+          "reading": "やまだとしょかんでは、ほんのかしだしのほかにまいつきだいさんどようびに「おもちゃびょういん」をひらいています。",
+          "translation": "Ở thư viện Yamada, ngoài việc cho mượn sách ra, mỗi tháng vào thứ Bảy thứ 3 còn mở “Bệnh viện đồ chơi”.",
+          "grammar": "〜のほかに (ngoài việc A ra, tức vẫn cho mượn sách bình thường!)."
+        },
+        {
+          "japanese": "「おもちゃ病院」では、こわれたり動かなくなったりしてしまったおもちゃを、プロが無料で修理します。",
+          "reading": "「おもちゃびょういん」では、こわれたりうごかなくなったりしてしまったおもちゃを、プロがむりょうでしゅうりします。",
+          "translation": "Tại “Bệnh viện đồ chơi”, các chuyên gia sẽ sửa miễn phí những món đồ chơi bị hỏng hoặc không chạy được nữa.",
+          "grammar": "動かなくなる (trở nên không chạy được nữa); 無料で (miễn phí)."
+        },
+        {
+          "japanese": "直すのに時間がかかる場合は、預かってゆっくり修理することもあります。",
+          "reading": "なおすのにじかんがかかるばあいは、あずかってゆっくりしゅうりすることもあります。",
+          "translation": "Trường hợp tốn thời gian để sửa, họ cũng có khi giữ lại để sửa từ từ.",
+          "grammar": "Vる + のに時間がかかる (mất thời gian cho việc…); 預かる (nhận giữ hộ)."
+        },
+        {
+          "japanese": "大事なおもちゃを渡すのが不安そうなこどもには「ちょっと重い病気だから入院しないとね」と言うと、安心して渡してくれます。",
+          "reading": "だいじなおもちゃをわたすのがふあんそうなこどもには「ちょっとおもいびょうきだからにゅういんしないとね」というと、あんしんしてわたしてくれます。",
+          "translation": "Với những em bé trông lo lắng khi giao món đồ chơi quý giá, nếu bảo “Bị bệnh hơi nặng nên phải nhập viện rồi” thì các bé sẽ yên tâm đưa ngay.",
+          "grammar": "不安そうな (trông vẻ bất an); 〜ないとね (rút gọn của 〜ないといけないね: phải… rồi nhỉ)."
+        }
+      ],
+      "parts": [
+        { "text": "本の貸し出し", "reading": "ほんのかしだし", "role": "Danh từ", "meaning": "việc cho mượn sách" },
+        { "text": "〜のほかに", "reading": "〜のほかに", "role": "Ngữ pháp N3", "meaning": "ngoài… ra còn" },
+        { "text": "無料で", "reading": "むりょうで", "role": "Trạng từ", "meaning": "miễn phí" },
+        { "text": "預かって", "reading": "あずかって", "role": "Động từ", "meaning": "nhận giữ lại" },
+        { "text": "不安そうな", "reading": "ふあんそうな", "role": "Tính từ + そう", "meaning": "trông có vẻ lo lắng" },
+        { "text": "入院しないとね", "reading": "にゅういんしないとね", "role": "Khẩu ngữ", "meaning": "phải nhập viện thôi nhỉ" }
+      ],
+      "particles": [
+        { "label": "のほかに", "explanation": "Bác bỏ đáp án 4: thư viện mở thêm hoạt động bên cạnh việc cho mượn sách, không hề đóng cửa mượn sách." }
+      ],
+      "clauses": [
+        { "label": "Cách nói ẩn dụ dễ thương", "explanation": "“Nhập viện” (入院) chỉ việc gửi lại đồ chơi ở thư viện để sửa, không phải các em bé phải nhập viện!" }
+      ],
+      "checkpoints": [
+        "Hiểu đúng ngữ cảnh dễ thương của 入院 (đồ chơi ở lại sửa) và 預かる (nhận giữ giùm).",
+        "Nhận ra cả trường hợp sửa tại chỗ lẫn giữ lại sửa đều miễn phí."
+      ],
+      "quiz": {
+        "prompt": "この「おもちゃ病院」について、正しい説明はどれか。",
+        "options": [
+          "おもちゃもいっしょに「入院」できるので、こどもたちが入院するとき安心する。",
+          "動かなくなったりこわれたりしたおもちゃは、その場で直るものだけ修理してくれる。",
+          "すぐ直せない物は、預かって直してくれることもあり、その場合もお金はかからない。",
+          "山田図書館は第3土曜日におもちゃ病院になるので、一日中、本を借りられない。"
+        ],
+        "correctIndex": 2,
+        "explanation": "Đồ không sửa ngay được sẽ được nhận giữ lại sửa từ từ và vẫn miễn phí (プロが無料で修理します) → Đáp án 3."
+      }
+    },
+    {
+      "id": "n3-doc-24",
+      "level": "N3",
+      "topic": "Tìm nội dung đúng",
+      "sourceRef": "Bài 24 · Chuyên đề 4",
+      "title": "Quảng cáo lớp học đàn piano cho người lớn",
+      "context": "Tờ rơi quảng cáo của Lớp nhạc Teramae dành cho người lớn muốn học lại hoặc mới bắt đầu học piano.",
+      "japanese": "大人のためのピアノ教室\n子どものころに習っていた方、もう一度ピアノを始めてみませんか。初めての方にも、丁寧にレッスンいたします。\n● レッスンの日時や回数、時間の長さはご都合に合わせて決められます。\n● レッスン料は、30分2,000円（初級）と2,500円（中級）です。\n● ご自宅でのレッスンもいたします。\n● レッスン時間以外にご利用可能な練習室があります。（有料）\nご質問がある方は、お電話ください。また、レッスンの見学をご希望の方は、まずお電話でご予約をお願いします。",
+      "translation": "Lớp học Piano dành cho người lớn.\nNhững ai từng học hồi nhỏ, bạn có muốn thử bắt đầu lại với cây đàn piano một lần nữa không? Ngay cả với người mới bắt đầu, chúng tôi cũng tận tình hướng dẫn.\n● Ngày giờ, số buổi và độ dài buổi học có thể tự chọn theo lịch thuận tiện của bạn.\n● Học phí là 2.000 yên/30 phút (Sơ cấp) và 2.500 yên/30 phút (Trung cấp).\n● Chúng tôi cũng có dịch vụ dạy học ngay tại nhà riêng của bạn.\n● Ngoài giờ học có phòng tập để bạn sử dụng (có tính phí).\nNếu có thắc mắc xin hãy gọi điện. Ngoài ra, nếu muốn đến tham quan buổi học thử, trước tiên xin vui lòng gọi điện đặt lịch hẹn.",
+      "predicate": {
+        "dictionaryForm": "ご都合に合わせて決められます / ご自宅でのレッスンもいたします",
+        "explanation": "〜に合わせて (phù hợp theo…); ご自宅 (kính ngữ: nhà riêng của quý khách); 見学 (tham quan, dự giờ)."
+      },
+      "core": "Lịch học và thời lượng linh hoạt (không cố định 30p), học phí có 2 mức, có dạy tại nhà, muốn dự giờ phải gọi hẹn trước.",
+      "sentences": [
+        {
+          "japanese": "子どものころに習っていた方、もう一度ピアノを始めてみませんか。初めての方にも、丁寧にレッスンいたします。",
+          "reading": "こどものころにならっていたかた、もういちどピアノをはじめてみませんか。はじめてのかたにも、ていねいにレッスンいたします。",
+          "translation": "Những ai từng học hồi nhỏ, bạn có muốn thử chơi lại piano một lần nữa không? Người mới tinh cũng được dạy rất tận tình.",
+          "grammar": "〜てみませんか (lời mời thử làm gì); 丁寧に (tận tình, chu đáo)."
+        },
+        {
+          "japanese": "レッスンの日時や回数、時間の長さはご都合に合わせて決められます。",
+          "reading": "レッスンのにちじやかいすう、じかんのながさはごつごうにあわせてきめられます。",
+          "translation": "Ngày giờ, số buổi và độ dài mỗi buổi học có thể sắp xếp tùy theo lịch thuận tiện của học viên.",
+          "grammar": "〜に合わせて (căn theo, phù hợp với); 決められます (có thể tự quyết định)."
+        },
+        {
+          "japanese": "レッスン料は、30分2,000円（初級）と2,500円（中級）です。ご自宅でのレッスンもいたします。",
+          "reading": "レッスンりょうは、さんじゅっぷんにせんえん（しょきゅう）とにせんごひゃくえん（ちゅうきゅう）です。ごじたくでのレッスンもいたします。",
+          "translation": "Học phí là 2.000 yên/30 phút (Sơ cấp) và 2.500 yên/30 phút (Trung cấp). Chúng tôi cũng nhận dạy ngay tại nhà riêng.",
+          "grammar": "ご自宅 (nhà riêng của quý khách — đồng nghĩa với 自分の家)."
+        },
+        {
+          "japanese": "また、レッスンの見学をご希望の方は、まずお電話でご予約をお願いします。",
+          "reading": "また、レッスンのけんがくをごきぼうのかたは、まずおでんわでごよやくをおねがいします。",
+          "translation": "Ngoài ra, ai muốn tham quan buổi học thì trước hết vui lòng gọi điện đặt hẹn.",
+          "grammar": "見学 (tham quan, xem lớp học); まず〜をお願いします (trước tiên phải đặt lịch, không phải cứ tới lúc nào cũng được)."
+        }
+      ],
+      "parts": [
+        { "text": "丁寧に", "reading": "ていねいに", "role": "Phó từ", "meaning": "tận tình, cẩn thận" },
+        { "text": "ご都合に合わせて", "reading": "ごつごうにあわせて", "role": "Ngữ pháp N3", "meaning": "phù hợp với lịch của bạn" },
+        { "text": "ご自宅", "reading": "ごじたく", "role": "Kính ngữ", "meaning": "nhà riêng của quý khách" },
+        { "text": "ご利用可能", "reading": "ごりようかのう", "role": "Danh từ", "meaning": "có thể sử dụng" },
+        { "text": "有料", "reading": "ゆうりょう", "role": "Danh từ", "meaning": "có tính phí" },
+        { "text": "見学", "reading": "けんがく", "role": "Danh từ", "meaning": "tham quan, dự giờ" }
+      ],
+      "particles": [
+        { "label": "も", "explanation": "「ご自宅でのレッスンもいたします」: Dạy tại lớp VÀ dạy tại nhà riêng nữa." }
+      ],
+      "clauses": [
+        { "label": "Loại trừ 3 đáp án sai", "explanation": "1) Thời lượng tự chọn theo lịch; 2) Học phí có 2 mức 2.000 và 2.500 yên; 4) Dự giờ phải gọi đặt trước." }
+      ],
+      "checkpoints": [
+        "Nhận ra cặp từ đồng nghĩa thường gặp trong JLPT: ご自宅 = 自分の家.",
+        "Phân biệt 有料 (mất phí) với 無料 (miễn phí)."
+      ],
+      "quiz": {
+        "prompt": "この広告の内容に合っているものはどれか。",
+        "options": [
+          "レッスンの時間は、1回30分と決まっている。",
+          "レッスンの料金は、30分2,000円と決まっている。",
+          "レッスンは、自分の家でも受けることができる。",
+          "レッスンは、音楽教室に行けばいつでも見学できる。"
+        ],
+        "correctIndex": 2,
+        "explanation": "Quảng cáo ghi rõ「ご自宅でのレッスンもいたします」→ Có thể học ngay tại nhà riêng của mình (Đáp án 3)."
+      }
+    },
+    {
+      "id": "n3-doc-25",
+      "level": "N3",
+      "topic": "Tìm nội dung đúng",
+      "sourceRef": "Bài 25 · Chuyên đề 4",
+      "title": "Dịch vụ bất ngờ của bưu điện Nhật Bản",
+      "context": "Đoản văn giới thiệu dịch vụ thăm hỏi người cao tuổi sống một mình của nhân viên bưu điện.",
+      "japanese": "郵便局と聞くと、まず思いつくのは手紙や荷物の配達だろう。だが、こんな意外なサービスがあることを知っているだろうか。\n一人暮らしをしているお年寄りとその家族の安心のため、郵便局員がお年寄りの家を訪問する。そして、その時のお年寄りの様子をEメールで教えてくれるのだ。親になかなか会いに行けない人には、うれしいサービスだ。",
+      "translation": "Hễ nghe đến bưu điện, điều đầu tiên hiện ra trong đầu hẳn là việc giao thư từ và bưu kiện. Thế nhưng bạn có biết ở đó còn có một dịch vụ bất ngờ như thế này không?\nĐể mang lại sự yên tâm cho người cao tuổi sống một mình và gia đình họ, nhân viên bưu điện sẽ đến thăm nhà các cụ. Sau đó, họ sẽ báo tình hình sức khỏe, sinh hoạt của các cụ lúc ấy qua email cho người thân. Với những ai khó có điều kiện thường xuyên về thăm cha mẹ, đây quả là một dịch vụ rất đáng mừng.",
+      "predicate": {
+        "dictionaryForm": "訪問する / 教えてくれるのだ",
+        "explanation": "〜と聞くと (hễ nghe nhắc tới…); 思いつく (nảy ra trong đầu); なかなか〜ない (khó mà / mãi chẳng thể)."
+      },
+      "core": "Dịch vụ bất ngờ của bưu điện: nhân viên đến thăm nhà người già sống một mình rồi gửi email báo tình hình cho gia đình.",
+      "sentences": [
+        {
+          "japanese": "郵便局と聞くと、まず思いつくのは手紙や荷物の配達だろう。",
+          "reading": "ゆうびんきょくときくと、まずおもいつくのはてがみやにもつのはいただろう。",
+          "translation": "Hễ nhắc tới bưu điện, điều đầu tiên người ta nghĩ tới có lẽ là chuyển phát thư và hàng hóa.",
+          "grammar": "思いつく (nghĩ ra ngay trong đầu); 配達 (giao hàng, phát thư)."
+        },
+        {
+          "japanese": "だが、こんな意外なサービスがあることを知っているだろうか。",
+          "reading": "だが、こんないがいなサービスがあることをしっているだろうか。",
+          "translation": "Nhưng bạn có biết là có một dịch vụ bất ngờ thế này không?",
+          "grammar": "だが (nhưng mà — văn viết); だろうか (liệu có… không nhỉ)."
+        },
+        {
+          "japanese": "一人暮らしをしているお年寄りとその家族の安心のため、郵便局員がお年寄りの家を訪問する。",
+          "reading": "ひとりぐらしをしているおとしよりとそのかぞくのあんしんのため、ゆうびんきょくいんがおとしよりのいえをほうもんする。",
+          "translation": "Vì sự an tâm của người cao tuổi sống một mình và gia đình họ, nhân viên bưu điện sẽ đến thăm nhà các cụ.",
+          "grammar": "一人暮らし (sống một mình); お年寄り (người cao tuổi); 訪問する (đến thăm)."
+        },
+        {
+          "japanese": "そして、その時のお年寄りの様子をEメールで教えてくれるのだ。",
+          "reading": "そして、そのときのおとしよりのようすをEメールでおしえてくれるのだ。",
+          "translation": "Rồi họ sẽ báo lại tình hình của các cụ lúc đó qua email cho gia đình.",
+          "grammar": "様子 (tình hình, diện mạo, trạng thái); 〜てくれる (làm giúp cho gia đình)."
+        },
+        {
+          "japanese": "親になかなか会いに行けない人には、うれしいサービスだ。",
+          "reading": "おやになかなかあいにいけないひとには、うれしいサービスだ。",
+          "translation": "Với những người khó có dịp về thăm cha mẹ, đây là một dịch vụ thật đáng quý.",
+          "grammar": "なかなか + Phủ định (khó mà / ít có cơ hội…)."
+        }
+      ],
+      "parts": [
+        { "text": "思いつく", "reading": "おもいつく", "role": "Động từ", "meaning": "nghĩ tới, nảy ra" },
+        { "text": "配達", "reading": "はいたつ", "role": "Danh từ", "meaning": "giao phát thư/hàng" },
+        { "text": "一人暮らし", "reading": "ひとりぐらし", "role": "Danh từ", "meaning": "sống một mình" },
+        { "text": "お年寄り", "reading": "おとしより", "role": "Danh từ", "meaning": "người cao tuổi" },
+        { "text": "訪問する", "reading": "ほうもんする", "role": "Động từ", "meaning": "đến thăm" },
+        { "text": "様子", "reading": "ようす", "role": "Danh từ", "meaning": "tình hình, trạng thái" }
+      ],
+      "particles": [
+        { "label": "ため", "explanation": "Nêu mục đích tốt đẹp: vì sự yên tâm của các cụ và gia đình." }
+      ],
+      "clauses": [
+        { "label": "Chỉ rõ 2 bước của dịch vụ", "explanation": "Bước 1: Nhân viên bưu điện đến thăm nhà người già → Bước 2: Gửi email báo tình hình cho gia đình." }
+      ],
+      "checkpoints": [
+        "Dịch tự nhiên cụm なかなか会いに行けない (khó có dịp về thăm / ít khi về thăm được).",
+        "Không bị nhầm hướng gửi email: bưu điện gửi cho gia đình, không phải gia đình gửi cho bưu điện."
+      ],
+      "quiz": {
+        "prompt": "「意外なサービス」とあるが、一人暮らしのお年寄りとその家族に対するどのようなサービスか。",
+        "options": [
+          "家族の指定した時間に、お年寄りに荷物を配達する。",
+          "お年寄りを訪問し、その様子を家族にEメールで連絡する。",
+          "家族からのEメールを郵便局員が受け取り、印刷してお年寄りに渡す。",
+          "ふだんなかなか会えない家族のところに、お年寄りを連れて行く。"
+        ],
+        "correctIndex": 1,
+        "explanation": "Đoạn văn nêu rõ「郵便局員がお年寄りの家を訪問する。そして、その時のお年寄りの様子をEメールで教えてくれる」→ Đáp án 2."
+      }
+    },
+    {
+      "id": "n3-doc-26",
+      "level": "N3",
+      "topic": "Tìm nội dung đúng",
+      "sourceRef": "Bài 26 · Chuyên đề 4",
+      "title": "Tập nhai kỹ để răng chắc khỏe",
+      "context": "Tác giả chia sẻ thói quen ăn uống mới áp dụng gần đây nhằm tăng số lần nhai để bảo vệ răng.",
+      "japanese": "歯を守るには、甘いものを食べすぎないことや、食後の歯磨きが大切なのはもちろんだが、かむ回数を増やす努力も重要だと聞いた。時間をかけて、何度もかむことで、あごの力が強くなり、歯も丈夫になるそうだ。\nそれで最近わたしは、ハンバーグをステーキに替えたり、りんごの皮をむかないで食べたりしている。ハンバーグなどの軟らかい食べ物は、かむ必要があまりないので、歯にいいとは言えないからだ。いろいろな工夫で、かむ回数は増やせるのだ。",
+      "translation": "Để bảo vệ răng, tất nhiên việc không ăn quá nhiều đồ ngọt hay đánh răng sau bữa ăn rất quan trọng, nhưng tôi nghe nói nỗ lực tăng số lần nhai cũng thiết yếu không kém. Nghe bảo việc dành thời gian nhai thật nhiều lần sẽ giúp cơ hàm khỏe hơn và răng cũng chắc khỏe hơn.\nVì vậy gần đây tôi thay thịt băm hamburger bằng bít tết, hoặc ăn táo không gọt vỏ. Bởi những món mềm như thịt băm hầu như không cần nhai nhiều nên không thể nói là tốt cho răng. Chỉ cần khéo léo thay đổi một chút là ta có thể tăng số lần nhai rồi.",
+      "predicate": {
+        "dictionaryForm": "替えたり〜食べたりしている / 増やせるのだ",
+        "explanation": "〜には (để làm mục tiêu…); 〜のはもちろんだが (đương nhiên là… nhưng); 〜ことで (nhờ việc…); 〜とは言えない (không thể nói là…)."
+      },
+      "core": "Để tăng số lần nhai giúp răng khỏe, gần đây tác giả cố ý chọn đồ ăn dai/cứng hơn (đổi sang bít tết, ăn táo cả vỏ) để nhai thật nhiều.",
+      "sentences": [
+        {
+          "japanese": "歯を守るには、甘いものを食べすぎないことや、食後の歯磨きが大切なのはもちろんだが、かむ回数を増やす努力も重要だと聞いた。",
+          "reading": "はをまもるには、あまいものをたべすぎないことや、しょくごのはみがきがたいせつなのはもちろんだが、かむかいすうをふやすどりょくもじゅうようだときいた。",
+          "translation": "Tôi nghe nói để bảo vệ răng, đương nhiên không ăn quá nhiều đồ ngọt và đánh răng sau ăn rất cần thiết, nhưng nỗ lực tăng số lần nhai cũng quan trọng.",
+          "grammar": "Vる + には (để đạt mục tiêu…); 〜のはもちろん〜も (không chỉ… mà còn…)."
+        },
+        {
+          "japanese": "時間をかけて、何度もかむことで、あごの力が強くなり、歯も丈夫になるそうだ。",
+          "reading": "じかんをかけて、なんどもかむことで、あごのちからがつよくなり、はもじょうぶになるそうだ。",
+          "translation": "Nghe nói dành thời gian nhai nhiều lần sẽ giúp lực hàm mạnh hơn và răng cũng chắc khỏe hơn.",
+          "grammar": "時間をかける (dành thời gian); 〜ことで (nhờ việc…); 丈夫になる (trở nên chắc khỏe)."
+        },
+        {
+          "japanese": "それで最近わたしは、ハンバーグをステーキに替えたり、りんごの皮をむかないで食べたりしている。",
+          "reading": "それでさいきんわたしは、ハンバーグをステーキにかえたり、りんごのかわをむかないでたべたりしている。",
+          "translation": "Vì vậy gần đây tôi hay đổi thịt băm sang bít tết, hoặc ăn táo mà không gọt vỏ.",
+          "grammar": "AをBに替える (đổi A sang B); 皮をむかないで (không gọt vỏ)."
+        },
+        {
+          "japanese": "ハンバーグなどの軟らかい食べ物は、かむ必要があまりないので、歯にいいとは言えないからだ。",
+          "reading": "ハンバーグなどのやわらかいたべものは、かむひつようがあまりないので、はにいいとはいえないからだ。",
+          "translation": "Đó là vì các món mềm như thịt băm không cần nhai nhiều nên không thể coi là tốt cho răng.",
+          "grammar": "〜とは言えない (không thể nói rằng…); 〜からだ (giải thích lý do cho câu trước)."
+        }
+      ],
+      "parts": [
+        { "text": "歯磨き", "reading": "はみがき", "role": "Danh từ", "meaning": "đánh răng" },
+        { "text": "かむ回数", "reading": "かむかいすう", "role": "Cụm danh từ", "meaning": "số lần nhai" },
+        { "text": "あごの力", "reading": "あごのちから", "role": "Cụm danh từ", "meaning": "lực cơ hàm" },
+        { "text": "丈夫", "reading": "じょうぶ", "role": "Tính từ な", "meaning": "chắc khỏe, bền chắc" },
+        { "text": "皮をむかないで", "reading": "かわをむかないで", "role": "Phủ định", "meaning": "không gọt vỏ" },
+        { "text": "軟らかい", "reading": "やわらかい", "role": "Tính từ い", "meaning": "mềm" }
+      ],
+      "particles": [
+        { "label": "ことで", "explanation": "Chỉ phương tiện/cách thức: nhờ việc dành thời gian nhai nhiều lần." }
+      ],
+      "clauses": [
+        { "label": "Ý trọng tâm của hành động gần đây", "explanation": "Đổi bít tết & để nguyên vỏ táo đều nhằm một mục đích duy nhất: nhai thật nhiều lần khi ăn (たくさんかんで食べる)." }
+      ],
+      "checkpoints": [
+        "Phân biệt điều “đương nhiên ai cũng biết” (ăn ít ngọt, đánh răng) với việc tác giả THỰC SỰ làm gần đây (tăng số lần nhai)."
+      ],
+      "quiz": {
+        "prompt": "この文章を書いた人は、歯を丈夫にするために最近なにをしていると言っているか。",
+        "options": [
+          "甘いものを食べ過ぎない。",
+          "食後に歯磨きをする。",
+          "食事に長い時間をかけない。",
+          "たくさんかんで食べる。"
+        ],
+        "correctIndex": 3,
+        "explanation": "Đoạn 2 nêu rõ gần đây tác giả đổi sang bít tết và ăn táo nguyên vỏ nhằm tăng số lần nhai → Nhai thật nhiều khi ăn (Đáp án 4)."
+      }
+    },
+    {
+      "id": "n3-doc-27",
+      "level": "N3",
+      "topic": "Tìm nội dung đúng",
+      "sourceRef": "Bài 27 · Chuyên đề 4",
+      "title": "Giới thiệu công viên Midori ở thành phố Maruyama",
+      "context": "Đoản văn mô tả quy mô, cảnh quan và không khí yên bình của công viên lớn nhất thành phố Maruyama.",
+      "japanese": "みどり公園は、広さが20万平方メートルあり、丸山市で最も大きい公園である。公園の半分以上が芝生になっていて、たくさんの桜の木が植えられているので、花見の場所としても有名だ。\n公園内には大小の二つの池があり、その周りにはこの土地に昔からある木や草が植えられている。市の中心部にあるのに静かで、郊外へピクニックに出かけたような気分になれるので、休日には多くの人びとが公園に来る。",
+      "translation": "Công viên Midori rộng 200.000 mét vuông, là công viên lớn nhất thành phố Maruyama. Hơn một nửa diện tích là thảm cỏ và được trồng rất nhiều cây hoa anh đào nên nơi đây cũng nổi tiếng là địa điểm ngắm hoa.\nTrong công viên có hai cái hồ (một lớn, một nhỏ), xung quanh trồng các loài cây cỏ bản địa có từ xa xưa của vùng đất này. Dù nằm ở trung tâm thành phố nhưng lại rất yên tĩnh, mang đến cảm giác như đang đi dã ngoại ở vùng ngoại ô nên vào ngày nghỉ có rất đông người tìm đến công viên.",
+      "predicate": {
+        "dictionaryForm": "有名だ / 気分になれるので〜来る",
+        "explanation": "〜としても (với tư cách là… cũng); 〜のに (mặc dù… vậy mà); 〜ような気分になる (có cảm giác như thể…)."
+      },
+      "core": "Công viên Midori ở trung tâm thành phố (không phải ngoại ô), có 2 hồ (1 lớn + 1 nhỏ), cây cỏ bản địa, hơn nửa diện tích là bãi cỏ và rất đông người đến vào ngày nghỉ.",
+      "sentences": [
+        {
+          "japanese": "みどり公園は、広さが20万平方メートルあり、丸山市で最も大きい公園である。",
+          "reading": "みどりこうえんは、ひろさがにじゅうまんへいほうメートルあり、まるやましでもっともおおきいこうえんである。",
+          "translation": "Công viên Midori rộng 200.000 m² và là công viên lớn nhất ở thành phố Maruyama.",
+          "grammar": "平方メートル (mét vuông); 最も〜 (nhất)."
+        },
+        {
+          "japanese": "公園の半分以上が芝生になっていて、たくさんの桜の木が植えられているので、花見の場所としても有名だ。",
+          "reading": "こうえんのはんぶんいじょうがしばふになっていて、たくさんのさくらのきがうえられているので、はなみのばしょとしてもゆうめいだ。",
+          "translation": "Hơn một nửa công viên là thảm cỏ và trồng nhiều cây anh đào nên nơi đây còn nổi tiếng là chỗ ngắm hoa.",
+          "grammar": "芝生 (bãi cỏ); 植えられている (được trồng); 〜としても (cũng với vai trò là…)."
+        },
+        {
+          "japanese": "公園内には大小の二つの池があり、その周りにはこの土地に昔からある木や草が植えられている。",
+          "reading": "こうえんないにはだいしょうのふたつのいけがあり、そのまわりにはこのとちにむかしからあるきやくさがうえられている。",
+          "translation": "Bên trong công viên có hai hồ nước lớn nhỏ (1 lớn 1 nhỏ), xung quanh trồng cây cỏ vốn có từ lâu đời ở vùng đất này.",
+          "grammar": "大小の二つの池 (tổng cộng 2 hồ: 1 lớn, 1 nhỏ — không phải mỗi loại 2 cái!)."
+        },
+        {
+          "japanese": "市の中心部にあるのに静かで、郊外へピクニックに出かけたような気分になれるので、休日には多くの人びとが公園に来る。",
+          "reading": "しのちゅうしんぶにあるのにしずかで、こうがいへピクニックにでかけたようなきぶんになれるので、きゅうじつにはおおくのひとびとがこうえんにくる。",
+          "translation": "Dù nằm ngay trung tâm thành phố nhưng lại yên tĩnh, đem lại cảm giác như đi dã ngoại vùng ngoại ô nên ngày nghỉ rất đông người tới.",
+          "grammar": "〜のに (dù ở trung tâm nhưng vẫn yên tĩnh); 〜ような気分になれる (có thể tận hưởng cảm giác như…)."
+        }
+      ],
+      "parts": [
+        { "text": "芝生", "reading": "しばふ", "role": "Danh từ", "meaning": "thảm cỏ, bãi cỏ" },
+        { "text": "大小の二つの池", "reading": "だいしょうのふたつのいけ", "role": "Cụm danh từ", "meaning": "hai hồ (1 lớn, 1 nhỏ)" },
+        { "text": "中心部", "reading": "ちゅうしんぶ", "role": "Danh từ", "meaning": "khu trung tâm" },
+        { "text": "郊外", "reading": "こうがい", "role": "Danh từ", "meaning": "vùng ngoại ô" },
+        { "text": "休日", "reading": "きゅうじつ", "role": "Danh từ", "meaning": "ngày nghỉ, ngày lễ" }
+      ],
+      "particles": [
+        { "label": "のに", "explanation": "Đối lập bất ngờ: nằm giữa trung tâm thành phố (市の中心部) nhưng lại yên tĩnh như ở ngoại ô (郊外)." }
+      ],
+      "clauses": [
+        { "label": "3 cái bẫy đọc hiểu", "explanation": "1) 2 hồ tổng cộng (không phải 二つずつ = 4 hồ). 2) Cây cỏ bản địa lâu đời (không phải cây hiếm). 3) Ở trung tâm thành phố (không phải ở ngoại ô)." }
+      ],
+      "checkpoints": [
+        "Phân biệt 大小の二つの池 (2 hồ gồm 1 lớn 1 nhỏ) với 二つずつ (mỗi loại 2 cái).",
+        "Không hiểu nhầm 郊外へ出かけたような気分 thành công viên nằm ở ngoại ô."
+      ],
+      "quiz": {
+        "prompt": "この文章から、みどり公園についてどんなことがわかるか。",
+        "options": [
+          "広い芝生があり、休日には大勢の人が来る。",
+          "大きい池と小さい池が、二つずつある。",
+          "丸山市にはあまりない木や草が、集めてある。",
+          "郊外にあって、ピクニックができる。"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hơn nửa diện tích 200.000m² là bãi cỏ rộng và ngày nghỉ rất đông người tới (多くの人びと = 大勢の人) → Đáp án 1."
+      }
+    },
+    {
+      "id": "n3-doc-28",
+      "level": "N3",
+      "topic": "Tìm nội dung đúng",
+      "sourceRef": "Bài 28 · Chuyên đề 4",
+      "title": "Thông báo thay đổi lịch tàu tuyến Tamura",
+      "context": "Thông báo của Công ty Đường sắt Minamiyama đăng ngày 1/12/2012 về bảng giờ tàu mới áp dụng từ 5/1/2013.",
+      "japanese": "いつも田村線をご利用いただき、ありがとうございます。2013年1月5日から、田村線（田川駅〜村口駅）のダイヤが新しくなります。\n◆ 田川駅を出発する始発電車の発車が15分早くなり、午前5時30分になります。\n◆ 平日午前7時から9時の間の急行の数が増え、田川駅と村口駅を10分間隔で発車します。\n◆ 田川駅と村口駅の間の乗車時間は、これまでより、急行は5分、各駅停車は3分短くなります。",
+      "translation": "Cảm ơn quý khách đã luôn sử dụng tuyến tàu Tamura. Từ ngày 5/1/2013, lịch trình tàu tuyến Tamura (ga Tagawa – ga Muraguchi) sẽ được thay đổi mới.\n◆ Chuyến tàu đầu tiên trong ngày xuất phát từ ga Tagawa sẽ khởi hành sớm hơn 15 phút, chuyển thành 5 giờ 30 phút sáng.\n◆ Trong khung giờ 7h–9h sáng các ngày thường, số chuyến tàu tốc hành sẽ tăng lên, xuất phát cách nhau 10 phút một chuyến tại ga Tagawa và ga Muraguchi.\n◆ Thời gian di chuyển giữa ga Tagawa và ga Muraguchi sẽ rút ngắn hơn trước đây: tàu tốc hành giảm 5 phút, tàu thường dừng từng ga giảm 3 phút.",
+      "predicate": {
+        "dictionaryForm": "早くなり〜になります / 短くなります",
+        "explanation": "〜間隔で (với giãn cách đều đặn…); これまでより (so với từ trước đến nay)."
+      },
+      "core": "Áp dụng từ 5/1/2013 (1/12/2012 chỉ là ngày ra thông báo); chuyến đầu thành 5h30; 10 phút/chuyến chỉ áp dụng khung 7h–9h ngày thường; tàu tốc hành chạy nhanh hơn trước 5 phút.",
+      "sentences": [
+        {
+          "japanese": "2013年1月5日から、田村線（田川駅〜村口駅）のダイヤが新しくなります。",
+          "reading": "にせんじゅうさんねんいちがついつかから、たむらせん（たがわえき〜むらぐちえき）のダイヤがあたらしくなります。",
+          "translation": "Từ ngày 5/1/2013, bảng giờ tàu của tuyến Tamura (ga Tagawa – ga Muraguchi) sẽ đổi mới.",
+          "grammar": "ダイヤ (bảng giờ chạy tàu — viết tắt từ diagram)."
+        },
+        {
+          "japanese": "田川駅を出発する始発電車の発車が15分早くなり、午前5時30分になります。",
+          "reading": "たがわえきをしゅっぱつするしはつでんしゃのはっしゃがじゅうごふんはやくなり、ごぜんごじさんじゅっぷんになります。",
+          "translation": "Giờ khởi hành chuyến tàu đầu tiên xuất phát từ ga Tagawa sẽ sớm hơn 15 phút, thành 5 giờ 30 phút sáng.",
+          "grammar": "始発電車 (chuyến tàu đầu ngày); 15分早くなり5時30分になります (trước đây là 5h45, nay thành 5h30 — tránh nhầm 5h15!)."
+        },
+        {
+          "japanese": "平日午前7時から9時の間の急行の数が増え、田川駅と村口駅を10分間隔で発車します。",
+          "reading": "へいじつごぜんしちじからくじのあいだのきゅうこうのかずがふえ、たがわえきとむらぐちえきをじゅっぷんかんかくではっしゃします。",
+          "translation": "Số chuyến tàu tốc hành từ 7h đến 9h sáng ngày thường sẽ tăng, cứ cách 10 phút có một chuyến khởi hành.",
+          "grammar": "急行 (tàu tốc hành); 10分間隔で (cách nhau 10 phút — chỉ từ 7h đến 9h, không phải suốt cả ngày!)."
+        },
+        {
+          "japanese": "田川駅と村口駅の間の乗車時間は、これまでより、急行は5分、各駅停車は3分短くなります。",
+          "reading": "たがわえきとむらぐちえきのあいだのじょうしゃじかんは、これまでより、きゅうこうはごふん、かくえきていしゃはさんぷんみじかくなります。",
+          "translation": "Thời gian đi tàu giữa ga Tagawa và ga Muraguchi sẽ ngắn hơn trước đây 5 phút đối với tàu tốc hành và 3 phút đối với tàu thường.",
+          "grammar": "乗車時間 (thời gian ngồi tàu); 各駅停車 (tàu thường dừng mọi ga)."
+        }
+      ],
+      "parts": [
+        { "text": "ダイヤ", "reading": "ダイヤ", "role": "Danh từ", "meaning": "lịch chạy tàu" },
+        { "text": "始発電車", "reading": "しはつでんしゃ", "role": "Danh từ", "meaning": "chuyến tàu đầu tiên trong ngày" },
+        { "text": "急行", "reading": "きゅうこう", "role": "Danh từ", "meaning": "tàu tốc hành (express)" },
+        { "text": "10分間隔", "reading": "じゅっぷんかんかく", "role": "Thời gian", "meaning": "giãn cách 10 phút/chuyến" },
+        { "text": "乗車時間", "reading": "じょうしゃじかん", "role": "Danh từ", "meaning": "thời gian đi tàu" },
+        { "text": "各駅停車", "reading": "かくえきていしゃ", "role": "Danh từ", "meaning": "tàu thường dừng từng ga" }
+      ],
+      "particles": [
+        { "label": "これまでより", "explanation": "So sánh với trước đây: nhanh hơn 5 phút (tàu tốc hành) và 3 phút (tàu thường)." }
+      ],
+      "clauses": [
+        { "label": "Soi kỹ 3 bẫy số liệu", "explanation": "1) 5h30 (không phải 5h15). 2) 10 phút/chuyến chỉ lúc 7–9h sáng (không phải từ chuyến đầu đến chuyến cuối 終電). 3) Đổi từ 5/1/2013 (1/12 chỉ là ngày đăng)." }
+      ],
+      "checkpoints": [
+        "Phân biệt 始発 (chuyến đầu), 終電 (chuyến cuối), 急行 (tốc hành), 各駅停車 (dừng từng ga)."
+      ],
+      "quiz": {
+        "prompt": "このお知らせから、田村線の新しいダイヤについて、どんなことがわかるか。",
+        "options": [
+          "午前5時15分に、始発の電車が田川駅を発車する。",
+          "平日は、始発から終電まで急行が10分ごとに運転される。",
+          "田川駅から村口駅まで急行に乗ると、今までより5分早く着く。",
+          "12月1日から田村線のダイヤが変わり、今までより便利になる。"
+        ],
+        "correctIndex": 2,
+        "explanation": "Mục 3 nêu rõ thời gian đi tàu tốc hành ngắn hơn trước 5 phút → Đến sớm hơn 5 phút so với trước (Đáp án 3)."
+      }
+    },
+    {
+      "id": "n3-doc-29",
+      "level": "N3",
+      "topic": "Tìm nội dung đúng",
+      "sourceRef": "Bài 29 · Chuyên đề 4",
+      "title": "Góc nhìn lạc quan của cô bạn Maki",
+      "context": "Câu chuyện nhỏ về người bạn tên Maki — người luôn nhìn thấy điều tích cực ngay cả trong tình huống bất tiện.",
+      "japanese": "友達のマキは、いいことがあったという話をよくする。だから私は、マキは運がいいのだと思っていた。しかし、最近、そうではないと気づいた。\n先日二人で出かけたとき、事故で電車が止まっていて、何キロも歩いて帰ることになった。嫌だなと思っている私に、マキは「知らない町を散歩できるね。」とうれしそうに言った。こんなことでも、マキは楽しめてしまうのだ。今まで私が聞いた話も、マキだから「いいこと」だと感じたのだろうと思う。",
+      "translation": "Cô bạn Maki của tôi rất hay kể chuyện gặp được điều tốt lành. Vì vậy tôi cứ nghĩ Maki là người gặp nhiều may mắn. Thế nhưng gần đây tôi mới nhận ra không phải như vậy.\nHôm trước khi hai đứa đi chơi, vì tai nạn nên tàu điện bị dừng, đành phải đi bộ suốt mấy cây số về nhà. Trong lúc tôi thấy khó chịu lắm thì Maki lại vui vẻ bảo: “Bọn mình được đi dạo ở một khu phố lạ này!”. Ngay cả chuyện thế này mà Maki cũng có thể tận hưởng được. Tôi nghĩ những chuyện tôi từng nghe trước giờ chắc cũng vì là Maki nên cậu ấy mới cảm nhận đó là “chuyện tốt” thôi.",
+      "predicate": {
+        "dictionaryForm": "楽しめてしまうのだ / 感じたのだろうと思う",
+        "explanation": "〜ことになった (rơi vào hoàn cảnh đành phải…); 楽しめてしまう (có thể tận hưởng được luôn — nhấn mạnh sự bất ngờ); マキだから (chính vì là Maki nên mới…)."
+      },
+      "core": "Maki không phải may mắn hơn người, mà là người lạc quan có thể coi ngay cả những việc người khác thấy phiền phức là “điều tốt lành”.",
+      "sentences": [
+        {
+          "japanese": "友達のマキは、いいことがあったという話をよくする。だから私は、マキは運がいいのだと思っていた。しかし、最近、そうではないと気づいた。",
+          "reading": "ともだちのマキは、いいことがあったというはなしをよくする。だからわたしは、マキはうんがいいのだとおもっていた。しかし、さいきん、そうではないときづいた。",
+          "translation": "Cô bạn Maki hay kể chuyện có việc vui. Vì vậy tôi cứ tưởng Maki số đỏ. Nhưng gần đây tôi nhận ra không phải vậy.",
+          "grammar": "運がいい (may mắn); 気づく (nhận ra)."
+        },
+        {
+          "japanese": "先日二人で出かけたとき、事故で電車が止まっていて、何キロも歩いて帰ることになった。",
+          "reading": "せんじつふたりででかけたとき、じこででんしゃがとまっていて、なんキロもあるいてかえることになった。",
+          "translation": "Hôm nọ lúc hai đứa đi chơi, tàu dừng vì tai nạn nên thành ra phải đi bộ mấy cây số về nhà.",
+          "grammar": "何キロも (suốt mấy ki-lô-mét — nhấn mạnh nhiều/xa); 〜ことになった (tình huống bắt buộc)."
+        },
+        {
+          "japanese": "嫌だなと思っている私に、マキは「知らない町を散歩できるね。」とうれしそうに言った。",
+          "reading": "いやだなとおもっているわたしに、マキは「しらないまちをさんぽできるね。」とうれしそうにいった。",
+          "translation": "Trong khi tôi thấy chán nản thì Maki lại nói đầy hào hứng: “Mình được đi dạo quanh khu phố chưa biết nè!”.",
+          "grammar": "うれしそうに (vẻ rất vui mừng); 散歩できる (có thể đi dạo)."
+        },
+        {
+          "japanese": "こんなことでも、マキは楽しめてしまうのだ。今まで私が聞いた話も、マキだから「いいこと」だと感じたのだろうと思う。",
+          "reading": "こんなことでも、マキはたのしめてしまうのだ。いままでわたしがきいたはなしも、マキだから「いいこと」だとかんじたのだろうとおもう。",
+          "translation": "Ngay cả chuyện thế này mà Maki vẫn tận hưởng được luôn. Những chuyện tôi nghe từ trước tới giờ, tôi nghĩ hẳn cũng vì là Maki nên cậu ấy mới thấy là “chuyện tốt”.",
+          "grammar": "〜でも (ngay cả chuyện như thế này); 楽しめてしまう (khả năng + しまう: tự nhiên tận hưởng được luôn); 〜のだろうと思う (có lẽ là…)."
+        }
+      ],
+      "parts": [
+        { "text": "運がいい", "reading": "うんがいい", "role": "Cụm tính từ", "meaning": "may mắn" },
+        { "text": "気づいた", "reading": "きづいた", "role": "Động từ", "meaning": "đã nhận ra" },
+        { "text": "何キロも", "reading": "なんキロも", "role": "Nhấn mạnh", "meaning": "hàng mấy ki-lô-mét" },
+        { "text": "うれしそうに", "reading": "うれしそうに", "role": "Trạng từ", "meaning": "với vẻ vui sướng" },
+        { "text": "楽しめてしまう", "reading": "たのしめてしまう", "role": "Khả năng", "meaning": "vẫn tận hưởng được luôn" }
+      ],
+      "particles": [
+        { "label": "でも", "explanation": "「こんなことでも」: ngay cả một sự cố bất tiện như thế (tàu dừng, phải đi bộ xa)." },
+        { "label": "だから", "explanation": "「マキだから」: chính vì tính cách của Maki nên mới cảm thấy như vậy." }
+      ],
+      "clauses": [
+        { "label": "Thay đổi nhận thức", "explanation": "Trước: tưởng Maki may mắn → Sau: nhận ra Maki biết nhìn điều người khác thấy chán (嫌だな) thành điều vui (いいこと)." }
+      ],
+      "checkpoints": [
+        "Dịch tự nhiên sắc thái kinh ngạc của 楽しめてしまうのだ.",
+        "Thể hiện rõ sự đối lập giữa thái độ của tác giả (嫌だな) và của Maki (うれしそうに)."
+      ],
+      "quiz": {
+        "prompt": "最近、「私」はマキのことをどのような人だと思うようになったか。",
+        "options": [
+          "「いいこと」ばかりが起きる、運がいい人",
+          "「私」と一緒に経験したことは、何でも「いいこと」だと思える人",
+          "ほかの人に起こった「いいこと」を一緒に喜んであげられる人",
+          "ほかの人が「いいこと」だと思わないことも「いいこと」だと思える人"
+        ],
+        "correctIndex": 3,
+        "explanation": "Dù phải đi bộ mấy cây số (việc người khác thấy khó chịu), Maki vẫn thấy vui → Người có thể coi cả điều người khác không thấy tốt là “điều tốt” (Đáp án 4)."
+      }
+    },
+    {
+      "id": "n3-doc-30",
+      "level": "N3",
+      "topic": "Ý kiến tác giả",
+      "sourceRef": "Bài 30 · Chuyên đề 3",
+      "title": "Email xác nhận tour Kyoto và hạn chuyển khoản",
+      "context": "Email nhân viên Phòng Đặt tour Công ty Du lịch Ishino gửi khách hàng Mizukawa Mari.",
+      "japanese": "「京都旅2泊3日」への申し込み、ありがとうございました。以下の予約内容を確認していただき、ご出発日の1週間までに旅行代金をお振り込みください。\nなお、ご出発日の20日前以降のお取り消しには、キャンセル料が発生します。（20日前〜8日前まで20％、7日前〜前日まで30％、当日100％）。\nご質問などございましたら、ご連絡ください。",
+      "translation": "Cảm ơn quý khách đã đăng ký tour “Du lịch Kyoto 3 ngày 2 đêm”. Xin quý khách vui lòng kiểm tra nội dung đặt chỗ bên dưới và chuyển khoản tiền tour chậm nhất 1 tuần trước ngày khởi hành.\nXin lưu ý rằng nếu hủy tour từ 20 ngày trước ngày khởi hành trở đi sẽ phát sinh phí hủy (từ 20 đến 8 ngày trước: 20%; từ 7 ngày đến hôm trước: 30%; ngay trong ngày đi: 100%).\nNếu có bất kỳ câu hỏi nào, xin vui lòng liên hệ với chúng tôi.",
+      "predicate": {
+        "dictionaryForm": "お振り込みください / キャンセル料が発生します",
+        "explanation": "〜していただき (kính ngữ: nhờ quý khách làm A rồi…); お振り込みください (xin vui lòng chuyển khoản); 発生する (phát sinh)."
+      },
+      "core": "Yêu cầu quan trọng nhất của công ty du lịch: khách hãy kiểm tra thông tin và CHUYỂN KHOẢN tiền tour chậm nhất 1 tuần trước ngày khởi hành.",
+      "sentences": [
+        {
+          "japanese": "「京都旅2泊3日」への申し込み、ありがとうございました。",
+          "reading": "「きょうとたびにはくみっか」へのもうしこみ、ありがとうございました。",
+          "translation": "Xin cảm ơn quý khách đã đăng ký tour “Du lịch Kyoto 3 ngày 2 đêm”.",
+          "grammar": "2泊3日 (2 đêm 3 ngày — tiếng Việt hay nói “3 ngày 2 đêm”)."
+        },
+        {
+          "japanese": "以下の予約内容を確認していただき、ご出発日の1週間までに旅行代金をお振り込みください。",
+          "reading": "いかのよやくないようをかくにんしていただき、ごしゅっぱつびのいっしゅうかんまでにりょこうだいきんをおふりこみください。",
+          "translation": "Xin quý khách kiểm tra nội dung đặt chỗ dưới đây và chuyển khoản tiền tour chậm nhất 1 tuần trước ngày khởi hành.",
+          "grammar": "お振り込みください (xin vui lòng chuyển khoản — mục đích chính của email)."
+        },
+        {
+          "japanese": "なお、ご出発日の20日前以降のお取り消しには、キャンセル料が発生します。",
+          "reading": "なお、ごしゅっぱつびのはつかまえいこうのおとりけしには、キャンセルりょうがはっせいします。",
+          "translation": "Lưu ý thêm, việc hủy tour từ 20 ngày trước ngày khởi hành trở đi sẽ phát sinh phí hủy.",
+          "grammar": "お取り消し (sự hủy bỏ — kính ngữ của 取り消し); 発生する (phát sinh)."
+        },
+        {
+          "japanese": "ご質問などございましたら、ご連絡ください。",
+          "reading": "ごしつもんなどございましたら、ごれんらくください。",
+          "translation": "Nếu quý khách có thắc mắc gì, xin vui lòng liên hệ.",
+          "grammar": "ございましたら (kính ngữ trang trọng của ありましたら)."
+        }
+      ],
+      "parts": [
+        { "text": "2泊3日", "reading": "にはくみっか", "role": "Thời lượng", "meaning": "3 ngày 2 đêm (2 đêm 3 ngày)" },
+        { "text": "お振り込みください", "reading": "おふりこみください", "role": "Kính ngữ", "meaning": "xin vui lòng chuyển khoản" },
+        { "text": "お取り消し", "reading": "おとりけし", "role": "Danh từ", "meaning": "việc hủy đặt chỗ" },
+        { "text": "キャンセル料", "reading": "キャンセルりょう", "role": "Danh từ", "meaning": "phí hủy" },
+        { "text": "発生します", "reading": "はっせいします", "role": "Động từ", "meaning": "phát sinh" }
+      ],
+      "particles": [
+        { "label": "なお", "explanation": "Phần phí hủy sau なお chỉ là lưu ý bổ sung, không phải điều chính yếu nhất email muốn yêu cầu." }
+      ],
+      "clauses": [
+        { "label": "Phân biệt chính / phụ trong email", "explanation": "Yêu cầu cốt lõi nằm ngay câu đầu: chuyển khoản tiền tour trước ngày khởi hành 1 tuần (trước 6/2)." }
+      ],
+      "checkpoints": [
+        "Dịch tự nhiên 2泊3日 (3 ngày 2 đêm) và 振り込み (chuyển khoản ngân hàng).",
+        "Không bị lạc hướng sang câu xã giao cuối thư (nếu có câu hỏi hãy liên hệ)."
+      ],
+      "quiz": {
+        "prompt": "旅行会社がこのメールで最も言いたいことは何か。",
+        "options": [
+          "旅行の予約内容を確認したら、連絡してください。",
+          "旅行代金を出発日の1週間までに振り込んでください。",
+          "旅行のキャンセル料を1週間以内に支払ってください。",
+          "旅行について何か分からないことがあれば、質問をしてください。"
+        ],
+        "correctIndex": 1,
+        "explanation": "Mục đích chính của email là yêu cầu chuyển khoản tiền tour trước ngày khởi hành 1 tuần (ご出発日の1週間までに旅行代金をお振り込みください) → Đáp án 2."
+      }
+    },
+    {
+      "id": "n3-doc-31",
+      "level": "N3",
+      "topic": "Ý kiến tác giả",
+      "sourceRef": "Bài 31 · Chuyên đề 3",
+      "title": "Mẹo uống cà phê ngay trước khi ngủ trưa",
+      "context": "Đoản văn chia sẻ mẹo khoa học giúp ngủ trưa khoảng 30 phút và tự tỉnh táo lại nhờ tác dụng trễ của cà phê.",
+      "japanese": "コーヒーを飲むと眠れなくなるから、寝る前には飲まないという人が多いだろう。しかし最近、昼寝の前にはコーヒーを飲むといいと言われるようになってきた。\n昼寝をすると起きたあとの集中力が上がるが、長く寝るのはよくない。そこで、飲むと目が覚めるというコーヒーの効果を利用するのだ。この効果は、飲んでから約30分後に出るので、昼寝の前に飲むと、30分ぐらいで自然に目が覚める。ぜひやってみてほしい。",
+      "translation": "Chắc nhiều người không uống cà phê trước khi ngủ vì uống vào sẽ khó ngủ. Thế nhưng gần đây người ta bắt đầu khuyên rằng nên uống cà phê trước khi ngủ trưa.\nNgủ trưa giúp tăng khả năng tập trung sau khi thức dậy, nhưng ngủ quá lâu lại không tốt. Vì vậy, ta tận dụng chính tác dụng giúp tỉnh táo của cà phê. Vì hiệu quả này phát huy sau khi uống khoảng 30 phút, nên nếu uống ngay trước lúc ngủ trưa, bạn sẽ tự nhiên tỉnh giấc sau chừng 30 phút. Bạn nhất định hãy thử xem nhé.",
+      "predicate": {
+        "dictionaryForm": "〜と言われるようになってきた / ぜひやってみてほしい",
+        "explanation": "〜てきた (xu hướng đang dần trở nên phổ biến); そこで (chính vì thế nên áp dụng cách…); ぜひ〜てみてほしい (rất mong bạn thử làm)."
+      },
+      "core": "Tác giả khuyên uống cà phê NGAY TRƯỚC khi ngủ trưa (không phải trước 30 phút!) để sau 30 phút thuốc/cà phê phát huy tác dụng giúp tự tỉnh táo.",
+      "sentences": [
+        {
+          "japanese": "コーヒーを飲むと眠れなくなるから、寝る前には飲まないという人が多いだろう。",
+          "reading": "コーヒーをのむとねむれなくなるから、ねるまえにはのまないというひとがおおいだろう。",
+          "translation": "Hẳn nhiều người không uống cà phê trước khi ngủ vì hễ uống là sẽ mất ngủ.",
+          "grammar": "眠れなくなる (trở nên không ngủ được); 〜だろう (chắc hẳn là)."
+        },
+        {
+          "japanese": "しかし最近、昼寝の前にはコーヒーを飲むといいと言われるようになってきた。",
+          "reading": "しかしさいきん、ひるねのまえにはコーヒーをのむといいといわれるようになってきた。",
+          "translation": "Thế nhưng gần đây người ta bắt đầu truyền nhau rằng uống cà phê trước khi ngủ trưa lại rất tốt.",
+          "grammar": "昼寝 (ngủ trưa); 〜といい (nên làm gì thì tốt); 〜と言われるようになってきた (dần trở nên được nói rằng)."
+        },
+        {
+          "japanese": "昼寝をすると起きたあとの集中力が上がるが、長く寝るのはよくない。",
+          "reading": "ひるねをするとおきたあとのしゅうちゅうりょくがあがるが、ながくねるのはよくない。",
+          "translation": "Ngủ trưa giúp tăng độ tập trung sau khi dậy, nhưng ngủ lâu thì không tốt.",
+          "grammar": "集中力が上がる (khả năng tập trung tăng lên)."
+        },
+        {
+          "japanese": "そこで、飲むと目が覚めるというコーヒーの効果を利用するのだ。",
+          "reading": "そこで、のむとめがさめるというコーヒーのこうかをりようするのだ。",
+          "translation": "Vì vậy, người ta tận dụng tác dụng làm tỉnh ngủ của cà phê.",
+          "grammar": "目が覚める (tỉnh ngủ); 利用する (tận dụng)."
+        },
+        {
+          "japanese": "この効果は、飲んでから約30分後に出るので、昼寝の前に飲むと、30分ぐらいで自然に目が覚める。ぜひやってみてほしい。",
+          "reading": "このこうかは、のんでからやくさんじゅっぷんごにでるので、ひるねのまえにのむと、さんじゅっぷんぐらいでしぜんにめがさめる。ぜひやってみてほしい。",
+          "translation": "Tác dụng này xuất hiện khoảng 30 phút sau khi uống, nên uống ngay trước lúc ngủ trưa thì tầm 30 phút sau sẽ tự nhiên tỉnh dậy. Bạn nhất định hãy thử nhé.",
+          "grammar": "〜てから30分後に (30 phút sau khi uống); ぜひ〜てみてほしい (rất khuyên bạn nên thử)."
+        }
+      ],
+      "parts": [
+        { "text": "昼寝", "reading": "ひるね", "role": "Danh từ", "meaning": "giấc ngủ trưa" },
+        { "text": "集中力", "reading": "しゅうちゅうりょく", "role": "Danh từ", "meaning": "khả năng tập trung" },
+        { "text": "目が覚める", "reading": "めがさめる", "role": "Quán dụng ngữ", "meaning": "tỉnh ngủ, tỉnh táo" },
+        { "text": "効果を利用する", "reading": "こうかをりようする", "role": "Cụm động từ", "meaning": "tận dụng tác dụng" },
+        { "text": "自然に", "reading": "しぜんに", "role": "Phó từ", "meaning": "một cách tự nhiên" }
+      ],
+      "particles": [
+        { "label": "そこで", "explanation": "Nối vấn đề (không nên ngủ trưa quá lâu) với giải pháp (dùng cà phê ngay trước khi ngủ)." }
+      ],
+      "clauses": [
+        { "label": "Cẩn thận bẫy thời điểm uống", "explanation": "Uống NGAY TRƯỚC khi ngủ trưa (昼寝の直前) để sau 30 phút cà phê ngấm và tự tỉnh — nếu uống trước khi ngủ 30 phút (đáp án 3) thì tới lúc định ngủ đã tỉnh rồi!" }
+      ],
+      "checkpoints": [
+        "Phân biệt cực kỳ rõ: 昼寝の直前に飲む (uống ngay trước lúc ngủ trưa) ≠ 昼寝をする30分前に飲む (uống trước 30 phút).",
+        "Dịch mượt mẫu ngữ pháp N3: 〜と言われるようになってきた."
+      ],
+      "quiz": {
+        "prompt": "この文章を書いた人が言いたいことは何か。",
+        "options": [
+          "コーヒーを飲むと眠れなくなるから、昼寝の前には飲まないほうがいい。",
+          "集中力が高くなるから、昼寝のあとで30分以内にコーヒーを飲むといい。",
+          "昼寝で寝すぎないためには、昼寝をする30分前にコーヒーを飲むといい。",
+          "昼寝で、30分ぐらいで自然に起きるためには、昼寝の直前にコーヒーを飲むといい。"
+        ],
+        "correctIndex": 3,
+        "explanation": "Tác dụng tỉnh ngủ xuất hiện sau khi uống 30 phút → Uống ngay trước khi ngủ trưa (昼寝の直前) để sau khoảng 30 phút tự nhiên tỉnh dậy (Đáp án 4)."
+      }
+    },
+    {
+      "id": "n3-doc-32",
+      "level": "N3",
+      "topic": "Ý kiến tác giả",
+      "sourceRef": "Bài 32 · Chuyên đề 3",
+      "title": "Bài phát biểu ngắn lại tốn nhiều thời gian chuẩn bị hơn",
+      "context": "Mẩu đối thoại thú vị giữa một sinh viên và vị chính trị gia sau một bài diễn thuyết dài đầy xúc động.",
+      "japanese": "ある政治家のスピーチを聞いて感動した一人の学生が、「スピーチの準備にはどれぐらい時間がかかるのですか。」と質問した。政治家は「それはスピーチの長さによります」と答えた。\n学生が「今日は長いスピーチでしたから、きっと長く準備をされたんでしょうね。」というと、政治家は「そういうことではありません。いくら話してもいいのなら、今すぐでもできますが、5分のスピーチを頼まれたら、準備に2週間はかかるでしょう」と答えたそうだ。",
+      "translation": "Một sinh viên vô cùng xúc động sau khi nghe bài phát biểu của một chính trị gia đã đặt câu hỏi: “Để chuẩn bị một bài phát biểu thì mất khoảng bao lâu ạ?”. Vị chính trị gia đáp: “Điều đó tùy thuộc vào độ dài của bài phát biểu”.\nCậu sinh viên liền nói: “Hôm nay là một bài phát biểu dài nên chắc ngài đã chuẩn bị rất lâu phải không ạ?”. Nghe vậy, vị chính trị gia trả lời: “Không phải như thế đâu. Nếu được nói bao lâu tùy thích thì ngay bây giờ tôi cũng nói được, nhưng nếu được nhờ phát biểu trong 5 phút thì chắc phải mất ít nhất 2 tuần để chuẩn bị đấy”.",
+      "predicate": {
+        "dictionaryForm": "〜によります / 準備に2週間はかかるでしょう",
+        "explanation": "〜による (tùy thuộc vào…); いくら〜ても (dù… bao nhiêu đi nữa); 〜はかかる (tốn ít nhất là… — は nhấn mạnh mức tối thiểu)."
+      },
+      "core": "Nói dài thì nói ngay được, còn bài phát biểu ngắn gọn (5 phút) phải chắt lọc ý nên tốn thời gian chuẩn bị nhiều hơn hẳn bài dài.",
+      "sentences": [
+        {
+          "japanese": "ある政治家のスピーチを聞いて感動した一人の学生が、「スピーチの準備にはどれぐらい時間がかかるのですか。」と質問した。",
+          "reading": "あるせいじかのスピーチをきいてかんどうしたひとりのがくせいが、「スピーチのじゅんびにはどれぐらいじかんがかかるのですか。」としつもんした。",
+          "translation": "Một sinh viên xúc động khi nghe bài phát biểu của một chính trị gia đã hỏi: “Chuẩn bị bài phát biểu tốn khoảng bao nhiêu thời gian ạ?”.",
+          "grammar": "ある + N (một N nào đó); 感動する (xúc động, cảm phục)."
+        },
+        {
+          "japanese": "政治家は「それはスピーチの長さによります」と答えた。",
+          "reading": "せいじかは「それはスピーチのながさによります」とこたえた。",
+          "translation": "Vị chính trị gia đáp: “Điều đó tùy thuộc vào độ dài bài phát biểu”.",
+          "grammar": "〜による (tùy thuộc vào…)."
+        },
+        {
+          "japanese": "学生が「今日は長いスピーチでしたから、きっと長く準備をされたんでしょうね。」というと、政治家は「そういうことではありません。」と答えた。",
+          "reading": "がくせいが「きょうはながいスピーチでしたから、きっとながくじゅんびをされたんでしょうね。」というと、せいじかは「そういうことではありません。」とこたえた。",
+          "translation": "Sinh viên nói: “Hôm nay bài nói dài nên hẳn ngài đã chuẩn bị lâu lắm nhỉ?”, vị chính trị gia liền phủ nhận: “Không phải ý đó đâu”.",
+          "grammar": "された (tôn kính ngữ của した); 〜んでしょうね (suy đoán đồng tình); そういうことではない (không phải như vậy)."
+        },
+        {
+          "japanese": "「いくら話してもいいのなら、今すぐでもできますが、5分のスピーチを頼まれたら、準備に2週間はかかるでしょう」と答えたそうだ。",
+          "reading": "「いくらはなしてもいいのなら、いますぐでもできますが、ごふんのスピーチをたのまれたら、じゅんびににしゅうかんはかかるでしょう」とこたえたそうだ。",
+          "translation": "“Nếu nói bao lâu cũng được thì ngay bây giờ tôi cũng làm được, nhưng nếu bị nhờ phát biểu 5 phút thì chắc tốn ít nhất 2 tuần chuẩn bị đấy”, nghe kể ông đã đáp như vậy.",
+          "grammar": "いくら〜てもいい (dù bao nhiêu cũng được); 〜のなら (nếu mà là…); 2週間はかかる (mất ít nhất 2 tuần)."
+        }
+      ],
+      "parts": [
+        { "text": "政治家", "reading": "せいじか", "role": "Danh từ", "meaning": "chính trị gia" },
+        { "text": "感動した", "reading": "かんどうした", "role": "Động từ", "meaning": "đã xúc động" },
+        { "text": "長さによります", "reading": "ながさによります", "role": "Ngữ pháp N3", "meaning": "tùy vào độ dài" },
+        { "text": "準備をされた", "reading": "じゅんびをされた", "role": "Tôn kính ngữ", "meaning": "ngài đã chuẩn bị" },
+        { "text": "いくら話しても", "reading": "いくらはなしても", "role": "Ngữ pháp N3", "meaning": "dù nói bao lâu đi nữa" },
+        { "text": "2週間はかかる", "reading": "にしゅうかんはかかる", "role": "Nhấn mạnh", "meaning": "tốn ít nhất 2 tuần" }
+      ],
+      "particles": [
+        { "label": "は (sau số lượng)", "explanation": "「2週間はかかる」: は đứng sau lượng từ diễn tả mức tối thiểu (“ít nhất cũng mất 2 tuần”)." }
+      ],
+      "clauses": [
+        { "label": "Cú lật ý thông minh", "explanation": "Sinh viên nghĩ bài dài → chuẩn bị lâu; nhưng chính trị gia đảo ngược: nói dài thì nói ngay được, bài ngắn (5 phút) mới cần chuẩn bị rất lâu." }
+      ],
+      "checkpoints": [
+        "Dịch chuẩn cặp đối lập: いくら話してもいいのなら (nói bao lâu cũng được) ↔ 5分のスピーチ (phát biểu gói gọn trong 5 phút).",
+        "Nhận ra nghĩa “ít nhất là” của trợ từ は trong 2週間はかかる."
+      ],
+      "quiz": {
+        "prompt": "この政治家が言いたいことはどれか。",
+        "options": [
+          "短いスピーチのほうが、長いものより準備に時間がかかる。",
+          "短いスピーチなら、準備をしなくてもすぐにできる。",
+          "スピーチが長ければ長いほど、準備に長い時間がかかる。",
+          "スピーチの準備時間が長ければ長いほど、人を感動させられる。"
+        ],
+        "correctIndex": 0,
+        "explanation": "Nói dài thì ngay bây giờ cũng nói được, còn bài ngắn 5 phút phải chuẩn bị mất 2 tuần → Bài phát biểu ngắn tốn thời gian chuẩn bị hơn bài dài (Đáp án 1)."
+      }
+    }
+  ]
+}

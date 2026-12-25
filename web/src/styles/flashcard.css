@@ -1,0 +1,364 @@
+/* ==========================================================================
+   3D FLIP FLASHCARD STUDIO
+   ========================================================================== */
+.fc3d-stage {
+  max-width: 620px;
+  margin: 0 auto;
+}
+
+.fc3d-progress-track {
+  height: 6px;
+  border-radius: 999px;
+  background: var(--page);
+  border: 1px solid var(--line);
+  overflow: hidden;
+}
+
+.fc3d-progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--accent) 0%, #e07b5e 100%);
+  transition: width 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.fc3d-deck-wrap {
+  position: relative;
+  padding-bottom: 16px;
+}
+
+.fc3d-stack-layer {
+  position: absolute;
+  inset: 0 0 16px 0;
+  border-radius: 22px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  pointer-events: none;
+  transition: transform 0.3s ease;
+}
+
+.fc3d-stack-layer--1 {
+  transform: translateY(8px) scale(0.965);
+  opacity: 0.72;
+  box-shadow: var(--shadow-sm);
+}
+
+.fc3d-stack-layer--2 {
+  transform: translateY(15px) scale(0.93);
+  opacity: 0.42;
+}
+
+.fc3d-scene {
+  position: relative;
+  z-index: 2;
+  perspective: 1400px;
+  animation: fcCardEnter 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes fcCardEnter {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.975);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.fc3d-card {
+  position: relative;
+  width: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.64s cubic-bezier(0.22, 1, 0.36, 1);
+  cursor: pointer;
+  outline: none;
+  border-radius: 22px;
+}
+
+.fc3d-card:hover:not(.is-flipped) {
+  transform: translateY(-3px) rotateX(1.5deg);
+}
+
+.fc3d-card.is-flipped {
+  transform: rotateY(180deg);
+}
+
+.fc3d-card.is-flipped:hover {
+  transform: rotateY(180deg) translateY(-3px);
+}
+
+.fc3d-card:focus-visible .fc3d-face {
+  box-shadow: 0 0 0 3px var(--info), var(--shadow-lg);
+}
+
+.fc3d-face {
+  position: relative;
+  width: 100%;
+  border-radius: 22px;
+  border: 1.5px solid var(--line);
+  padding: 20px 24px 18px;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.fc3d-face--front {
+  background:
+    radial-gradient(circle at 88% 12%, rgba(201, 74, 74, 0.08), transparent 46%),
+    var(--surface);
+}
+
+.fc3d-face--back {
+  position: absolute;
+  inset: 0;
+  transform: rotateY(180deg);
+  background:
+    radial-gradient(circle at 12% 14%, rgba(46, 125, 91, 0.1), transparent 48%),
+    var(--surface-tint);
+  border-color: var(--success);
+}
+
+.fc3d-face::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(115deg, transparent 36%, rgba(255, 255, 255, 0.24) 50%, transparent 64%);
+  transform: translateX(-110%);
+  transition: transform 0.65s ease;
+  pointer-events: none;
+}
+
+.fc3d-card:hover .fc3d-face::after,
+.fc3d-card.is-flipped .fc3d-face--back::after {
+  transform: translateX(110%);
+}
+
+.fc3d-ribbon {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+}
+
+.fc3d-ribbon--front {
+  background: linear-gradient(90deg, var(--accent), #e68a6a);
+}
+
+.fc3d-ribbon--back {
+  background: linear-gradient(90deg, var(--success), #57a982);
+}
+
+.fc3d-watermark {
+  position: absolute;
+  right: 18px;
+  bottom: 10px;
+  font-size: 112px;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--accent);
+  opacity: 0.05;
+  pointer-events: none;
+  user-select: none;
+}
+
+.fc3d-top-row {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.fc3d-center {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 14px 8px;
+  gap: 8px;
+}
+
+.fc3d-front-main {
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: 0.02em;
+  color: var(--text);
+  word-break: break-word;
+}
+
+.fc3d-front-sub {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.fc3d-back-mini-jp {
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.fc3d-back-eyebrow {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--accent-text);
+}
+
+.fc3d-back-reading {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--secondary);
+  padding: 3px 12px;
+  border-radius: 999px;
+  background: var(--page);
+  border: 1px solid var(--line);
+}
+
+.fc3d-back-meaning {
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.35;
+  color: var(--text);
+  max-width: 480px;
+}
+
+.fc3d-back-extra {
+  margin-top: 4px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--line);
+  max-width: 460px;
+}
+
+.fc3d-bottom-hint {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  align-self: center;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--page);
+  border: 1px solid var(--line);
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.fc3d-bottom-hint--back {
+  background: rgba(46, 125, 91, 0.08);
+  border-color: rgba(46, 125, 91, 0.25);
+  color: var(--success);
+}
+
+.fc3d-action-area {
+  margin-top: 16px;
+}
+
+.fc3d-kbd-legend {
+  font-size: 11.5px;
+  color: var(--muted);
+}
+
+.fc3d-rating-panel {
+  animation: fcCardEnter 0.26s ease-out;
+}
+
+.fc3d-rating-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.fc3d-rate-btn {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  min-height: 68px;
+  padding: 10px 8px;
+  border-radius: 14px;
+  border: 1.5px solid var(--line);
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  transition: transform 0.14s ease, box-shadow 0.16s ease, border-color 0.16s ease, background 0.16s ease;
+}
+
+.fc3d-rate-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.fc3d-rate-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.fc3d-rate-key {
+  position: absolute;
+  top: 6px;
+  left: 8px;
+  font-size: 10px;
+  font-weight: 800;
+  opacity: 0.55;
+}
+
+.fc3d-rate-label {
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.fc3d-rate-time {
+  font-size: 11.5px;
+  font-weight: 600;
+  opacity: 0.85;
+}
+
+.fc3d-rate-btn--again {
+  border-color: var(--accent);
+  color: var(--accent-text);
+  background: var(--accent-soft);
+}
+
+.fc3d-rate-btn--hard {
+  border-color: var(--warn);
+  color: var(--warn);
+  background: var(--warn-soft);
+}
+
+.fc3d-rate-btn--good {
+  border-color: var(--info);
+  color: #FFFFFF;
+  background: linear-gradient(135deg, #2d5a96 0%, #264a7a 100%);
+  box-shadow: 0 6px 14px rgba(38, 74, 122, 0.22);
+}
+
+.fc3d-rate-btn--easy {
+  border-color: var(--success);
+  color: var(--success);
+  background: var(--success-soft);
+}
+
+@media (max-width: 640px) {
+  .fc3d-rating-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

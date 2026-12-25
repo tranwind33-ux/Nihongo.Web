@@ -1,0 +1,19 @@
+# Build & IDE outputs
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+*.log
+
+# Frontend dependencies
+web/node_modules/
+web/dist/
+api/wwwroot/
+
+# Optional large raw textbook page scans (668 MB) - keep index.json & catalog.json
+data/Classroom/*/images/
+data/Classroom/*/pages/
+
+# Scratch / legacy subfolder
+nihongo/

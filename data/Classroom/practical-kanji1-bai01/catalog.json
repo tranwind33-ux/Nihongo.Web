@@ -1,0 +1,3833 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "pk1-01",
+  "title": "Practical Kanji 1 - Bài 1",
+  "sourceFileName": "第1課.pdf",
+  "sourceSha256": "b2be25223820b015fdb977bab37589f0751ef2dccbbbd43f9c985049c602a047",
+  "kanji": [
+    {
+      "item": {
+        "character": "一",
+        "level": "N5",
+        "strokes": 1,
+        "radical": "一",
+        "radicalNumber": 1,
+        "onyomi": [
+          "イチ",
+          "イツ"
+        ],
+        "kunyomi": [
+          "ひと-",
+          "ひと.つ"
+        ],
+        "nanori": [
+          "かず",
+          "い",
+          "いっ",
+          "いる",
+          "かつ",
+          "かづ",
+          "てん",
+          "はじめ",
+          "ひ",
+          "ひとつ",
+          "まこと"
+        ],
+        "meanings": [
+          "one",
+          "one radical (no.1)"
+        ],
+        "words": [
+          "一",
+          "一日",
+          "一緒",
+          "一つ",
+          "一月",
+          "一人",
+          "一昨日",
+          "一昨年"
+        ]
+      },
+      "hanViet": "NHẤT",
+      "mnemonic": "Xem mẹo nhớ và hình minh họa trong trang gốc. Đây là gợi nhớ theo tài liệu, không phải phân tách bộ thủ.",
+      "pages": [
+        2,
+        3
+      ],
+      "imageAssetIds": [
+        "img-002-p002",
+        "img-002-p003",
+        "page-002",
+        "page-003"
+      ]
+    },
+    {
+      "item": {
+        "character": "二",
+        "level": "N5",
+        "strokes": 2,
+        "radical": "二",
+        "radicalNumber": 7,
+        "onyomi": [
+          "ニ",
+          "ジ"
+        ],
+        "kunyomi": [
+          "ふた",
+          "ふた.つ",
+          "ふたたび"
+        ],
+        "nanori": [
+          "おと",
+          "つぐ",
+          "つぎ",
+          "にい",
+          "は",
+          "ふ",
+          "ふたつ",
+          "ふだ",
+          "わ"
+        ],
+        "meanings": [
+          "two",
+          "two radical (no. 7)"
+        ],
+        "words": [
+          "二",
+          "二つ",
+          "二人",
+          "二日",
+          "二十歳",
+          "二十日",
+          "二階建て",
+          "真っ二つ"
+        ]
+      },
+      "hanViet": "NHỊ",
+      "mnemonic": "Xem mẹo nhớ và hình minh họa trong trang gốc. Đây là gợi nhớ theo tài liệu, không phải phân tách bộ thủ.",
+      "pages": [
+        4,
+        5
+      ],
+      "imageAssetIds": [
+        "img-010-p004",
+        "img-010-p005",
+        "page-004",
+        "page-005"
+      ]
+    },
+    {
+      "item": {
+        "character": "三",
+        "level": "N5",
+        "strokes": 3,
+        "radical": "一",
+        "radicalNumber": 1,
+        "onyomi": [
+          "サン",
+          "ゾウ"
+        ],
+        "kunyomi": [
+          "み",
+          "み.つ",
+          "みっ.つ"
+        ],
+        "nanori": [
+          "か",
+          "さ",
+          "さい",
+          "さえ",
+          "さぶ",
+          "ざ",
+          "ざえ",
+          "ざぶ",
+          "そう",
+          "ぞ",
+          "ただ",
+          "みつ",
+          "みん",
+          "も",
+          "や"
+        ],
+        "meanings": [
+          "three"
+        ],
+        "words": [
+          "三",
+          "三日",
+          "三つ",
+          "再三",
+          "三角",
+          "三日月",
+          "三味線"
+        ]
+      },
+      "hanViet": "TAM",
+      "mnemonic": "Xem mẹo nhớ và hình minh họa trong trang gốc. Đây là gợi nhớ theo tài liệu, không phải phân tách bộ thủ.",
+      "pages": [
+        6
+      ],
+      "imageAssetIds": [
+        "img-016-p006",
+        "page-006"
+      ]
+    },
+    {
+      "item": {
+        "character": "四",
+        "level": "N5",
+        "strokes": 5,
+        "radical": "囗",
+        "radicalNumber": 31,
+        "onyomi": [
+          "シ"
+        ],
+        "kunyomi": [
+          "よ",
+          "よ.つ",
+          "よっ.つ",
+          "よん"
+        ],
+        "nanori": [
+          "あ",
+          "つ",
+          "よつ"
+        ],
+        "meanings": [
+          "four"
+        ],
+        "words": [
+          "四",
+          "四日",
+          "四つ",
+          "四角",
+          "四季",
+          "四角い",
+          "四つ角",
+          "四捨五入"
+        ]
+      },
+      "hanViet": "TỨ",
+      "mnemonic": "Xem mẹo nhớ và hình minh họa trong trang gốc. Đây là gợi nhớ theo tài liệu, không phải phân tách bộ thủ.",
+      "pages": [
+        7,
+        8
+      ],
+      "imageAssetIds": [
+        "img-019-p007",
+        "img-019-p008",
+        "page-007",
+        "page-008"
+      ]
+    },
+    {
+      "item": {
+        "character": "五",
+        "level": "N5",
+        "strokes": 4,
+        "radical": "二",
+        "radicalNumber": 7,
+        "onyomi": [
+          "ゴ"
+        ],
+        "kunyomi": [
+          "いつ",
+          "いつ.つ"
+        ],
+        "nanori": [
+          "い",
+          "さ",
+          "さつ",
+          "ち",
+          "ふ",
+          "み",
+          "め"
+        ],
+        "meanings": [
+          "five"
+        ],
+        "words": [
+          "五",
+          "五日",
+          "五つ",
+          "五十音",
+          "四捨五入",
+          "五月蝿い"
+        ]
+      },
+      "hanViet": "NGŨ",
+      "mnemonic": "Xem mẹo nhớ và hình minh họa trong trang gốc. Đây là gợi nhớ theo tài liệu, không phải phân tách bộ thủ.",
+      "pages": [
+        9
+      ],
+      "imageAssetIds": [
+        "img-024-p009",
+        "page-009"
+      ]
+    },
+    {
+      "item": {
+        "character": "六",
+        "level": "N5",
+        "strokes": 4,
+        "radical": "八",
+        "radicalNumber": 12,
+        "onyomi": [
+          "ロク",
+          "リク"
+        ],
+        "kunyomi": [
+          "む",
+          "む.つ",
+          "むっ.つ",
+          "むい"
+        ],
+        "nanori": [
+          "く",
+          "むつ",
+          "ろっ",
+          "ろつ"
+        ],
+        "meanings": [
+          "six"
+        ],
+        "words": [
+          "六",
+          "六日",
+          "六つ"
+        ]
+      },
+      "hanViet": "LỤC",
+      "mnemonic": "Xem mẹo nhớ và hình minh họa trong trang gốc. Đây là gợi nhớ theo tài liệu, không phải phân tách bộ thủ.",
+      "pages": [
+        10
+      ],
+      "imageAssetIds": [
+        "img-027-p010",
+        "page-010"
+      ]
+    },
+    {
+      "item": {
+        "character": "七",
+        "level": "N5",
+        "strokes": 2,
+        "radical": "一",
+        "radicalNumber": 1,
+        "onyomi": [
+          "シチ"
+        ],
+        "kunyomi": [
+          "なな",
+          "なな.つ",
+          "なの"
+        ],
+        "nanori": [
+          "し",
+          "しっ",
+          "な",
+          "ひち"
+        ],
+        "meanings": [
+          "seven"
+        ],
+        "words": [
+          "七",
+          "七つ",
+          "七日"
+        ]
+      },
+      "hanViet": "THẤT",
+      "mnemonic": "Xem mẹo nhớ và hình minh họa trong trang gốc. Đây là gợi nhớ theo tài liệu, không phải phân tách bộ thủ.",
+      "pages": [
+        11,
+        12
+      ],
+      "imageAssetIds": [
+        "img-030-p011",
+        "img-030-p012",
+        "page-011",
+        "page-012"
+      ]
+    },
+    {
+      "item": {
+        "character": "八",
+        "level": "N5",
+        "strokes": 2,
+        "radical": "八",
+        "radicalNumber": 12,
+        "onyomi": [
+          "ハチ",
+          "ハツ"
+        ],
+        "kunyomi": [
+          "や",
+          "や.つ",
+          "やっ.つ",
+          "よう"
+        ],
+        "nanori": [
+          "な",
+          "は",
+          "はっ",
+          "やち",
+          "やつ"
+        ],
+        "meanings": [
+          "eight",
+          "eight radical (no. 12)"
+        ],
+        "words": [
+          "八",
+          "八つ",
+          "八日",
+          "八百屋"
+        ]
+      },
+      "hanViet": "BÁT",
+      "mnemonic": "Xem mẹo nhớ và hình minh họa trong trang gốc. Đây là gợi nhớ theo tài liệu, không phải phân tách bộ thủ.",
+      "pages": [
+        16
+      ],
+      "imageAssetIds": [
+        "img-034-p016",
+        "page-016"
+      ]
+    },
+    {
+      "item": {
+        "character": "九",
+        "level": "N5",
+        "strokes": 2,
+        "radical": "乙",
+        "radicalNumber": 5,
+        "onyomi": [
+          "キュウ",
+          "ク"
+        ],
+        "kunyomi": [
+          "ここの",
+          "ここの.つ"
+        ],
+        "nanori": [
+          "いちじく",
+          "いちのく",
+          "この",
+          "ひさし"
+        ],
+        "meanings": [
+          "nine"
+        ],
+        "words": [
+          "九",
+          "九日",
+          "九つ"
+        ]
+      },
+      "hanViet": "CỬU",
+      "mnemonic": "Xem mẹo nhớ và hình minh họa trong trang gốc. Đây là gợi nhớ theo tài liệu, không phải phân tách bộ thủ.",
+      "pages": [
+        17,
+        18
+      ],
+      "imageAssetIds": [
+        "img-037-p017",
+        "img-037-p018",
+        "page-017",
+        "page-018"
+      ]
+    },
+    {
+      "item": {
+        "character": "十",
+        "level": "N5",
+        "strokes": 2,
+        "radical": "十",
+        "radicalNumber": 24,
+        "onyomi": [
+          "ジュウ",
+          "ジッ",
+          "ジュッ"
+        ],
+        "kunyomi": [
+          "とお",
+          "と",
+          "そ"
+        ],
+        "nanori": [
+          "い",
+          "か",
+          "ぎ",
+          "さ",
+          "し",
+          "そう",
+          "ち",
+          "とう",
+          "ね",
+          "ま",
+          "る",
+          "わ"
+        ],
+        "meanings": [
+          "ten"
+        ],
+        "words": [
+          "十",
+          "十日",
+          "二十歳",
+          "二十日",
+          "十分",
+          "五十音",
+          "十字路"
+        ]
+      },
+      "hanViet": "THẬP",
+      "mnemonic": "Xem mẹo nhớ và hình minh họa trong trang gốc. Đây là gợi nhớ theo tài liệu, không phải phân tách bộ thủ.",
+      "pages": [
+        19
+      ],
+      "imageAssetIds": [
+        "img-041-p019",
+        "page-019"
+      ]
+    },
+    {
+      "item": {
+        "character": "百",
+        "level": "N5",
+        "strokes": 6,
+        "radical": "白",
+        "radicalNumber": 106,
+        "onyomi": [
+          "ヒャク",
+          "ビャク"
+        ],
+        "kunyomi": [
+          "もも"
+        ],
+        "nanori": [
+          "お",
+          "ど",
+          "どう",
+          "なり",
+          "ひゃっ",
+          "ひゅく",
+          "も",
+          "もんど",
+          "ゆう"
+        ],
+        "meanings": [
+          "hundred"
+        ],
+        "words": [
+          "百",
+          "八百屋"
+        ]
+      },
+      "hanViet": "BÁCH",
+      "mnemonic": "Xem mẹo nhớ và hình minh họa trong trang gốc. Đây là gợi nhớ theo tài liệu, không phải phân tách bộ thủ.",
+      "pages": [
+        20,
+        21
+      ],
+      "imageAssetIds": [
+        "img-044-p020",
+        "img-044-p021",
+        "page-020",
+        "page-021"
+      ]
+    },
+    {
+      "item": {
+        "character": "千",
+        "level": "N5",
+        "strokes": 3,
+        "radical": "十",
+        "radicalNumber": 24,
+        "onyomi": [
+          "セン"
+        ],
+        "kunyomi": [
+          "ち"
+        ],
+        "nanori": [
+          "かず",
+          "ゆき"
+        ],
+        "meanings": [
+          "thousand"
+        ],
+        "words": [
+          "千"
+        ]
+      },
+      "hanViet": "THIÊN",
+      "mnemonic": "Xem mẹo nhớ và hình minh họa trong trang gốc. Đây là gợi nhớ theo tài liệu, không phải phân tách bộ thủ.",
+      "pages": [
+        22,
+        23
+      ],
+      "imageAssetIds": [
+        "img-045-p022",
+        "img-045-p023",
+        "page-022",
+        "page-023"
+      ]
+    },
+    {
+      "item": {
+        "character": "万",
+        "level": "N5",
+        "strokes": 3,
+        "radical": "一",
+        "radicalNumber": 1,
+        "onyomi": [
+          "マン",
+          "バン"
+        ],
+        "kunyomi": [
+          "よろず"
+        ],
+        "nanori": [
+          "かず",
+          "ま",
+          "ゆる"
+        ],
+        "meanings": [
+          "ten thousand",
+          "10,000"
+        ],
+        "words": [
+          "万",
+          "万年筆",
+          "万一",
+          "万歳",
+          "万人",
+          "万能"
+        ]
+      },
+      "hanViet": "VẠN",
+      "mnemonic": "Xem mẹo nhớ và hình minh họa trong trang gốc. Đây là gợi nhớ theo tài liệu, không phải phân tách bộ thủ.",
+      "pages": [
+        24,
+        25
+      ],
+      "imageAssetIds": [
+        "img-047-p024",
+        "img-047-p025",
+        "page-024",
+        "page-025"
+      ]
+    },
+    {
+      "item": {
+        "character": "円",
+        "level": "N5",
+        "strokes": 4,
+        "radical": "冂",
+        "radicalNumber": 13,
+        "onyomi": [
+          "エン"
+        ],
+        "kunyomi": [
+          "まる.い",
+          "まる",
+          "まど",
+          "まど.か",
+          "まろ.やか"
+        ],
+        "nanori": [
+          "つぶら",
+          "のぶ",
+          "まどか",
+          "みつ"
+        ],
+        "meanings": [
+          "circle",
+          "yen",
+          "round"
+        ],
+        "words": [
+          "円",
+          "円周",
+          "楕円",
+          "円い",
+          "円滑",
+          "円満"
+        ]
+      },
+      "hanViet": "VIÊN",
+      "mnemonic": "Xem mẹo nhớ và hình minh họa trong trang gốc. Đây là gợi nhớ theo tài liệu, không phải phân tách bộ thủ.",
+      "pages": [
+        26
+      ],
+      "imageAssetIds": [
+        "img-051-p026",
+        "page-026"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "item": {
+        "id": "537f8af3d6",
+        "word": "一つ",
+        "reading": "ひとつ",
+        "romaji": "hitotsu",
+        "level": "N5",
+        "meanings": [
+          "one"
+        ],
+        "examples": [
+          {
+            "japanese": "車にはハンドルが一つある。",
+            "english": "A car has one steering wheel."
+          },
+          {
+            "japanese": "スーツケースが一つ見つからないんです。",
+            "english": "One of my suitcases is missing."
+          }
+        ]
+      },
+      "kanjiCharacter": "一",
+      "kanjiCharacters": [
+        "一"
+      ],
+      "hanViet": "NHẤT",
+      "meaningVi": "Một (cái)",
+      "sourceFurigana": "ひと",
+      "pages": [
+        2
+      ],
+      "imageAssetIds": [
+        "img-003-p002",
+        "page-002"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "3fb1b70809",
+        "word": "一人",
+        "reading": "ひとり",
+        "romaji": "hitori",
+        "level": "N5",
+        "meanings": [
+          "one person"
+        ],
+        "examples": [
+          {
+            "japanese": "どうしてあなたは一人になったの？",
+            "english": "How did you end up on your own?"
+          },
+          {
+            "japanese": "私は一人の弟がいます。",
+            "english": "I have one brother."
+          }
+        ]
+      },
+      "kanjiCharacter": "一",
+      "kanjiCharacters": [
+        "一"
+      ],
+      "hanViet": "NHẤT NHÂN",
+      "meaningVi": "Một người",
+      "sourceFurigana": "ひとり",
+      "pages": [
+        2
+      ],
+      "imageAssetIds": [
+        "img-005-p002",
+        "page-002"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-c9d7a3faaf4f48fb4cecd336",
+        "word": "十一",
+        "reading": "じゅういち",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Số 11"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "一",
+      "kanjiCharacters": [
+        "一"
+      ],
+      "hanViet": "THẬP NHẤT",
+      "meaningVi": "Số 11",
+      "sourceFurigana": "じゅういち",
+      "pages": [
+        2
+      ],
+      "imageAssetIds": [
+        "img-006-p002",
+        "page-002"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "440d9c19a8",
+        "word": "統一",
+        "reading": "とういつ",
+        "romaji": "touitsu",
+        "level": "N2",
+        "meanings": [
+          "unity",
+          "consolidation",
+          "uniformity"
+        ],
+        "examples": [
+          {
+            "japanese": "スコットランドとイングランドの統一は１７０６年に行われた。",
+            "english": "The union of Scotland and England took place in 1706."
+          },
+          {
+            "japanese": "多民族国家で言語を統一することは難しい。",
+            "english": "It's difficult to standardize language for a multi-ethnic nation."
+          }
+        ]
+      },
+      "kanjiCharacter": "一",
+      "kanjiCharacters": [
+        "一"
+      ],
+      "hanViet": "THỐNG NHẤT",
+      "meaningVi": "Thống nhất",
+      "sourceFurigana": "とういつ",
+      "pages": [
+        3
+      ],
+      "imageAssetIds": [
+        "img-009-p003",
+        "page-003"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "0c1dbd4838",
+        "word": "二つ",
+        "reading": "ふたつ",
+        "romaji": "futatsu",
+        "level": "N5",
+        "meanings": [
+          "two"
+        ],
+        "examples": [
+          {
+            "japanese": "二つのうちでどちらが高いですか。",
+            "english": "Which is the more expensive of the two?"
+          },
+          {
+            "japanese": "サリーはケンよりも二つ年上です。",
+            "english": "Sally is two years senior to Ken."
+          }
+        ]
+      },
+      "kanjiCharacter": "二",
+      "kanjiCharacters": [
+        "二"
+      ],
+      "hanViet": "NHỊ",
+      "meaningVi": "Hai (cái)",
+      "sourceFurigana": "ふた",
+      "pages": [
+        4
+      ],
+      "imageAssetIds": [
+        "img-013-p004",
+        "page-004"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "94c2076821",
+        "word": "二人",
+        "reading": "ふたり",
+        "romaji": "futari",
+        "level": "N5",
+        "meanings": [
+          "two people"
+        ],
+        "examples": [
+          {
+            "japanese": "二人は何をしているところですか。",
+            "english": "What are you two doing?"
+          },
+          {
+            "japanese": "二人だけでお話ししたいのですが。",
+            "english": "May I talk with you in private about the matter?"
+          }
+        ]
+      },
+      "kanjiCharacter": "二",
+      "kanjiCharacters": [
+        "二"
+      ],
+      "hanViet": "NHỊ NHÂN",
+      "meaningVi": "Hai người",
+      "sourceFurigana": "ふたり",
+      "pages": [
+        4
+      ],
+      "imageAssetIds": [
+        "img-012-p004",
+        "page-004"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-c53c5a64c6b60412fe4fc09f",
+        "word": "十二",
+        "reading": "じゅうに",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Số 12"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "二",
+      "kanjiCharacters": [
+        "二"
+      ],
+      "hanViet": "THẬP NHỊ",
+      "meaningVi": "Số 12",
+      "sourceFurigana": "じゅうに",
+      "pages": [
+        4
+      ],
+      "imageAssetIds": [
+        "img-006-p004",
+        "img-013-p004",
+        "page-004"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-48c23a8107d7ea5acf6f9fd8",
+        "word": "二十",
+        "reading": "にじゅう",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Số 20"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "二",
+      "kanjiCharacters": [
+        "二",
+        "十"
+      ],
+      "hanViet": "NHỊ THẬP",
+      "meaningVi": "Số 20",
+      "sourceFurigana": "にじゅう",
+      "pages": [
+        5,
+        19
+      ],
+      "imageAssetIds": [
+        "img-013-p005",
+        "img-015-p005",
+        "page-005",
+        "img-013-p019",
+        "img-015-p019",
+        "page-019"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "b36b221d33",
+        "word": "三つ",
+        "reading": "みっつ",
+        "romaji": "mittsu",
+        "level": "N5",
+        "meanings": [
+          "three"
+        ],
+        "examples": [
+          {
+            "japanese": "コーヒー三つおねがいします。",
+            "english": "Three coffees, please."
+          },
+          {
+            "japanese": "ボーイさん、コーヒー３つください。",
+            "english": "Waiter, three coffees, please."
+          }
+        ]
+      },
+      "kanjiCharacter": "三",
+      "kanjiCharacters": [
+        "三"
+      ],
+      "hanViet": "TAM",
+      "meaningVi": "Ba (cái)",
+      "sourceFurigana": "みっ",
+      "pages": [
+        6
+      ],
+      "imageAssetIds": [
+        "img-017-p006",
+        "page-006"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-94967d0ab5b16e54e6917fea",
+        "word": "十三",
+        "reading": "じゅうさん",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Số 13"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "三",
+      "kanjiCharacters": [
+        "三"
+      ],
+      "hanViet": "THẬP TAM",
+      "meaningVi": "Số 13",
+      "sourceFurigana": "じゅうさん",
+      "pages": [
+        6
+      ],
+      "imageAssetIds": [
+        "img-006-p006",
+        "img-018-p006",
+        "page-006"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-fb9ffc632ae2859e8f5faffb",
+        "word": "三十",
+        "reading": "さんじゅう",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Số 30"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "三",
+      "kanjiCharacters": [
+        "三"
+      ],
+      "hanViet": "TAM THẬP",
+      "meaningVi": "Số 30",
+      "sourceFurigana": "さんじゅう",
+      "pages": [
+        6
+      ],
+      "imageAssetIds": [
+        "img-015-p006",
+        "img-018-p006",
+        "page-006"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "1000ee441a",
+        "word": "四つ",
+        "reading": "よっつ",
+        "romaji": "yottsu",
+        "level": "N5",
+        "meanings": [
+          "four"
+        ],
+        "examples": [
+          {
+            "japanese": "その紙を四つ折りにしなさい。",
+            "english": "Fold the paper in four."
+          },
+          {
+            "japanese": "世界には四つの海洋がある。",
+            "english": "There are four oceans in the world."
+          }
+        ]
+      },
+      "kanjiCharacter": "四",
+      "kanjiCharacters": [
+        "四"
+      ],
+      "hanViet": "TỨ",
+      "meaningVi": "4 (cái)",
+      "sourceFurigana": "よっ",
+      "pages": [
+        7
+      ],
+      "imageAssetIds": [
+        "img-021-p007",
+        "page-007"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-b9b7652f88ac33cad7ceb535",
+        "word": "十四",
+        "reading": "じゅうよん",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Số 14"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "四",
+      "kanjiCharacters": [
+        "四"
+      ],
+      "hanViet": "THẬP TỨ",
+      "meaningVi": "Số 14",
+      "sourceFurigana": "じゅうよん",
+      "pages": [
+        7
+      ],
+      "imageAssetIds": [
+        "img-006-p007",
+        "img-022-p007",
+        "page-007"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-e7b7a64a8cca5fafbb4f5001",
+        "word": "四時",
+        "reading": "よじ",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "4 giờ"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "四",
+      "kanjiCharacters": [
+        "四"
+      ],
+      "hanViet": "TỨ THỜI",
+      "meaningVi": "4 giờ",
+      "sourceFurigana": "よじ",
+      "pages": [
+        7
+      ],
+      "imageAssetIds": [
+        "img-020-p007",
+        "page-007"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-7dddc1af4eb59b103c256ff4",
+        "word": "四月",
+        "reading": "しがつ",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Tháng tư"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "四",
+      "kanjiCharacters": [
+        "四"
+      ],
+      "hanViet": "TỨ NGUYỆT",
+      "meaningVi": "Tháng tư",
+      "sourceFurigana": "しがつ",
+      "pages": [
+        8
+      ],
+      "imageAssetIds": [
+        "img-023-p008",
+        "page-008"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-81893a02b959a1d8fc24d485",
+        "word": "四十",
+        "reading": "よんじゅう",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Số 40"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "四",
+      "kanjiCharacters": [
+        "四"
+      ],
+      "hanViet": "TỨ THẬP",
+      "meaningVi": "Số 40",
+      "sourceFurigana": "よんじゅう",
+      "pages": [
+        8
+      ],
+      "imageAssetIds": [
+        "img-015-p008",
+        "img-022-p008",
+        "page-008"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "9ac35c3990",
+        "word": "五つ",
+        "reading": "いつつ",
+        "romaji": "itsutsu",
+        "level": "N5",
+        "meanings": [
+          "five"
+        ],
+        "examples": [
+          {
+            "japanese": "この箱にはリンゴが五つ入っている。",
+            "english": "This box contains five apples."
+          },
+          {
+            "japanese": "レストランやパブは五つ木通りにたくさんあります。",
+            "english": "Many restaurants and pubs are on Itsutsugi Street."
+          }
+        ]
+      },
+      "kanjiCharacter": "五",
+      "kanjiCharacters": [
+        "五"
+      ],
+      "hanViet": "NGŨ",
+      "meaningVi": "5 cái",
+      "sourceFurigana": "いつ",
+      "pages": [
+        9
+      ],
+      "imageAssetIds": [
+        "img-025-p009",
+        "page-009"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-1bc922345f7814c5f61bac64",
+        "word": "十五",
+        "reading": "じゅうご",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Số 15"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "五",
+      "kanjiCharacters": [
+        "五"
+      ],
+      "hanViet": "THẬP NGŨ",
+      "meaningVi": "Số 15",
+      "sourceFurigana": "じゅうご",
+      "pages": [
+        9
+      ],
+      "imageAssetIds": [
+        "img-006-p009",
+        "img-026-p009",
+        "page-009"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-61c516578fee9d6acab45908",
+        "word": "五十",
+        "reading": "ごじゅう",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Số 50"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "五",
+      "kanjiCharacters": [
+        "五"
+      ],
+      "hanViet": "NGŨ THẬP",
+      "meaningVi": "Số 50",
+      "sourceFurigana": "ごじゅう",
+      "pages": [
+        9
+      ],
+      "imageAssetIds": [
+        "img-015-p009",
+        "img-026-p009",
+        "page-009"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "7ecc2c4bfc",
+        "word": "六つ",
+        "reading": "むっつ",
+        "romaji": "muttsu",
+        "level": "N5",
+        "meanings": [
+          "six"
+        ],
+        "examples": [
+          {
+            "japanese": "彼は６行のうちに６つまちがいをした。",
+            "english": "He made six mistakes in as many lines."
+          },
+          {
+            "japanese": "彼女はそのケーキを６つに分けた。",
+            "english": "She divided the cake into six pieces."
+          }
+        ]
+      },
+      "kanjiCharacter": "六",
+      "kanjiCharacters": [
+        "六"
+      ],
+      "hanViet": "LỤC",
+      "meaningVi": "6 (cái)",
+      "sourceFurigana": "むっ",
+      "pages": [
+        10
+      ],
+      "imageAssetIds": [
+        "img-028-p010",
+        "page-010"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-e368e3aa9bf663b3c115799a",
+        "word": "十六",
+        "reading": "じゅうろく",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Số 16"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "六",
+      "kanjiCharacters": [
+        "六"
+      ],
+      "hanViet": "THẬP LỤC",
+      "meaningVi": "Số 16",
+      "sourceFurigana": "じゅうろく",
+      "pages": [
+        10
+      ],
+      "imageAssetIds": [
+        "img-006-p010",
+        "img-029-p010",
+        "page-010"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-1ad9d9d2c4719bab54f3f6e0",
+        "word": "六十",
+        "reading": "ろくじゅう",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Số 60"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "六",
+      "kanjiCharacters": [
+        "六"
+      ],
+      "hanViet": "LỤC THẬP",
+      "meaningVi": "Số 60",
+      "sourceFurigana": "ろくじゅう",
+      "pages": [
+        10
+      ],
+      "imageAssetIds": [
+        "img-015-p010",
+        "img-029-p010",
+        "page-010"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "e65bf7ad23",
+        "word": "七つ",
+        "reading": "ななつ",
+        "romaji": "nanatsu",
+        "level": "N5",
+        "meanings": [
+          "seven"
+        ],
+        "examples": [
+          {
+            "japanese": "７つの海って何ですか。",
+            "english": "What are the seven seas?"
+          },
+          {
+            "japanese": "地球上には７つの大陸がある。",
+            "english": "There are seven continents on the earth."
+          }
+        ]
+      },
+      "kanjiCharacter": "七",
+      "kanjiCharacters": [
+        "七"
+      ],
+      "hanViet": "THẤT",
+      "meaningVi": "7 (cái)",
+      "sourceFurigana": "なな",
+      "pages": [
+        11
+      ],
+      "imageAssetIds": [
+        "img-031-p011",
+        "page-011"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-08d5254b25e6fddb1264bb7f",
+        "word": "十七",
+        "reading": "じゅうなな",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Số 17"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "七",
+      "kanjiCharacters": [
+        "七"
+      ],
+      "hanViet": "THẬP THẤT",
+      "meaningVi": "Số 17",
+      "sourceFurigana": "じゅうなな・じゅうしち",
+      "pages": [
+        11
+      ],
+      "imageAssetIds": [
+        "img-006-p011",
+        "img-032-p011",
+        "page-011"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-3806ca2cffc7588caa4294d1",
+        "word": "七十",
+        "reading": "ななじゅう",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Số 70"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "七",
+      "kanjiCharacters": [
+        "七"
+      ],
+      "hanViet": "THẤT THẬP",
+      "meaningVi": "Số 70",
+      "sourceFurigana": "ななじゅう",
+      "pages": [
+        11
+      ],
+      "imageAssetIds": [
+        "img-015-p011",
+        "img-032-p011",
+        "page-011"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-36a561c028a5cd5084264d19",
+        "word": "七月",
+        "reading": "しちがつ",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Tháng 7"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "七",
+      "kanjiCharacters": [
+        "七"
+      ],
+      "hanViet": "THẤT NGUYỆT",
+      "meaningVi": "Tháng 7",
+      "sourceFurigana": "しちがつ",
+      "pages": [
+        12
+      ],
+      "imageAssetIds": [
+        "img-033-p012",
+        "page-012"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "62c4216674",
+        "word": "八つ",
+        "reading": "やっつ",
+        "romaji": "yattsu",
+        "level": "N5",
+        "meanings": [
+          "eight"
+        ],
+        "examples": [
+          {
+            "japanese": "そこに八つの小石があった。",
+            "english": "There were eight pebbles there."
+          },
+          {
+            "japanese": "母はケーキを８つに分けました。",
+            "english": "Mother divided the cake into eight pieces."
+          }
+        ]
+      },
+      "kanjiCharacter": "八",
+      "kanjiCharacters": [
+        "八"
+      ],
+      "hanViet": "BÁT",
+      "meaningVi": "8 (cái)",
+      "sourceFurigana": "やっ",
+      "pages": [
+        16
+      ],
+      "imageAssetIds": [
+        "img-035-p016",
+        "page-016"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-ad7369da0908732d38efc47b",
+        "word": "十八",
+        "reading": "じゅうはち",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Số 18"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "八",
+      "kanjiCharacters": [
+        "八"
+      ],
+      "hanViet": "THẬP BÁT",
+      "meaningVi": "Số 18",
+      "sourceFurigana": "じゅうはち",
+      "pages": [
+        16
+      ],
+      "imageAssetIds": [
+        "img-006-p016",
+        "img-036-p016",
+        "page-016"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-af91493cc9d6c5c2cb6be98a",
+        "word": "八十",
+        "reading": "はちじゅう",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Số 80"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "八",
+      "kanjiCharacters": [
+        "八"
+      ],
+      "hanViet": "BÁT THẬP",
+      "meaningVi": "Số 80",
+      "sourceFurigana": "はちじゅう",
+      "pages": [
+        16
+      ],
+      "imageAssetIds": [
+        "img-015-p016",
+        "img-036-p016",
+        "page-016"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "cff3c57405",
+        "word": "九つ",
+        "reading": "ここのつ",
+        "romaji": "kokonotsu",
+        "level": "N5",
+        "meanings": [
+          "nine"
+        ],
+        "examples": [
+          {
+            "japanese": "私たちの学校にはクラスが９つある。",
+            "english": "Our school has nine classes."
+          },
+          {
+            "japanese": "彼の英作文には９行に９つの誤りがあります。",
+            "english": "His English composition has nine mistakes in as many lines."
+          }
+        ]
+      },
+      "kanjiCharacter": "九",
+      "kanjiCharacters": [
+        "九"
+      ],
+      "hanViet": "CỬU",
+      "meaningVi": "9 cái",
+      "sourceFurigana": "ここの",
+      "pages": [
+        17
+      ],
+      "imageAssetIds": [
+        "img-038-p017",
+        "page-017"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-c46d44cd2606588ab378db00",
+        "word": "十九",
+        "reading": "じゅうきゅう",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Số 19"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "九",
+      "kanjiCharacters": [
+        "九"
+      ],
+      "hanViet": "THẬP CỬU",
+      "meaningVi": "Số 19",
+      "sourceFurigana": "じゅうきゅう・じゅうく",
+      "pages": [
+        17
+      ],
+      "imageAssetIds": [
+        "img-006-p017",
+        "img-039-p017",
+        "page-017"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-99c46d62321f7dc5a90a1aba",
+        "word": "九十",
+        "reading": "きゅうじゅう",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Số 90"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "九",
+      "kanjiCharacters": [
+        "九"
+      ],
+      "hanViet": "CỬU THẬP",
+      "meaningVi": "Số 90",
+      "sourceFurigana": "きゅうじゅう",
+      "pages": [
+        17
+      ],
+      "imageAssetIds": [
+        "img-015-p017",
+        "img-039-p017",
+        "page-017"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-7d4ec17d27f02697c947a38a",
+        "word": "九月",
+        "reading": "くがつ",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Tháng 9"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "九",
+      "kanjiCharacters": [
+        "九"
+      ],
+      "hanViet": "CỬU NGUYỆT",
+      "meaningVi": "Tháng 9",
+      "sourceFurigana": "くがつ",
+      "pages": [
+        18
+      ],
+      "imageAssetIds": [
+        "img-040-p018",
+        "page-018"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-d921e51f8a8f904f8399a6e4",
+        "word": "十",
+        "reading": "とお",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "10 (cái)"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "十",
+      "kanjiCharacters": [
+        "十"
+      ],
+      "hanViet": "THẬP",
+      "meaningVi": "10 (cái)",
+      "sourceFurigana": "とお",
+      "pages": [
+        19
+      ],
+      "imageAssetIds": [
+        "img-042-p019",
+        "page-019"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-98d7b9a9834b7a67097fa0a0",
+        "word": "十回",
+        "reading": "じゅっかい",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "10 lần"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "十",
+      "kanjiCharacters": [
+        "十"
+      ],
+      "hanViet": "THẬP HỒI",
+      "meaningVi": "10 lần",
+      "sourceFurigana": "じゅっかい・じっかい",
+      "pages": [
+        19
+      ],
+      "imageAssetIds": [
+        "img-006-p019",
+        "img-015-p019",
+        "img-043-p019",
+        "page-019"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "13696bc9b5",
+        "word": "百",
+        "reading": "ひゃく",
+        "romaji": "hyaku",
+        "level": "N5",
+        "meanings": [
+          "hundred"
+        ],
+        "examples": [
+          {
+            "japanese": "百年後にはみな同じになる。",
+            "english": "It will be all the same a hundred years hence."
+          },
+          {
+            "japanese": "百歳まで生きる人はほとんどいません。",
+            "english": "Few people live to be 100 years old."
+          }
+        ]
+      },
+      "kanjiCharacter": "百",
+      "kanjiCharacters": [
+        "百"
+      ],
+      "hanViet": "BÁCH",
+      "meaningVi": "100",
+      "sourceFurigana": "ひゃく",
+      "pages": [
+        20
+      ],
+      "imageAssetIds": [
+        "img-006-p020",
+        "img-015-p020",
+        "page-020"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-8cb20db42fdd5d46c3762e63",
+        "word": "三百",
+        "reading": "さんびゃく",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "300"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "百",
+      "kanjiCharacters": [
+        "百"
+      ],
+      "hanViet": "TAM BÁCH",
+      "meaningVi": "300",
+      "sourceFurigana": "さんびゃく",
+      "pages": [
+        20
+      ],
+      "imageAssetIds": [
+        "img-015-p020",
+        "img-018-p020",
+        "page-020"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-0768c48b11c5a7169111a0ef",
+        "word": "六百",
+        "reading": "ろっぴゃく",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "600"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "百",
+      "kanjiCharacters": [
+        "百"
+      ],
+      "hanViet": "LỤC BÁCH",
+      "meaningVi": "600",
+      "sourceFurigana": "ろっぴゃく",
+      "pages": [
+        20
+      ],
+      "imageAssetIds": [
+        "img-015-p020",
+        "img-029-p020",
+        "page-020"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-fb344bd8668664fcc2469826",
+        "word": "八百",
+        "reading": "はっぴゃく",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "800"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "百",
+      "kanjiCharacters": [
+        "百"
+      ],
+      "hanViet": "NHỊ BÁCH",
+      "meaningVi": "800",
+      "sourceFurigana": "はっぴゃく",
+      "pages": [
+        21
+      ],
+      "imageAssetIds": [
+        "img-015-p021",
+        "img-036-p021",
+        "page-021"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "1729d60f09",
+        "word": "千",
+        "reading": "せん",
+        "romaji": "sen",
+        "level": "N5",
+        "meanings": [
+          "thousand"
+        ],
+        "examples": [
+          {
+            "japanese": "このホールには人が二千人入れる。",
+            "english": "Two thousand people fit into this hall."
+          },
+          {
+            "japanese": "千人もの人がそこにいた。",
+            "english": "As many as a thousand people were there."
+          }
+        ]
+      },
+      "kanjiCharacter": "千",
+      "kanjiCharacters": [
+        "千"
+      ],
+      "hanViet": "THIÊN",
+      "meaningVi": "1000",
+      "sourceFurigana": "せん",
+      "pages": [
+        22
+      ],
+      "imageAssetIds": [
+        "img-006-p022",
+        "img-015-p022",
+        "page-022"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-b05a68fff90acbe6b4e0c697",
+        "word": "三千",
+        "reading": "さんぜん",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "3000"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "千",
+      "kanjiCharacters": [
+        "千"
+      ],
+      "hanViet": "TAM THIÊN",
+      "meaningVi": "3000",
+      "sourceFurigana": "さんぜん",
+      "pages": [
+        22
+      ],
+      "imageAssetIds": [
+        "img-015-p022",
+        "img-018-p022",
+        "page-022"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-cd2faa97e4b996137efac787",
+        "word": "八千",
+        "reading": "はっせん",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "8000"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "千",
+      "kanjiCharacters": [
+        "千"
+      ],
+      "hanViet": "BÁT THIÊN",
+      "meaningVi": "8000",
+      "sourceFurigana": "はっせん",
+      "pages": [
+        22
+      ],
+      "imageAssetIds": [
+        "img-015-p022",
+        "img-036-p022",
+        "page-022"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-63c584e8401dac3152fccfa2",
+        "word": "千葉県",
+        "reading": "ちばけん",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Tỉnh Chiba"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "千",
+      "kanjiCharacters": [
+        "千"
+      ],
+      "hanViet": "THIÊN DIỆP HUYỆN",
+      "meaningVi": "Tỉnh Chiba",
+      "sourceFurigana": "ちばけん",
+      "pages": [
+        23
+      ],
+      "imageAssetIds": [
+        "img-046-p023",
+        "page-023"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-a872d5e674a20eeca48d9674",
+        "word": "一万",
+        "reading": "いちまん",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "10 000"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "万",
+      "kanjiCharacters": [
+        "万"
+      ],
+      "hanViet": "NHẤT VẠN",
+      "meaningVi": "10 000",
+      "sourceFurigana": "いちまん",
+      "pages": [
+        24
+      ],
+      "imageAssetIds": [
+        "img-048-p024",
+        "page-024"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-7bbba1a9506ea0b1f6059ba0",
+        "word": "十万",
+        "reading": "じゅうまん",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "100 000"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "万",
+      "kanjiCharacters": [
+        "万"
+      ],
+      "hanViet": "THẬP VẠN",
+      "meaningVi": "100 000",
+      "sourceFurigana": "じゅうまん",
+      "pages": [
+        24
+      ],
+      "imageAssetIds": [
+        "img-042-p024",
+        "page-024"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-823616f3288fa274ff3b76e9",
+        "word": "百万",
+        "reading": "ひゃくまん",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "1 Triệu"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "万",
+      "kanjiCharacters": [
+        "万"
+      ],
+      "hanViet": "BÁCH VẠN",
+      "meaningVi": "1 Triệu",
+      "sourceFurigana": "ひゃくまん",
+      "pages": [
+        24
+      ],
+      "imageAssetIds": [
+        "img-049-p024",
+        "page-024"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-2a4bfbd8fb2c72a612a813ea",
+        "word": "万全",
+        "reading": "ばんぜん",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Vẹn toàn"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "万",
+      "kanjiCharacters": [
+        "万"
+      ],
+      "hanViet": "VẠN TOÀN",
+      "meaningVi": "Vẹn toàn",
+      "sourceFurigana": "ばんぜん",
+      "pages": [
+        25
+      ],
+      "imageAssetIds": [
+        "img-050-p025",
+        "page-025"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "f671b4241c",
+        "word": "円",
+        "reading": "えん",
+        "romaji": "en",
+        "level": "N3",
+        "meanings": [
+          "circle",
+          "money"
+        ],
+        "examples": [
+          {
+            "japanese": "私はそのレコードを買うのに３０００円かかった。",
+            "english": "It cost me 3,000 yen to buy the record."
+          },
+          {
+            "japanese": "完全な円にはもう見えないのである。",
+            "english": "It no longer seems to be a perfect circle."
+          }
+        ]
+      },
+      "kanjiCharacter": "円",
+      "kanjiCharacters": [
+        "円"
+      ],
+      "hanViet": "VIÊN",
+      "meaningVi": "Yên",
+      "sourceFurigana": "えん",
+      "pages": [
+        26
+      ],
+      "imageAssetIds": [
+        "img-052-p026",
+        "page-026"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-6278efc365b60aada50c9839",
+        "word": "五十円",
+        "reading": "ごじゅうえん",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "50 yên"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "円",
+      "kanjiCharacters": [
+        "円"
+      ],
+      "hanViet": "NGŨ THẬP VIÊN",
+      "meaningVi": "50 yên",
+      "sourceFurigana": "ごじゅうえん",
+      "pages": [
+        26
+      ],
+      "imageAssetIds": [
+        "img-053-p026",
+        "page-026"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-3ca5e7c5f3d6f25ca629637e",
+        "word": "一万円",
+        "reading": "いちまんえん",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "1 vạn yên"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "円",
+      "kanjiCharacters": [
+        "円"
+      ],
+      "hanViet": "NHẤT VẠN VIÊN",
+      "meaningVi": "1 vạn yên",
+      "sourceFurigana": "いちまんえん",
+      "pages": [
+        26
+      ],
+      "imageAssetIds": [
+        "img-054-p026",
+        "page-026"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    }
+  ],
+  "images": [
+    {
+      "assetId": "img-001-p001",
+      "relativePath": "images/img-001.jpg",
+      "sha256": "5350782c80676672ff45f204011ae26cbd47ccbf33696b52b60086731f8974d8",
+      "caption": "Ảnh nhúng · img-001",
+      "page": 1,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-002-p002",
+      "relativePath": "images/img-002.png",
+      "sha256": "33b354de1b97fa0e2eb93477fef7adff11c23d52c6d6925048d5707cd7029ea6",
+      "caption": "Ảnh nhúng · img-002",
+      "page": 2,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-002-p003",
+      "relativePath": "images/img-002.png",
+      "sha256": "33b354de1b97fa0e2eb93477fef7adff11c23d52c6d6925048d5707cd7029ea6",
+      "caption": "Ảnh nhúng · img-002",
+      "page": 3,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-003-p002",
+      "relativePath": "images/img-003.png",
+      "sha256": "e6fbfa57cb1bace2569bf5d9c28a76eccc83b8e13e588eba3cd1038c6a09556b",
+      "caption": "Ảnh nhúng · img-003",
+      "page": 2,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-004-p002",
+      "relativePath": "images/img-004.png",
+      "sha256": "c403f574fc5d4faa7adcfc0bf37e680cff76958fc58f1c6f386bd38e75e0bcc3",
+      "caption": "Ảnh nhúng · img-004",
+      "page": 2,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-005-p002",
+      "relativePath": "images/img-005.png",
+      "sha256": "25a89a6d17a36b8c3bfdf66518358bcdbf966ad3a1048251c68ae04f0754a820",
+      "caption": "Ảnh nhúng · img-005",
+      "page": 2,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-006-p002",
+      "relativePath": "images/img-006.png",
+      "sha256": "d044271ca1a3e9abb4c7c0cb1f2b7c855128de984a9ad1ce0730176ba18d5baf",
+      "caption": "Ảnh nhúng · img-006",
+      "page": 2,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-006-p004",
+      "relativePath": "images/img-006.png",
+      "sha256": "d044271ca1a3e9abb4c7c0cb1f2b7c855128de984a9ad1ce0730176ba18d5baf",
+      "caption": "Ảnh nhúng · img-006",
+      "page": 4,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-006-p006",
+      "relativePath": "images/img-006.png",
+      "sha256": "d044271ca1a3e9abb4c7c0cb1f2b7c855128de984a9ad1ce0730176ba18d5baf",
+      "caption": "Ảnh nhúng · img-006",
+      "page": 6,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-006-p007",
+      "relativePath": "images/img-006.png",
+      "sha256": "d044271ca1a3e9abb4c7c0cb1f2b7c855128de984a9ad1ce0730176ba18d5baf",
+      "caption": "Ảnh nhúng · img-006",
+      "page": 7,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-006-p009",
+      "relativePath": "images/img-006.png",
+      "sha256": "d044271ca1a3e9abb4c7c0cb1f2b7c855128de984a9ad1ce0730176ba18d5baf",
+      "caption": "Ảnh nhúng · img-006",
+      "page": 9,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-006-p010",
+      "relativePath": "images/img-006.png",
+      "sha256": "d044271ca1a3e9abb4c7c0cb1f2b7c855128de984a9ad1ce0730176ba18d5baf",
+      "caption": "Ảnh nhúng · img-006",
+      "page": 10,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-006-p011",
+      "relativePath": "images/img-006.png",
+      "sha256": "d044271ca1a3e9abb4c7c0cb1f2b7c855128de984a9ad1ce0730176ba18d5baf",
+      "caption": "Ảnh nhúng · img-006",
+      "page": 11,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-006-p016",
+      "relativePath": "images/img-006.png",
+      "sha256": "d044271ca1a3e9abb4c7c0cb1f2b7c855128de984a9ad1ce0730176ba18d5baf",
+      "caption": "Ảnh nhúng · img-006",
+      "page": 16,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-006-p017",
+      "relativePath": "images/img-006.png",
+      "sha256": "d044271ca1a3e9abb4c7c0cb1f2b7c855128de984a9ad1ce0730176ba18d5baf",
+      "caption": "Ảnh nhúng · img-006",
+      "page": 17,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-006-p019",
+      "relativePath": "images/img-006.png",
+      "sha256": "d044271ca1a3e9abb4c7c0cb1f2b7c855128de984a9ad1ce0730176ba18d5baf",
+      "caption": "Ảnh nhúng · img-006",
+      "page": 19,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-006-p020",
+      "relativePath": "images/img-006.png",
+      "sha256": "d044271ca1a3e9abb4c7c0cb1f2b7c855128de984a9ad1ce0730176ba18d5baf",
+      "caption": "Ảnh nhúng · img-006",
+      "page": 20,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-006-p022",
+      "relativePath": "images/img-006.png",
+      "sha256": "d044271ca1a3e9abb4c7c0cb1f2b7c855128de984a9ad1ce0730176ba18d5baf",
+      "caption": "Ảnh nhúng · img-006",
+      "page": 22,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-007-p002",
+      "relativePath": "images/img-007.png",
+      "sha256": "b66391c269d98f18430ed4021a682d879e701ca363b077c6e2ddfef490fd1e33",
+      "caption": "Ảnh nhúng · img-007",
+      "page": 2,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-008-p003",
+      "relativePath": "images/img-008.png",
+      "sha256": "6b20b67b581859cbb133891005c763cd76290f9173af8bf5d7fe0365873d0304",
+      "caption": "Ảnh nhúng · img-008",
+      "page": 3,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-009-p003",
+      "relativePath": "images/img-009.png",
+      "sha256": "2f17991e21c8aac2d15a156a1decf26714818137f2c14a9b2ae9b65f7fc90eb2",
+      "caption": "Ảnh nhúng · img-009",
+      "page": 3,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-010-p004",
+      "relativePath": "images/img-010.png",
+      "sha256": "97532144e7a973517d5b8a76605c0974fed83a78a504e04df63920301f09388f",
+      "caption": "Ảnh nhúng · img-010",
+      "page": 4,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-010-p005",
+      "relativePath": "images/img-010.png",
+      "sha256": "97532144e7a973517d5b8a76605c0974fed83a78a504e04df63920301f09388f",
+      "caption": "Ảnh nhúng · img-010",
+      "page": 5,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-011-p004",
+      "relativePath": "images/img-011.png",
+      "sha256": "f7f374ae76f00670e3db08e70a94fd5dc3cd1a6c96176b469038b6f8ba5da9c6",
+      "caption": "Ảnh nhúng · img-011",
+      "page": 4,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-012-p004",
+      "relativePath": "images/img-012.png",
+      "sha256": "f1cb0ef4cc029779395d2c9f5a821b55eaa5bf0870e2582b20c6e7b669c3b2e4",
+      "caption": "Ảnh nhúng · img-012",
+      "page": 4,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-013-p004",
+      "relativePath": "images/img-013.png",
+      "sha256": "6e59d2025d6b10c60949f0e43c765889d23de7f5f312ea41367f063b09c9c4e1",
+      "caption": "Ảnh nhúng · img-013",
+      "page": 4,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-013-p005",
+      "relativePath": "images/img-013.png",
+      "sha256": "6e59d2025d6b10c60949f0e43c765889d23de7f5f312ea41367f063b09c9c4e1",
+      "caption": "Ảnh nhúng · img-013",
+      "page": 5,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-013-p019",
+      "relativePath": "images/img-013.png",
+      "sha256": "6e59d2025d6b10c60949f0e43c765889d23de7f5f312ea41367f063b09c9c4e1",
+      "caption": "Ảnh nhúng · img-013",
+      "page": 19,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-014-p004",
+      "relativePath": "images/img-014.png",
+      "sha256": "a78b58c2c1553a251361d8d64a332a717c1121fe7b27363e475bcba5c963021b",
+      "caption": "Ảnh nhúng · img-014",
+      "page": 4,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-015-p005",
+      "relativePath": "images/img-015.png",
+      "sha256": "4a3f138bb1c2a473b3df2d96886f8f60a30ed79948f3c39ed726f296efa43f23",
+      "caption": "Ảnh nhúng · img-015",
+      "page": 5,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-015-p006",
+      "relativePath": "images/img-015.png",
+      "sha256": "4a3f138bb1c2a473b3df2d96886f8f60a30ed79948f3c39ed726f296efa43f23",
+      "caption": "Ảnh nhúng · img-015",
+      "page": 6,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-015-p008",
+      "relativePath": "images/img-015.png",
+      "sha256": "4a3f138bb1c2a473b3df2d96886f8f60a30ed79948f3c39ed726f296efa43f23",
+      "caption": "Ảnh nhúng · img-015",
+      "page": 8,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-015-p009",
+      "relativePath": "images/img-015.png",
+      "sha256": "4a3f138bb1c2a473b3df2d96886f8f60a30ed79948f3c39ed726f296efa43f23",
+      "caption": "Ảnh nhúng · img-015",
+      "page": 9,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-015-p010",
+      "relativePath": "images/img-015.png",
+      "sha256": "4a3f138bb1c2a473b3df2d96886f8f60a30ed79948f3c39ed726f296efa43f23",
+      "caption": "Ảnh nhúng · img-015",
+      "page": 10,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-015-p011",
+      "relativePath": "images/img-015.png",
+      "sha256": "4a3f138bb1c2a473b3df2d96886f8f60a30ed79948f3c39ed726f296efa43f23",
+      "caption": "Ảnh nhúng · img-015",
+      "page": 11,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-015-p016",
+      "relativePath": "images/img-015.png",
+      "sha256": "4a3f138bb1c2a473b3df2d96886f8f60a30ed79948f3c39ed726f296efa43f23",
+      "caption": "Ảnh nhúng · img-015",
+      "page": 16,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-015-p017",
+      "relativePath": "images/img-015.png",
+      "sha256": "4a3f138bb1c2a473b3df2d96886f8f60a30ed79948f3c39ed726f296efa43f23",
+      "caption": "Ảnh nhúng · img-015",
+      "page": 17,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-015-p019",
+      "relativePath": "images/img-015.png",
+      "sha256": "4a3f138bb1c2a473b3df2d96886f8f60a30ed79948f3c39ed726f296efa43f23",
+      "caption": "Ảnh nhúng · img-015",
+      "page": 19,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-015-p020",
+      "relativePath": "images/img-015.png",
+      "sha256": "4a3f138bb1c2a473b3df2d96886f8f60a30ed79948f3c39ed726f296efa43f23",
+      "caption": "Ảnh nhúng · img-015",
+      "page": 20,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-015-p021",
+      "relativePath": "images/img-015.png",
+      "sha256": "4a3f138bb1c2a473b3df2d96886f8f60a30ed79948f3c39ed726f296efa43f23",
+      "caption": "Ảnh nhúng · img-015",
+      "page": 21,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-015-p022",
+      "relativePath": "images/img-015.png",
+      "sha256": "4a3f138bb1c2a473b3df2d96886f8f60a30ed79948f3c39ed726f296efa43f23",
+      "caption": "Ảnh nhúng · img-015",
+      "page": 22,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-016-p006",
+      "relativePath": "images/img-016.png",
+      "sha256": "2f6510fb2ee88b155c9b30dbabfc97261b2cc83c2be31e57ff80ff75cde0458c",
+      "caption": "Ảnh nhúng · img-016",
+      "page": 6,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-017-p006",
+      "relativePath": "images/img-017.png",
+      "sha256": "bbde7b9c330a7933166edfdfd7577b962e6d9f0de40c9fd1f055949824fe9bdf",
+      "caption": "Ảnh nhúng · img-017",
+      "page": 6,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-018-p006",
+      "relativePath": "images/img-018.png",
+      "sha256": "6555afd85aa09f16951b3e6e85e4d1e29a827fc8aeddef7b628fbc0de6e8868f",
+      "caption": "Ảnh nhúng · img-018",
+      "page": 6,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-018-p020",
+      "relativePath": "images/img-018.png",
+      "sha256": "6555afd85aa09f16951b3e6e85e4d1e29a827fc8aeddef7b628fbc0de6e8868f",
+      "caption": "Ảnh nhúng · img-018",
+      "page": 20,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-018-p022",
+      "relativePath": "images/img-018.png",
+      "sha256": "6555afd85aa09f16951b3e6e85e4d1e29a827fc8aeddef7b628fbc0de6e8868f",
+      "caption": "Ảnh nhúng · img-018",
+      "page": 22,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-019-p007",
+      "relativePath": "images/img-019.png",
+      "sha256": "24355ef466bcd5819433ac38419b202b672b663130bbe1708315fedcf488aad2",
+      "caption": "Ảnh nhúng · img-019",
+      "page": 7,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-019-p008",
+      "relativePath": "images/img-019.png",
+      "sha256": "24355ef466bcd5819433ac38419b202b672b663130bbe1708315fedcf488aad2",
+      "caption": "Ảnh nhúng · img-019",
+      "page": 8,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-020-p007",
+      "relativePath": "images/img-020.png",
+      "sha256": "f0d7b1873b62ce8ac0591afaa66fe7a6dd6aadc20144ac19dcc93ce87b652de8",
+      "caption": "Ảnh nhúng · img-020",
+      "page": 7,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-021-p007",
+      "relativePath": "images/img-021.png",
+      "sha256": "6965bad6e45ec21f49f9eb6748af275dc158c381d9010982c27e3783dc524816",
+      "caption": "Ảnh nhúng · img-021",
+      "page": 7,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-022-p007",
+      "relativePath": "images/img-022.png",
+      "sha256": "674c6c2041a747f2cdd2c622810cd67dea02619347ce8f6b5adab20166885f0e",
+      "caption": "Ảnh nhúng · img-022",
+      "page": 7,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-022-p008",
+      "relativePath": "images/img-022.png",
+      "sha256": "674c6c2041a747f2cdd2c622810cd67dea02619347ce8f6b5adab20166885f0e",
+      "caption": "Ảnh nhúng · img-022",
+      "page": 8,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-023-p008",
+      "relativePath": "images/img-023.png",
+      "sha256": "3b77bdb8f49f21afb576efef197853397d30d2bd6e837040e0ec910450765cc0",
+      "caption": "Ảnh nhúng · img-023",
+      "page": 8,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-024-p009",
+      "relativePath": "images/img-024.png",
+      "sha256": "44d4656fa225bc3fe6c21ec0a7e10f9fb6c664051343ddb58f183a2e2dd62937",
+      "caption": "Ảnh nhúng · img-024",
+      "page": 9,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-025-p009",
+      "relativePath": "images/img-025.png",
+      "sha256": "2fab2ea0396152e38f52b413f5d777ec0ab092d875db0fe6e6d82e174627c68d",
+      "caption": "Ảnh nhúng · img-025",
+      "page": 9,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-026-p009",
+      "relativePath": "images/img-026.png",
+      "sha256": "82dba50cda096b22a9432c74ab0ab20434e5cd94ec6b20ea858874371796f177",
+      "caption": "Ảnh nhúng · img-026",
+      "page": 9,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-027-p010",
+      "relativePath": "images/img-027.png",
+      "sha256": "e3a320a66fb1babe5f1334ea0690abb4162db2afbbfcc5e2063e5d15dc2c017f",
+      "caption": "Ảnh nhúng · img-027",
+      "page": 10,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-028-p010",
+      "relativePath": "images/img-028.png",
+      "sha256": "0f5de6859f667d03a58606a6a863bffd20836b4bd73cc5d9804f1e84fb9bdd8e",
+      "caption": "Ảnh nhúng · img-028",
+      "page": 10,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-029-p010",
+      "relativePath": "images/img-029.png",
+      "sha256": "3e05ab249d94647bcc14770623a0624f16f03bf04e86f2c0dba4e45a09483096",
+      "caption": "Ảnh nhúng · img-029",
+      "page": 10,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-029-p020",
+      "relativePath": "images/img-029.png",
+      "sha256": "3e05ab249d94647bcc14770623a0624f16f03bf04e86f2c0dba4e45a09483096",
+      "caption": "Ảnh nhúng · img-029",
+      "page": 20,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-030-p011",
+      "relativePath": "images/img-030.png",
+      "sha256": "684d8dd467165e4e42e66a0a96c94abd7e32b67e543b54b291337c64474589f3",
+      "caption": "Ảnh nhúng · img-030",
+      "page": 11,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-030-p012",
+      "relativePath": "images/img-030.png",
+      "sha256": "684d8dd467165e4e42e66a0a96c94abd7e32b67e543b54b291337c64474589f3",
+      "caption": "Ảnh nhúng · img-030",
+      "page": 12,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-031-p011",
+      "relativePath": "images/img-031.png",
+      "sha256": "54e37e479a8e9478f9413964aba8ab10a725c509dc70c0effdcb8d74f313f19e",
+      "caption": "Ảnh nhúng · img-031",
+      "page": 11,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-032-p011",
+      "relativePath": "images/img-032.png",
+      "sha256": "107b3cc21913df224e4c6dd1dc7c52ed408fe1ccedcf42a34e7d62ea689ac9f2",
+      "caption": "Ảnh nhúng · img-032",
+      "page": 11,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-033-p012",
+      "relativePath": "images/img-033.png",
+      "sha256": "1a1ee448f2cdcb21f3e35a9916007a4f48765a9e42c063353639571f597c4db8",
+      "caption": "Ảnh nhúng · img-033",
+      "page": 12,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-034-p016",
+      "relativePath": "images/img-034.png",
+      "sha256": "b437d031887faad698dcefdfc3e797f6051b2a125d9840657b555737a8c02fa0",
+      "caption": "Ảnh nhúng · img-034",
+      "page": 16,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-035-p016",
+      "relativePath": "images/img-035.png",
+      "sha256": "d442170c98317b17d97c6bc9fdf9114183ecd82ffd2741b138a392e83ab4c047",
+      "caption": "Ảnh nhúng · img-035",
+      "page": 16,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-036-p016",
+      "relativePath": "images/img-036.png",
+      "sha256": "0c28296d9afd948d857f2082625a0f9922286374b7678d61132da9f94a72a1fe",
+      "caption": "Ảnh nhúng · img-036",
+      "page": 16,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-036-p021",
+      "relativePath": "images/img-036.png",
+      "sha256": "0c28296d9afd948d857f2082625a0f9922286374b7678d61132da9f94a72a1fe",
+      "caption": "Ảnh nhúng · img-036",
+      "page": 21,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-036-p022",
+      "relativePath": "images/img-036.png",
+      "sha256": "0c28296d9afd948d857f2082625a0f9922286374b7678d61132da9f94a72a1fe",
+      "caption": "Ảnh nhúng · img-036",
+      "page": 22,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-037-p017",
+      "relativePath": "images/img-037.png",
+      "sha256": "9c3cc012b643ce5f21bfd2ca0216543a0198c3a61ad0beacf55e8ba4d495ec8a",
+      "caption": "Ảnh nhúng · img-037",
+      "page": 17,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-037-p018",
+      "relativePath": "images/img-037.png",
+      "sha256": "9c3cc012b643ce5f21bfd2ca0216543a0198c3a61ad0beacf55e8ba4d495ec8a",
+      "caption": "Ảnh nhúng · img-037",
+      "page": 18,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-038-p017",
+      "relativePath": "images/img-038.png",
+      "sha256": "0cd571ffc355edd3cb472b50ffb4bebed5cd0d57e09a54bd37a6d9b96cf3bc55",
+      "caption": "Ảnh nhúng · img-038",
+      "page": 17,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-039-p017",
+      "relativePath": "images/img-039.png",
+      "sha256": "521c4502842f539f97443013d2d4fd4a9117a020fb3a8167b2814e0547a60ca5",
+      "caption": "Ảnh nhúng · img-039",
+      "page": 17,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-040-p018",
+      "relativePath": "images/img-040.png",
+      "sha256": "8274fa60f25e63723f689740e7feb546041d0c9d01b2092d256f39e562422537",
+      "caption": "Ảnh nhúng · img-040",
+      "page": 18,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-041-p019",
+      "relativePath": "images/img-041.png",
+      "sha256": "8b8ca65b1da9d775973145448c76de0a7207045884939d41dc961bcbe9d61e87",
+      "caption": "Ảnh nhúng · img-041",
+      "page": 19,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-042-p019",
+      "relativePath": "images/img-042.png",
+      "sha256": "6276bb3af41b20d8ba776e8e3e35971d6e131b35d15458e08ed53a25031e5232",
+      "caption": "Ảnh nhúng · img-042",
+      "page": 19,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-042-p024",
+      "relativePath": "images/img-042.png",
+      "sha256": "6276bb3af41b20d8ba776e8e3e35971d6e131b35d15458e08ed53a25031e5232",
+      "caption": "Ảnh nhúng · img-042",
+      "page": 24,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-043-p019",
+      "relativePath": "images/img-043.png",
+      "sha256": "e7d7267f26725968ff8ec9dee687f3b892fd5617a79e83817e15cb66fe2a0554",
+      "caption": "Ảnh nhúng · img-043",
+      "page": 19,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-044-p020",
+      "relativePath": "images/img-044.png",
+      "sha256": "2646c0e242b39c6b6f3e83dde4708f1b71482fde31c616b30f7c0ec8777ba499",
+      "caption": "Ảnh nhúng · img-044",
+      "page": 20,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-044-p021",
+      "relativePath": "images/img-044.png",
+      "sha256": "2646c0e242b39c6b6f3e83dde4708f1b71482fde31c616b30f7c0ec8777ba499",
+      "caption": "Ảnh nhúng · img-044",
+      "page": 21,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-045-p022",
+      "relativePath": "images/img-045.png",
+      "sha256": "94f4718eff0c8148c875e6dd8ebb217e9b1e2a6a854b396e67f44e468a18e456",
+      "caption": "Ảnh nhúng · img-045",
+      "page": 22,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-045-p023",
+      "relativePath": "images/img-045.png",
+      "sha256": "94f4718eff0c8148c875e6dd8ebb217e9b1e2a6a854b396e67f44e468a18e456",
+      "caption": "Ảnh nhúng · img-045",
+      "page": 23,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-046-p023",
+      "relativePath": "images/img-046.png",
+      "sha256": "6b21d765b1061b408bc8ff4689600a20d292d8836c7e4c8660f8ae9300734b67",
+      "caption": "Ảnh nhúng · img-046",
+      "page": 23,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-047-p024",
+      "relativePath": "images/img-047.png",
+      "sha256": "3eb939726ca433f666ca8657b6704e6fddf86cf3b7b9cf90814b788179463cad",
+      "caption": "Ảnh nhúng · img-047",
+      "page": 24,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-047-p025",
+      "relativePath": "images/img-047.png",
+      "sha256": "3eb939726ca433f666ca8657b6704e6fddf86cf3b7b9cf90814b788179463cad",
+      "caption": "Ảnh nhúng · img-047",
+      "page": 25,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-048-p024",
+      "relativePath": "images/img-048.png",
+      "sha256": "1a43e4c45300421e0a494c1a618aeb3d3259dcbf0f52d1bb61f4e8c0290a4c47",
+      "caption": "Ảnh nhúng · img-048",
+      "page": 24,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-049-p024",
+      "relativePath": "images/img-049.png",
+      "sha256": "11dca1d85bcc118f50e6cf79989d5f7e60bf80c322c618dac94217d955b41db2",
+      "caption": "Ảnh nhúng · img-049",
+      "page": 24,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-050-p025",
+      "relativePath": "images/img-050.png",
+      "sha256": "6b4db2ac880d1271ad29895a843e7f2999aa9cf9e3558d0b120fc97fe654a4f3",
+      "caption": "Ảnh nhúng · img-050",
+      "page": 25,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-051-p026",
+      "relativePath": "images/img-051.png",
+      "sha256": "0be96db539f5c5869de2a03bce3e89b4c9169da7007c2eb0cb3287b7ef4bc9bb",
+      "caption": "Ảnh nhúng · img-051",
+      "page": 26,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-052-p026",
+      "relativePath": "images/img-052.png",
+      "sha256": "864483ee8ac3769e8115d3e3af88b89c4fbd35063633f200c52601e0dd178cda",
+      "caption": "Ảnh nhúng · img-052",
+      "page": 26,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-053-p026",
+      "relativePath": "images/img-053.png",
+      "sha256": "d5d33887707e1fba707c28402f8203d754e8bb95a7ef06db277d66e3e6865953",
+      "caption": "Ảnh nhúng · img-053",
+      "page": 26,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-054-p026",
+      "relativePath": "images/img-054.png",
+      "sha256": "4a3d9bbb9a01bc16905e4abca071a7f580d30f52941dd13150ceb566d065a321",
+      "caption": "Ảnh nhúng · img-054",
+      "page": 26,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-055-p029",
+      "relativePath": "images/img-055.png",
+      "sha256": "993cc1a36eb99799525d3b0b0098c9295c5d9f00014334f8e63da4bfc70ea58a",
+      "caption": "Ảnh nhúng · img-055",
+      "page": 29,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-056-p029",
+      "relativePath": "images/img-056.png",
+      "sha256": "00622b0d96097e1f796c76da6b1b4976fa67beedfbdb51bbfa353f8ecd77e40f",
+      "caption": "Ảnh nhúng · img-056",
+      "page": 29,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第1課.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-001",
+      "relativePath": "pages/page-01.png",
+      "sha256": "66b9524897d99a10cedd2a5145787b02d1bb33c32501852ecea057979540d55f",
+      "caption": "Trang gốc 1",
+      "page": 1,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第1課.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-002",
+      "relativePath": "pages/page-02.png",
+      "sha256": "c2e9c1e1d1343388a6ed279adede70fe6dcb4042036f5ea2fbc116b54a6fc5ec",
+      "caption": "Trang gốc 2",
+      "page": 2,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第1課.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-003",
+      "relativePath": "pages/page-03.png",
+      "sha256": "0058ec49f762a3d56884ee1e444916841f4962498f12d6272816ed04e51ba14b",
+      "caption": "Trang gốc 3",
+      "page": 3,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第1課.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-004",
+      "relativePath": "pages/page-04.png",
+      "sha256": "ad28c7fa3bb77b5f3259828c48aac613180a954598f685bfcdb1ffc0caac5c92",
+      "caption": "Trang gốc 4",
+      "page": 4,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第1課.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-005",
+      "relativePath": "pages/page-05.png",
+      "sha256": "8ede97566e02592c86c61415d378d0b4bead5de1c5d450c6c3ea8bce6200a05e",
+      "caption": "Trang gốc 5",
+      "page": 5,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第1課.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-006",
+      "relativePath": "pages/page-06.png",
+      "sha256": "94ecf609b268a0b8c8c2f65808328e818f1a4425991b77b34e47906adc7f7eaf",
+      "caption": "Trang gốc 6",
+      "page": 6,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第1課.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-007",
+      "relativePath": "pages/page-07.png",
+      "sha256": "26c947c0a7a4c37e77266b36afbcc79ef591e1146fc9a7c9cf3e465338a7ec9f",
+      "caption": "Trang gốc 7",
+      "page": 7,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第1課.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-008",
+      "relativePath": "pages/page-08.png",
+      "sha256": "65ef6625a9b40d3fda6066b1fb32952081b1ee0734e82d0287513801fc3cf0df",
+      "caption": "Trang gốc 8",
+      "page": 8,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第1課.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-009",
+      "relativePath": "pages/page-09.png",
+      "sha256": "c76aa787e5729cfa838a0617b1cfff2724ec6cc14337aa4ac689b0317ec7b5b9",
+      "caption": "Trang gốc 9",
+      "page": 9,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第1課.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-010",
+      "relativePath": "pages/page-10.png",
+      "sha256": "e1fd49efc58124b1be2ec7ed0060107f8ca0337de88dff63ddd3835eaad3788e",
+      "caption": "Trang gốc 10",
+      "page": 10,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第1課.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-011",
+      "relativePath": "pages/page-11.png",
+      "sha256": "a8cea1e92ba98e231d206fc6c36ea21512ced5bd85aae2da7e8ea11dc1f0c630",
+      "caption": "Trang gốc 11",
+      "page": 11,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第1課.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-012",
+      "relativePath": "pages/page-12.png",
+      "sha256": "a70ad541dbca1ff1a30153eb4087ff9f0efcf0630307b5ec54dee48a8b97dad3",
+      "caption": "Trang gốc 12",
+      "page": 12,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第1課.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-013",
+      "relativePath": "pages/page-13.png",
+      "sha256": "bf345648c6b8d0a94bc650391af78d078eceaba041d87b99060a04723e83ae25",
+      "caption": "Trang gốc 13",
+      "page": 13,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第1課.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-014",
+      "relativePath": "pages/page-14.png",
+      "sha256": "7c9796a9789d23ea5c98f09dc503ccfb7605de7a06694d226dfd0d1a0fb4e06b",
+      "caption": "Trang gốc 14",
+      "page": 14,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第1課.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-015",
+      "relativePath": "pages/page-15.png",
+      "sha256": "d9dfe85c548c73f96ba9dfa4bd95f7a19e59d81e7c0f2c2e9e615025db7c6ae5",
+      "caption": "Trang gốc 15",
+      "page": 15,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第1課.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-016",
+      "relativePath": "pages/page-16.png",
+      "sha256": "c28b81e5a9c2d544c772cdc8feebaa987e02e7ce4dbeda73336a26f256fb4265",
+      "caption": "Trang gốc 16",
+      "page": 16,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第1課.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-017",
+      "relativePath": "pages/page-17.png",
+      "sha256": "ffcffae30087c8313984437b5d58e85ea80bf2598cffd1d8066d6aee5cdbf2e1",
+      "caption": "Trang gốc 17",
+      "page": 17,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第1課.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-018",
+      "relativePath": "pages/page-18.png",
+      "sha256": "0d042bfc9582617c4288bc32fe6d6681f990dbb2b168da410b2652465a07ca51",
+      "caption": "Trang gốc 18",
+      "page": 18,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第1課.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-019",
+      "relativePath": "pages/page-19.png",
+      "sha256": "6606ea994a98426d4bd6740e2291fc7f5274113dca49a096cfca8d463ad7657c",
+      "caption": "Trang gốc 19",
+      "page": 19,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第1課.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-020",
+      "relativePath": "pages/page-20.png",
+      "sha256": "2310166285c22b6d62b5f260dd7906ed9f67e02a5baabc9799b5d575933071a0",
+      "caption": "Trang gốc 20",
+      "page": 20,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第1課.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-021",
+      "relativePath": "pages/page-21.png",
+      "sha256": "359a38af035622441aacb4f9d9b7cb0536a6df3980645f2b606949ce0b2bb540",
+      "caption": "Trang gốc 21",
+      "page": 21,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第1課.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-022",
+      "relativePath": "pages/page-22.png",
+      "sha256": "41fde01f6ee2db52bb47525f518e8d0242bc9c904db68bbe5ba2d8164e3c891d",
+      "caption": "Trang gốc 22",
+      "page": 22,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第1課.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-023",
+      "relativePath": "pages/page-23.png",
+      "sha256": "f8ab41fdef20c476a82ec11152da5d2a3b9253a3a889b97e1f078b3b2862e167",
+      "caption": "Trang gốc 23",
+      "page": 23,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第1課.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-024",
+      "relativePath": "pages/page-24.png",
+      "sha256": "61c3c98cc2ed0bd0951431035dff95a209160dcb961881d29756bfc9cd33f382",
+      "caption": "Trang gốc 24",
+      "page": 24,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第1課.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-025",
+      "relativePath": "pages/page-25.png",
+      "sha256": "b9ddb61eda7aab5bf6fc15e744adf2ba5965034a04db6c31d86fa2f78944d016",
+      "caption": "Trang gốc 25",
+      "page": 25,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第1課.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-026",
+      "relativePath": "pages/page-26.png",
+      "sha256": "b82dd4a0dfb836fc8f2d0918f9d0836cafbb9503e2977afd24b9195d3734f5ec",
+      "caption": "Trang gốc 26",
+      "page": 26,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第1課.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-027",
+      "relativePath": "pages/page-27.png",
+      "sha256": "f1d5f93cadeceee93ef990dbada9493f652cffccbc8b4d4111be9a4a79867b5b",
+      "caption": "Trang gốc 27",
+      "page": 27,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第1課.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-028",
+      "relativePath": "pages/page-28.png",
+      "sha256": "0b8cfe9a6ce05b0aaaa83992fd5e295480f681f101a17d80763c8aa03b87a221",
+      "caption": "Trang gốc 28",
+      "page": 28,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第1課.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-029",
+      "relativePath": "pages/page-29.png",
+      "sha256": "b8f637f9681bcd163916381965470c77cf6413282ac481ed374f3b208caad072",
+      "caption": "Trang gốc 29",
+      "page": 29,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第1課.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    }
+  ],
+  "referenceOnly": false,
+  "importNote": "50 mục trích từ chữ gốc của PDF. 15 mục khớp từ và cách đọc chính trong OpenJLPT, có thể thêm vào FSRS. 35 mục cần đối chiếu cách đọc trước khi thêm FSRS. 0 nhãn hoặc thành phần ngoài danh sách từ, giữ trong trang gốc. Không suy đoán cấp JLPT."
+}

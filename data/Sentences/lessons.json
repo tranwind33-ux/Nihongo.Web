@@ -1,0 +1,714 @@
+{
+  "version": 1,
+  "lessons": [
+    {
+      "id": "sentence-01",
+      "level": "N5",
+      "title": "Giới thiệu một người",
+      "japanese": "田中さんは大学生です。",
+      "translation": "Tanaka là sinh viên.",
+      "context": "Giới thiệu Tanaka.",
+      "predicate": {
+        "start": 5,
+        "length": 5,
+        "dictionaryForm": "大学生 + だ",
+        "explanation": "Vị ngữ danh từ với です lịch sự; không phải động từ hành động."
+      },
+      "core": "Nói về Tanaka, nội dung được khẳng định là 大学生です. Không cần thêm が vào câu gốc.",
+      "parts": [
+        {
+          "start": 0,
+          "length": 4,
+          "role": "Đối tượng được nói đến",
+          "gloss": "Tanaka",
+          "explanation": "Tên người kèm cách gọi lịch sự さん; đây là đối tượng được đưa ra làm chủ đề."
+        },
+        {
+          "start": 4,
+          "length": 1,
+          "role": "Trợ từ chủ đề",
+          "gloss": "về / còn",
+          "explanation": "Đặt phần đứng trước làm chủ đề của lời giới thiệu."
+        },
+        {
+          "start": 5,
+          "length": 5,
+          "role": "Vị ngữ danh từ",
+          "gloss": "là sinh viên",
+          "explanation": "大学生 nghĩa là sinh viên đại học; です làm câu lịch sự."
+        }
+      ],
+      "particles": [
+        {
+          "start": 4,
+          "length": 1,
+          "surface": "は",
+          "role": "Chủ đề",
+          "explanation": "Đặt Tanaka làm chủ đề: đang nói về Tanaka. は không phải dấu hiệu chủ ngữ giống が trong mọi trường hợp."
+        }
+      ],
+      "clauses": [
+        {
+          "start": 0,
+          "length": 10,
+          "label": "Mệnh đề chính",
+          "explanation": "Nói về Tanaka, nội dung được khẳng định là 大学生です. Không cần thêm が vào câu gốc."
+        }
+      ],
+      "checkpoints": [
+        "Bản dịch có thể hiện quan hệ “là sinh viên”, thay vì coi 大学生 là một hành động không?"
+      ]
+    },
+    {
+      "id": "sentence-02",
+      "level": "N5",
+      "title": "Nhận xét căn phòng",
+      "japanese": "この部屋は広くないです。",
+      "translation": "Căn phòng này không rộng.",
+      "context": "Nhận xét về căn phòng đang xem.",
+      "predicate": {
+        "start": 5,
+        "length": 6,
+        "dictionaryForm": "広い",
+        "explanation": "Tính từ đuôi い: 広い → 広くない; thêm です để nói lịch sự. Đây là phủ định không quá khứ."
+      },
+      "core": "この部屋 là đối tượng được nhận xét; 広くないです là trạng thái phủ định.",
+      "parts": [
+        {
+          "start": 0,
+          "length": 4,
+          "role": "Đối tượng được nói đến",
+          "gloss": "căn phòng này",
+          "explanation": "この đứng trước danh từ 部屋 để chỉ căn phòng này."
+        },
+        {
+          "start": 4,
+          "length": 1,
+          "role": "Trợ từ chủ đề",
+          "gloss": "về / còn",
+          "explanation": "Nêu căn phòng này làm chủ đề của lời nhận xét."
+        },
+        {
+          "start": 5,
+          "length": 6,
+          "role": "Vị ngữ tính từ",
+          "gloss": "không rộng",
+          "explanation": "Không được bỏ ない khi dịch: đó là phần mang nghĩa phủ định."
+        }
+      ],
+      "particles": [
+        {
+          "start": 4,
+          "length": 1,
+          "surface": "は",
+          "role": "Chủ đề",
+          "explanation": "Nêu căn phòng này làm chủ đề của lời nhận xét."
+        }
+      ],
+      "clauses": [
+        {
+          "start": 0,
+          "length": 11,
+          "label": "Mệnh đề chính",
+          "explanation": "この部屋 là đối tượng được nhận xét; 広くないです là trạng thái phủ định."
+        }
+      ],
+      "checkpoints": [
+        "Bản dịch có giữ nghĩa phủ định “không rộng” không?"
+      ]
+    },
+    {
+      "id": "sentence-03",
+      "level": "N5",
+      "title": "Bữa sáng của bố",
+      "japanese": "父は朝ご飯を作りました。",
+      "translation": "Bố tôi đã làm bữa sáng.",
+      "context": "Người nói kể về bố mình.",
+      "predicate": {
+        "start": 6,
+        "length": 5,
+        "dictionaryForm": "作る",
+        "explanation": "作る → 作り + ました: quá khứ khẳng định, lịch sự."
+      },
+      "core": "Hành động chính là 作りました; người làm là 父, thứ được làm là 朝ご飯.",
+      "parts": [
+        {
+          "start": 0,
+          "length": 2,
+          "role": "Chủ đề",
+          "gloss": "bố tôi",
+          "explanation": "父 được nêu làm chủ đề và cũng là người làm bữa sáng trong câu này."
+        },
+        {
+          "start": 2,
+          "length": 4,
+          "role": "Đối tượng hành động",
+          "gloss": "bữa sáng",
+          "explanation": "を cho biết 朝ご飯 là thứ được làm, không phải người thực hiện."
+        },
+        {
+          "start": 6,
+          "length": 5,
+          "role": "Vị ngữ",
+          "gloss": "đã làm",
+          "explanation": "Dạng ました cho biết hành động được kể ở quá khứ."
+        }
+      ],
+      "particles": [
+        {
+          "start": 1,
+          "length": 1,
+          "surface": "は",
+          "role": "Chủ đề",
+          "explanation": "Nêu bố làm chủ đề; trong câu này bố cũng là người thực hiện hành động."
+        },
+        {
+          "start": 5,
+          "length": 1,
+          "surface": "を",
+          "role": "Đối tượng",
+          "explanation": "Đánh dấu 朝ご飯 là đối tượng của hành động 作りました."
+        }
+      ],
+      "clauses": [
+        {
+          "start": 0,
+          "length": 11,
+          "label": "Mệnh đề chính",
+          "explanation": "Hành động chính là 作りました; người làm là 父, thứ được làm là 朝ご飯."
+        }
+      ],
+      "checkpoints": [
+        "Bản dịch có đúng “bố làm bữa sáng” và giữ thời quá khứ không?"
+      ]
+    },
+    {
+      "id": "sentence-04",
+      "level": "N5",
+      "title": "Lịch chạy bộ",
+      "japanese": "日曜日に公園で走ります。",
+      "translation": "Ken chạy ở công viên vào Chủ nhật.",
+      "context": "Câu tiếp theo trong đoạn đang nói về lịch tập thể dục hằng tuần của Ken.",
+      "predicate": {
+        "start": 7,
+        "length": 4,
+        "dictionaryForm": "走る",
+        "explanation": "Dạng lịch sự không quá khứ. Ngữ cảnh lịch sinh hoạt cho cách hiểu thói quen."
+      },
+      "core": "走ります là hành động chính. Chủ thể bị lược; Ken được lấy từ ngữ cảnh đã cung cấp, không xuất hiện trong câu Nhật.",
+      "parts": [
+        {
+          "start": 0,
+          "length": 4,
+          "role": "Thời điểm",
+          "gloss": "vào Chủ nhật",
+          "explanation": "に đi sau ngày trong tuần để xác định khi nào hành động diễn ra."
+        },
+        {
+          "start": 4,
+          "length": 3,
+          "role": "Nơi diễn ra hành động",
+          "gloss": "ở công viên",
+          "explanation": "で chỉ địa điểm diễn ra hành động chạy."
+        },
+        {
+          "start": 7,
+          "length": 4,
+          "role": "Vị ngữ",
+          "gloss": "chạy",
+          "explanation": "Ai chạy đã được biết từ ngữ cảnh; câu này không ghi một đại từ như 私."
+        }
+      ],
+      "particles": [
+        {
+          "start": 3,
+          "length": 1,
+          "surface": "に",
+          "role": "Thời gian",
+          "explanation": "Đi sau 日曜日 để chỉ thời điểm: vào Chủ nhật."
+        },
+        {
+          "start": 6,
+          "length": 1,
+          "surface": "で",
+          "role": "Nơi chốn",
+          "explanation": "Đi sau 公園 để chỉ nơi diễn ra hành động chạy; không phải đích đến."
+        }
+      ],
+      "clauses": [
+        {
+          "start": 0,
+          "length": 11,
+          "label": "Mệnh đề chính",
+          "explanation": "走ります là hành động chính. Chủ thể bị lược; Ken được lấy từ ngữ cảnh đã cung cấp, không xuất hiện trong câu Nhật."
+        }
+      ],
+      "checkpoints": [
+        "Bản dịch có phân biệt に chỉ thời điểm và で chỉ nơi chạy không?",
+        "Chủ thể Ken được lấy từ ngữ cảnh, không phải vì mọi câu lược chủ thể đều nói về “tôi”."
+      ]
+    },
+    {
+      "id": "sentence-05",
+      "level": "N5",
+      "title": "Xem phim cùng em",
+      "japanese": "妹と映画を見ます。",
+      "translation": "Tôi sẽ xem phim cùng em gái.",
+      "context": "Người nói đang kể kế hoạch của mình cho tối nay.",
+      "predicate": {
+        "start": 5,
+        "length": 3,
+        "dictionaryForm": "見る",
+        "explanation": "Dạng lịch sự không quá khứ; ngữ cảnh kế hoạch cho cách hiểu tương lai."
+      },
+      "core": "見ます là hành động chính; 映画 là đối tượng, 妹 là người cùng xem. Chủ thể lược được hiểu là người nói nhờ ngữ cảnh.",
+      "parts": [
+        {
+          "start": 0,
+          "length": 2,
+          "role": "Người cùng tham gia",
+          "gloss": "cùng em gái",
+          "explanation": "と đánh dấu người tham gia cùng, không đánh dấu thứ được xem."
+        },
+        {
+          "start": 2,
+          "length": 3,
+          "role": "Đối tượng hành động",
+          "gloss": "phim",
+          "explanation": "映画 là đối tượng của hành động 見る, được đánh dấu bằng を."
+        },
+        {
+          "start": 5,
+          "length": 3,
+          "role": "Vị ngữ",
+          "gloss": "xem / sẽ xem",
+          "explanation": "Dạng không quá khứ có thể diễn tả thói quen hoặc kế hoạch; ở đây ngữ cảnh là kế hoạch tối nay."
+        }
+      ],
+      "particles": [
+        {
+          "start": 1,
+          "length": 1,
+          "surface": "と",
+          "role": "Người cùng tham gia",
+          "explanation": "Chỉ người cùng tham gia hành động: cùng em gái. Không phải と trích dẫn."
+        },
+        {
+          "start": 4,
+          "length": 1,
+          "surface": "を",
+          "role": "Đối tượng",
+          "explanation": "Đánh dấu 映画 là đối tượng được xem."
+        }
+      ],
+      "clauses": [
+        {
+          "start": 0,
+          "length": 8,
+          "label": "Mệnh đề chính",
+          "explanation": "見ます là hành động chính; 映画 là đối tượng, 妹 là người cùng xem. Chủ thể lược được hiểu là người nói nhờ ngữ cảnh."
+        }
+      ],
+      "checkpoints": [
+        "Bản dịch có hiểu 妹 là người xem cùng, thay vì thứ được xem không?",
+        "“Tôi” và cách hiểu tương lai dựa vào ngữ cảnh kế hoạch được cung cấp."
+      ]
+    },
+    {
+      "id": "sentence-06",
+      "level": "N5",
+      "title": "Chiếc ô của thầy cô",
+      "japanese": "これは先生の傘ですか。",
+      "translation": "Đây có phải là ô của thầy/cô giáo không?",
+      "context": "Người nói đang hỏi về một chiếc ô.",
+      "predicate": {
+        "start": 3,
+        "length": 6,
+        "dictionaryForm": "傘 + だ",
+        "explanation": "先生の bổ nghĩa cho danh từ 傘; cả cụm 先生の傘です là vị ngữ danh từ. か nằm ngoài phần vị ngữ được đánh dấu."
+      },
+      "core": "Đang hỏi liệu これ có phải là 先生の傘 hay không; 先生 không phải người thực hiện một hành động.",
+      "parts": [
+        {
+          "start": 0,
+          "length": 3,
+          "role": "Chủ đề",
+          "gloss": "vật này / đây",
+          "explanation": "これ chỉ vật đang được nói đến; は đưa vật ấy làm chủ đề."
+        },
+        {
+          "start": 3,
+          "length": 3,
+          "role": "Bổ nghĩa danh từ",
+          "gloss": "của thầy/cô",
+          "explanation": "Cụm này bổ nghĩa cho 傘 và nằm trong toàn bộ vị ngữ danh từ 先生の傘です."
+        },
+        {
+          "start": 6,
+          "length": 3,
+          "role": "Đầu vị ngữ danh từ",
+          "gloss": "là ô",
+          "explanation": "傘 là danh từ trung tâm; です biểu thị lời nói lịch sự."
+        },
+        {
+          "start": 9,
+          "length": 1,
+          "role": "Đánh dấu câu hỏi",
+          "gloss": "có phải ... không?",
+          "explanation": "Câu đang hỏi xác nhận chứ chưa khẳng định chủ sở hữu của ô."
+        }
+      ],
+      "particles": [
+        {
+          "start": 2,
+          "length": 1,
+          "surface": "は",
+          "role": "Chủ đề",
+          "explanation": "Đặt これ làm chủ đề: vật đang được chỉ vào."
+        },
+        {
+          "start": 5,
+          "length": 1,
+          "surface": "の",
+          "role": "Sở hữu",
+          "explanation": "Nối 先生 với 傘 để thể hiện quan hệ sở hữu: ô của thầy/cô."
+        },
+        {
+          "start": 9,
+          "length": 1,
+          "surface": "か",
+          "role": "Câu hỏi",
+          "explanation": "Biến phát ngôn thành câu hỏi lịch sự."
+        }
+      ],
+      "clauses": [
+        {
+          "start": 0,
+          "length": 10,
+          "label": "Mệnh đề chính",
+          "explanation": "Đang hỏi liệu これ có phải là 先生の傘 hay không; 先生 không phải người thực hiện một hành động."
+        }
+      ],
+      "checkpoints": [
+        "Bản dịch có giữ cả quan hệ sở hữu “của thầy/cô” và hình thức câu hỏi không?"
+      ]
+    },
+    {
+      "id": "sentence-07",
+      "level": "N5",
+      "title": "Mèo ở đâu?",
+      "japanese": "机の下に猫がいます。",
+      "translation": "Có mèo ở dưới bàn.",
+      "context": "Mô tả vị trí của mèo.",
+      "predicate": {
+        "start": 6,
+        "length": 3,
+        "dictionaryForm": "いる",
+        "explanation": "Vị ngữ tồn tại dành cho người hoặc động vật trong cách dùng cơ bản này."
+      },
+      "core": "猫がいます là phần chủ thể–vị ngữ rõ trên bề mặt câu; 机の下に bổ sung nơi tồn tại.",
+      "parts": [
+        {
+          "start": 0,
+          "length": 4,
+          "role": "Nơi tồn tại",
+          "gloss": "ở dưới bàn",
+          "explanation": "机の下 tạo cụm chỉ vị trí; に đánh dấu nơi mèo tồn tại."
+        },
+        {
+          "start": 4,
+          "length": 2,
+          "role": "Chủ thể",
+          "gloss": "mèo",
+          "explanation": "が gắn 猫 với vị ngữ tồn tại います. Câu Nhật không cho biết rõ số lượng mèo."
+        },
+        {
+          "start": 6,
+          "length": 3,
+          "role": "Vị ngữ tồn tại",
+          "gloss": "có",
+          "explanation": "Diễn tả sự có mặt của mèo, không diễn tả hành động như chạy hay học."
+        }
+      ],
+      "particles": [
+        {
+          "start": 1,
+          "length": 1,
+          "surface": "の",
+          "role": "Quan hệ danh từ",
+          "explanation": "Tạo cụm 机の下: phía dưới của bàn / dưới bàn. Không phải quan hệ người sở hữu đồ vật."
+        },
+        {
+          "start": 3,
+          "length": 1,
+          "surface": "に",
+          "role": "Nơi tồn tại",
+          "explanation": "Chỉ nơi tồn tại của mèo; khác với で chỉ nơi diễn ra hành động trong câu chạy ở công viên."
+        },
+        {
+          "start": 5,
+          "length": 1,
+          "surface": "が",
+          "role": "Chủ thể",
+          "explanation": "Đánh dấu 猫 là chủ thể của vị ngữ tồn tại います."
+        }
+      ],
+      "clauses": [
+        {
+          "start": 0,
+          "length": 9,
+          "label": "Mệnh đề chính",
+          "explanation": "猫がいます là phần chủ thể–vị ngữ rõ trên bề mặt câu; 机の下に bổ sung nơi tồn tại."
+        }
+      ],
+      "checkpoints": [
+        "Bản dịch có hiểu đây là câu tồn tại và phân biệt に ở đây với で chỉ nơi diễn ra hành động không?"
+      ]
+    },
+    {
+      "id": "sentence-08",
+      "level": "N5",
+      "title": "Bữa ăn hôm qua",
+      "japanese": "昨日は山田さんが肉を食べませんでした。",
+      "translation": "Hôm qua, Yamada đã không ăn thịt.",
+      "context": "Kể lại bữa ăn hôm qua của Yamada.",
+      "predicate": {
+        "start": 10,
+        "length": 8,
+        "dictionaryForm": "食べる",
+        "explanation": "Phủ định quá khứ lịch sự: 食べます → 食べません → 食べませんでした."
+      },
+      "core": "山田さんが gắn với 食べませんでした; 昨日は là khung thời gian, không phải chủ thể.",
+      "parts": [
+        {
+          "start": 0,
+          "length": 3,
+          "role": "Chủ đề thời gian",
+          "gloss": "còn hôm qua / hôm qua",
+          "explanation": "Đưa hôm qua thành khung thời gian; có thể có sắc thái đối chiếu với ngày khác."
+        },
+        {
+          "start": 3,
+          "length": 5,
+          "role": "Chủ thể",
+          "gloss": "Yamada",
+          "explanation": "Người được nói là đã không thực hiện hành động ăn."
+        },
+        {
+          "start": 8,
+          "length": 2,
+          "role": "Đối tượng hành động",
+          "gloss": "thịt",
+          "explanation": "肉 vẫn là đối tượng của 食べる dù câu đang phủ định hành động ấy."
+        },
+        {
+          "start": 10,
+          "length": 8,
+          "role": "Vị ngữ",
+          "gloss": "đã không ăn",
+          "explanation": "Cần giữ đồng thời nghĩa phủ định và thời quá khứ khi dịch."
+        }
+      ],
+      "particles": [
+        {
+          "start": 2,
+          "length": 1,
+          "surface": "は",
+          "role": "Chủ đề thời gian",
+          "explanation": "Lấy 昨日 làm chủ đề thời gian; có thể đối chiếu với ngày khác. Không đánh dấu người ăn."
+        },
+        {
+          "start": 7,
+          "length": 1,
+          "surface": "が",
+          "role": "Chủ thể",
+          "explanation": "Đánh dấu 山田さん là chủ thể của việc ăn hoặc không ăn."
+        },
+        {
+          "start": 9,
+          "length": 1,
+          "surface": "を",
+          "role": "Đối tượng",
+          "explanation": "Đánh dấu 肉 là đối tượng của 食べる, dù hành động đang ở dạng phủ định."
+        }
+      ],
+      "clauses": [
+        {
+          "start": 0,
+          "length": 18,
+          "label": "Mệnh đề chính",
+          "explanation": "山田さんが gắn với 食べませんでした; 昨日は là khung thời gian, không phải chủ thể."
+        }
+      ],
+      "checkpoints": [
+        "Bản dịch có giữ đồng thời hai thông tin: phủ định và quá khứ không?",
+        "は gắn với thời gian 昨日; が mới đánh dấu người thực hiện trong câu này."
+      ]
+    },
+    {
+      "id": "sentence-09",
+      "level": "N4",
+      "title": "Cuốn sách vừa mua",
+      "japanese": "昨日買った本はとても面白いです。",
+      "translation": "Cuốn sách tôi mua hôm qua rất thú vị.",
+      "context": "Người nói nhận xét về cuốn sách chính mình mua hôm qua.",
+      "predicate": {
+        "start": 10,
+        "length": 5,
+        "dictionaryForm": "面白い",
+        "explanation": "Vị ngữ chính là tính từ không quá khứ. 買った là vị ngữ quá khứ của mệnh đề bổ nghĩa, không phải vị ngữ chính."
+      },
+      "core": "Mệnh đề chính nhận xét cuốn sách: 本は面白いです. 昨日買った xác định cuốn sách nào; người mua bị lược và được hiểu từ ngữ cảnh.",
+      "parts": [
+        {
+          "start": 0,
+          "length": 5,
+          "role": "Mệnh đề bổ nghĩa danh từ",
+          "gloss": "đã mua hôm qua",
+          "explanation": "買う → 買った là quá khứ dạng ngắn. Cả mệnh đề đứng trước để bổ nghĩa cho 本; người mua lấy từ ngữ cảnh."
+        },
+        {
+          "start": 5,
+          "length": 2,
+          "role": "Danh từ trung tâm và chủ đề",
+          "gloss": "cuốn sách",
+          "explanation": "本 là danh từ được 昨日買った bổ nghĩa. Chủ đề đầy đủ là cuốn sách đã mua hôm qua."
+        },
+        {
+          "start": 7,
+          "length": 3,
+          "role": "Mức độ",
+          "gloss": "rất",
+          "explanation": "Đây là một trạng từ hoàn chỉnh; ký tự と bên trong không phải trợ từ đi cùng hay trích dẫn."
+        },
+        {
+          "start": 10,
+          "length": 5,
+          "role": "Vị ngữ chính",
+          "gloss": "thú vị",
+          "explanation": "Đây mới là nhận xét chính về cuốn sách; không mang thời quá khứ của 買った."
+        }
+      ],
+      "particles": [
+        {
+          "start": 6,
+          "length": 1,
+          "surface": "は",
+          "role": "Chủ đề",
+          "explanation": "Đặt toàn bộ cụm 昨日買った本 làm chủ đề, không chỉ riêng từ 本."
+        }
+      ],
+      "clauses": [
+        {
+          "start": 0,
+          "length": 5,
+          "label": "Mệnh đề bổ nghĩa",
+          "explanation": "Mệnh đề quan hệ bổ nghĩa cho 本. Vị ngữ 買った là quá khứ dạng ngắn của 買う; người mua bị lược và được hiểu theo ngữ cảnh."
+        },
+        {
+          "start": 5,
+          "length": 10,
+          "label": "Mệnh đề chính",
+          "explanation": "Nhận xét chính là 本は面白いです; 本 được mệnh đề trước bổ nghĩa, nên chủ đề đầy đủ bao gồm cả 昨日買った本."
+        }
+      ],
+      "checkpoints": [
+        "Bản dịch có giữ “mua hôm qua” bên trong phần bổ nghĩa cho cuốn sách không?",
+        "Bạn có nhận ra “thú vị” là nhận xét chính, còn とても là trạng từ chứ không phải trợ từ と không?"
+      ]
+    },
+    {
+      "id": "sentence-10",
+      "level": "N4",
+      "title": "Lý do học ở nhà",
+      "japanese": "雨が降っているので、私は家で勉強します。",
+      "translation": "Vì trời đang mưa nên tôi sẽ học ở nhà.",
+      "context": "Người nói quyết định làm gì tiếp theo khi trời đang mưa.",
+      "predicate": {
+        "start": 14,
+        "length": 5,
+        "dictionaryForm": "勉強する",
+        "explanation": "Vị ngữ chính của vế kết quả; không quá khứ lịch sự. Ngữ cảnh quyết định cho cách hiểu tương lai."
+      },
+      "core": "Vế lý do là 雨が降っている; vế chính là 私は家で勉強します. Vị ngữ chính ở cuối câu là 勉強します, không phải 降っている.",
+      "parts": [
+        {
+          "start": 0,
+          "length": 9,
+          "role": "Mệnh đề lý do",
+          "gloss": "vì trời đang mưa",
+          "explanation": "降る → 降って + いる diễn tả mưa đang xảy ra trong ngữ cảnh này; ので nối vế đó làm lý do."
+        },
+        {
+          "start": 10,
+          "length": 2,
+          "role": "Chủ đề vế chính",
+          "gloss": "tôi",
+          "explanation": "私 được ghi rõ và đưa ra làm chủ đề của vế học ở nhà."
+        },
+        {
+          "start": 12,
+          "length": 2,
+          "role": "Nơi diễn ra hành động",
+          "gloss": "ở nhà",
+          "explanation": "で tại đây chỉ nơi học; khác với で là một phần của ので ở vế trước."
+        },
+        {
+          "start": 14,
+          "length": 5,
+          "role": "Vị ngữ chính",
+          "gloss": "học / sẽ học",
+          "explanation": "Đây là hành động được chọn làm kết quả của hoàn cảnh trời mưa."
+        }
+      ],
+      "particles": [
+        {
+          "start": 1,
+          "length": 1,
+          "surface": "が",
+          "role": "Chủ thể",
+          "explanation": "Trong vế lý do, đánh dấu 雨 là chủ thể của 降っている."
+        },
+        {
+          "start": 7,
+          "length": 2,
+          "surface": "ので",
+          "role": "Liên kết lý do",
+          "explanation": "Trợ từ nối nêu nguyên nhân hoặc lý do. Xử lý ので như một đơn vị; で tại vị trí này không phải trợ từ nơi chốn."
+        },
+        {
+          "start": 11,
+          "length": 1,
+          "surface": "は",
+          "role": "Chủ đề",
+          "explanation": "Nêu 私 làm chủ đề của vế chính; không đồng nhất mọi は với が."
+        },
+        {
+          "start": 13,
+          "length": 1,
+          "surface": "で",
+          "role": "Nơi chốn",
+          "explanation": "Chỉ 家 là nơi diễn ra hành động 勉強します."
+        }
+      ],
+      "clauses": [
+        {
+          "start": 0,
+          "length": 9,
+          "label": "Mệnh đề lý do",
+          "explanation": "雨が降っている diễn tả mưa đang xảy ra; ので nối nó làm nguyên nhân cho vế sau. 降っている là vị ngữ của riêng vế này."
+        },
+        {
+          "start": 10,
+          "length": 9,
+          "label": "Mệnh đề chính",
+          "explanation": "Hành động chính là 勉強します. Vế này nêu điều người nói sẽ làm trong ngữ cảnh quyết định hiện tại."
+        }
+      ],
+      "checkpoints": [
+        "Bản dịch có nối đúng nguyên nhân “trời đang mưa” với kết quả “học ở nhà”, không đảo hai vế không?",
+        "Bạn có phân biệt ので với trợ từ で trong 家で không?"
+      ]
+    }
+  ]
+}

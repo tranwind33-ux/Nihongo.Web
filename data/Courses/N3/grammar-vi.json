@@ -1,0 +1,2026 @@
+{
+  "schemaVersion": 1,
+  "courseId": "nihongo-n3-v1",
+  "entries": [
+    {
+      "grammarId": "au",
+      "meaningVi": "Cùng làm; làm cho nhau",
+      "explanationVi": "Ghép thân động từ bỏ ます với 合う để diễn tả hành động có sự tương tác hoặc cùng thực hiện. Không phải động từ nào cũng ghép tự do được; nên học theo các cụm như 話し合う, 助け合う.",
+      "exampleJapanese": "新しい案について、二人で話し合いました。",
+      "exampleVietnamese": "Hai người đã cùng trao đổi về phương án mới.",
+      "question": {
+        "id": "n3-g-au",
+        "kind": "grammar",
+        "prompt": "Trong câu “新しい案について、二人で話し合いました。”, mẫu “〜合う” diễn đạt ý nào?",
+        "options": [
+          "Hai người trao đổi với nhau",
+          "Một người nói thay người vắng mặt",
+          "Cuộc trao đổi chưa bắt đầu",
+          "Một người buộc phải nói dù không muốn"
+        ],
+        "correctIndex": 0,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Hai người trao đổi với nhau. Cả câu: Hai người đã cùng trao đổi về phương án mới."
+      }
+    },
+    {
+      "grammarId": "ba-hodo",
+      "meaningVi": "Càng… càng…",
+      "explanationVi": "Dùng cùng một từ ở dạng điều kiện ば rồi lặp lại trước ほど để diễn tả hai mức độ tăng hoặc thay đổi cùng nhau. Với tính từ な có thể dùng なら…なほど; đừng dùng mẫu này chỉ để kể hai hành động nối tiếp.",
+      "exampleJapanese": "この町は住めば住むほど好きになります。",
+      "exampleVietnamese": "Càng sống ở thị trấn này tôi càng thích nơi đây.",
+      "question": {
+        "id": "n3-g-ba-hodo",
+        "kind": "grammar",
+        "prompt": "Trong câu “この町は住めば住むほど好きになります。”, mẫu “〜ば〜ほど” diễn đạt ý nào?",
+        "options": [
+          "Sắp bắt đầu sống ở thị trấn",
+          "Sống càng lâu thì mức độ yêu thích càng tăng",
+          "Chỉ khi chuyển đi mới thích thị trấn",
+          "Dù sống lâu cũng không thích hơn"
+        ],
+        "correctIndex": 1,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Sống càng lâu thì mức độ yêu thích càng tăng. Cả câu: Càng sống ở thị trấn này tôi càng thích nơi đây."
+      }
+    },
+    {
+      "grammarId": "ba-ii",
+      "meaningVi": "Nên làm; chỉ cần làm; mong rằng",
+      "explanationVi": "Dùng động từ thể ば + いい để hỏi hoặc gợi ý cách giải quyết; 〜ばいいですか là hỏi nên làm gì. Khi đi với のに hoặc けど, mẫu có thể diễn tả điều mong muốn, nên phải xem ngữ cảnh.",
+      "exampleJapanese": "操作が分からなければ、受付で聞けばいいですよ。",
+      "exampleVietnamese": "Nếu không biết thao tác thì bạn cứ hỏi ở quầy tiếp tân là được.",
+      "question": {
+        "id": "n3-g-ba-ii",
+        "kind": "grammar",
+        "prompt": "Trong câu “操作が分からなければ、受付で聞けばいいですよ。”, mẫu “〜ばいい” diễn đạt ý nào?",
+        "options": [
+          "Khẳng định đã hỏi ở quầy rồi",
+          "Dự đoán quầy tiếp tân sắp đóng",
+          "Gợi ý hỏi ở quầy tiếp tân là cách giải quyết",
+          "Cấm hỏi ở quầy tiếp tân"
+        ],
+        "correctIndex": 2,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Gợi ý hỏi ở quầy tiếp tân là cách giải quyết. Cả câu: Nếu không biết thao tác thì bạn cứ hỏi ở quầy tiếp tân là được."
+      }
+    },
+    {
+      "grammarId": "baai-wa",
+      "meaningVi": "Trong trường hợp; nếu xảy ra tình huống",
+      "explanationVi": "Dùng thể thông thường, tính từ な + な hoặc danh từ + の trước 場合は để nêu cách xử lý một trường hợp. Mẫu thường gặp trong hướng dẫn và thông báo, không dùng để kể một phát hiện bất ngờ trong quá khứ.",
+      "exampleJapanese": "台風の場合は、説明会をオンラインで行います。",
+      "exampleVietnamese": "Trong trường hợp có bão, buổi giới thiệu sẽ được tổ chức trực tuyến.",
+      "question": {
+        "id": "n3-g-baai-wa",
+        "kind": "grammar",
+        "prompt": "Trong câu “台風の場合は、説明会をオンラインで行います。”, mẫu “〜場合（は）” diễn đạt ý nào?",
+        "options": [
+          "Kể rằng bão đã làm mất mạng",
+          "So sánh bão năm nay với năm ngoái",
+          "Mong bão đến trước buổi giới thiệu",
+          "Nêu phương án áp dụng khi có bão"
+        ],
+        "correctIndex": 3,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Nêu phương án áp dụng khi có bão. Cả câu: Trong trường hợp có bão, buổi giới thiệu sẽ được tổ chức trực tuyến."
+      }
+    },
+    {
+      "grammarId": "bakari-de-naku",
+      "meaningVi": "Không chỉ… mà còn…",
+      "explanationVi": "Đặt ばかりでなく sau nội dung thứ nhất rồi bổ sung nội dung thứ hai, thường có も. Ý nghĩa gần だけでなく nhưng giọng văn hơi trang trọng hơn; vế sau phải thật sự bổ sung thêm thông tin.",
+      "exampleJapanese": "この図書館は本を借りられるばかりでなく、映画も見られます。",
+      "exampleVietnamese": "Ở thư viện này không chỉ có thể mượn sách mà còn có thể xem phim.",
+      "question": {
+        "id": "n3-g-bakari-de-naku",
+        "kind": "grammar",
+        "prompt": "Trong câu “この図書館は本を借りられるばかりでなく、映画も見られます。”, mẫu “〜ばかりでなく” diễn đạt ý nào?",
+        "options": [
+          "Bổ sung việc xem phim bên cạnh mượn sách",
+          "Chỉ cho phép xem phim và cấm mượn sách",
+          "Đổi việc mượn sách lấy việc xem phim",
+          "Phim và sách đều chưa có ở thư viện"
+        ],
+        "correctIndex": 0,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Bổ sung việc xem phim bên cạnh mượn sách. Cả câu: Ở thư viện này không chỉ có thể mượn sách mà còn có thể xem phim."
+      }
+    },
+    {
+      "grammarId": "beki-da-beki-de-wa-nai",
+      "meaningVi": "Nên; phải theo lẽ đúng; không nên",
+      "explanationVi": "Ghép động từ thể từ điển với べきだ để nêu điều đúng đắn hoặc trách nhiệm; phủ định là べきではない. する có thể thành すべき; đây là ý kiến khá mạnh nên tránh dùng như lời ra lệnh với người trên.",
+      "exampleJapanese": "個人情報は本人に確認してから共有すべきです。",
+      "exampleVietnamese": "Thông tin cá nhân nên được chia sẻ sau khi xác nhận với chính người đó.",
+      "question": {
+        "id": "n3-g-beki-da-beki-de-wa-nai",
+        "kind": "grammar",
+        "prompt": "Trong câu “個人情報は本人に確認してから共有すべきです。”, mẫu “〜べきだ / 〜べきではない” diễn đạt ý nào?",
+        "options": [
+          "Kể một thói quen đã chấm dứt",
+          "Nêu cách ứng xử được xem là đúng đắn",
+          "Dự đoán người đó đã chia sẻ thông tin",
+          "Cho phép bỏ qua bước xác nhận"
+        ],
+        "correctIndex": 1,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Nêu cách ứng xử được xem là đúng đắn. Cả câu: Thông tin cá nhân nên được chia sẻ sau khi xác nhận với chính người đó."
+      }
+    },
+    {
+      "grammarId": "buri",
+      "meaningVi": "Sau một khoảng thời gian mới lại; cách thể hiện",
+      "explanationVi": "Danh từ chỉ khoảng thời gian + ぶりに diễn tả việc lâu rồi mới xảy ra lại. Khi ghép với danh từ hoặc thân động từ như 話しぶり, mẫu nói về cách thể hiện chứ không phải thời gian.",
+      "exampleJapanese": "三年ぶりに高校の先生に会いました。",
+      "exampleVietnamese": "Sau ba năm tôi mới gặp lại thầy cô thời cấp ba.",
+      "question": {
+        "id": "n3-g-buri",
+        "kind": "grammar",
+        "prompt": "Trong câu “三年ぶりに高校の先生に会いました。”, mẫu “〜ぶり” diễn đạt ý nào?",
+        "options": [
+          "Đã liên tục gặp thầy cô suốt ba năm",
+          "Ba năm nữa mới có thể gặp lần đầu",
+          "Lần gặp lại đầu tiên sau khoảng ba năm",
+          "Gặp thầy cô ba lần mỗi năm"
+        ],
+        "correctIndex": 2,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Lần gặp lại đầu tiên sau khoảng ba năm. Cả câu: Sau ba năm tôi mới gặp lại thầy cô thời cấp ba."
+      }
+    },
+    {
+      "grammarId": "dake-de-naku",
+      "meaningVi": "Không chỉ… mà còn…",
+      "explanationVi": "Dùng だけでなく để bổ sung một đặc điểm hoặc hành động bên cạnh điều đã nêu; vế sau thường có も. Mẫu dùng được trong nói và viết, không có nghĩa phủ định nội dung đầu tiên.",
+      "exampleJapanese": "姉は料理だけでなく、お菓子作りも得意です。",
+      "exampleVietnamese": "Chị tôi không chỉ giỏi nấu ăn mà còn giỏi làm bánh kẹo.",
+      "question": {
+        "id": "n3-g-dake-de-naku",
+        "kind": "grammar",
+        "prompt": "Trong câu “姉は料理だけでなく、お菓子作りも得意です。”, mẫu “〜だけでなく” diễn đạt ý nào?",
+        "options": [
+          "Chị chỉ giỏi làm bánh nhưng không biết nấu ăn",
+          "Chị đã ngừng cả nấu ăn lẫn làm bánh",
+          "Chị làm bánh thay cho việc nấu ăn",
+          "Chị giỏi thêm một lĩnh vực ngoài nấu ăn"
+        ],
+        "correctIndex": 3,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Chị giỏi thêm một lĩnh vực ngoài nấu ăn. Cả câu: Chị tôi không chỉ giỏi nấu ăn mà còn giỏi làm bánh kẹo."
+      }
+    },
+    {
+      "grammarId": "darake",
+      "meaningVi": "Đầy; toàn những thứ không mong muốn",
+      "explanationVi": "Ghép danh từ với だらけ để nói một nơi hoặc vật có rất nhiều thứ đó, thường mang đánh giá tiêu cực. Không dùng thay cho たくさん một cách trung tính trong mọi trường hợp.",
+      "exampleJapanese": "急いで書いたので、メモが間違いだらけです。",
+      "exampleVietnamese": "Vì viết vội nên bản ghi chú đầy lỗi.",
+      "question": {
+        "id": "n3-g-darake",
+        "kind": "grammar",
+        "prompt": "Trong câu “急いで書いたので、メモが間違いだらけです。”, mẫu “〜だらけ” diễn đạt ý nào?",
+        "options": [
+          "Bản ghi chú có rất nhiều lỗi gây bất lợi",
+          "Bản ghi chú hoàn toàn không có lỗi",
+          "Lỗi chỉ xuất hiện theo một lịch cố định",
+          "Người viết đang mong có thêm lỗi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Bản ghi chú có rất nhiều lỗi gây bất lợi. Cả câu: Vì viết vội nên bản ghi chú đầy lỗi."
+      }
+    },
+    {
+      "grammarId": "furi-o-suru",
+      "meaningVi": "Giả vờ; làm ra vẻ",
+      "explanationVi": "Dùng thể thông thường trước ふりをする; tính từ な thêm な và danh từ thêm の. Mẫu diễn tả cố ý tạo ấn tượng không đúng sự thật, khác với vô tình hiểu nhầm.",
+      "exampleJapanese": "彼は答えを知らないふりをして、みんなの意見を聞きました。",
+      "exampleVietnamese": "Anh ấy giả vờ không biết đáp án để nghe ý kiến của mọi người.",
+      "question": {
+        "id": "n3-g-furi-o-suru",
+        "kind": "grammar",
+        "prompt": "Trong câu “彼は答えを知らないふりをして、みんなの意見を聞きました。”, mẫu “〜ふりをする” diễn đạt ý nào?",
+        "options": [
+          "Anh ấy bị cấm nghe ý kiến người khác",
+          "Anh ấy cố ý làm như mình không biết",
+          "Anh ấy thật sự quên hoàn toàn đáp án",
+          "Anh ấy vừa mới học được đáp án"
+        ],
+        "correctIndex": 1,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Anh ấy cố ý làm như mình không biết. Cả câu: Anh ấy giả vờ không biết đáp án để nghe ý kiến của mọi người."
+      }
+    },
+    {
+      "grammarId": "gachi",
+      "meaningVi": "Hay; thường dễ rơi vào xu hướng xấu",
+      "explanationVi": "Ghép thân động từ hoặc danh từ với がち để nói điều không mong muốn xảy ra khá thường xuyên. Phân biệt với 気味: がち nói về xu hướng lặp lại, còn 気味 nói về dấu hiệu hơi có ở hiện tại.",
+      "exampleJapanese": "在宅勤務の日は、運動不足になりがちです。",
+      "exampleVietnamese": "Vào những ngày làm việc ở nhà, tôi thường dễ bị thiếu vận động.",
+      "question": {
+        "id": "n3-g-gachi",
+        "kind": "grammar",
+        "prompt": "Trong câu “在宅勤務の日は、運動不足になりがちです。”, mẫu “〜がち” diễn đạt ý nào?",
+        "options": [
+          "Chắc chắn sẽ vận động rất nhiều",
+          "Đã hoàn thành toàn bộ việc tập luyện",
+          "Thiếu vận động là xu hướng hay xảy ra",
+          "Chỉ đang hơi mệt đúng một lần này"
+        ],
+        "correctIndex": 2,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Thiếu vận động là xu hướng hay xảy ra. Cả câu: Vào những ngày làm việc ở nhà, tôi thường dễ bị thiếu vận động."
+      }
+    },
+    {
+      "grammarId": "gimi",
+      "meaningVi": "Hơi; có dấu hiệu nhẹ của một tình trạng",
+      "explanationVi": "Dùng danh từ hoặc thân động từ + 気味 để nói có dấu hiệu hơi nghiêng về một trạng thái, thường không tốt. Mẫu nói mức độ nhẹ của tình trạng hiện tại, không nhấn mạnh tần suất như がち.",
+      "exampleJapanese": "今朝は少し風邪気味なので、早めに休みます。",
+      "exampleVietnamese": "Sáng nay tôi hơi có dấu hiệu cảm nên sẽ nghỉ sớm.",
+      "question": {
+        "id": "n3-g-gimi",
+        "kind": "grammar",
+        "prompt": "Trong câu “今朝は少し風邪気味なので、早めに休みます。”, mẫu “〜気味” diễn đạt ý nào?",
+        "options": [
+          "Lần nào cũng chắc chắn bị cảm nặng",
+          "Giả vờ bị cảm để nghỉ",
+          "Đã khỏi cảm từ rất lâu",
+          "Hiện tại có dấu hiệu cảm nhẹ"
+        ],
+        "correctIndex": 3,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Hiện tại có dấu hiệu cảm nhẹ. Cả câu: Sáng nay tôi hơi có dấu hiệu cảm nên sẽ nghỉ sớm."
+      }
+    },
+    {
+      "grammarId": "goto-ni",
+      "meaningVi": "Mỗi; cứ mỗi đơn vị hoặc mỗi lần",
+      "explanationVi": "Dùng danh từ hoặc động từ từ điển + ごとに để nói sự lặp lại theo từng đơn vị. 一日ごとに là mỗi ngày, khác với 一日おきに là cách một ngày.",
+      "exampleJapanese": "この機械は二時間ごとに点検します。",
+      "exampleVietnamese": "Máy này được kiểm tra cứ hai giờ một lần.",
+      "question": {
+        "id": "n3-g-goto-ni",
+        "kind": "grammar",
+        "prompt": "Trong câu “この機械は二時間ごとに点検します。”, mẫu “〜ごとに” diễn đạt ý nào?",
+        "options": [
+          "Việc kiểm tra lặp lại sau mỗi khoảng hai giờ",
+          "Chỉ kiểm tra một lần trong toàn bộ hai năm",
+          "Kiểm tra kéo dài liên tục đúng hai giờ",
+          "Không còn cần kiểm tra máy"
+        ],
+        "correctIndex": 0,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Việc kiểm tra lặp lại sau mỗi khoảng hai giờ. Cả câu: Máy này được kiểm tra cứ hai giờ một lần."
+      }
+    },
+    {
+      "grammarId": "hodo",
+      "meaningVi": "Đến mức; mức độ tương đương",
+      "explanationVi": "Dùng ほど sau một nội dung làm mốc để diễn tả mức độ mạnh hoặc so sánh. Mẫu có thể gần くらい ở nghĩa mức độ, nhưng không thay くらい trong nghĩa coi một việc là tối thiểu hoặc nhỏ nhặt.",
+      "exampleJapanese": "声が出ないほど緊張しました。",
+      "exampleVietnamese": "Tôi căng thẳng đến mức không nói ra tiếng được.",
+      "question": {
+        "id": "n3-g-hodo",
+        "kind": "grammar",
+        "prompt": "Trong câu “声が出ないほど緊張しました。”, mẫu “〜ほど” diễn đạt ý nào?",
+        "options": [
+          "Tôi hoàn toàn không cảm thấy căng thẳng",
+          "Mức căng thẳng cao đến mức ảnh hưởng giọng nói",
+          "Căng thẳng xảy ra đúng theo lịch cố định",
+          "Tôi giả vờ không nói được"
+        ],
+        "correctIndex": 1,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Mức căng thẳng cao đến mức ảnh hưởng giọng nói. Cả câu: Tôi căng thẳng đến mức không nói ra tiếng được."
+      }
+    },
+    {
+      "grammarId": "hodo-wa-nai",
+      "meaningVi": "Không gì… bằng; không có… như",
+      "explanationVi": "Dùng danh từ + ほど…はない để nhấn mạnh điều đứng trước là nổi bật nhất theo cảm nhận hoặc trải nghiệm. Đây thường là cách đánh giá chủ quan, không phải số liệu xếp hạng khách quan.",
+      "exampleJapanese": "私にとって、家族と食べる夕食ほど楽しい時間はありません。",
+      "exampleVietnamese": "Với tôi, không có khoảng thời gian nào vui bằng bữa tối ăn cùng gia đình.",
+      "question": {
+        "id": "n3-g-hodo-wa-nai",
+        "kind": "grammar",
+        "prompt": "Trong câu “私にとって、家族と食べる夕食ほど楽しい時間はありません。”, mẫu “〜ほど〜はない” diễn đạt ý nào?",
+        "options": [
+          "Gia đình chỉ được ăn tối trong một khoảng cố định",
+          "Bữa tối chắc chắn đã bị hủy",
+          "Bữa tối cùng gia đình là thời gian vui nhất theo cảm nhận của tôi",
+          "Bữa tối cùng gia đình ít vui hơn mọi hoạt động khác"
+        ],
+        "correctIndex": 2,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Bữa tối cùng gia đình là thời gian vui nhất theo cảm nhận của tôi. Cả câu: Với tôi, không có khoảng thời gian nào vui bằng bữa tối ăn cùng gia đình."
+      }
+    },
+    {
+      "grammarId": "ippou-da",
+      "meaningVi": "Cứ ngày càng; liên tục thay đổi theo một chiều",
+      "explanationVi": "Đặt động từ từ điển + 一方だ sau các động từ chỉ thay đổi như 増える, 減る, 悪くなる. Mẫu nhấn mạnh xu hướng đi theo một chiều, thường là chiều hướng không tốt.",
+      "exampleJapanese": "修理を待つ間も、故障する機械は増える一方です。",
+      "exampleVietnamese": "Ngay cả trong lúc chờ sửa chữa, số máy bị hỏng vẫn cứ tăng lên.",
+      "question": {
+        "id": "n3-g-ippou-da",
+        "kind": "grammar",
+        "prompt": "Trong câu “修理を待つ間も、故障する機械は増える一方です。”, mẫu “〜一方だ” diễn đạt ý nào?",
+        "options": [
+          "Số máy hỏng lúc tăng lúc giảm như nhau",
+          "Máy chỉ hỏng đúng một lần duy nhất",
+          "Tất cả máy đã được sửa xong",
+          "Số máy hỏng tiếp tục tăng theo một chiều"
+        ],
+        "correctIndex": 3,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Số máy hỏng tiếp tục tăng theo một chiều. Cả câu: Ngay cả trong lúc chờ sửa chữa, số máy bị hỏng vẫn cứ tăng lên."
+      }
+    },
+    {
+      "grammarId": "ippou-de",
+      "meaningVi": "Một mặt… mặt khác; đồng thời",
+      "explanationVi": "Dùng 一方で để nêu hai mặt của cùng một việc hoặc hai hoạt động diễn ra song song. Khi so sánh hai đối tượng khác nhau, cần đọc kỹ chủ thể của mỗi vế thay vì coi đây luôn là quan hệ nguyên nhân.",
+      "exampleJapanese": "この仕事は忙しい一方で、新しい技術を学べます。",
+      "exampleVietnamese": "Công việc này một mặt bận rộn, mặt khác cho tôi học được kỹ thuật mới.",
+      "question": {
+        "id": "n3-g-ippou-de",
+        "kind": "grammar",
+        "prompt": "Trong câu “この仕事は忙しい一方で、新しい技術を学べます。”, mẫu “〜一方で” diễn đạt ý nào?",
+        "options": [
+          "Nêu cả mặt vất vả lẫn lợi ích của cùng công việc",
+          "Khẳng định bận rộn là lý do duy nhất khiến không thể học",
+          "Chỉ kể thứ tự hai công việc trong quá khứ",
+          "Phủ nhận hoàn toàn lợi ích của công việc"
+        ],
+        "correctIndex": 0,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Nêu cả mặt vất vả lẫn lợi ích của cùng công việc. Cả câu: Công việc này một mặt bận rộn, mặt khác cho tôi học được kỹ thuật mới."
+      }
+    },
+    {
+      "grammarId": "kakeru",
+      "meaningVi": "Đang làm dở; vừa bắt đầu; sắp xảy ra",
+      "explanationVi": "Ghép thân động từ với かける để nói việc mới bắt đầu hoặc chưa hoàn tất. Dạng かけの + danh từ chỉ vật còn dang dở; cần phân biệt với việc đã làm xong bằng 切る.",
+      "exampleJapanese": "読みかけの報告書を机に置きました。",
+      "exampleVietnamese": "Tôi đặt bản báo cáo đang đọc dở lên bàn.",
+      "question": {
+        "id": "n3-g-kakeru",
+        "kind": "grammar",
+        "prompt": "Trong câu “読みかけの報告書を机に置きました。”, mẫu “〜かける” diễn đạt ý nào?",
+        "options": [
+          "Bản báo cáo phải được đọc mỗi ngày",
+          "Bản báo cáo đã được bắt đầu đọc nhưng chưa đọc hết",
+          "Bản báo cáo chưa từng được mở ra",
+          "Bản báo cáo đã được đọc xong hoàn toàn"
+        ],
+        "correctIndex": 1,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Bản báo cáo đã được bắt đầu đọc nhưng chưa đọc hết. Cả câu: Tôi đặt bản báo cáo đang đọc dở lên bàn."
+      }
+    },
+    {
+      "grammarId": "kara-ni-kakete",
+      "meaningVi": "Từ… đến khoảng; trải từ… sang…",
+      "explanationVi": "Dùng danh từ + から + danh từ + にかけて cho một phạm vi thời gian hoặc không gian tương đối. Hai đầu không được nhấn mạnh chính xác như から…まで, nên thường gặp trong dự báo và mô tả vùng.",
+      "exampleJapanese": "夜から明け方にかけて、風が強くなる予報です。",
+      "exampleVietnamese": "Dự báo gió sẽ mạnh lên từ đêm đến khoảng rạng sáng.",
+      "question": {
+        "id": "n3-g-kara-ni-kakete",
+        "kind": "grammar",
+        "prompt": "Trong câu “夜から明け方にかけて、風が強くなる予報です。”, mẫu “〜から〜にかけて” diễn đạt ý nào?",
+        "options": [
+          "Gió sẽ ngừng hẳn trước đêm",
+          "So sánh hai tốc độ gió bằng nhau",
+          "Nêu một khoảng thời gian tương đối từ đêm sang rạng sáng",
+          "Khẳng định gió chỉ mạnh đúng một giây lúc nửa đêm"
+        ],
+        "correctIndex": 2,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Nêu một khoảng thời gian tương đối từ đêm sang rạng sáng. Cả câu: Dự báo gió sẽ mạnh lên từ đêm đến khoảng rạng sáng."
+      }
+    },
+    {
+      "grammarId": "kara-to-itte",
+      "meaningVi": "Chỉ vì… không có nghĩa là…",
+      "explanationVi": "Dùng một mệnh đề + からといって để bác bỏ việc suy ra kết luận quá dễ dàng từ một lý do. Phía sau thường có dạng phủ định như わけではない hoặc とは限らない.",
+      "exampleJapanese": "値段が高いからといって、必ず長持ちするわけではありません。",
+      "exampleVietnamese": "Chỉ vì giá cao không có nghĩa là sản phẩm chắc chắn bền lâu.",
+      "question": {
+        "id": "n3-g-kara-to-itte",
+        "kind": "grammar",
+        "prompt": "Trong câu “値段が高いからといって、必ず長持ちするわけではありません。”, mẫu “〜からといって” diễn đạt ý nào?",
+        "options": [
+          "Khẳng định giá càng cao thì chắc chắn càng bền",
+          "Kể rằng sản phẩm đã hỏng vì giảm giá",
+          "Yêu cầu mọi người chỉ mua hàng đắt",
+          "Bác bỏ kết luận cứ đắt thì chắc chắn bền"
+        ],
+        "correctIndex": 3,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Bác bỏ kết luận cứ đắt thì chắc chắn bền. Cả câu: Chỉ vì giá cao không có nghĩa là sản phẩm chắc chắn bền lâu."
+      }
+    },
+    {
+      "grammarId": "kawari-ni",
+      "meaningVi": "Thay cho; đổi lại; bù lại",
+      "explanationVi": "Dùng động từ thể thường hoặc danh từ + の trước 代わりに để nói thay thế, trao đổi hoặc bù trừ hai mặt. Hãy xác định trong ngữ cảnh đang thay một hành động hay đánh đổi một lợi ích.",
+      "exampleJapanese": "今日は私が夕食を作る代わりに、弟が皿を洗います。",
+      "exampleVietnamese": "Hôm nay tôi nấu bữa tối, đổi lại em trai rửa bát.",
+      "question": {
+        "id": "n3-g-kawari-ni",
+        "kind": "grammar",
+        "prompt": "Trong câu “今日は私が夕食を作る代わりに、弟が皿を洗います。”, mẫu “〜代わりに” diễn đạt ý nào?",
+        "options": [
+          "Phân công hai việc theo quan hệ đổi lại",
+          "Cả hai việc đều không ai làm",
+          "Em trai chỉ giả vờ rửa bát",
+          "Tôi chắc chắn đã rửa bát từ trước"
+        ],
+        "correctIndex": 0,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Phân công hai việc theo quan hệ đổi lại. Cả câu: Hôm nay tôi nấu bữa tối, đổi lại em trai rửa bát."
+      }
+    },
+    {
+      "grammarId": "ki-ga-suru",
+      "meaningVi": "Có cảm giác; cảm thấy có lẽ",
+      "explanationVi": "Dùng thể thông thường + 気がする để nêu một ấn tượng chưa chắc chắn; tính từ な thường dùng な. Đây là cảm nhận mơ hồ, khác với に違いない là khẳng định khá chắc.",
+      "exampleJapanese": "この道は前にも通ったような気がします。",
+      "exampleVietnamese": "Tôi có cảm giác hình như trước đây đã đi qua con đường này.",
+      "question": {
+        "id": "n3-g-ki-ga-suru",
+        "kind": "grammar",
+        "prompt": "Trong câu “この道は前にも通ったような気がします。”, mẫu “〜気がする” diễn đạt ý nào?",
+        "options": [
+          "Một quy tắc lặp lại mỗi ngày",
+          "Một ký ức hoặc ấn tượng chưa chắc chắn",
+          "Một kết luận chắc chắn đã được kiểm chứng",
+          "Một mệnh lệnh phải đi qua con đường"
+        ],
+        "correctIndex": 1,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Một ký ức hoặc ấn tượng chưa chắc chắn. Cả câu: Tôi có cảm giác hình như trước đây đã đi qua con đường này."
+      }
+    },
+    {
+      "grammarId": "kiru-kirenai",
+      "meaningVi": "Làm đến hết; không thể làm hết",
+      "explanationVi": "Ghép thân động từ với 切る để nhấn mạnh làm trọn vẹn, còn 切れない là không đủ khả năng làm hết. 切れない ở đây không đơn giản là không làm, mà là không thể hoàn tất toàn bộ.",
+      "exampleJapanese": "量が多くて、一人では食べ切れません。",
+      "exampleVietnamese": "Vì lượng thức ăn nhiều nên một mình tôi không thể ăn hết.",
+      "question": {
+        "id": "n3-g-kiru-kirenai",
+        "kind": "grammar",
+        "prompt": "Trong câu “量が多くて、一人では食べ切れません。”, mẫu “〜切る / 〜切れない” diễn đạt ý nào?",
+        "options": [
+          "Cấm ăn trước khi mọi người đến",
+          "Chỉ ăn lại để sửa một lỗi cũ",
+          "Không đủ khả năng ăn hết toàn bộ lượng thức ăn",
+          "Hoàn toàn chưa từng bắt đầu ăn"
+        ],
+        "correctIndex": 2,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Không đủ khả năng ăn hết toàn bộ lượng thức ăn. Cả câu: Vì lượng thức ăn nhiều nên một mình tôi không thể ăn hết."
+      }
+    },
+    {
+      "grammarId": "kke",
+      "meaningVi": "…nhỉ; dùng khi cố nhớ lại",
+      "explanationVi": "Dùng っけ để kiểm tra một điều đã biết nhưng tạm quên, thường sau だった hoặc thể quá khứ. Trong tình huống lịch sự có thể dùng でしたっけ, ましたっけ; không dùng như câu hỏi trang trọng trong văn bản.",
+      "exampleJapanese": "集合は駅の北口でしたっけ。",
+      "exampleVietnamese": "Chỗ tập trung là cửa bắc của ga nhỉ?",
+      "question": {
+        "id": "n3-g-kke",
+        "kind": "grammar",
+        "prompt": "Trong câu “集合は駅の北口でしたっけ。”, mẫu “〜っけ” diễn đạt ý nào?",
+        "options": [
+          "Thông báo một địa điểm hoàn toàn mới",
+          "Ra lệnh đổi địa điểm tập trung",
+          "Khẳng định người nói chưa từng nghe về cuộc hẹn",
+          "Hỏi để nhớ lại thông tin từng được biết"
+        ],
+        "correctIndex": 3,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Hỏi để nhớ lại thông tin từng được biết. Cả câu: Chỗ tập trung là cửa bắc của ga nhỉ?"
+      }
+    },
+    {
+      "grammarId": "koso",
+      "meaningVi": "Chính…; nhấn mạnh điều quan trọng",
+      "explanationVi": "Đặt こそ sau danh từ để nhấn mạnh chính điều đó mới đáng chú ý. Mẫu không thêm nghĩa bao gồm tất cả; các cụm như こちらこそ cần học theo tình huống đáp lời.",
+      "exampleJapanese": "今こそ、計画を見直す時です。",
+      "exampleVietnamese": "Chính bây giờ là lúc xem xét lại kế hoạch.",
+      "question": {
+        "id": "n3-g-koso",
+        "kind": "grammar",
+        "prompt": "Trong câu “今こそ、計画を見直す時です。”, mẫu “〜こそ” diễn đạt ý nào?",
+        "options": [
+          "Nhấn mạnh thời điểm hiện tại là quan trọng nhất",
+          "Nói rằng chỉ quá khứ mới quan trọng",
+          "Nêu một việc sẽ lặp đều mỗi tháng",
+          "Xin lỗi vì đã xem lại kế hoạch"
+        ],
+        "correctIndex": 0,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Nhấn mạnh thời điểm hiện tại là quan trọng nhất. Cả câu: Chính bây giờ là lúc xem xét lại kế hoạch."
+      }
+    },
+    {
+      "grammarId": "koto-da",
+      "meaningVi": "Nên làm; lời khuyên về cách hành động",
+      "explanationVi": "Dùng động từ từ điển hoặc thể ない + ことだ để đưa lời khuyên cụ thể. Giọng nói thường từ người có vị trí hướng dẫn, nên không dùng tùy tiện với cấp trên.",
+      "exampleJapanese": "上達したいなら、短くても毎日声に出して読むことです。",
+      "exampleVietnamese": "Nếu muốn tiến bộ, bạn nên đọc thành tiếng mỗi ngày dù chỉ một đoạn ngắn.",
+      "question": {
+        "id": "n3-g-koto-da",
+        "kind": "grammar",
+        "prompt": "Trong câu “上達したいなら、短くても毎日声に出して読むことです。”, mẫu “〜ことだ” diễn đạt ý nào?",
+        "options": [
+          "Khẳng định không cần luyện đọc nữa",
+          "Đưa lời khuyên cụ thể để tiến bộ",
+          "Kể một việc đã xảy ra ngoài ý muốn",
+          "Thông báo quy định do công ty ban hành"
+        ],
+        "correctIndex": 1,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Đưa lời khuyên cụ thể để tiến bộ. Cả câu: Nếu muốn tiến bộ, bạn nên đọc thành tiếng mỗi ngày dù chỉ một đoạn ngắn."
+      }
+    },
+    {
+      "grammarId": "koto-instruction",
+      "meaningVi": "Phải; không được, trong nội quy viết",
+      "explanationVi": "Dùng động từ từ điển + こと hoặc thể ない + こと ở cuối câu để viết nội quy và chỉ dẫn. Mẫu này mang giọng quy định khách quan hơn lời đề nghị trò chuyện thông thường.",
+      "exampleJapanese": "提出する前に、氏名を確認すること。",
+      "exampleVietnamese": "Trước khi nộp, phải kiểm tra họ tên.",
+      "question": {
+        "id": "n3-g-koto-instruction",
+        "kind": "grammar",
+        "prompt": "Trong câu “提出する前に、氏名を確認すること。”, mẫu “〜こと（instruction）” diễn đạt ý nào?",
+        "options": [
+          "Một phỏng đoán chưa chắc chắn",
+          "Một lời chúc cho tương lai",
+          "Một chỉ dẫn phải thực hiện trong nội quy",
+          "Một lời kể về sở thích cá nhân"
+        ],
+        "correctIndex": 2,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Một chỉ dẫn phải thực hiện trong nội quy. Cả câu: Trước khi nộp, phải kiểm tra họ tên."
+      }
+    },
+    {
+      "grammarId": "koto-ni-natte-iru",
+      "meaningVi": "Được quy định; đã được sắp xếp",
+      "explanationVi": "Dùng động từ từ điển hoặc thể ない + ことになっている cho quy định, thông lệ hoặc kế hoạch do bên ngoài quyết định. Phân biệt với ことにしている là thói quen do chính chủ thể chọn.",
+      "exampleJapanese": "この施設では、入口で名前を書くことになっています。",
+      "exampleVietnamese": "Ở cơ sở này có quy định phải ghi tên tại lối vào.",
+      "question": {
+        "id": "n3-g-koto-ni-natte-iru",
+        "kind": "grammar",
+        "prompt": "Trong câu “この施設では、入口で名前を書くことになっています。”, mẫu “〜ことになっている” diễn đạt ý nào?",
+        "options": [
+          "Một sở thích riêng người nói tự chọn",
+          "Một việc không thể xảy ra về mặt logic",
+          "Một hành động giả vờ để tránh ghi tên",
+          "Một quy định đã được cơ sở đặt ra"
+        ],
+        "correctIndex": 3,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Một quy định đã được cơ sở đặt ra. Cả câu: Ở cơ sở này có quy định phải ghi tên tại lối vào."
+      }
+    },
+    {
+      "grammarId": "koto-ni-shite-iru",
+      "meaningVi": "Tự đặt thành thói quen; chủ động duy trì",
+      "explanationVi": "Dùng động từ từ điển hoặc thể ない + ことにしている để nói quy tắc cá nhân mình quyết định duy trì. Đây là chủ ý của chủ thể, không phải quy định bên ngoài như ことになっている.",
+      "exampleJapanese": "私は夕食の後に仕事のメールを見ないことにしています。",
+      "exampleVietnamese": "Tôi tự đặt quy tắc không xem email công việc sau bữa tối.",
+      "question": {
+        "id": "n3-g-koto-ni-shite-iru",
+        "kind": "grammar",
+        "prompt": "Trong câu “私は夕食の後に仕事のメールを見ないことにしています。”, mẫu “〜ことにしている” diễn đạt ý nào?",
+        "options": [
+          "Một quy tắc cá nhân người nói chủ động duy trì",
+          "Một điều luật áp dụng cho tất cả mọi người",
+          "Một điều người nói vô tình quên làm",
+          "Một việc đã hoàn tất chỉ một lần"
+        ],
+        "correctIndex": 0,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Một quy tắc cá nhân người nói chủ động duy trì. Cả câu: Tôi tự đặt quy tắc không xem email công việc sau bữa tối."
+      }
+    },
+    {
+      "grammarId": "koto-wa-nai",
+      "meaningVi": "Không cần phải; không nhất thiết phải",
+      "explanationVi": "Dùng động từ từ điển + ことはない để trấn an hoặc khuyên rằng một việc không cần thiết. Đừng nhầm với động từ thể た + ことがない là chưa từng có kinh nghiệm.",
+      "exampleJapanese": "まだ時間があるので、そんなに急ぐことはありません。",
+      "exampleVietnamese": "Vẫn còn thời gian nên không cần phải vội đến vậy.",
+      "question": {
+        "id": "n3-g-koto-wa-nai",
+        "kind": "grammar",
+        "prompt": "Trong câu “まだ時間があるので、そんなに急ぐことはありません。”, mẫu “〜ことはない” diễn đạt ý nào?",
+        "options": [
+          "Thông báo đã hết thời gian",
+          "Trấn an rằng không cần vội như thế",
+          "Khẳng định chưa từng vội trong đời",
+          "Cấm tuyệt đối việc đến sớm"
+        ],
+        "correctIndex": 1,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Trấn an rằng không cần vội như thế. Cả câu: Vẫn còn thời gian nên không cần phải vội đến vậy."
+      }
+    },
+    {
+      "grammarId": "kurai-gurai-extent",
+      "meaningVi": "Đến mức; ít nhất một việc nhỏ như…",
+      "explanationVi": "Dùng くらい hoặc ぐらい để nêu mức độ, đôi khi coi một việc là nhỏ hoặc tối thiểu. Nghĩa tối thiểu này không thay bằng ほど được; hãy đọc xem câu đang nói mức độ hay thái độ đánh giá.",
+      "exampleJapanese": "名前くらいは自分で書いてください。",
+      "exampleVietnamese": "Ít nhất việc viết tên mình thì hãy tự làm.",
+      "question": {
+        "id": "n3-g-kurai-gurai-extent",
+        "kind": "grammar",
+        "prompt": "Trong câu “名前くらいは自分で書いてください。”, mẫu “〜くらい / 〜ぐらい（extent）” diễn đạt ý nào?",
+        "options": [
+          "Khẳng định tên đã được người khác viết xong",
+          "Dự đoán người nghe chắc chắn không có tên",
+          "Coi việc viết tên là điều tối thiểu cần tự làm",
+          "Nói rằng viết tên là việc khó nhất trên đời"
+        ],
+        "correctIndex": 2,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Coi việc viết tên là điều tối thiểu cần tự làm. Cả câu: Ít nhất việc viết tên mình thì hãy tự làm."
+      }
+    },
+    {
+      "grammarId": "kuse-ni",
+      "meaningVi": "Mặc dù… mà; dù… nhưng lại, có ý trách",
+      "explanationVi": "Dùng thể thường + くせに; danh từ thêm の và tính từ な thêm な. Mẫu gần のに nhưng có sắc thái trách móc hoặc coi thường, nên không dùng như liên từ trung tính.",
+      "exampleJapanese": "彼は詳しく知らないくせに、いつも人の説明を否定します。",
+      "exampleVietnamese": "Anh ấy dù không biết rõ mà lúc nào cũng phủ nhận lời giải thích của người khác.",
+      "question": {
+        "id": "n3-g-kuse-ni",
+        "kind": "grammar",
+        "prompt": "Trong câu “彼は詳しく知らないくせに、いつも人の説明を否定します。”, mẫu “〜くせに” diễn đạt ý nào?",
+        "options": [
+          "Khen một người khiêm tốn và chịu lắng nghe",
+          "Nêu hai sự việc không liên quan",
+          "Xin phép được phủ nhận một quy định",
+          "Trách việc không biết rõ nhưng vẫn phủ nhận người khác"
+        ],
+        "correctIndex": 3,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Trách việc không biết rõ nhưng vẫn phủ nhận người khác. Cả câu: Anh ấy dù không biết rõ mà lúc nào cũng phủ nhận lời giải thích của người khác."
+      }
+    },
+    {
+      "grammarId": "made-even",
+      "meaningVi": "Đến cả; ngay cả trường hợp cực đoan",
+      "explanationVi": "Dùng danh từ + まで để thêm một đối tượng vượt mức dự đoán, không phải lúc nào cũng chỉ mốc kết thúc. Trong nghĩa này thường có sắc thái ngạc nhiên hoặc không hài lòng.",
+      "exampleJapanese": "彼は自分の仕事だけでなく、同僚の分まで手伝いました。",
+      "exampleVietnamese": "Anh ấy không chỉ làm việc của mình mà còn giúp đến cả phần việc của đồng nghiệp.",
+      "question": {
+        "id": "n3-g-made-even",
+        "kind": "grammar",
+        "prompt": "Trong câu “彼は自分の仕事だけでなく、同僚の分まで手伝いました。”, mẫu “〜まで（even）” diễn đạt ý nào?",
+        "options": [
+          "Nhấn mạnh giúp đến cả phần việc của đồng nghiệp ngoài phần việc của mình",
+          "Chỉ được phép giúp đồng nghiệp vào một giờ cố định",
+          "Cả việc của mình lẫn việc đồng nghiệp đều chưa bắt đầu",
+          "Đồng nghiệp đã cấm mọi người giúp đỡ"
+        ],
+        "correctIndex": 0,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Nhấn mạnh giúp đến cả phần việc của đồng nghiệp ngoài phần việc của mình. Cả câu: Anh ấy không chỉ làm việc của mình mà còn giúp đến cả phần việc của đồng nghiệp."
+      }
+    },
+    {
+      "grammarId": "mama",
+      "meaningVi": "Vẫn trong trạng thái; để nguyên như vậy",
+      "explanationVi": "Dùng động từ thể た hoặc ない, tính từ い giữ い, tính từ な + な hoặc danh từ + の trước まま để nói trạng thái không thay đổi. Mẫu thường diễn tả một thay đổi đáng lẽ xảy ra nhưng chưa xảy ra.",
+      "exampleJapanese": "窓を開けたまま出かけてしまいました。",
+      "exampleVietnamese": "Tôi đã đi ra ngoài mà vẫn để cửa sổ mở.",
+      "question": {
+        "id": "n3-g-mama",
+        "kind": "grammar",
+        "prompt": "Trong câu “窓を開けたまま出かけてしまいました。”, mẫu “〜まま” diễn đạt ý nào?",
+        "options": [
+          "Mở cửa sổ lại để sửa lỗi",
+          "Trạng thái cửa sổ mở được giữ nguyên khi đi ra ngoài",
+          "Cửa sổ đã được đóng kín trước khi đi",
+          "Chỉ chuẩn bị mở cửa sổ nhưng chưa mở"
+        ],
+        "correctIndex": 1,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Trạng thái cửa sổ mở được giữ nguyên khi đi ra ngoài. Cả câu: Tôi đã đi ra ngoài mà vẫn để cửa sổ mở."
+      }
+    },
+    {
+      "grammarId": "marude-you-da",
+      "meaningVi": "Cứ như; giống hệt như, theo ví von",
+      "explanationVi": "Kết hợp まるで với ようだ để so sánh hình ảnh hoặc cảm giác; trước ようだ, danh từ cần の. Đây là phép ví von chứ không khẳng định hai thứ thật sự đồng nhất.",
+      "exampleJapanese": "雪が積もった公園は、まるで白い海のようです。",
+      "exampleVietnamese": "Công viên phủ tuyết trông cứ như một biển trắng.",
+      "question": {
+        "id": "n3-g-marude-you-da",
+        "kind": "grammar",
+        "prompt": "Trong câu “雪が積もった公園は、まるで白い海のようです。”, mẫu “まるで〜ようだ” diễn đạt ý nào?",
+        "options": [
+          "Ra lệnh biến công viên thành biển",
+          "Kể rằng tuyết chỉ rơi ở biển",
+          "Ví công viên phủ tuyết với một biển trắng",
+          "Khẳng định công viên thật sự là biển"
+        ],
+        "correctIndex": 2,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Ví công viên phủ tuyết với một biển trắng. Cả câu: Công viên phủ tuyết trông cứ như một biển trắng."
+      }
+    },
+    {
+      "grammarId": "masu-you-ni",
+      "meaningVi": "Mong rằng; cầu chúc",
+      "explanationVi": "Dùng ますように hoặc ませんように để cầu mong một kết quả, thường trong lời chúc và lời cầu nguyện. Đây không phải cấu trúc thuật lại mệnh lệnh ように言う.",
+      "exampleJapanese": "新しい職場で元気に働けますように。",
+      "exampleVietnamese": "Mong bạn có thể làm việc khỏe mạnh ở nơi làm mới.",
+      "question": {
+        "id": "n3-g-masu-you-ni",
+        "kind": "grammar",
+        "prompt": "Trong câu “新しい職場で元気に働けますように。”, mẫu “〜ますように” diễn đạt ý nào?",
+        "options": [
+          "Ra lệnh cho người nghe phải đổi việc",
+          "Kể rằng người nghe đã nghỉ việc",
+          "Bác bỏ khả năng làm việc khỏe mạnh",
+          "Cầu chúc một kết quả tốt trong tương lai"
+        ],
+        "correctIndex": 3,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Cầu chúc một kết quả tốt trong tương lai. Cả câu: Mong bạn có thể làm việc khỏe mạnh ở nơi làm mới."
+      }
+    },
+    {
+      "grammarId": "mo-ba-mo",
+      "meaningVi": "Cả… lẫn…; có cả hai mặt",
+      "explanationVi": "Dùng も…ば…も để liệt kê nhấn mạnh hai đặc điểm hoặc sự việc. Dạng điều kiện ば trong mẫu này nối hai điều cùng tồn tại, không nhất thiết mang nghĩa nếu.",
+      "exampleJapanese": "この店は料理もおいしければ、店員も親切です。",
+      "exampleVietnamese": "Quán này có cả món ăn ngon lẫn nhân viên thân thiện.",
+      "question": {
+        "id": "n3-g-mo-ba-mo",
+        "kind": "grammar",
+        "prompt": "Trong câu “この店は料理もおいしければ、店員も親切です。”, mẫu “〜も〜ば〜も” diễn đạt ý nào?",
+        "options": [
+          "Liệt kê hai điểm tốt cùng tồn tại",
+          "Nhân viên chỉ thân thiện nếu món ăn ngon",
+          "Phủ nhận cả chất lượng món ăn lẫn nhân viên",
+          "So sánh quán này với một quán khác"
+        ],
+        "correctIndex": 0,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Liệt kê hai điểm tốt cùng tồn tại. Cả câu: Quán này có cả món ăn ngon lẫn nhân viên thân thiện."
+      }
+    },
+    {
+      "grammarId": "mono-da",
+      "meaningVi": "Lẽ thường; nên; thường từng…; cảm thán",
+      "explanationVi": "ものだ có nhiều cách dùng: nêu quy luật, lời khuyên theo lẽ thường, thói quen quá khứ với たものだ và cảm xúc sâu sắc. Cần dựa vào thì của động từ và ngữ cảnh, không dịch mọi câu thành nên.",
+      "exampleJapanese": "子どものころ、この川でよく遊んだものです。",
+      "exampleVietnamese": "Hồi nhỏ tôi thường chơi ở con sông này.",
+      "question": {
+        "id": "n3-g-mono-da",
+        "kind": "grammar",
+        "prompt": "Trong câu “子どものころ、この川でよく遊んだものです。”, mẫu “〜ものだ” diễn đạt ý nào?",
+        "options": [
+          "Phủ nhận rằng từng chơi ở đó",
+          "Nhớ lại một thói quen trong quá khứ",
+          "Ra lệnh trẻ em phải chơi ở sông",
+          "Dự đoán tương lai sẽ mở một con sông"
+        ],
+        "correctIndex": 1,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Nhớ lại một thói quen trong quá khứ. Cả câu: Hồi nhỏ tôi thường chơi ở con sông này."
+      }
+    },
+    {
+      "grammarId": "mono-dakara-mono-de",
+      "meaningVi": "Vì; do, để giải thích hoặc xin thông cảm",
+      "explanationVi": "Dùng thể thường + ものだから hoặc もので để giải thích hoàn cảnh khiến một việc xảy ra; danh từ và tính từ な thường thêm な. Mẫu hay có ý phân trần và không dùng vế chính như mệnh lệnh hay yêu cầu.",
+      "exampleJapanese": "道が混んでいたもので、到着が遅くなりました。",
+      "exampleVietnamese": "Vì đường đông nên tôi đã đến muộn.",
+      "question": {
+        "id": "n3-g-mono-dakara-mono-de",
+        "kind": "grammar",
+        "prompt": "Trong câu “道が混んでいたもので、到着が遅くなりました。”, mẫu “〜ものだから / 〜もので” diễn đạt ý nào?",
+        "options": [
+          "So sánh hai tuyến đường bằng nhau",
+          "Mong đường sẽ tiếp tục đông",
+          "Giải thích hoàn cảnh dẫn đến việc đến muộn",
+          "Yêu cầu người khác phải đến muộn"
+        ],
+        "correctIndex": 2,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Giải thích hoàn cảnh dẫn đến việc đến muộn. Cả câu: Vì đường đông nên tôi đã đến muộn."
+      }
+    },
+    {
+      "grammarId": "mono-de-wa-nai",
+      "meaningVi": "Không nên, theo lẽ thường hoặc chuẩn mực",
+      "explanationVi": "Dùng động từ từ điển + ものではない để khuyên tránh điều trái lẽ thường. Mẫu mang giọng dạy bảo hoặc nhận định chung, khác với việc diễn tả không thể làm về năng lực.",
+      "exampleJapanese": "他人の失敗を笑うものではありません。",
+      "exampleVietnamese": "Không nên cười nhạo thất bại của người khác.",
+      "question": {
+        "id": "n3-g-mono-de-wa-nai",
+        "kind": "grammar",
+        "prompt": "Trong câu “他人の失敗を笑うものではありません。”, mẫu “〜ものではない” diễn đạt ý nào?",
+        "options": [
+          "Khẳng định không có khả năng bật cười",
+          "Kể rằng chưa từng gặp người thất bại",
+          "Cho phép cười khi người khác mắc lỗi",
+          "Khuyên tránh một cách ứng xử không đúng mực"
+        ],
+        "correctIndex": 3,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Khuyên tránh một cách ứng xử không đúng mực. Cả câu: Không nên cười nhạo thất bại của người khác."
+      }
+    },
+    {
+      "grammarId": "mono-mon",
+      "meaningVi": "Vì… mà; lời phân trần thân mật",
+      "explanationVi": "Đặt もの hoặc もん ở cuối câu để đưa lý do theo giọng thân mật, đôi khi nũng nịu hoặc tự biện hộ. もん khẩu ngữ hơn và không phù hợp với báo cáo hoặc trao đổi trang trọng.",
+      "exampleJapanese": "「どうして傘を持ってきたの。」「雨が降りそうだもん。」",
+      "exampleVietnamese": "“Sao bạn mang ô đến?” “Vì có vẻ sắp mưa mà.”",
+      "question": {
+        "id": "n3-g-mono-mon",
+        "kind": "grammar",
+        "prompt": "Trong câu “「どうして傘を持ってきたの。」「雨が降りそうだもん。」”, mẫu “〜もの / 〜もん” diễn đạt ý nào?",
+        "options": [
+          "Đưa lý do bằng giọng trò chuyện thân mật",
+          "Thông báo một nội quy chính thức",
+          "Đánh giá xác suất bằng số liệu khoa học",
+          "Nói rằng trời đã ngừng mưa từ lâu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Đưa lý do bằng giọng trò chuyện thân mật. Cả câu: “Sao bạn mang ô đến?” “Vì có vẻ sắp mưa mà.”"
+      }
+    },
+    {
+      "grammarId": "muki-muke",
+      "meaningVi": "Hợp với; được làm hướng tới đối tượng",
+      "explanationVi": "Danh từ + 向き nói một thứ phù hợp với đối tượng; 向け nói nó được tạo hoặc chuẩn bị nhằm vào đối tượng ấy. Ngoài ra 向き còn chỉ hướng, nên phải phân biệt theo ngữ cảnh.",
+      "exampleJapanese": "これは外国人向けに作られた防災ガイドです。",
+      "exampleVietnamese": "Đây là hướng dẫn phòng chống thiên tai được làm dành cho người nước ngoài.",
+      "question": {
+        "id": "n3-g-muki-muke",
+        "kind": "grammar",
+        "prompt": "Trong câu “これは外国人向けに作られた防災ガイドです。”, mẫu “〜向き / 〜向け” diễn đạt ý nào?",
+        "options": [
+          "Tài liệu không cho phép người nước ngoài đọc",
+          "Tài liệu được chủ ý làm cho người nước ngoài",
+          "Tài liệu vô tình chỉ hướng về phía nước ngoài",
+          "Tài liệu chỉ được tạo sau khi có thiên tai"
+        ],
+        "correctIndex": 1,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Tài liệu được chủ ý làm cho người nước ngoài. Cả câu: Đây là hướng dẫn phòng chống thiên tai được làm dành cho người nước ngoài."
+      }
+    },
+    {
+      "grammarId": "nai-koto-wa-nai",
+      "meaningVi": "Không phải là không; vẫn có thể nhưng…",
+      "explanationVi": "Dùng dạng phủ định + ことはない để đưa một sự đồng ý hoặc khả năng dè dặt. Đây là phủ định kép, khác hẳn động từ từ điển + ことはない nghĩa là không cần làm.",
+      "exampleJapanese": "歩いて行けないことはありませんが、一時間ほどかかります。",
+      "exampleVietnamese": "Không phải là không đi bộ đến được, nhưng mất khoảng một giờ.",
+      "question": {
+        "id": "n3-g-nai-koto-wa-nai",
+        "kind": "grammar",
+        "prompt": "Trong câu “歩いて行けないことはありませんが、一時間ほどかかります。”, mẫu “〜ないことはない” diễn đạt ý nào?",
+        "options": [
+          "Không cần phải đi bộ vì nơi đó không tồn tại",
+          "Chắc chắn đi bộ chỉ mất một phút",
+          "Có thể đi bộ, song có điểm bất tiện cần cân nhắc",
+          "Hoàn toàn không thể đi bộ đến đó"
+        ],
+        "correctIndex": 2,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Có thể đi bộ, song có điểm bất tiện cần cân nhắc. Cả câu: Không phải là không đi bộ đến được, nhưng mất khoảng một giờ."
+      }
+    },
+    {
+      "grammarId": "nanka-nante",
+      "meaningVi": "Như…; cái loại…; thật không ngờ…",
+      "explanationVi": "なんか và なんて có thể làm nhẹ lời nói, hạ thấp một đối tượng hoặc thể hiện ngạc nhiên. Mẫu rất khẩu ngữ; thái độ phụ thuộc vào ngữ cảnh và không nên dùng bừa với người cần tôn trọng.",
+      "exampleJapanese": "彼が約束を忘れるなんて、信じられません。",
+      "exampleVietnamese": "Thật không thể tin là anh ấy lại quên cuộc hẹn.",
+      "question": {
+        "id": "n3-g-nanka-nante",
+        "kind": "grammar",
+        "prompt": "Trong câu “彼が約束を忘れるなんて、信じられません。”, mẫu “〜なんか / 〜なんて” diễn đạt ý nào?",
+        "options": [
+          "Nêu một quy tắc về việc đặt lịch",
+          "Đưa lời khuyên nên quên cuộc hẹn",
+          "Khẳng định cuộc hẹn đã được hoàn thành",
+          "Bộc lộ sự ngạc nhiên khó tin"
+        ],
+        "correctIndex": 3,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Bộc lộ sự ngạc nhiên khó tin. Cả câu: Thật không thể tin là anh ấy lại quên cuộc hẹn."
+      }
+    },
+    {
+      "grammarId": "naosu",
+      "meaningVi": "Làm lại để sửa hoặc cải thiện",
+      "explanationVi": "Ghép thân động từ với 直す để nói làm lại nhằm sửa sai hay làm tốt hơn. Khác với việc lặp lại đơn thuần, mẫu thường hàm ý bản trước chưa đạt.",
+      "exampleJapanese": "説明が分かりにくかったので、資料を書き直しました。",
+      "exampleVietnamese": "Vì phần giải thích khó hiểu nên tôi đã viết lại tài liệu.",
+      "question": {
+        "id": "n3-g-naosu",
+        "kind": "grammar",
+        "prompt": "Trong câu “説明が分かりにくかったので、資料を書き直しました。”, mẫu “〜直す” diễn đạt ý nào?",
+        "options": [
+          "Làm lại tài liệu để sửa hoặc cải thiện",
+          "Chỉ đọc tài liệu lần đầu tiên",
+          "Để nguyên tài liệu mà không thay đổi",
+          "Hủy toàn bộ việc viết tài liệu trong tương lai"
+        ],
+        "correctIndex": 0,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Làm lại tài liệu để sửa hoặc cải thiện. Cả câu: Vì phần giải thích khó hiểu nên tôi đã viết lại tài liệu."
+      }
+    },
+    {
+      "grammarId": "ni-chigai-nai",
+      "meaningVi": "Chắc hẳn; nhất định là, theo suy luận",
+      "explanationVi": "Dùng thể thường, danh từ hoặc tính từ な bỏ だ trước に違いない để nêu phán đoán khá chắc. Đây vẫn là suy luận của người nói, không tự động trở thành sự thật đã xác minh.",
+      "exampleJapanese": "窓に明かりがついているので、誰かいるに違いありません。",
+      "exampleVietnamese": "Vì cửa sổ sáng đèn nên chắc hẳn có ai đó ở trong.",
+      "question": {
+        "id": "n3-g-ni-chigai-nai",
+        "kind": "grammar",
+        "prompt": "Trong câu “窓に明かりがついているので、誰かいるに違いありません。”, mẫu “〜に違いない” diễn đạt ý nào?",
+        "options": [
+          "Kể việc có người ở trong như một thói quen thời nhỏ",
+          "Suy luận khá chắc từ dấu hiệu đèn đang sáng",
+          "Đề nghị bật đèn để đợi ai đó",
+          "Phủ nhận tuyệt đối khả năng có người ở trong"
+        ],
+        "correctIndex": 1,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Suy luận khá chắc từ dấu hiệu đèn đang sáng. Cả câu: Vì cửa sổ sáng đèn nên chắc hẳn có ai đó ở trong."
+      }
+    },
+    {
+      "grammarId": "ni-kanshite-ni-kansuru",
+      "meaningVi": "Về; liên quan đến, theo cách trang trọng",
+      "explanationVi": "Dùng danh từ + に関して khi nối vào câu và に関する trước danh từ được bổ nghĩa. Mẫu trang trọng hơn について, thường dùng trong thông báo và văn viết.",
+      "exampleJapanese": "個人情報に関する質問は、こちらの窓口で受け付けます。",
+      "exampleVietnamese": "Các câu hỏi liên quan đến thông tin cá nhân được tiếp nhận tại quầy này.",
+      "question": {
+        "id": "n3-g-ni-kanshite-ni-kansuru",
+        "kind": "grammar",
+        "prompt": "Trong câu “個人情報に関する質問は、こちらの窓口で受け付けます。”, mẫu “〜に関して / 〜に関する” diễn đạt ý nào?",
+        "options": [
+          "So sánh độ dài của hai câu hỏi",
+          "Nói rằng không cần đặt bất kỳ câu hỏi nào",
+          "Xác định chủ đề mà các câu hỏi liên quan tới",
+          "Nêu người thay mặt trả lời mọi câu hỏi"
+        ],
+        "correctIndex": 2,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Xác định chủ đề mà các câu hỏi liên quan tới. Cả câu: Các câu hỏi liên quan đến thông tin cá nhân được tiếp nhận tại quầy này."
+      }
+    },
+    {
+      "grammarId": "ni-kawatte",
+      "meaningVi": "Thay mặt; thay cho một người hoặc vật",
+      "explanationVi": "Dùng danh từ + に代わって để nói ai làm thay người khác hoặc cái mới thay cái cũ. Không dùng giống 代わりに để trao đổi hai hành động của cùng chủ thể trong mọi trường hợp.",
+      "exampleJapanese": "出張中の部長に代わって、私が会議に出ます。",
+      "exampleVietnamese": "Tôi sẽ dự họp thay cho trưởng phòng đang đi công tác.",
+      "question": {
+        "id": "n3-g-ni-kawatte",
+        "kind": "grammar",
+        "prompt": "Trong câu “出張中の部長に代わって、私が会議に出ます。”, mẫu “〜に代わって” diễn đạt ý nào?",
+        "options": [
+          "Tôi họp để đổi lấy một chuyến công tác",
+          "Trưởng phòng và tôi đều không dự họp",
+          "Cuộc họp đã bị hủy vì trưởng phòng đi vắng",
+          "Tôi đảm nhận vai trò dự họp thay trưởng phòng"
+        ],
+        "correctIndex": 3,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Tôi đảm nhận vai trò dự họp thay trưởng phòng. Cả câu: Tôi sẽ dự họp thay cho trưởng phòng đang đi công tác."
+      }
+    },
+    {
+      "grammarId": "ni-kimatte-iru",
+      "meaningVi": "Chắc chắn; đương nhiên là, theo niềm tin mạnh",
+      "explanationVi": "Dùng thể thường, danh từ hoặc tính từ な bỏ だ trước に決まっている để khẳng định rất mạnh ý kiến của mình. Mẫu thiên về chủ quan và khẩu ngữ hơn に違いない, nên có thể nghe áp đặt.",
+      "exampleJapanese": "そんなに練習したのだから、うまくいくに決まっています。",
+      "exampleVietnamese": "Đã luyện tập nhiều đến thế thì chắc chắn sẽ làm tốt thôi.",
+      "question": {
+        "id": "n3-g-ni-kimatte-iru",
+        "kind": "grammar",
+        "prompt": "Trong câu “そんなに練習したのだから、うまくいくに決まっています。”, mẫu “〜に決まっている” diễn đạt ý nào?",
+        "options": [
+          "Người nói bày tỏ niềm tin rất mạnh rằng sẽ thành công",
+          "Người nói đề nghị ngừng luyện tập ngay",
+          "Người nói xác nhận thất bại đã xảy ra",
+          "Người nói chỉ hỏi thông tin mà không có ý kiến"
+        ],
+        "correctIndex": 0,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Người nói bày tỏ niềm tin rất mạnh rằng sẽ thành công. Cả câu: Đã luyện tập nhiều đến thế thì chắc chắn sẽ làm tốt thôi."
+      }
+    },
+    {
+      "grammarId": "ni-kurabete",
+      "meaningVi": "So với; đem so sánh với",
+      "explanationVi": "Dùng danh từ + に比べて hoặc động từ từ điển + のに比べて để đặt hai đối tượng cạnh nhau mà so sánh. Cần nêu rõ mốc so sánh, không dùng mẫu này như một nguyên nhân.",
+      "exampleJapanese": "去年に比べて、今年は電車の利用者が増えました。",
+      "exampleVietnamese": "So với năm ngoái, năm nay số người đi tàu đã tăng.",
+      "question": {
+        "id": "n3-g-ni-kurabete",
+        "kind": "grammar",
+        "prompt": "Trong câu “去年に比べて、今年は電車の利用者が増えました。”, mẫu “〜に比べて” diễn đạt ý nào?",
+        "options": [
+          "Nói số người đi tàu chưa bao giờ thay đổi",
+          "Dùng năm ngoái làm mốc so sánh với năm nay",
+          "Khẳng định năm ngoái là nguyên nhân trực tiếp duy nhất",
+          "Dự đoán tàu chỉ hoạt động trong năm tới"
+        ],
+        "correctIndex": 1,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Dùng năm ngoái làm mốc so sánh với năm nay. Cả câu: So với năm ngoái, năm nay số người đi tàu đã tăng."
+      }
+    },
+    {
+      "grammarId": "ni-shitagatte",
+      "meaningVi": "Theo; tuân theo; cùng với sự thay đổi",
+      "explanationVi": "Danh từ + に従って nói làm theo hướng dẫn hoặc quy định; động từ từ điển + に従って có thể nói hai thay đổi đi cùng nhau. Khi diễn tả biến đổi, vế sau là kết quả thay đổi chứ không phải mệnh lệnh tùy ý.",
+      "exampleJapanese": "利用者が増えるに従って、問い合わせも増えてきました。",
+      "exampleVietnamese": "Cùng với việc số người dùng tăng, các câu hỏi gửi đến cũng tăng lên.",
+      "question": {
+        "id": "n3-g-ni-shitagatte",
+        "kind": "grammar",
+        "prompt": "Trong câu “利用者が増えるに従って、問い合わせも増えてきました。”, mẫu “〜に従って” diễn đạt ý nào?",
+        "options": [
+          "Các câu hỏi chỉ xuất hiện trước khi có người dùng",
+          "Người nói giả vờ không thấy câu hỏi",
+          "Hai lượng thay đổi tương ứng với nhau",
+          "Người dùng phải giảm để hết mọi câu hỏi"
+        ],
+        "correctIndex": 2,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Hai lượng thay đổi tương ứng với nhau. Cả câu: Cùng với việc số người dùng tăng, các câu hỏi gửi đến cũng tăng lên."
+      }
+    },
+    {
+      "grammarId": "ni-shite-mo",
+      "meaningVi": "Dù; cho dù thừa nhận điều đó",
+      "explanationVi": "Dùng thể thường hoặc danh từ + にしても để chấp nhận một giả định hay một sự thật rồi nêu điều vẫn không thay đổi. Mẫu thường có sắc thái dù vậy vẫn phải xét tiếp, không chỉ là điều kiện đơn thuần.",
+      "exampleJapanese": "忙しいにしても、短い連絡くらいはできるでしょう。",
+      "exampleVietnamese": "Dù có bận đi nữa thì chắc vẫn có thể báo một tin ngắn chứ.",
+      "question": {
+        "id": "n3-g-ni-shite-mo",
+        "kind": "grammar",
+        "prompt": "Trong câu “忙しいにしても、短い連絡くらいはできるでしょう。”, mẫu “〜にしても” diễn đạt ý nào?",
+        "options": [
+          "Cho rằng càng bận thì càng không bao giờ liên lạc được",
+          "Kể một cuộc liên lạc đã hoàn tất trong quá khứ",
+          "Mong người nghe bận hơn nữa",
+          "Thừa nhận sự bận rộn nhưng vẫn cho rằng có thể liên lạc"
+        ],
+        "correctIndex": 3,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Thừa nhận sự bận rộn nhưng vẫn cho rằng có thể liên lạc. Cả câu: Dù có bận đi nữa thì chắc vẫn có thể báo một tin ngắn chứ."
+      }
+    },
+    {
+      "grammarId": "ni-shite-wa",
+      "meaningVi": "So với điều được biết thì…; vậy mà lại…",
+      "explanationVi": "Dùng danh từ hoặc động từ thể thường + にしては để nhận xét kết quả khác với điều thường mong đợi từ thông tin ấy. Không ghép trực tiếp sau tính từ như わりに; đây là sự bất ngờ so với một mốc đã nêu.",
+      "exampleJapanese": "初めて作ったにしては、このパンは上手にできています。",
+      "exampleVietnamese": "So với việc mới làm lần đầu thì chiếc bánh mì này được làm rất khéo.",
+      "question": {
+        "id": "n3-g-ni-shite-wa",
+        "kind": "grammar",
+        "prompt": "Trong câu “初めて作ったにしては、このパンは上手にできています。”, mẫu “〜にしては” diễn đạt ý nào?",
+        "options": [
+          "Kết quả tốt hơn mức thường mong đợi ở lần đầu",
+          "Càng làm nhiều lần thì bánh càng ngon",
+          "Người làm đã nướng bánh rất nhiều năm",
+          "Bánh được làm lại vì lần trước bị hỏng"
+        ],
+        "correctIndex": 0,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Kết quả tốt hơn mức thường mong đợi ở lần đầu. Cả câu: So với việc mới làm lần đầu thì chiếc bánh mì này được làm rất khéo."
+      }
+    },
+    {
+      "grammarId": "ni-taishite",
+      "meaningVi": "Đối với; hướng tới; trái với",
+      "explanationVi": "Danh từ + に対して có thể chỉ đối tượng tiếp nhận hành động hoặc thái độ; trước danh từ dùng に対する. Mẫu cũng có thể đối chiếu hai bên, nên không đồng nhất với について chỉ chủ đề đang nói.",
+      "exampleJapanese": "会社は利用者に対して、変更の理由を説明しました。",
+      "exampleVietnamese": "Công ty đã giải thích lý do thay đổi cho người dùng.",
+      "question": {
+        "id": "n3-g-ni-taishite",
+        "kind": "grammar",
+        "prompt": "Trong câu “会社は利用者に対して、変更の理由を説明しました。”, mẫu “〜に対して” diễn đạt ý nào?",
+        "options": [
+          "Lý do thay đổi đã được giữ kín với tất cả người dùng",
+          "Người dùng là đối tượng nhận lời giải thích",
+          "Người dùng là người giải thích thay công ty",
+          "Công ty chỉ đang so sánh hai loại người dùng"
+        ],
+        "correctIndex": 1,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Người dùng là đối tượng nhận lời giải thích. Cả câu: Công ty đã giải thích lý do thay đổi cho người dùng."
+      }
+    },
+    {
+      "grammarId": "ni-totte",
+      "meaningVi": "Đối với, xét từ lập trường của…",
+      "explanationVi": "Dùng danh từ + にとって trước một đánh giá như quan trọng, khó hoặc tiện lợi. Mẫu nêu góc nhìn để đánh giá, không dùng để chỉ đích của một hành động như に対して.",
+      "exampleJapanese": "初心者にとって、この説明は少し難しいです。",
+      "exampleVietnamese": "Đối với người mới bắt đầu, phần giải thích này hơi khó.",
+      "question": {
+        "id": "n3-g-ni-totte",
+        "kind": "grammar",
+        "prompt": "Trong câu “初心者にとって、この説明は少し難しいです。”, mẫu “〜にとって” diễn đạt ý nào?",
+        "options": [
+          "Khẳng định phần giải thích khó với tất cả mọi người",
+          "Nói rằng người mới đã viết phần giải thích",
+          "Đánh giá độ khó từ góc nhìn người mới học",
+          "Yêu cầu người mới phải giải thích thay người khác"
+        ],
+        "correctIndex": 2,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Đánh giá độ khó từ góc nhìn người mới học. Cả câu: Đối với người mới bắt đầu, phần giải thích này hơi khó."
+      }
+    },
+    {
+      "grammarId": "ni-tsuite",
+      "meaningVi": "Về; liên quan đến chủ đề…",
+      "explanationVi": "Dùng danh từ + について để chỉ chủ đề của việc nói, nghĩ hoặc tìm hiểu; trước danh từ có thể dùng についての. Mẫu không chỉ đối tượng chịu tác động trực tiếp của hành động như に対して.",
+      "exampleJapanese": "授業では、町の歴史について調べました。",
+      "exampleVietnamese": "Trong giờ học, chúng tôi đã tìm hiểu về lịch sử của thị trấn.",
+      "question": {
+        "id": "n3-g-ni-tsuite",
+        "kind": "grammar",
+        "prompt": "Trong câu “授業では、町の歴史について調べました。”, mẫu “〜について” diễn đạt ý nào?",
+        "options": [
+          "Thị trấn là người được cử đi tìm hiểu thay",
+          "Việc tìm hiểu chỉ diễn ra sau mỗi năm",
+          "Lịch sử thị trấn là điều chưa thể tồn tại",
+          "Lịch sử thị trấn là chủ đề được tìm hiểu"
+        ],
+        "correctIndex": 3,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Lịch sử thị trấn là chủ đề được tìm hiểu. Cả câu: Trong giờ học, chúng tôi đã tìm hiểu về lịch sử của thị trấn."
+      }
+    },
+    {
+      "grammarId": "ni-tsurete",
+      "meaningVi": "Càng… càng…; theo đà thay đổi…",
+      "explanationVi": "Dùng động từ từ điển hoặc danh từ chỉ thay đổi + につれて để nối hai biến đổi dần dần. Vế sau không phù hợp với lời yêu cầu hoặc ý định tức thời của người nói.",
+      "exampleJapanese": "駅に近づくにつれて、人通りが多くなりました。",
+      "exampleVietnamese": "Càng đến gần ga, người qua lại càng đông hơn.",
+      "question": {
+        "id": "n3-g-ni-tsurete",
+        "kind": "grammar",
+        "prompt": "Trong câu “駅に近づくにつれて、人通りが多くなりました。”, mẫu “〜につれて” diễn đạt ý nào?",
+        "options": [
+          "Hai sự thay đổi diễn ra dần dần cùng nhau",
+          "Người nói ra lệnh mọi người phải đến ga",
+          "Đã đông người từ trước khi có nhà ga",
+          "Người qua lại chỉ đông đúng một lần ngẫu nhiên"
+        ],
+        "correctIndex": 0,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Hai sự thay đổi diễn ra dần dần cùng nhau. Cả câu: Càng đến gần ga, người qua lại càng đông hơn."
+      }
+    },
+    {
+      "grammarId": "ni-yoru-to-ni-yoreba",
+      "meaningVi": "Theo nguồn thông tin…",
+      "explanationVi": "Dùng danh từ + によると hoặc によれば để dẫn nguồn tin, thường đi cùng そうだ, らしい hoặc ということだ. Mẫu không khẳng định người nói trực tiếp chứng kiến sự việc.",
+      "exampleJapanese": "学校のお知らせによると、来週は図書室が使えないそうです。",
+      "exampleVietnamese": "Theo thông báo của trường, tuần sau sẽ không sử dụng được thư viện.",
+      "question": {
+        "id": "n3-g-ni-yoru-to-ni-yoreba",
+        "kind": "grammar",
+        "prompt": "Trong câu “学校のお知らせによると、来週は図書室が使えないそうです。”, mẫu “〜によると / 〜によれば” diễn đạt ý nào?",
+        "options": [
+          "So sánh thông báo năm nay và năm ngoái",
+          "Dẫn thông báo của trường làm nguồn tin",
+          "Khẳng định người nói tự đóng cửa thư viện",
+          "Yêu cầu phải thông báo trước khi đọc sách"
+        ],
+        "correctIndex": 1,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Dẫn thông báo của trường làm nguồn tin. Cả câu: Theo thông báo của trường, tuần sau sẽ không sử dụng được thư viện."
+      }
+    },
+    {
+      "grammarId": "ni-yotte-ni-yoru",
+      "meaningVi": "Bởi; bằng; do; tùy theo",
+      "explanationVi": "Danh từ + によって có thể nêu tác nhân, phương tiện, nguyên nhân hoặc sự khác nhau tùy điều kiện; による đứng trước danh từ. Không chọn một bản dịch cố định mà cần xác định quan hệ trong cả câu.",
+      "exampleJapanese": "受付時間は曜日によって違います。",
+      "exampleVietnamese": "Giờ tiếp nhận khác nhau tùy theo ngày trong tuần.",
+      "question": {
+        "id": "n3-g-ni-yotte-ni-yoru",
+        "kind": "grammar",
+        "prompt": "Trong câu “受付時間は曜日によって違います。”, mẫu “〜によって / 〜による” diễn đạt ý nào?",
+        "options": [
+          "Ngày trong tuần được tạo ra bởi quầy tiếp nhận",
+          "Giờ tiếp nhận đã bị hủy vì trời mưa",
+          "Giờ tiếp nhận thay đổi tùy ngày",
+          "Mọi ngày đều có giờ tiếp nhận hoàn toàn giống nhau"
+        ],
+        "correctIndex": 2,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Giờ tiếp nhận thay đổi tùy ngày. Cả câu: Giờ tiếp nhận khác nhau tùy theo ngày trong tuần."
+      }
+    },
+    {
+      "grammarId": "okage-de",
+      "meaningVi": "Nhờ; nhờ có… mà đạt kết quả tốt",
+      "explanationVi": "Dùng thể thường hoặc danh từ + の + おかげで để nói nguyên nhân dẫn đến kết quả có lợi, thường kèm lòng biết ơn. Đối lập thường gặp là せいで cho kết quả không tốt; đôi lúc おかげで có thể mang ý mỉa mai.",
+      "exampleJapanese": "同僚が手伝ってくれたおかげで、準備が早く終わりました。",
+      "exampleVietnamese": "Nhờ đồng nghiệp giúp nên việc chuẩn bị đã xong sớm.",
+      "question": {
+        "id": "n3-g-okage-de",
+        "kind": "grammar",
+        "prompt": "Trong câu “同僚が手伝ってくれたおかげで、準備が早く終わりました。”, mẫu “〜おかげで” diễn đạt ý nào?",
+        "options": [
+          "Trách đồng nghiệp khiến công việc bị chậm",
+          "Nói rằng công việc vẫn chưa được bắt đầu",
+          "Yêu cầu đồng nghiệp không được giúp nữa",
+          "Biết ơn sự giúp đỡ dẫn đến kết quả tốt"
+        ],
+        "correctIndex": 3,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Biết ơn sự giúp đỡ dẫn đến kết quả tốt. Cả câu: Nhờ đồng nghiệp giúp nên việc chuẩn bị đã xong sớm."
+      }
+    },
+    {
+      "grammarId": "ppoi",
+      "meaningVi": "Có vẻ; hơi giống; dễ có tính…",
+      "explanationVi": "Ghép danh từ, một số thân động từ hoặc gốc tính từ với っぽい để nói dáng vẻ hay xu hướng. Mẫu khá khẩu ngữ; không giống らしい vốn nhấn mạnh đặc trưng đúng chất của một loại người hoặc vật.",
+      "exampleJapanese": "この上着を着ると、少し子どもっぽく見えます。",
+      "exampleVietnamese": "Mặc chiếc áo khoác này vào thì trông hơi trẻ con.",
+      "question": {
+        "id": "n3-g-ppoi",
+        "kind": "grammar",
+        "prompt": "Trong câu “この上着を着ると、少し子どもっぽく見えます。”, mẫu “〜っぽい” diễn đạt ý nào?",
+        "options": [
+          "Vẻ ngoài gợi cảm giác giống trẻ con",
+          "Khẳng định người mặc thật sự là trẻ con",
+          "Thuật lại lời người khác nói rằng áo sắp rách",
+          "Nói rằng chiếc áo được sản xuất chỉ cho trẻ em"
+        ],
+        "correctIndex": 0,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Vẻ ngoài gợi cảm giác giống trẻ con. Cả câu: Mặc chiếc áo khoác này vào thì trông hơi trẻ con."
+      }
+    },
+    {
+      "grammarId": "rashii-typical-of",
+      "meaningVi": "Đúng chất; có đặc trưng tiêu biểu của…",
+      "explanationVi": "Danh từ + らしい diễn tả đặc điểm phù hợp với hình dung điển hình về danh từ ấy. Phân biệt với らしい truyền đạt thông tin nghe được và với っぽい nói chỉ giống hoặc có xu hướng.",
+      "exampleJapanese": "今日は暖かくて、春らしい一日でした。",
+      "exampleVietnamese": "Hôm nay ấm áp, là một ngày đúng chất mùa xuân.",
+      "question": {
+        "id": "n3-g-rashii-typical-of",
+        "kind": "grammar",
+        "prompt": "Trong câu “今日は暖かくて、春らしい一日でした。”, mẫu “〜らしい（typical of）” diễn đạt ý nào?",
+        "options": [
+          "Người nói giả vờ cho rằng trời ấm",
+          "Ngày hôm đó có đặc trưng tiêu biểu của mùa xuân",
+          "Người nói nghe tin mùa xuân sẽ đến vào ngày mai",
+          "Ngày hôm đó hoàn toàn trái với mùa xuân"
+        ],
+        "correctIndex": 1,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Ngày hôm đó có đặc trưng tiêu biểu của mùa xuân. Cả câu: Hôm nay ấm áp, là một ngày đúng chất mùa xuân."
+      }
+    },
+    {
+      "grammarId": "sae",
+      "meaningVi": "Ngay cả; đến cả",
+      "explanationVi": "Dùng danh từ + さえ hoặc các dạng でさえ, にさえ để đưa một ví dụ vượt dự đoán. Một đối tượng tiêu biểu hoặc cực đoan được nêu ra để làm nổi bật mức độ của cả tình huống.",
+      "exampleJapanese": "この問題は担当者でさえ答えられませんでした。",
+      "exampleVietnamese": "Câu hỏi này đến cả người phụ trách cũng không trả lời được.",
+      "question": {
+        "id": "n3-g-sae",
+        "kind": "grammar",
+        "prompt": "Trong câu “この問題は担当者でさえ答えられませんでした。”, mẫu “〜さえ” diễn đạt ý nào?",
+        "options": [
+          "Người phụ trách đã trả lời hết mọi câu hỏi",
+          "Người phụ trách được thay bằng một người khác",
+          "Nhấn mạnh ngay người phụ trách cũng không trả lời được",
+          "Chỉ người phụ trách được phép trả lời"
+        ],
+        "correctIndex": 2,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Nhấn mạnh ngay người phụ trách cũng không trả lời được. Cả câu: Câu hỏi này đến cả người phụ trách cũng không trả lời được."
+      }
+    },
+    {
+      "grammarId": "sae-ba",
+      "meaningVi": "Chỉ cần… là đủ",
+      "explanationVi": "Dùng さえ với điều kiện ば để nhấn mạnh một điều kiện then chốt là đủ, hoặc chỉ thiếu đúng điều đó. Với hành động có thể dùng thân động từ + さえすれば; không hiểu đây là lời đảm bảo cho mọi hoàn cảnh ngoài câu.",
+      "exampleJapanese": "住所さえ分かれば、荷物を送れます。",
+      "exampleVietnamese": "Chỉ cần biết địa chỉ là có thể gửi hành lý.",
+      "question": {
+        "id": "n3-g-sae-ba",
+        "kind": "grammar",
+        "prompt": "Trong câu “住所さえ分かれば、荷物を送れます。”, mẫu “〜さえ〜ば” diễn đạt ý nào?",
+        "options": [
+          "Địa chỉ là điều hoàn toàn không cần biết",
+          "Phải biết địa chỉ cùng tất cả thông tin khác mới được gửi",
+          "Chắc chắn không thể gửi hành lý dù biết địa chỉ",
+          "Biết địa chỉ là điều kiện được nhấn mạnh là đủ"
+        ],
+        "correctIndex": 3,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Biết địa chỉ là điều kiện được nhấn mạnh là đủ. Cả câu: Chỉ cần biết địa chỉ là có thể gửi hành lý."
+      }
+    },
+    {
+      "grammarId": "saichuu-ni",
+      "meaningVi": "Đúng lúc đang; ngay giữa lúc…",
+      "explanationVi": "Dùng động từ ている hoặc danh từ + の trước 最中に để nhấn mạnh đang giữa một hoạt động. Mẫu thường dẫn đến sự việc bất ngờ chen vào, mạnh hơn cách nói trong khoảng thời gian trung tính.",
+      "exampleJapanese": "打ち合わせの最中に、急に停電しました。",
+      "exampleVietnamese": "Đúng giữa lúc đang họp trao đổi thì đột nhiên mất điện.",
+      "question": {
+        "id": "n3-g-saichuu-ni",
+        "kind": "grammar",
+        "prompt": "Trong câu “打ち合わせの最中に、急に停電しました。”, mẫu “〜最中に” diễn đạt ý nào?",
+        "options": [
+          "Mất điện xảy ra chen vào giữa cuộc trao đổi",
+          "Mất điện xảy ra rất lâu trước cuộc trao đổi",
+          "Cuộc trao đổi được lên lịch sau khi có điện lại",
+          "Hai sự việc xảy ra vào những ngày khác nhau"
+        ],
+        "correctIndex": 0,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Mất điện xảy ra chen vào giữa cuộc trao đổi. Cả câu: Đúng giữa lúc đang họp trao đổi thì đột nhiên mất điện."
+      }
+    },
+    {
+      "grammarId": "sei-de",
+      "meaningVi": "Vì; tại; do… gây kết quả xấu",
+      "explanationVi": "Dùng thể thường hoặc danh từ + の + せいで để quy nguyên nhân cho một kết quả không tốt. Mẫu thường mang sắc thái trách hoặc tiếc; không dùng thay おかげで khi muốn chân thành cảm ơn.",
+      "exampleJapanese": "寝不足のせいで、午前中は集中できませんでした。",
+      "exampleVietnamese": "Vì thiếu ngủ nên buổi sáng tôi đã không tập trung được.",
+      "question": {
+        "id": "n3-g-sei-de",
+        "kind": "grammar",
+        "prompt": "Trong câu “寝不足のせいで、午前中は集中できませんでした。”, mẫu “〜せいで” diễn đạt ý nào?",
+        "options": [
+          "Đưa điều kiện duy nhất để có thể ngủ",
+          "Quy kết quả không tốt cho việc thiếu ngủ",
+          "Cảm ơn việc thiếu ngủ đã giúp tập trung",
+          "Khẳng định buổi sáng luôn tập trung tốt"
+        ],
+        "correctIndex": 1,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Quy kết quả không tốt cho việc thiếu ngủ. Cả câu: Vì thiếu ngủ nên buổi sáng tôi đã không tập trung được."
+      }
+    },
+    {
+      "grammarId": "shika-nai-no-choice",
+      "meaningVi": "Đành phải; không còn cách nào ngoài…",
+      "explanationVi": "Dùng động từ từ điển + しかない để chấp nhận lựa chọn duy nhất còn lại. Khác với danh từ + しか…ない chỉ số lượng giới hạn; ở đây trọng tâm là không có phương án khác.",
+      "exampleJapanese": "終電に間に合わなかったので、タクシーで帰るしかありません。",
+      "exampleVietnamese": "Vì không kịp chuyến tàu cuối nên đành phải đi taxi về.",
+      "question": {
+        "id": "n3-g-shika-nai-no-choice",
+        "kind": "grammar",
+        "prompt": "Trong câu “終電に間に合わなかったので、タクシーで帰るしかありません。”, mẫu “〜しかない” diễn đạt ý nào?",
+        "options": [
+          "Người nói đã chủ động chọn tàu vì thích hơn taxi",
+          "Không còn cần về nhà nữa",
+          "Đi taxi là phương án còn lại phải chấp nhận",
+          "Taxi chỉ có đúng một hành khách"
+        ],
+        "correctIndex": 2,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Đi taxi là phương án còn lại phải chấp nhận. Cả câu: Vì không kịp chuyến tàu cuối nên đành phải đi taxi về."
+      }
+    },
+    {
+      "grammarId": "sou-ni-nai-sou-mo-nai",
+      "meaningVi": "Có vẻ không; khó có khả năng…",
+      "explanationVi": "Dùng thân động từ + そうにない hoặc そうもない để phủ định dự đoán dựa vào tình hình quan sát được. Với tính từ cần dạng phủ định khác như なさそう, nên không ghép máy móc như với động từ.",
+      "exampleJapanese": "この雨は夕方までやみそうにありません。",
+      "exampleVietnamese": "Cơn mưa này có vẻ sẽ không tạnh trước chiều tối.",
+      "question": {
+        "id": "n3-g-sou-ni-nai-sou-mo-nai",
+        "kind": "grammar",
+        "prompt": "Trong câu “この雨は夕方までやみそうにありません。”, mẫu “〜そうにない / 〜そうもない” diễn đạt ý nào?",
+        "options": [
+          "Thuật lại lời người khác khẳng định mưa đã tạnh",
+          "Cầu chúc mưa nhất định sẽ tạnh ngay",
+          "Ra lệnh ngừng mưa trước chiều tối",
+          "Dự đoán từ tình hình hiện tại rằng mưa khó tạnh sớm"
+        ],
+        "correctIndex": 3,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Dự đoán từ tình hình hiện tại rằng mưa khó tạnh sớm. Cả câu: Cơn mưa này có vẻ sẽ không tạnh trước chiều tối."
+      }
+    },
+    {
+      "grammarId": "ta-totan-ta-totan-ni",
+      "meaningVi": "Ngay khi vừa… thì bất ngờ…",
+      "explanationVi": "Dùng động từ thể た + とたんに khi một sự việc xảy ra ngay sau hành động trước, thường bất ngờ và ngoài chủ ý. Vế sau không phù hợp với kế hoạch hay lời nhờ làm của chính người nói.",
+      "exampleJapanese": "外に出たとたんに、強い風が吹きました。",
+      "exampleVietnamese": "Vừa bước ra ngoài thì một cơn gió mạnh thổi đến.",
+      "question": {
+        "id": "n3-g-ta-totan-ta-totan-ni",
+        "kind": "grammar",
+        "prompt": "Trong câu “外に出たとたんに、強い風が吹きました。”, mẫu “〜たとたん / 〜たとたんに” diễn đạt ý nào?",
+        "options": [
+          "Gió bất ngờ nổi lên ngay sau khi bước ra ngoài",
+          "Gió được người nói chủ động lên kế hoạch tạo ra",
+          "Gió thổi đều sau mỗi hai giờ",
+          "Rất lâu sau khi ra ngoài mới có gió"
+        ],
+        "correctIndex": 0,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Gió bất ngờ nổi lên ngay sau khi bước ra ngoài. Cả câu: Vừa bước ra ngoài thì một cơn gió mạnh thổi đến."
+      }
+    },
+    {
+      "grammarId": "tabi-ni",
+      "meaningVi": "Mỗi lần; cứ hễ… thì…",
+      "explanationVi": "Dùng động từ từ điển hoặc danh từ + の + たびに để nói mỗi lần A xảy ra thì B cũng xảy ra. Mẫu nhấn mạnh sự lặp lại gắn với cùng một dịp, không đơn giản là một lần đã xảy ra.",
+      "exampleJapanese": "この写真を見るたびに、旅行のことを思い出します。",
+      "exampleVietnamese": "Mỗi lần nhìn tấm ảnh này, tôi lại nhớ chuyến du lịch.",
+      "question": {
+        "id": "n3-g-tabi-ni",
+        "kind": "grammar",
+        "prompt": "Trong câu “この写真を見るたびに、旅行のことを思い出します。”, mẫu “〜たびに” diễn đạt ý nào?",
+        "options": [
+          "Chuyến du lịch chỉ mới sắp bắt đầu",
+          "Việc nhớ lại lặp lại mỗi khi nhìn bức ảnh",
+          "Chỉ nhìn ảnh đúng một lần rồi quên hết",
+          "Nhìn ảnh là việc bị cấm hoàn toàn"
+        ],
+        "correctIndex": 1,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Việc nhớ lại lặp lại mỗi khi nhìn bức ảnh. Cả câu: Mỗi lần nhìn tấm ảnh này, tôi lại nhớ chuyến du lịch."
+      }
+    },
+    {
+      "grammarId": "tara-ta",
+      "meaningVi": "Khi làm… thì phát hiện…",
+      "explanationVi": "Trong cách dùng 〜たら〜た, hành động đầu dẫn tới một phát hiện hoặc sự việc đã xảy ra ngoài dự tính. Cần phân biệt với たら nêu điều kiện cho kế hoạch tương lai; vế sau ở đây là việc thực tế đã gặp.",
+      "exampleJapanese": "店に電話したら、今日は休みだと言われました。",
+      "exampleVietnamese": "Khi gọi cho cửa hàng, tôi được báo rằng hôm nay cửa hàng nghỉ.",
+      "question": {
+        "id": "n3-g-tara-ta",
+        "kind": "grammar",
+        "prompt": "Trong câu “店に電話したら、今日は休みだと言われました。”, mẫu “〜たら〜た” diễn đạt ý nào?",
+        "options": [
+          "Người nói đang yêu cầu cửa hàng phải nghỉ",
+          "Cửa hàng đã nghỉ chỉ vì người nói gọi điện",
+          "Sau khi gọi mới biết cửa hàng nghỉ",
+          "Nếu cửa hàng nghỉ thì ngày mai mới gọi"
+        ],
+        "correctIndex": 2,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Sau khi gọi mới biết cửa hàng nghỉ. Cả câu: Khi gọi cho cửa hàng, tôi được báo rằng hôm nay cửa hàng nghỉ."
+      }
+    },
+    {
+      "grammarId": "tatte-datte",
+      "meaningVi": "Dù… đi nữa; cách nói thân mật của ても",
+      "explanationVi": "Dùng động từ thể た + って hoặc tính từ/danh từ theo dạng phù hợp để nói nhượng bộ trong khẩu ngữ. だって còn có những nghĩa khác, nên không nhầm mọi だって với mẫu dù… đi nữa.",
+      "exampleJapanese": "何度失敗したって、私はあきらめません。",
+      "exampleVietnamese": "Dù thất bại bao nhiêu lần đi nữa, tôi cũng không bỏ cuộc.",
+      "question": {
+        "id": "n3-g-tatte-datte",
+        "kind": "grammar",
+        "prompt": "Trong câu “何度失敗したって、私はあきらめません。”, mẫu “〜たって / 〜だって” diễn đạt ý nào?",
+        "options": [
+          "Chỉ thất bại một lần là chắc chắn bỏ cuộc",
+          "Người nói đang kể nguyên nhân đã bỏ cuộc",
+          "Mỗi thất bại đều do người khác quyết định",
+          "Kết quả hoặc quyết tâm không đổi dù có thất bại"
+        ],
+        "correctIndex": 3,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Kết quả hoặc quyết tâm không đổi dù có thất bại. Cả câu: Dù thất bại bao nhiêu lần đi nữa, tôi cũng không bỏ cuộc."
+      }
+    },
+    {
+      "grammarId": "te-bakari-iru",
+      "meaningVi": "Chỉ toàn; cứ làm mãi một việc",
+      "explanationVi": "Dùng động từ thể て + ばかりいる để nói một hành động lặp lại hoặc chiếm hầu hết thời gian, thường có ý không hài lòng. Mẫu không đơn giản là hành động vừa mới hoàn tất.",
+      "exampleJapanese": "休日に動画を見てばかりいると、体がなまります。",
+      "exampleVietnamese": "Nếu ngày nghỉ cứ chỉ xem video suốt thì cơ thể sẽ trở nên uể oải.",
+      "question": {
+        "id": "n3-g-te-bakari-iru",
+        "kind": "grammar",
+        "prompt": "Trong câu “休日に動画を見てばかりいると、体がなまります。”, mẫu “〜てばかりいる” diễn đạt ý nào?",
+        "options": [
+          "Một hành động chiếm quá nhiều thời gian, có ý phê bình",
+          "Một hành động vừa hoàn tất cách đây ít phút",
+          "Một việc được khuyên phải làm liên tục để khỏe hơn",
+          "Một việc chưa hề bắt đầu bao giờ"
+        ],
+        "correctIndex": 0,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Một hành động chiếm quá nhiều thời gian, có ý phê bình. Cả câu: Nếu ngày nghỉ cứ chỉ xem video suốt thì cơ thể sẽ trở nên uể oải."
+      }
+    },
+    {
+      "grammarId": "te-hajimete",
+      "meaningVi": "Chỉ sau khi… mới…",
+      "explanationVi": "Dùng thể て + はじめて để nhấn mạnh chỉ trải qua A rồi mới nhận ra hoặc làm được B. Mẫu thường đi với 分かる, 気づく, 知る, không chỉ nói hành động bắt đầu lần đầu.",
+      "exampleJapanese": "一人で暮らしてはじめて、家事の大変さが分かりました。",
+      "exampleVietnamese": "Chỉ sau khi sống một mình, tôi mới hiểu sự vất vả của việc nhà.",
+      "question": {
+        "id": "n3-g-te-hajimete",
+        "kind": "grammar",
+        "prompt": "Trong câu “一人で暮らしてはじめて、家事の大変さが分かりました。”, mẫu “〜てはじめて” diễn đạt ý nào?",
+        "options": [
+          "Người nói không bao giờ có thể hiểu việc nhà",
+          "Trải nghiệm sống một mình là bước giúp lần đầu hiểu rõ",
+          "Đã hiểu rõ việc nhà từ trước khi sống một mình",
+          "Người nói bắt đầu làm việc nhà đúng một lần"
+        ],
+        "correctIndex": 1,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Trải nghiệm sống một mình là bước giúp lần đầu hiểu rõ. Cả câu: Chỉ sau khi sống một mình, tôi mới hiểu sự vất vả của việc nhà."
+      }
+    },
+    {
+      "grammarId": "te-shou-ga-nai-te-shikata-ga-nai",
+      "meaningVi": "Rất; không sao chịu được hoặc kiềm được",
+      "explanationVi": "Dùng dạng て/くて/で + しょうがない hoặc しかたがない cho cảm giác và trạng thái tự nhiên khó kiểm soát. Mẫu không phải lúc nào cũng nghĩa không còn cách nào; cần phân biệt với động từ từ điển + しかない.",
+      "exampleJapanese": "明日の結果が気になってしかたがありません。",
+      "exampleVietnamese": "Tôi cứ bồn chồn để tâm đến kết quả ngày mai không sao dứt được.",
+      "question": {
+        "id": "n3-g-te-shou-ga-nai-te-shikata-ga-nai",
+        "kind": "grammar",
+        "prompt": "Trong câu “明日の結果が気になってしかたがありません。”, mẫu “〜てしょうがない / 〜てしかたがない” diễn đạt ý nào?",
+        "options": [
+          "Một quy định yêu cầu phải lo lắng",
+          "Một kết quả đã được xác nhận chính thức",
+          "Một cảm giác tự nhiên mạnh và khó kiềm lại",
+          "Chỉ còn một phương án hành động duy nhất"
+        ],
+        "correctIndex": 2,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Một cảm giác tự nhiên mạnh và khó kiềm lại. Cả câu: Tôi cứ bồn chồn để tâm đến kết quả ngày mai không sao dứt được."
+      }
+    },
+    {
+      "grammarId": "te-tamaranai",
+      "meaningVi": "Rất; đến mức không chịu nổi",
+      "explanationVi": "Dùng dạng て/くて/で + たまらない cho cảm giác trực tiếp rất mạnh, kể cả mong muốn hoặc cảm giác cơ thể. Không dùng để nhận xét khách quan về mọi sự việc không liên quan tới cảm giác của chủ thể.",
+      "exampleJapanese": "久しぶりの旅行が楽しみでたまりません。",
+      "exampleVietnamese": "Tôi háo hức với chuyến du lịch sau bao lâu chờ đợi đến mức không chịu nổi.",
+      "question": {
+        "id": "n3-g-te-tamaranai",
+        "kind": "grammar",
+        "prompt": "Trong câu “久しぶりの旅行が楽しみでたまりません。”, mẫu “〜てたまらない” diễn đạt ý nào?",
+        "options": [
+          "Một lịch trình không thể thay đổi",
+          "Người nói chắc chắn không muốn đi du lịch",
+          "Một lời yêu cầu người khác phải đi du lịch",
+          "Cảm giác háo hức rất mạnh"
+        ],
+        "correctIndex": 3,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Cảm giác háo hức rất mạnh. Cả câu: Tôi háo hức với chuyến du lịch sau bao lâu chờ đợi đến mức không chịu nổi."
+      }
+    },
+    {
+      "grammarId": "teki",
+      "meaningVi": "Mang tính; về mặt; theo cách…",
+      "explanationVi": "Ghép một số danh từ với 的 để tạo cách diễn đạt như 具体的, 基本的; dùng 的な trước danh từ và 的に trước động từ hoặc tính từ. Không phải danh từ nào cũng ghép tự nhiên được, nên cần học những tổ hợp đã dùng phổ biến.",
+      "exampleJapanese": "問題点を具体的に説明してください。",
+      "exampleVietnamese": "Hãy giải thích các điểm có vấn đề một cách cụ thể.",
+      "question": {
+        "id": "n3-g-teki",
+        "kind": "grammar",
+        "prompt": "Trong câu “問題点を具体的に説明してください。”, mẫu “〜的” diễn đạt ý nào?",
+        "options": [
+          "Chỉ cách thức giải thích một cách cụ thể",
+          "Chỉ người thay mặt giải thích",
+          "Chỉ thời điểm lần đầu bắt đầu giải thích",
+          "Phủ nhận rằng có bất kỳ vấn đề nào"
+        ],
+        "correctIndex": 0,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Chỉ cách thức giải thích một cách cụ thể. Cả câu: Hãy giải thích các điểm có vấn đề một cách cụ thể."
+      }
+    },
+    {
+      "grammarId": "to-iu-koto-da",
+      "meaningVi": "Nghe nói rằng; nghĩa là; suy ra rằng",
+      "explanationVi": "Một mệnh đề + ということだ có thể truyền đạt tin nghe được hoặc rút ra ý nghĩa từ thông tin trước. Cần xem câu đang dẫn nguồn hay xác nhận kết luận, không gán cả hai nghĩa vào mọi câu.",
+      "exampleJapanese": "案内によると、入場には予約が必要だということです。",
+      "exampleVietnamese": "Theo hướng dẫn, nghe nói muốn vào cửa thì cần đặt chỗ trước.",
+      "question": {
+        "id": "n3-g-to-iu-koto-da",
+        "kind": "grammar",
+        "prompt": "Trong câu “案内によると、入場には予約が必要だということです。”, mẫu “〜ということだ” diễn đạt ý nào?",
+        "options": [
+          "Kể một thói quen đặt chỗ thời thơ ấu",
+          "Truyền đạt thông tin được ghi trong hướng dẫn",
+          "Ra lệnh người nghe viết một bản hướng dẫn mới",
+          "Nói rằng không thể biết có cần đặt chỗ hay không"
+        ],
+        "correctIndex": 1,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Truyền đạt thông tin được ghi trong hướng dẫn. Cả câu: Theo hướng dẫn, nghe nói muốn vào cửa thì cần đặt chỗ trước."
+      }
+    },
+    {
+      "grammarId": "to-iu-no-wa",
+      "meaningVi": "…nghĩa là; điều gọi là…; sở dĩ…",
+      "explanationVi": "Dùng というのは để đưa một từ hay sự việc ra giải thích hoặc định nghĩa. Khi mở đầu phần giải thích lý do, vế sau có thể kết bằng からだ; không chỉ dùng để trích nguyên lời nói.",
+      "exampleJapanese": "「再利用」というのは、一度使った物をもう一度使うことです。",
+      "exampleVietnamese": "“Tái sử dụng” có nghĩa là dùng lại một vật đã từng dùng.",
+      "question": {
+        "id": "n3-g-to-iu-no-wa",
+        "kind": "grammar",
+        "prompt": "Trong câu “「再利用」というのは、一度使った物をもう一度使うことです。”, mẫu “〜というのは” diễn đạt ý nào?",
+        "options": [
+          "Nhấn mạnh đã dùng hết toàn bộ vật đó",
+          "Yêu cầu người nghe giả vờ hiểu thuật ngữ",
+          "Đưa một thuật ngữ ra định nghĩa",
+          "Phủ nhận rằng vật có thể dùng lại"
+        ],
+        "correctIndex": 2,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Đưa một thuật ngữ ra định nghĩa. Cả câu: “Tái sử dụng” có nghĩa là dùng lại một vật đã từng dùng."
+      }
+    },
+    {
+      "grammarId": "to-iu-yori",
+      "meaningVi": "Nói là… thì đúng hơn; thay vì gọi là…",
+      "explanationVi": "Dùng というより để sửa hoặc điều chỉnh cách miêu tả đầu tiên cho chính xác hơn. Vế sau thường là cách gọi người nói thấy phù hợp hơn, không phải đổi hai hành động để lấy lợi ích.",
+      "exampleJapanese": "彼女は怒っているというより、困っているようです。",
+      "exampleVietnamese": "Cô ấy có vẻ đang bối rối thì đúng hơn là đang giận.",
+      "question": {
+        "id": "n3-g-to-iu-yori",
+        "kind": "grammar",
+        "prompt": "Trong câu “彼女は怒っているというより、困っているようです。”, mẫu “〜というより” diễn đạt ý nào?",
+        "options": [
+          "Khẳng định cô ấy vừa giận vừa hoàn toàn bình thản",
+          "Giải thích giận dữ là nguyên nhân gây ra bối rối",
+          "Nói rằng cô ấy đã hết mọi cảm xúc",
+          "Điều chỉnh nhận xét sang cách miêu tả phù hợp hơn"
+        ],
+        "correctIndex": 3,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Điều chỉnh nhận xét sang cách miêu tả phù hợp hơn. Cả câu: Cô ấy có vẻ đang bối rối thì đúng hơn là đang giận."
+      }
+    },
+    {
+      "grammarId": "to-shite",
+      "meaningVi": "Với tư cách; trong vai trò…",
+      "explanationVi": "Dùng danh từ + として để nêu vai trò, vị trí hoặc tư cách thực hiện việc gì. Khác với にとって là góc nhìn dùng để đánh giá một điều.",
+      "exampleJapanese": "私は通訳として、この説明会に参加します。",
+      "exampleVietnamese": "Tôi tham gia buổi giới thiệu này với tư cách phiên dịch viên.",
+      "question": {
+        "id": "n3-g-to-shite",
+        "kind": "grammar",
+        "prompt": "Trong câu “私は通訳として、この説明会に参加します。”, mẫu “〜として” diễn đạt ý nào?",
+        "options": [
+          "Nêu vai trò của người nói khi tham gia",
+          "Nêu cảm nhận của phiên dịch viên về độ khó",
+          "Khẳng định người nói tham gia thay cho tất cả khách mời",
+          "Nói rằng buổi giới thiệu đã bị hủy"
+        ],
+        "correctIndex": 0,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Nêu vai trò của người nói khi tham gia. Cả câu: Tôi tham gia buổi giới thiệu này với tư cách phiên dịch viên."
+      }
+    },
+    {
+      "grammarId": "to-shite-mo",
+      "meaningVi": "Dù giả sử… thì vẫn…",
+      "explanationVi": "Dùng thể thường + としても; danh từ và tính từ な thường cần だ trước mẫu. Mẫu đặt ra một giả định nhượng bộ rồi khẳng định vế sau vẫn đúng, không chỉ là điều kiện để được phép làm.",
+      "exampleJapanese": "明日雨だとしても、室内でイベントを開きます。",
+      "exampleVietnamese": "Dù giả sử ngày mai mưa, chúng tôi vẫn sẽ tổ chức sự kiện trong nhà.",
+      "question": {
+        "id": "n3-g-to-shite-mo",
+        "kind": "grammar",
+        "prompt": "Trong câu “明日雨だとしても、室内でイベントを開きます。”, mẫu “〜としても” diễn đạt ý nào?",
+        "options": [
+          "Yêu cầu mọi người phải làm cho trời mưa",
+          "Kế hoạch tổ chức vẫn giữ dù giả định trời mưa",
+          "Chỉ tổ chức khi chắc chắn không có mưa",
+          "Khẳng định trời đã mưa vào hôm qua"
+        ],
+        "correctIndex": 1,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Kế hoạch tổ chức vẫn giữ dù giả định trời mưa. Cả câu: Dù giả sử ngày mai mưa, chúng tôi vẫn sẽ tổ chức sự kiện trong nhà."
+      }
+    },
+    {
+      "grammarId": "to-sureba-to-shitara",
+      "meaningVi": "Nếu giả sử; nếu coi là… thì…",
+      "explanationVi": "Dùng とすれば hoặc としたら sau một giả thiết để cân nhắc điều theo sau; danh từ và tính từ な thường cần だ. としたら thiên về hội thoại, còn とすれば thường tạo cảm giác suy luận hơn.",
+      "exampleJapanese": "予算が半分になるとしたら、何を優先しますか。",
+      "exampleVietnamese": "Nếu giả sử ngân sách giảm còn một nửa, bạn sẽ ưu tiên điều gì?",
+      "question": {
+        "id": "n3-g-to-sureba-to-shitara",
+        "kind": "grammar",
+        "prompt": "Trong câu “予算が半分になるとしたら、何を優先しますか。”, mẫu “〜とすれば / 〜としたら” diễn đạt ý nào?",
+        "options": [
+          "Nêu hai đặc điểm cùng tồn tại không cần giả định",
+          "Nói rằng không có bất kỳ lựa chọn nào",
+          "Đặt giả thiết để cân nhắc lựa chọn tiếp theo",
+          "Khẳng định ngân sách đã thực sự tăng gấp đôi"
+        ],
+        "correctIndex": 2,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Đặt giả thiết để cân nhắc lựa chọn tiếp theo. Cả câu: Nếu giả sử ngân sách giảm còn một nửa, bạn sẽ ưu tiên điều gì?"
+      }
+    },
+    {
+      "grammarId": "to-tomo-ni",
+      "meaningVi": "Cùng với; đồng thời; theo đà…",
+      "explanationVi": "Danh từ + とともに có thể nói cùng ai hoặc cùng sự việc; động từ từ điển + とともに còn diễn tả hai thay đổi đi kèm. Mẫu có sắc thái văn viết hơn と一緒に, nên cần xác định đang nói đồng hành hay biến đổi.",
+      "exampleJapanese": "交通が便利になるとともに、この町に住む人も増えました。",
+      "exampleVietnamese": "Cùng với việc giao thông trở nên thuận tiện, số người sống ở thị trấn này cũng tăng lên.",
+      "question": {
+        "id": "n3-g-to-tomo-ni",
+        "kind": "grammar",
+        "prompt": "Trong câu “交通が便利になるとともに、この町に住む人も増えました。”, mẫu “〜とともに” diễn đạt ý nào?",
+        "options": [
+          "Một điều kiện đã được bác bỏ hoàn toàn",
+          "Một lời nhờ ai đó đi cùng chuyến tàu",
+          "Một hành động giả vờ để được vào thị trấn",
+          "Hai thay đổi phát triển đi cùng nhau"
+        ],
+        "correctIndex": 3,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Hai thay đổi phát triển đi cùng nhau. Cả câu: Cùng với việc giao thông trở nên thuận tiện, số người sống ở thị trấn này cũng tăng lên."
+      }
+    },
+    {
+      "grammarId": "toka-hearsay",
+      "meaningVi": "Nghe đâu; hình như nghe nói…",
+      "explanationVi": "Đặt とか sau một mệnh đề để truyền đạt tin nghe không thật chắc chắn, thường đi với 聞いた hoặc いう話だ. Phân biệt với とか…とか dùng liệt kê các ví dụ.",
+      "exampleJapanese": "駅前の店は、来月閉店するとか聞きました。",
+      "exampleVietnamese": "Tôi có nghe đâu rằng cửa hàng trước ga sẽ đóng cửa vào tháng sau.",
+      "question": {
+        "id": "n3-g-toka-hearsay",
+        "kind": "grammar",
+        "prompt": "Trong câu “駅前の店は、来月閉店するとか聞きました。”, mẫu “〜とか（hearsay）” diễn đạt ý nào?",
+        "options": [
+          "Truyền đạt một tin nghe được nhưng chưa thật chắc",
+          "Liệt kê hai cửa hàng cùng mở cửa",
+          "Khẳng định người nói tận mắt thấy cửa hàng đã đóng",
+          "Yêu cầu cửa hàng phải đóng ngay hôm nay"
+        ],
+        "correctIndex": 0,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Truyền đạt một tin nghe được nhưng chưa thật chắc. Cả câu: Tôi có nghe đâu rằng cửa hàng trước ga sẽ đóng cửa vào tháng sau."
+      }
+    },
+    {
+      "grammarId": "tokoro-datta",
+      "meaningVi": "Suýt nữa; gần xảy ra nhưng đã không…",
+      "explanationVi": "Dùng động từ từ điển + ところだった để nói một việc đã đến sát khả năng xảy ra nhưng thực tế không xảy ra. Mẫu thường đi với 危うく hoặc もう少しで, khác với việc đang đúng lúc làm gì.",
+      "exampleJapanese": "確認しなければ、違う宛先にメールを送るところでした。",
+      "exampleVietnamese": "Nếu không kiểm tra, tôi đã suýt gửi email đến sai địa chỉ.",
+      "question": {
+        "id": "n3-g-tokoro-datta",
+        "kind": "grammar",
+        "prompt": "Trong câu “確認しなければ、違う宛先にメールを送るところでした。”, mẫu “〜ところだった” diễn đạt ý nào?",
+        "options": [
+          "Email được gửi sai đều đặn mỗi ngày",
+          "Việc gửi sai địa chỉ đã suýt xảy ra nhưng được tránh",
+          "Email chắc chắn đã được gửi sai rồi",
+          "Người nói đang dự định cố ý gửi sai"
+        ],
+        "correctIndex": 1,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Việc gửi sai địa chỉ đã suýt xảy ra nhưng được tránh. Cả câu: Nếu không kiểm tra, tôi đã suýt gửi email đến sai địa chỉ."
+      }
+    },
+    {
+      "grammarId": "tokoro-ni-tokoro-e-tokoro-o",
+      "meaningVi": "Đúng lúc; ngay khi; bắt gặp lúc…",
+      "explanationVi": "Dùng ところに hoặc ところへ khi một sự việc xen vào đúng thời điểm đang hoặc vừa làm gì. ところを thường biến cảnh đó thành đối tượng của 見る, 見つかる…; cần phân biệt trợ từ theo động từ theo sau.",
+      "exampleJapanese": "出かけようとしていたところに、宅配便が届きました。",
+      "exampleVietnamese": "Đúng lúc tôi đang định ra ngoài thì hàng chuyển phát được giao tới.",
+      "question": {
+        "id": "n3-g-tokoro-ni-tokoro-e-tokoro-o",
+        "kind": "grammar",
+        "prompt": "Trong câu “出かけようとしていたところに、宅配便が届きました。”, mẫu “〜ところに / 〜ところへ / 〜ところを” diễn đạt ý nào?",
+        "options": [
+          "Người nói đã ra ngoài suốt ba năm",
+          "Việc giao hàng là điều không thể xảy ra",
+          "Một sự việc đến xen vào đúng thời điểm đang chuẩn bị ra ngoài",
+          "Hàng được giao rất lâu sau khi người nói trở về"
+        ],
+        "correctIndex": 2,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Một sự việc đến xen vào đúng thời điểm đang chuẩn bị ra ngoài. Cả câu: Đúng lúc tôi đang định ra ngoài thì hàng chuyển phát được giao tới."
+      }
+    },
+    {
+      "grammarId": "toori-ni-doori-ni",
+      "meaningVi": "Theo đúng; giống như…",
+      "explanationVi": "Dùng động từ từ điển/thể た hoặc danh từ + の + とおりに; sau một số danh từ dùng どおりに như 予定どおり. Mẫu nhấn mạnh làm đúng một mẫu hay hướng dẫn, không chỉ nói làm đại khái gần giống.",
+      "exampleJapanese": "地図に書いてあるとおりに進んでください。",
+      "exampleVietnamese": "Hãy đi theo đúng như những gì được ghi trên bản đồ.",
+      "question": {
+        "id": "n3-g-toori-ni-doori-ni",
+        "kind": "grammar",
+        "prompt": "Trong câu “地図に書いてあるとおりに進んでください。”, mẫu “〜とおりに / 〜どおりに” diễn đạt ý nào?",
+        "options": [
+          "Tự chọn đường ngược hoàn toàn với bản đồ",
+          "Đi chỉ để đổi lấy một tấm bản đồ",
+          "Đi cho đến khi không còn nhớ đường",
+          "Thực hiện theo đúng chỉ dẫn làm mốc"
+        ],
+        "correctIndex": 3,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Thực hiện theo đúng chỉ dẫn làm mốc. Cả câu: Hãy đi theo đúng như những gì được ghi trên bản đồ."
+      }
+    },
+    {
+      "grammarId": "tsuide-ni",
+      "meaningVi": "Nhân tiện; tiện thể",
+      "explanationVi": "Dùng động từ từ điển/thể た hoặc danh từ + の + ついでに khi tranh thủ làm thêm việc B trong dịp vốn đã làm A. Việc thứ hai là việc phụ tiện làm cùng, không phải mục đích duy nhất của hành động đầu.",
+      "exampleJapanese": "市役所へ行くついでに、近くの銀行にも寄ります。",
+      "exampleVietnamese": "Nhân tiện đi đến tòa thị chính, tôi sẽ ghé cả ngân hàng gần đó.",
+      "question": {
+        "id": "n3-g-tsuide-ni",
+        "kind": "grammar",
+        "prompt": "Trong câu “市役所へ行くついでに、近くの銀行にも寄ります。”, mẫu “〜ついでに” diễn đạt ý nào?",
+        "options": [
+          "Tranh thủ làm thêm một việc trong dịp có sẵn",
+          "Chỉ đi tòa thị chính để giả vờ đến ngân hàng",
+          "Hai việc chắc chắn xảy ra ở hai thời kỳ khác nhau",
+          "Người nói bị cấm ghé ngân hàng"
+        ],
+        "correctIndex": 0,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Tranh thủ làm thêm một việc trong dịp có sẵn. Cả câu: Nhân tiện đi đến tòa thị chính, tôi sẽ ghé cả ngân hàng gần đó."
+      }
+    },
+    {
+      "grammarId": "tte",
+      "meaningVi": "Thì; nghe nói; rằng, trong hội thoại",
+      "explanationVi": "って là cách nói thân mật có thể đánh dấu trích lời, thông tin nghe được hoặc chủ đề. Cần xác định chức năng trong từng câu và tránh dùng như lối trình bày trang trọng trong báo cáo.",
+      "exampleJapanese": "「持続可能」って、どういう意味ですか。",
+      "exampleVietnamese": "“Bền vững” nghĩa là gì vậy?",
+      "question": {
+        "id": "n3-g-tte",
+        "kind": "grammar",
+        "prompt": "Trong câu “「持続可能」って、どういう意味ですか。”, mẫu “〜って” diễn đạt ý nào?",
+        "options": [
+          "Nói hai hành động được làm cùng một lúc",
+          "Đưa một từ làm chủ đề để hỏi nghĩa trong hội thoại",
+          "Kết luận chắc chắn một sự việc không thể xảy ra",
+          "Đưa ra một nội quy bắt buộc bằng văn viết"
+        ],
+        "correctIndex": 1,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Đưa một từ làm chủ đề để hỏi nghĩa trong hội thoại. Cả câu: “Bền vững” nghĩa là gì vậy?"
+      }
+    },
+    {
+      "grammarId": "uchi-ni",
+      "meaningVi": "Trong lúc còn…; trong quá trình… thì…",
+      "explanationVi": "Dùng động từ thể thường, tính từ い, tính từ な + な hoặc danh từ + の trước うちに để tranh thủ khi điều kiện còn giữ, hoặc nói thay đổi diễn ra trong một quá trình. Khác với 間に chỉ một khoảng thời gian, mẫu thường gợi ý điều kiện có thể đổi đi.",
+      "exampleJapanese": "温かいうちに、このスープを飲んでください。",
+      "exampleVietnamese": "Hãy uống món súp này khi còn ấm.",
+      "question": {
+        "id": "n3-g-uchi-ni",
+        "kind": "grammar",
+        "prompt": "Trong câu “温かいうちに、このスープを飲んでください。”, mẫu “〜うちに” diễn đạt ý nào?",
+        "options": [
+          "Uống lại món súp để sửa một lỗi cũ",
+          "Khẳng định súp sẽ luôn ấm mãi mãi",
+          "Tranh thủ lúc điều kiện còn thuận lợi trước khi đổi đi",
+          "Đợi đến khi súp nguội hoàn toàn rồi mới uống"
+        ],
+        "correctIndex": 2,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Tranh thủ lúc điều kiện còn thuận lợi trước khi đổi đi. Cả câu: Hãy uống món súp này khi còn ấm."
+      }
+    },
+    {
+      "grammarId": "wake-da",
+      "meaningVi": "Thảo nào; vì vậy nên; suy ra là…",
+      "explanationVi": "Dùng thể thường + わけだ để rút ra kết luận tự nhiên từ các thông tin đã biết; danh từ có thể dùng というわけだ. Mẫu thường mang cảm giác bây giờ đã hiểu lý do, không chỉ khẳng định cảm tính vô căn cứ.",
+      "exampleJapanese": "駅が近いのですね。毎日歩いて通えるわけです。",
+      "exampleVietnamese": "Thì ra ga ở gần nhỉ. Vì thế mà ngày nào bạn cũng có thể đi bộ đến ga.",
+      "question": {
+        "id": "n3-g-wake-da",
+        "kind": "grammar",
+        "prompt": "Trong câu “駅が近いのですね。毎日歩いて通えるわけです。”, mẫu “〜わけだ” diễn đạt ý nào?",
+        "options": [
+          "Phủ nhận rằng có thể đi bộ đến ga",
+          "Nói rằng đi bộ là việc trái với trách nhiệm",
+          "Đưa một tin đồn chưa rõ nguồn",
+          "Rút ra kết luận hợp lý từ thông tin ga ở gần"
+        ],
+        "correctIndex": 3,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Rút ra kết luận hợp lý từ thông tin ga ở gần. Cả câu: Thì ra ga ở gần nhỉ. Vì thế mà ngày nào bạn cũng có thể đi bộ đến ga."
+      }
+    },
+    {
+      "grammarId": "wake-de-wa-nai",
+      "meaningVi": "Không hẳn; không có nghĩa là…",
+      "explanationVi": "Dùng thể thường + わけではない để phủ định một phần hoặc điều người nghe dễ suy ra. Mẫu không phủ định mạnh như わけがない; nhiều khi chừa khả năng đúng trong một số trường hợp.",
+      "exampleJapanese": "甘い物が嫌いなわけではありませんが、今は控えています。",
+      "exampleVietnamese": "Không phải tôi ghét đồ ngọt, nhưng hiện tại tôi đang hạn chế ăn.",
+      "question": {
+        "id": "n3-g-wake-de-wa-nai",
+        "kind": "grammar",
+        "prompt": "Trong câu “甘い物が嫌いなわけではありませんが、今は控えています。”, mẫu “〜わけではない” diễn đạt ý nào?",
+        "options": [
+          "Bác bỏ suy đoán rằng người nói ghét đồ ngọt",
+          "Khẳng định không có ai trên đời thích đồ ngọt",
+          "Nói rằng người nói chắc chắn đang ăn rất nhiều đồ ngọt",
+          "Yêu cầu mọi người phải bỏ đồ ngọt hoàn toàn"
+        ],
+        "correctIndex": 0,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Bác bỏ suy đoán rằng người nói ghét đồ ngọt. Cả câu: Không phải tôi ghét đồ ngọt, nhưng hiện tại tôi đang hạn chế ăn."
+      }
+    },
+    {
+      "grammarId": "wake-ga-nai",
+      "meaningVi": "Không thể nào; làm gì có chuyện…",
+      "explanationVi": "Dùng thể thường, danh từ + の hoặc tính từ な + な trước わけがない để khẳng định mạnh rằng điều gì không thể xảy ra. Đây thường là niềm tin của người nói, khác với わけではない chỉ phủ định một phần.",
+      "exampleJapanese": "何も準備せずに、全部うまくいくわけがありません。",
+      "exampleVietnamese": "Không chuẩn bị gì thì làm sao mọi việc có thể đều suôn sẻ được.",
+      "question": {
+        "id": "n3-g-wake-ga-nai",
+        "kind": "grammar",
+        "prompt": "Trong câu “何も準備せずに、全部うまくいくわけがありません。”, mẫu “〜わけがない” diễn đạt ý nào?",
+        "options": [
+          "Khuyên không cần chuẩn bị vì luôn thành công",
+          "Bác bỏ mạnh khả năng mọi việc đều suôn sẻ khi không chuẩn bị",
+          "Chỉ nói không phải lúc nào cũng suôn sẻ nhưng lần này chắc chắn sẽ được",
+          "Thông báo tất cả việc đã suôn sẻ hoàn toàn"
+        ],
+        "correctIndex": 1,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Bác bỏ mạnh khả năng mọi việc đều suôn sẻ khi không chuẩn bị. Cả câu: Không chuẩn bị gì thì làm sao mọi việc có thể đều suôn sẻ được."
+      }
+    },
+    {
+      "grammarId": "wake-ni-wa-ikanai",
+      "meaningVi": "Không thể làm vì trách nhiệm hoặc hoàn cảnh",
+      "explanationVi": "Dùng động từ từ điển + わけにはいかない khi có khả năng làm nhưng bị trách nhiệm, đạo lý hoặc hoàn cảnh ngăn lại. Dạng ないわけにはいかない là không thể không làm, nên đừng nhầm hai lớp phủ định.",
+      "exampleJapanese": "明日は発表があるので、今夜は夜更かしするわけにはいきません。",
+      "exampleVietnamese": "Vì ngày mai có buổi thuyết trình nên tối nay tôi không thể thức khuya được.",
+      "question": {
+        "id": "n3-g-wake-ni-wa-ikanai",
+        "kind": "grammar",
+        "prompt": "Trong câu “明日は発表があるので、今夜は夜更かしするわけにはいきません。”, mẫu “〜わけにはいかない” diễn đạt ý nào?",
+        "options": [
+          "Buổi thuyết trình là một tin đồn chưa rõ",
+          "Người nói bắt buộc phải thức khuya để giải trí",
+          "Trách nhiệm ngày mai khiến người nói không thể cho phép mình thức khuya",
+          "Người nói hoàn toàn mất khả năng thức tỉnh về mặt thể chất"
+        ],
+        "correctIndex": 2,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Trách nhiệm ngày mai khiến người nói không thể cho phép mình thức khuya. Cả câu: Vì ngày mai có buổi thuyết trình nên tối nay tôi không thể thức khuya được."
+      }
+    },
+    {
+      "grammarId": "wari-ni-wari-ni-wa",
+      "meaningVi": "So với mức… thì lại…; vậy mà…",
+      "explanationVi": "Dùng thể thường hoặc danh từ + の + わりに để nhận xét kết quả khác với mức dự đoán từ giá, tuổi, công sức… Mẫu dùng sau tính từ được, còn にしては không ghép trực tiếp sau tính từ.",
+      "exampleJapanese": "このかばんは安いわりに、丈夫です。",
+      "exampleVietnamese": "Chiếc túi này tuy rẻ nhưng khá bền so với mức giá.",
+      "question": {
+        "id": "n3-g-wari-ni-wari-ni-wa",
+        "kind": "grammar",
+        "prompt": "Trong câu “このかばんは安いわりに、丈夫です。”, mẫu “〜わりに / 〜わりには” diễn đạt ý nào?",
+        "options": [
+          "Túi càng rẻ thì chắc chắn càng dễ hỏng",
+          "Túi được làm cho một nhóm người cụ thể",
+          "Túi chỉ được dùng trong một khoảng thời gian cố định",
+          "Độ bền tốt hơn mức thường mong đợi ở giá rẻ"
+        ],
+        "correctIndex": 3,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Độ bền tốt hơn mức thường mong đợi ở giá rẻ. Cả câu: Chiếc túi này tuy rẻ nhưng khá bền so với mức giá."
+      }
+    },
+    {
+      "grammarId": "you-na-you-ni-like",
+      "meaningVi": "Giống như; chẳng hạn như…",
+      "explanationVi": "Dùng ような trước danh từ và ように trước động từ hoặc tính từ; danh từ làm mốc so sánh cần の. Mẫu có thể ví von hoặc đưa ví dụ tiêu biểu, không đồng nghĩa với mệnh lệnh gián tiếp ように言う.",
+      "exampleJapanese": "先輩のように、落ち着いて説明できるようになりたいです。",
+      "exampleVietnamese": "Tôi muốn có thể giải thích bình tĩnh giống như anh chị đi trước.",
+      "question": {
+        "id": "n3-g-you-na-you-ni-like",
+        "kind": "grammar",
+        "prompt": "Trong câu “先輩のように、落ち着いて説明できるようになりたいです。”, mẫu “〜ような / 〜ように（like）” diễn đạt ý nào?",
+        "options": [
+          "Lấy người đi trước làm hình mẫu để so sánh",
+          "Yêu cầu người đi trước phải giải thích thay mình",
+          "Kể một tin nghe được về người đi trước",
+          "Phủ nhận rằng người đi trước có thể giải thích"
+        ],
+        "correctIndex": 0,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Lấy người đi trước làm hình mẫu để so sánh. Cả câu: Tôi muốn có thể giải thích bình tĩnh giống như anh chị đi trước."
+      }
+    },
+    {
+      "grammarId": "you-ni-iu-you-ni-tanomu",
+      "meaningVi": "Bảo rằng hãy; nhờ ai làm, theo lối gián tiếp",
+      "explanationVi": "Dùng động từ từ điển hoặc thể ない + ように言う/頼む để thuật lại một lời dặn hay yêu cầu. Đây là lời nói gián tiếp, khác với trích nguyên câu 〜てください bằng と言う.",
+      "exampleJapanese": "先生は、発表の前に資料を確認するように言いました。",
+      "exampleVietnamese": "Giáo viên đã dặn kiểm tra tài liệu trước khi thuyết trình.",
+      "question": {
+        "id": "n3-g-you-ni-iu-you-ni-tanomu",
+        "kind": "grammar",
+        "prompt": "Trong câu “先生は、発表の前に資料を確認するように言いました。”, mẫu “〜ように言う / 〜ように頼む” diễn đạt ý nào?",
+        "options": [
+          "Nói rằng không ai được phép xem tài liệu",
+          "Thuật lại gián tiếp lời dặn kiểm tra tài liệu",
+          "So sánh giáo viên với một bản tài liệu",
+          "Khẳng định giáo viên đã tự kiểm tra xong tất cả"
+        ],
+        "correctIndex": 1,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Thuật lại gián tiếp lời dặn kiểm tra tài liệu. Cả câu: Giáo viên đã dặn kiểm tra tài liệu trước khi thuyết trình."
+      }
+    },
+    {
+      "grammarId": "you-to-suru",
+      "meaningVi": "Định; cố gắng làm; sắp sửa…",
+      "explanationVi": "Dùng động từ thể ý chí + とする khi bắt đầu định làm hoặc cố thực hiện một việc. Mẫu không đảm bảo việc đã được thực hiện; 〜ようとしない nhấn mạnh không chịu thử làm.",
+      "exampleJapanese": "ドアを開けようとしたら、鍵がかかっていました。",
+      "exampleVietnamese": "Khi tôi định mở cửa thì cửa đang bị khóa.",
+      "question": {
+        "id": "n3-g-you-to-suru",
+        "kind": "grammar",
+        "prompt": "Trong câu “ドアを開けようとしたら、鍵がかかっていました。”, mẫu “〜ようとする” diễn đạt ý nào?",
+        "options": [
+          "Được yêu cầu phải khóa cửa mỗi ngày",
+          "Cửa tự động mở theo một lịch cố định",
+          "Đã định hoặc bắt đầu cố mở nhưng chưa chắc mở được",
+          "Đã mở cửa xong hoàn toàn"
+        ],
+        "correctIndex": 2,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Đã định hoặc bắt đầu cố mở nhưng chưa chắc mở được. Cả câu: Khi tôi định mở cửa thì cửa đang bị khóa."
+      }
+    },
+    {
+      "grammarId": "zu-ni",
+      "meaningVi": "Không làm… mà; mà không…",
+      "explanationVi": "Bỏ ない của thể phủ định rồi thêm ずに để nói làm B mà không làm A; する thành せずに. Mẫu có sắc thái văn viết hơn ないで, không dùng sai dạng しずに.",
+      "exampleJapanese": "説明を読まずに操作すると、間違えることがあります。",
+      "exampleVietnamese": "Nếu thao tác mà không đọc hướng dẫn thì có thể làm sai.",
+      "question": {
+        "id": "n3-g-zu-ni",
+        "kind": "grammar",
+        "prompt": "Trong câu “説明を読まずに操作すると、間違えることがあります。”, mẫu “〜ずに” diễn đạt ý nào?",
+        "options": [
+          "Chỉ thao tác sau khi đã đọc hết hướng dẫn",
+          "Đọc đi đọc lại để sửa hướng dẫn",
+          "Khẳng định không bao giờ có thể thao tác sai",
+          "Thao tác trong khi bỏ qua việc đọc hướng dẫn"
+        ],
+        "correctIndex": 3,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Thao tác trong khi bỏ qua việc đọc hướng dẫn. Cả câu: Nếu thao tác mà không đọc hướng dẫn thì có thể làm sai."
+      }
+    },
+    {
+      "grammarId": "zurai",
+      "meaningVi": "Khó làm; khó chịu khi làm",
+      "explanationVi": "Ghép thân động từ với づらい để nêu khó khăn về thể chất hoặc tâm lý của người làm. So với にくい thiên về đặc tính khách quan, づらい nhấn mạnh cảm giác của chủ thể hơn.",
+      "exampleJapanese": "このことは本人に直接言いづらいです。",
+      "exampleVietnamese": "Chuyện này khó nói trực tiếp với chính người đó.",
+      "question": {
+        "id": "n3-g-zurai",
+        "kind": "grammar",
+        "prompt": "Trong câu “このことは本人に直接言いづらいです。”, mẫu “〜づらい” diễn đạt ý nào?",
+        "options": [
+          "Người nói thấy khó xử hoặc khó chịu khi phải nói",
+          "Không ai có khả năng phát âm các từ trong câu",
+          "Người nói đã nói đi nói lại rất nhiều lần",
+          "Người nói chắc chắn không biết người đó là ai"
+        ],
+        "correctIndex": 0,
+        "explanation": "Trong ngữ cảnh này, mẫu diễn đạt: Người nói thấy khó xử hoặc khó chịu khi phải nói. Cả câu: Chuyện này khó nói trực tiếp với chính người đó."
+      }
+    }
+  ]
+}

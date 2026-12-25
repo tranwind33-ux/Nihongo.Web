@@ -1,0 +1,3181 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "pk2-09",
+  "title": "Practical Kanji 2 - Bài 9",
+  "sourceFileName": "Practical Kanji 2 bài 9.pdf",
+  "sourceSha256": "977486ca7274bf3a169c0b87ffa231fcae80dc31bf3507475e021af6a130b2b2",
+  "kanji": [
+    {
+      "item": {
+        "character": "客",
+        "level": "N3",
+        "strokes": 9,
+        "radical": "宀",
+        "radicalNumber": 40,
+        "onyomi": [
+          "キャク",
+          "カク"
+        ],
+        "kunyomi": [],
+        "nanori": [],
+        "meanings": [
+          "guest",
+          "visitor",
+          "customer",
+          "client"
+        ],
+        "words": [
+          "客",
+          "観客",
+          "乗客",
+          "客席",
+          "客間",
+          "客観",
+          "旅客"
+        ]
+      },
+      "hanViet": "KHÁCH",
+      "mnemonic": "Xem mẹo nhớ và hình minh họa trong trang gốc. Đây là gợi nhớ theo tài liệu, không phải phân tách bộ thủ.",
+      "pages": [
+        4
+      ],
+      "imageAssetIds": [
+        "img-002-p004",
+        "page-004"
+      ]
+    },
+    {
+      "item": {
+        "character": "引",
+        "level": "N3",
+        "strokes": 4,
+        "radical": "弓",
+        "radicalNumber": 57,
+        "onyomi": [
+          "イン"
+        ],
+        "kunyomi": [
+          "ひ.く",
+          "ひ.ける"
+        ],
+        "nanori": [
+          "いな",
+          "ひき",
+          "ひけ",
+          "びき"
+        ],
+        "meanings": [
+          "pull",
+          "tug",
+          "jerk",
+          "admit",
+          "install",
+          "quote",
+          "refer to"
+        ],
+        "words": [
+          "字引",
+          "引く",
+          "引き出し",
+          "引き出す",
+          "引っ越す",
+          "引退",
+          "引用",
+          "引っ張る"
+        ]
+      },
+      "hanViet": "DẪN",
+      "mnemonic": "Xem mẹo nhớ và hình minh họa trong trang gốc. Đây là gợi nhớ theo tài liệu, không phải phân tách bộ thủ.",
+      "pages": [
+        6,
+        7,
+        8
+      ],
+      "imageAssetIds": [
+        "img-007-p006",
+        "img-007-p007",
+        "img-007-p008",
+        "page-006",
+        "page-007",
+        "page-008"
+      ]
+    },
+    {
+      "item": {
+        "character": "銀",
+        "level": "N4",
+        "strokes": 14,
+        "radical": "金",
+        "radicalNumber": 167,
+        "onyomi": [
+          "ギン"
+        ],
+        "kunyomi": [
+          "しろがね"
+        ],
+        "nanori": [
+          "うん",
+          "かな",
+          "かね"
+        ],
+        "meanings": [
+          "silver"
+        ],
+        "words": [
+          "銀行",
+          "銀"
+        ]
+      },
+      "hanViet": "NGÂN",
+      "mnemonic": "Xem mẹo nhớ và hình minh họa trong trang gốc. Đây là gợi nhớ theo tài liệu, không phải phân tách bộ thủ.",
+      "pages": [
+        10
+      ],
+      "imageAssetIds": [
+        "img-016-p010",
+        "page-010"
+      ]
+    },
+    {
+      "item": {
+        "character": "置",
+        "level": "N3",
+        "strokes": 13,
+        "radical": "网",
+        "radicalNumber": 122,
+        "onyomi": [
+          "チ"
+        ],
+        "kunyomi": [
+          "お.く",
+          "-お.き"
+        ],
+        "nanori": [
+          "おき",
+          "おけ",
+          "き"
+        ],
+        "meanings": [
+          "placement",
+          "put",
+          "set",
+          "deposit",
+          "leave behind",
+          "keep",
+          "employ",
+          "pawn"
+        ],
+        "words": [
+          "置く",
+          "位置",
+          "装置",
+          "物置",
+          "処置",
+          "設置",
+          "措置",
+          "配置"
+        ]
+      },
+      "hanViet": "TRÍ",
+      "mnemonic": "Xem mẹo nhớ và hình minh họa trong trang gốc. Đây là gợi nhớ theo tài liệu, không phải phân tách bộ thủ.",
+      "pages": [
+        12
+      ],
+      "imageAssetIds": [
+        "img-020-p012",
+        "page-012"
+      ]
+    },
+    {
+      "item": {
+        "character": "宅",
+        "level": "N3",
+        "strokes": 6,
+        "radical": "宀",
+        "radicalNumber": 40,
+        "onyomi": [
+          "タク"
+        ],
+        "kunyomi": [],
+        "nanori": [
+          "け",
+          "たか",
+          "たけ",
+          "や",
+          "やけ"
+        ],
+        "meanings": [
+          "home",
+          "house",
+          "residence",
+          "our house",
+          "my husband"
+        ],
+        "words": [
+          "お宅",
+          "宅",
+          "帰宅",
+          "住宅",
+          "社宅",
+          "邸宅"
+        ]
+      },
+      "hanViet": "TRẠCH",
+      "mnemonic": "Xem mẹo nhớ và hình minh họa trong trang gốc. Đây là gợi nhớ theo tài liệu, không phải phân tách bộ thủ.",
+      "pages": [
+        14
+      ],
+      "imageAssetIds": [
+        "img-023-p014",
+        "page-014"
+      ]
+    },
+    {
+      "item": {
+        "character": "配",
+        "level": "N3",
+        "strokes": 10,
+        "radical": "酉",
+        "radicalNumber": 164,
+        "onyomi": [
+          "ハイ"
+        ],
+        "kunyomi": [
+          "くば.る"
+        ],
+        "nanori": [],
+        "meanings": [
+          "distribute",
+          "spouse",
+          "exile",
+          "rationing"
+        ],
+        "words": [
+          "心配",
+          "支配",
+          "配達",
+          "配る",
+          "気配",
+          "手配",
+          "配給",
+          "配置"
+        ]
+      },
+      "hanViet": "PHỐI",
+      "mnemonic": "Xem mẹo nhớ và hình minh họa trong trang gốc. Đây là gợi nhớ theo tài liệu, không phải phân tách bộ thủ.",
+      "pages": [
+        16
+      ],
+      "imageAssetIds": [
+        "img-028-p016",
+        "page-016"
+      ]
+    },
+    {
+      "item": {
+        "character": "取",
+        "level": "N3",
+        "strokes": 8,
+        "radical": "又",
+        "radicalNumber": 29,
+        "onyomi": [
+          "シュ"
+        ],
+        "kunyomi": [
+          "と.る",
+          "と.り",
+          "と.り-",
+          "とり",
+          "-ど.り"
+        ],
+        "nanori": [
+          "どる"
+        ],
+        "meanings": [
+          "take",
+          "fetch",
+          "take up"
+        ],
+        "words": [
+          "取る",
+          "取り替える",
+          "取れる",
+          "受け取る",
+          "取り上げる",
+          "受取",
+          "書取",
+          "取り消す"
+        ]
+      },
+      "hanViet": "THỦ",
+      "mnemonic": "Xem mẹo nhớ và hình minh họa trong trang gốc. Đây là gợi nhớ theo tài liệu, không phải phân tách bộ thủ.",
+      "pages": [
+        20,
+        21
+      ],
+      "imageAssetIds": [
+        "img-033-p020",
+        "img-033-p021",
+        "page-020",
+        "page-021"
+      ]
+    },
+    {
+      "item": {
+        "character": "売",
+        "level": "N4",
+        "strokes": 7,
+        "radical": "士",
+        "radicalNumber": 33,
+        "onyomi": [
+          "バイ"
+        ],
+        "kunyomi": [
+          "う.る",
+          "う.れる"
+        ],
+        "nanori": [
+          "うり",
+          "うる",
+          "め"
+        ],
+        "meanings": [
+          "sell"
+        ],
+        "words": [
+          "売る",
+          "売り場",
+          "商売",
+          "販売",
+          "売れる",
+          "売上",
+          "特売",
+          "売店"
+        ]
+      },
+      "hanViet": "MẠI",
+      "mnemonic": "Xem mẹo nhớ và hình minh họa trong trang gốc. Đây là gợi nhớ theo tài liệu, không phải phân tách bộ thủ.",
+      "pages": [
+        23,
+        24
+      ],
+      "imageAssetIds": [
+        "img-039-p023",
+        "img-039-p024",
+        "page-023",
+        "page-024"
+      ]
+    },
+    {
+      "item": {
+        "character": "販",
+        "level": "N2",
+        "strokes": 11,
+        "radical": "貝",
+        "radicalNumber": 154,
+        "onyomi": [
+          "ハン"
+        ],
+        "kunyomi": [],
+        "nanori": [],
+        "meanings": [
+          "marketing",
+          "sell",
+          "trade"
+        ],
+        "words": [
+          "販売"
+        ]
+      },
+      "hanViet": "PHÁN, PHIẾN",
+      "mnemonic": "Xem mẹo nhớ và hình minh họa trong trang gốc. Đây là gợi nhớ theo tài liệu, không phải phân tách bộ thủ.",
+      "pages": [
+        26
+      ],
+      "imageAssetIds": [
+        "img-046-p026",
+        "page-026"
+      ]
+    },
+    {
+      "item": {
+        "character": "達",
+        "level": "N3",
+        "strokes": 12,
+        "radical": "辵",
+        "radicalNumber": 162,
+        "onyomi": [
+          "タツ",
+          "ダ"
+        ],
+        "kunyomi": [
+          "-たち"
+        ],
+        "nanori": [
+          "かつ",
+          "さと",
+          "て",
+          "てつ",
+          "とおる",
+          "みち"
+        ],
+        "meanings": [
+          "accomplished",
+          "reach",
+          "arrive",
+          "attain"
+        ],
+        "words": [
+          "友達",
+          "上達",
+          "配達",
+          "発達",
+          "達する",
+          "速達",
+          "達者",
+          "達成"
+        ]
+      },
+      "hanViet": "ĐẠT",
+      "mnemonic": "Xem mẹo nhớ và hình minh họa trong trang gốc. Đây là gợi nhớ theo tài liệu, không phải phân tách bộ thủ.",
+      "pages": [
+        28,
+        29
+      ],
+      "imageAssetIds": [
+        "img-049-p028",
+        "img-049-p029",
+        "page-028",
+        "page-029"
+      ]
+    },
+    {
+      "item": {
+        "character": "忙",
+        "level": "N3",
+        "strokes": 6,
+        "radical": "心",
+        "radicalNumber": 61,
+        "onyomi": [
+          "ボウ",
+          "モウ"
+        ],
+        "kunyomi": [
+          "いそが.しい",
+          "せわ.しい",
+          "おそ.れる",
+          "うれえるさま"
+        ],
+        "nanori": [],
+        "meanings": [
+          "busy",
+          "occupied",
+          "restless"
+        ],
+        "words": [
+          "忙しい",
+          "多忙"
+        ]
+      },
+      "hanViet": "MANG",
+      "mnemonic": "Xem mẹo nhớ và hình minh họa trong trang gốc. Đây là gợi nhớ theo tài liệu, không phải phân tách bộ thủ.",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "img-055-p031",
+        "page-031"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "item": {
+        "id": "classroom-12788cb7a3f86547b8e42676",
+        "word": "お客様さん",
+        "reading": "おきゃくさまさん",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Khách hàng"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "客",
+      "kanjiCharacters": [
+        "客"
+      ],
+      "hanViet": "KHÁCH",
+      "meaningVi": "Khách hàng",
+      "sourceFurigana": "きゃくさま",
+      "pages": [
+        4
+      ],
+      "imageAssetIds": [
+        "img-004-p004",
+        "page-004"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "fb2679c1c0",
+        "word": "乗客",
+        "reading": "じょうきゃく",
+        "romaji": "joukyaku",
+        "level": "N3",
+        "meanings": [
+          "passenger"
+        ],
+        "examples": [
+          {
+            "japanese": "乗客はどちらの側にも４人すわっていた。",
+            "english": "The passengers sat four aside."
+          },
+          {
+            "japanese": "乗客は今電車に乗り込んで下さい。",
+            "english": "Passengers should board the train now."
+          }
+        ]
+      },
+      "kanjiCharacter": "客",
+      "kanjiCharacters": [
+        "客"
+      ],
+      "hanViet": "THỪA KHÁCH",
+      "meaningVi": "Hành khách",
+      "sourceFurigana": "じょうきゃく",
+      "pages": [
+        4
+      ],
+      "imageAssetIds": [
+        "img-005-p004",
+        "page-004"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "7460e55135",
+        "word": "観客",
+        "reading": "かんきゃく",
+        "romaji": "kankyaku",
+        "level": "N3",
+        "meanings": [
+          "audience",
+          "spectator(s)"
+        ],
+        "examples": [
+          {
+            "japanese": "そのショーで観客は大喜びだった。",
+            "english": "The audience was very much entertained by the show."
+          },
+          {
+            "japanese": "観客は金切り声を上げて逃げ去った。",
+            "english": "With a scream, the spectators scattered."
+          }
+        ]
+      },
+      "kanjiCharacter": "客",
+      "kanjiCharacters": [
+        "客"
+      ],
+      "hanViet": "QUAN KHÁCH",
+      "meaningVi": "Khán giả",
+      "sourceFurigana": "かんきゃく",
+      "pages": [
+        4
+      ],
+      "imageAssetIds": [
+        "img-006-p004",
+        "page-004"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "5b84039234",
+        "word": "引く",
+        "reading": "ひく",
+        "romaji": "hiku",
+        "level": "N5",
+        "meanings": [
+          "to pull"
+        ],
+        "examples": [
+          {
+            "japanese": "カーテンがゆっくり引かれた。",
+            "english": "The curtains were drawn slowly."
+          },
+          {
+            "japanese": "あんな本みたらフツーの女は引くもんな！",
+            "english": "Obviously a normal woman would lose interest if she saw a book like that!"
+          }
+        ]
+      },
+      "kanjiCharacter": "引",
+      "kanjiCharacters": [
+        "引"
+      ],
+      "hanViet": "DẪN",
+      "meaningVi": "Kéo",
+      "sourceFurigana": "ひ",
+      "pages": [
+        6
+      ],
+      "imageAssetIds": [
+        "img-009-p006",
+        "page-006"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-7c4b006f82a2e3dce605ce71",
+        "word": "100円引き",
+        "reading": "…びき…",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Giảm 100 yên"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "引",
+      "kanjiCharacters": [
+        "引"
+      ],
+      "hanViet": "DẪN",
+      "meaningVi": "Giảm 100 yên",
+      "sourceFurigana": "び",
+      "pages": [
+        6
+      ],
+      "imageAssetIds": [
+        "img-010-p006",
+        "page-006"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": false
+    },
+    {
+      "item": {
+        "id": "5d8e0ae01f",
+        "word": "引き出す",
+        "reading": "ひきだす",
+        "romaji": "hikidasu",
+        "level": "N4",
+        "meanings": [
+          "to withdraw"
+        ],
+        "examples": [
+          {
+            "japanese": "彼のいいところを引き出すようにしなさい。",
+            "english": "Try to bring out the best in him."
+          },
+          {
+            "japanese": "彼女は銀行からお金を引き出した。",
+            "english": "She drew out the money from the bank."
+          }
+        ]
+      },
+      "kanjiCharacter": "引",
+      "kanjiCharacters": [
+        "引"
+      ],
+      "hanViet": "DẪN XUẤT",
+      "meaningVi": "Kéo ra",
+      "sourceFurigana": "ひだ",
+      "pages": [
+        6
+      ],
+      "imageAssetIds": [
+        "img-011-p006",
+        "page-006"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "916e92f3da",
+        "word": "引き出し",
+        "reading": "ひきだし",
+        "romaji": "hikidashi",
+        "level": "N4",
+        "meanings": [
+          "drawer",
+          "drawing out"
+        ],
+        "examples": [
+          {
+            "japanese": "きれいなタオルは引き出しにありますよ。",
+            "english": "The clean towels are in the drawer."
+          },
+          {
+            "japanese": "それは引き出しに入れておきました。",
+            "english": "I put it in the drawer."
+          }
+        ]
+      },
+      "kanjiCharacter": "引",
+      "kanjiCharacters": [
+        "引"
+      ],
+      "hanViet": "DẪN XUẤT",
+      "meaningVi": "Ngăn kéo",
+      "sourceFurigana": "ひだ",
+      "pages": [
+        7
+      ],
+      "imageAssetIds": [
+        "img-012-p007",
+        "page-007"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-de62917081046d079edf7f1e",
+        "word": "引っ越し",
+        "reading": "ひっこし",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Việc chuyển nhà"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "引",
+      "kanjiCharacters": [
+        "引"
+      ],
+      "hanViet": "DẪN VIỆT",
+      "meaningVi": "Việc chuyển nhà",
+      "sourceFurigana": "ひこ",
+      "pages": [
+        7
+      ],
+      "imageAssetIds": [
+        "img-013-p007",
+        "page-007"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "d801b8b37a",
+        "word": "引っ越す",
+        "reading": "ひっこす",
+        "romaji": "hikkosu",
+        "level": "N4",
+        "meanings": [
+          "to move house"
+        ],
+        "examples": [
+          {
+            "japanese": "去年の秋、私たちはニューヨークに引っ越した。",
+            "english": "We moved to New York last fall."
+          },
+          {
+            "japanese": "私は引っ越してきたばかりです。",
+            "english": "I just moved."
+          }
+        ]
+      },
+      "kanjiCharacter": "引",
+      "kanjiCharacters": [
+        "引"
+      ],
+      "hanViet": "DẪN VIỆT",
+      "meaningVi": "Chuyển nhà",
+      "sourceFurigana": "ひこ",
+      "pages": [
+        7
+      ],
+      "imageAssetIds": [
+        "img-014-p007",
+        "page-007"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-153f0bfd215690bac9263e10",
+        "word": "引退する",
+        "reading": "いんたいする",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Về hưu, rút lui"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "引",
+      "kanjiCharacters": [
+        "引"
+      ],
+      "hanViet": "DẪN THOÁI",
+      "meaningVi": "Về hưu, rút lui",
+      "sourceFurigana": "いんたい",
+      "pages": [
+        8
+      ],
+      "imageAssetIds": [
+        "img-015-p008",
+        "page-008"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "a59efa3057",
+        "word": "銀行",
+        "reading": "ぎんこう",
+        "romaji": "ginkou",
+        "level": "N5",
+        "meanings": [
+          "bank"
+        ],
+        "examples": [
+          {
+            "japanese": "銀行にどれだけお金がありますか。",
+            "english": "How much money do you have in the bank?"
+          },
+          {
+            "japanese": "銀行でお金をおろさなくちゃ。",
+            "english": "I have to withdraw some cash from the bank."
+          }
+        ]
+      },
+      "kanjiCharacter": "銀",
+      "kanjiCharacters": [
+        "銀"
+      ],
+      "hanViet": "NGÂN HÀNG",
+      "meaningVi": "Ngân hàng",
+      "sourceFurigana": "ぎんこう",
+      "pages": [
+        10
+      ],
+      "imageAssetIds": [
+        "img-018-p010",
+        "page-010"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "dedefd0d0c",
+        "word": "銀",
+        "reading": "ぎん",
+        "romaji": "gin",
+        "level": "N3",
+        "meanings": [
+          "silver",
+          "silver coin",
+          "silver paint"
+        ],
+        "examples": [
+          {
+            "japanese": "金より銀の指輪の方が好きです。",
+            "english": "I prefer silver rings to gold ones."
+          },
+          {
+            "japanese": "私は銀のティースプーンを集めています。",
+            "english": "I collect silver tea spoons."
+          }
+        ]
+      },
+      "kanjiCharacter": "銀",
+      "kanjiCharacters": [
+        "銀"
+      ],
+      "hanViet": "NGÂN",
+      "meaningVi": "Bạc",
+      "sourceFurigana": "ぎん",
+      "pages": [
+        10
+      ],
+      "imageAssetIds": [
+        "img-019-p010",
+        "page-010"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "96845304fd",
+        "word": "置く",
+        "reading": "おく",
+        "romaji": "oku",
+        "level": "N5",
+        "meanings": [
+          "to put"
+        ],
+        "examples": [
+          {
+            "japanese": "それをテーブルの上に置きなさい。",
+            "english": "Lay it on the table."
+          },
+          {
+            "japanese": "バッグはどこに置けばいいですか。",
+            "english": "Where can I put my bag?"
+          }
+        ]
+      },
+      "kanjiCharacter": "置",
+      "kanjiCharacters": [
+        "置"
+      ],
+      "hanViet": "TRÍ",
+      "meaningVi": "Đặt, để",
+      "sourceFurigana": "お",
+      "pages": [
+        12
+      ],
+      "imageAssetIds": [
+        "img-021-p012",
+        "page-012"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-7967fb31943885a35706c850",
+        "word": "設置する",
+        "reading": "せっちする",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Lắp đặt, trang bị"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "置",
+      "kanjiCharacters": [
+        "置"
+      ],
+      "hanViet": "THIẾT TRÍ",
+      "meaningVi": "Lắp đặt, trang bị",
+      "sourceFurigana": "せっち",
+      "pages": [
+        12
+      ],
+      "imageAssetIds": [
+        "img-022-p012",
+        "page-012"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-611fc60b7156bc105075edb8",
+        "word": "自宅",
+        "reading": "じたく",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Nhà riêng"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "宅",
+      "kanjiCharacters": [
+        "宅"
+      ],
+      "hanViet": "TỰ TRẠCH",
+      "meaningVi": "Nhà riêng",
+      "sourceFurigana": "じたく",
+      "pages": [
+        14
+      ],
+      "imageAssetIds": [
+        "img-025-p014",
+        "page-014"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "b1905d8e82",
+        "word": "住宅",
+        "reading": "じゅうたく",
+        "romaji": "juutaku",
+        "level": "N3",
+        "meanings": [
+          "resident",
+          "housing"
+        ],
+        "examples": [
+          {
+            "japanese": "どちらかといえば木造住宅に住みたい。",
+            "english": "I'd rather live in a wooden house."
+          },
+          {
+            "japanese": "住宅事情は全然望みがなさそうだった。",
+            "english": "The housing situation seemed quite hopeless."
+          }
+        ]
+      },
+      "kanjiCharacter": "宅",
+      "kanjiCharacters": [
+        "宅"
+      ],
+      "hanViet": "TRÚ TRẠCH",
+      "meaningVi": "Nhà ở",
+      "sourceFurigana": "じゅうたく",
+      "pages": [
+        14
+      ],
+      "imageAssetIds": [
+        "img-026-p014",
+        "page-014"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "01fdd309f5",
+        "word": "帰宅",
+        "reading": "きたく",
+        "romaji": "kitaku",
+        "level": "N3",
+        "meanings": [
+          "returning home"
+        ],
+        "examples": [
+          {
+            "japanese": "何が彼を帰宅する気にさせたのか。",
+            "english": "What tempted him to come home?"
+          },
+          {
+            "japanese": "父は今ちょうど帰宅したところだ。",
+            "english": "Father has just come home."
+          }
+        ]
+      },
+      "kanjiCharacter": "宅",
+      "kanjiCharacters": [
+        "宅"
+      ],
+      "hanViet": "QUY TRẠCH",
+      "meaningVi": "Về nhà",
+      "sourceFurigana": "きたく",
+      "pages": [
+        14
+      ],
+      "imageAssetIds": [
+        "img-027-p014",
+        "page-014"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "349c1849f2",
+        "word": "配る",
+        "reading": "くばる",
+        "romaji": "kubaru",
+        "level": "N2",
+        "meanings": [
+          "to distribute",
+          "to deliver"
+        ],
+        "examples": [
+          {
+            "japanese": "サーカスで、商品としておもちゃを配っている。",
+            "english": "Circuses offer toys for prizes."
+          },
+          {
+            "japanese": "男の子が雨の中を新聞を配っていた。",
+            "english": "A boy was giving out newspapers in the rain."
+          }
+        ]
+      },
+      "kanjiCharacter": "配",
+      "kanjiCharacters": [
+        "配"
+      ],
+      "hanViet": "PHỐI",
+      "meaningVi": "Phát, phân phát",
+      "sourceFurigana": "くば",
+      "pages": [
+        16
+      ],
+      "imageAssetIds": [
+        "img-030-p016",
+        "page-016"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-d5e6b5c22a640fce3eb78acd",
+        "word": "宅配便",
+        "reading": "たくはいびん",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Bưu phẩm"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "配",
+      "kanjiCharacters": [
+        "配"
+      ],
+      "hanViet": "TRẠCH PHỐI BƯU",
+      "meaningVi": "Bưu phẩm",
+      "sourceFurigana": "たくはいびん",
+      "pages": [
+        16
+      ],
+      "imageAssetIds": [
+        "img-031-p016",
+        "page-016"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-7b36b6228dff84c1c803d201",
+        "word": "心配する",
+        "reading": "しんぱいする",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Lo lắng"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "配",
+      "kanjiCharacters": [
+        "配"
+      ],
+      "hanViet": "TÂM PHỐI",
+      "meaningVi": "Lo lắng",
+      "sourceFurigana": "しんぱい",
+      "pages": [
+        16
+      ],
+      "imageAssetIds": [
+        "img-032-p016",
+        "page-016"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "1313ed47fb",
+        "word": "取る",
+        "reading": "とる",
+        "romaji": "toru",
+        "level": "N5",
+        "meanings": [
+          "to take something"
+        ],
+        "examples": [
+          {
+            "japanese": "そのお金はいざというときのために取っておくよ。",
+            "english": "I'm going to lay aside that money for emergencies."
+          },
+          {
+            "japanese": "水分をたくさん取ってください。",
+            "english": "You should drink a lot of liquid."
+          }
+        ]
+      },
+      "kanjiCharacter": "取",
+      "kanjiCharacters": [
+        "取"
+      ],
+      "hanViet": "THỦ",
+      "meaningVi": "Lấy",
+      "sourceFurigana": "と",
+      "pages": [
+        20
+      ],
+      "imageAssetIds": [
+        "img-035-p020",
+        "page-020"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "ae7bf4b275",
+        "word": "受け取る",
+        "reading": "うけとる",
+        "romaji": "uketoru",
+        "level": "N3",
+        "meanings": [
+          "to receive",
+          "to get",
+          "to accept",
+          "to take"
+        ],
+        "examples": [
+          {
+            "japanese": "この贈り物は受け取れません。",
+            "english": "I cannot accept this gift."
+          },
+          {
+            "japanese": "小切手で受け取ってもらえますか。",
+            "english": "Will you take a check?"
+          }
+        ]
+      },
+      "kanjiCharacter": "取",
+      "kanjiCharacters": [
+        "取"
+      ],
+      "hanViet": "THỤ THỦ",
+      "meaningVi": "Tiếp nhận, nhận",
+      "sourceFurigana": "うと",
+      "pages": [
+        20
+      ],
+      "imageAssetIds": [
+        "img-036-p020",
+        "page-020"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "c54bd0a598",
+        "word": "取り入れる",
+        "reading": "とりいれる",
+        "romaji": "toriireru",
+        "level": "N2",
+        "meanings": [
+          "to harvest",
+          "to take in",
+          "to adopt"
+        ],
+        "examples": [
+          {
+            "japanese": "洗濯物を中へ取り入れて下さい。",
+            "english": "Please bring in the washing."
+          },
+          {
+            "japanese": "日本人は新しい思想を非常に良く取り入れる。",
+            "english": "The Japanese are highly receptive to new ideas."
+          }
+        ]
+      },
+      "kanjiCharacter": "取",
+      "kanjiCharacters": [
+        "取"
+      ],
+      "hanViet": "THỦ NHẬP",
+      "meaningVi": "Đưa vào, ứng dụng",
+      "sourceFurigana": "とい",
+      "pages": [
+        20
+      ],
+      "imageAssetIds": [
+        "page-020"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "cfeca5e5ef",
+        "word": "取り組む",
+        "reading": "とりくむ",
+        "romaji": "torikumu",
+        "level": "N1",
+        "meanings": [
+          "to tackle",
+          "to wrestle with",
+          "to engage in a bout",
+          "to come to grips with"
+        ],
+        "examples": [
+          {
+            "japanese": "そろそろ本気で仕事に取り組むころだよ。",
+            "english": "It is time you get down to work."
+          },
+          {
+            "japanese": "彼女はその問題に取り組んでいる。",
+            "english": "She is working on the problem."
+          }
+        ]
+      },
+      "kanjiCharacter": "取",
+      "kanjiCharacters": [
+        "取"
+      ],
+      "hanViet": "THỦ TỔ",
+      "meaningVi": "Đưa vào, tiến hành",
+      "sourceFurigana": "とく",
+      "pages": [
+        21
+      ],
+      "imageAssetIds": [
+        "img-037-p021",
+        "page-021"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "735b7a1731",
+        "word": "取材",
+        "reading": "しゅざい",
+        "romaji": "shuzai",
+        "level": "N1",
+        "meanings": [
+          "choice of subject",
+          "collecting data"
+        ],
+        "examples": [
+          {
+            "japanese": "彼女は金融市場の取材を担当している。",
+            "english": "She covers Wall Street."
+          },
+          {
+            "japanese": "そのジャーナリストは自分の取材した事実を勝手に変えた。",
+            "english": "The journalist took liberties with the facts he had gathered."
+          }
+        ]
+      },
+      "kanjiCharacter": "取",
+      "kanjiCharacters": [
+        "取"
+      ],
+      "hanViet": "THỦ TÀI",
+      "meaningVi": "Phóng sự",
+      "sourceFurigana": "しゅざい",
+      "pages": [
+        21
+      ],
+      "imageAssetIds": [
+        "img-038-p021",
+        "page-021"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "f7e1da43df",
+        "word": "売る",
+        "reading": "うる",
+        "romaji": "uru",
+        "level": "N5",
+        "meanings": [
+          "to sell"
+        ],
+        "examples": [
+          {
+            "japanese": "トムはメアリーにバイクを売った。",
+            "english": "Tom sold his motorcycle to Mary."
+          },
+          {
+            "japanese": "バターは１ポンドいくらで売られる。",
+            "english": "Butter is sold by the pound."
+          }
+        ]
+      },
+      "kanjiCharacter": "売",
+      "kanjiCharacters": [
+        "売"
+      ],
+      "hanViet": "MẠI",
+      "meaningVi": "Bán",
+      "sourceFurigana": "う",
+      "pages": [
+        23
+      ],
+      "imageAssetIds": [
+        "img-041-p023",
+        "page-023"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "ed41514a67",
+        "word": "売れる",
+        "reading": "うれる",
+        "romaji": "ureru",
+        "level": "N3",
+        "meanings": [
+          "to be sold"
+        ],
+        "examples": [
+          {
+            "japanese": "この本は最近よく売れている。",
+            "english": "This book is selling well these days."
+          },
+          {
+            "japanese": "このシャツはよく売れている。",
+            "english": "These shirts are selling like hotcakes."
+          }
+        ]
+      },
+      "kanjiCharacter": "売",
+      "kanjiCharacters": [
+        "売"
+      ],
+      "hanViet": "MẠI",
+      "meaningVi": "Bán chạy",
+      "sourceFurigana": "う",
+      "pages": [
+        23
+      ],
+      "imageAssetIds": [
+        "img-042-p023",
+        "page-023"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-2cc3012096806a3e5911f473",
+        "word": "売り上げ",
+        "reading": "うりあげ",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Doanh thu"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "売",
+      "kanjiCharacters": [
+        "売"
+      ],
+      "hanViet": "MẠI THƯỢNG",
+      "meaningVi": "Doanh thu",
+      "sourceFurigana": "うあ",
+      "pages": [
+        23
+      ],
+      "imageAssetIds": [
+        "img-043-p023",
+        "page-023"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-a5e8dba17564a7e4d51b37eb",
+        "word": "発売する",
+        "reading": "はつばいする",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Bắt đầu bán"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "売",
+      "kanjiCharacters": [
+        "売"
+      ],
+      "hanViet": "PHÁT MẠI",
+      "meaningVi": "Bắt đầu bán",
+      "sourceFurigana": "はつばい",
+      "pages": [
+        24
+      ],
+      "imageAssetIds": [
+        "img-044-p024",
+        "page-024"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-522489f2c648cb42fb8cd700",
+        "word": "売買する",
+        "reading": "ばいばいする",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Mua bán"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "売",
+      "kanjiCharacters": [
+        "売"
+      ],
+      "hanViet": "MẠI MÃI",
+      "meaningVi": "Mua bán",
+      "sourceFurigana": "ばいばい",
+      "pages": [
+        24
+      ],
+      "imageAssetIds": [
+        "img-045-p024",
+        "page-024"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-f8876a24b40a05963d0be8a8",
+        "word": "販売する",
+        "reading": "はんばいする",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Bán"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "販",
+      "kanjiCharacters": [
+        "販"
+      ],
+      "hanViet": "PHÁN MẠI",
+      "meaningVi": "Bán",
+      "sourceFurigana": "はんばい",
+      "pages": [
+        26
+      ],
+      "imageAssetIds": [
+        "img-047-p026",
+        "page-026"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-de76d27ed1a3a2d9838bcf9d",
+        "word": "通信販売",
+        "reading": "つうしんはんばい",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Bán hàng qua mạng"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "販",
+      "kanjiCharacters": [
+        "販"
+      ],
+      "hanViet": "THÔNG TÍN PHÁN MẠI",
+      "meaningVi": "Bán hàng qua mạng",
+      "sourceFurigana": "つうしんはんばい",
+      "pages": [
+        26
+      ],
+      "imageAssetIds": [
+        "img-048-p026",
+        "page-026"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-1ff236f961dd638918491406",
+        "word": "配達する",
+        "reading": "はいたつする",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Giao hàng"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "達",
+      "kanjiCharacters": [
+        "達"
+      ],
+      "hanViet": "PHÂN ĐẠT",
+      "meaningVi": "Giao hàng",
+      "sourceFurigana": "はいたつ",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "img-051-p028",
+        "page-028"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "356b9404ce",
+        "word": "達する",
+        "reading": "たっする",
+        "romaji": "tassuru",
+        "level": "N3",
+        "meanings": [
+          "to reach",
+          "to get to"
+        ],
+        "examples": [
+          {
+            "japanese": "彼らはそれで合意に達するだろう。",
+            "english": "They will agree on that."
+          },
+          {
+            "japanese": "水は彼の腰の所まで達した。",
+            "english": "The water came up to his waist."
+          }
+        ]
+      },
+      "kanjiCharacter": "達",
+      "kanjiCharacters": [
+        "達"
+      ],
+      "hanViet": "ĐẠT",
+      "meaningVi": "Đạt được",
+      "sourceFurigana": "たっ",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "img-052-p028",
+        "page-028"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-1d809bbb61da77343a7a254b",
+        "word": "達成する",
+        "reading": "たっせいする",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Đạt được"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "達",
+      "kanjiCharacters": [
+        "達"
+      ],
+      "hanViet": "ĐẠT THÀNH",
+      "meaningVi": "Đạt được",
+      "sourceFurigana": "たっせい",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "img-053-p028",
+        "page-028"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "72c525f37a",
+        "word": "友達",
+        "reading": "ともだち",
+        "romaji": "tomodachi",
+        "level": "N5",
+        "meanings": [
+          "friend"
+        ],
+        "examples": [
+          {
+            "japanese": "よい友達がたくさんいてうれしい。",
+            "english": "I am happy to have so many good friends."
+          },
+          {
+            "japanese": "友達がここにいないのでがっかりだ。",
+            "english": "I am disappointed that my friend is not here."
+          }
+        ]
+      },
+      "kanjiCharacter": "達",
+      "kanjiCharacters": [
+        "達"
+      ],
+      "hanViet": "HỮU ĐẠT",
+      "meaningVi": "Bạn bè",
+      "sourceFurigana": "ともだち",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "img-054-p029",
+        "page-029"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "cd1bcc2b1b",
+        "word": "忙しい",
+        "reading": "いそがしい",
+        "romaji": "isogashii",
+        "level": "N5",
+        "meanings": [
+          "busy",
+          "irritated"
+        ],
+        "examples": [
+          {
+            "japanese": "忙しくてそれどころじゃないよ。",
+            "english": "I've got no time for that now."
+          },
+          {
+            "japanese": "このところ、とても忙しくてね。",
+            "english": "I'm very busy these days."
+          }
+        ]
+      },
+      "kanjiCharacter": "忙",
+      "kanjiCharacters": [
+        "忙"
+      ],
+      "hanViet": "MANG",
+      "meaningVi": "Bận rộn",
+      "sourceFurigana": "いそが",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "img-057-p031",
+        "page-031"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "19edf83342",
+        "word": "多忙",
+        "reading": "たぼう",
+        "romaji": "tabou",
+        "level": "N1",
+        "meanings": [
+          "busy",
+          "pressure of work"
+        ],
+        "examples": [
+          {
+            "japanese": "たとえ多忙でも彼は来るだろう。",
+            "english": "Even if he is busy, he will come."
+          },
+          {
+            "japanese": "彼女は多忙のため来られなかった。",
+            "english": "She couldn't come on account of being busy."
+          }
+        ]
+      },
+      "kanjiCharacter": "忙",
+      "kanjiCharacters": [
+        "忙"
+      ],
+      "hanViet": "ĐA MANG",
+      "meaningVi": "Sự bận rộn",
+      "sourceFurigana": "たぼう",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "img-058-p031",
+        "page-031"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    }
+  ],
+  "images": [
+    {
+      "assetId": "img-001-p001",
+      "relativePath": "images/img-001.jpg",
+      "sha256": "2b3fdf2e299f3689aa3be9d2a2b9dc559df838b4668d08a269dea351e8832123",
+      "caption": "Ảnh nhúng · img-001",
+      "page": 1,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-002-p003",
+      "relativePath": "images/img-002.png",
+      "sha256": "15142bff5d6486cdc4d89f21494aed55122c3b6a8c7a706a1db2381c20bcae4d",
+      "caption": "Ảnh nhúng · img-002",
+      "page": 3,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-002-p004",
+      "relativePath": "images/img-002.png",
+      "sha256": "15142bff5d6486cdc4d89f21494aed55122c3b6a8c7a706a1db2381c20bcae4d",
+      "caption": "Ảnh nhúng · img-002",
+      "page": 4,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-003-p003",
+      "relativePath": "images/img-003.jpg",
+      "sha256": "79b38a4d753c3085bb20ea89516c82f369e4764c6c1298314b112d157af5b18a",
+      "caption": "Ảnh nhúng · img-003",
+      "page": 3,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-004-p004",
+      "relativePath": "images/img-004.png",
+      "sha256": "8da8a657f4e85744508d447a21717e0cbc3248e6c023f33049e636e13b9cd97a",
+      "caption": "Ảnh nhúng · img-004",
+      "page": 4,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-005-p004",
+      "relativePath": "images/img-005.png",
+      "sha256": "684b9558ba679139a129ebae3eaeae56ce363621892bc50c294d28cf8176406e",
+      "caption": "Ảnh nhúng · img-005",
+      "page": 4,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-006-p004",
+      "relativePath": "images/img-006.png",
+      "sha256": "b703ed79e0b1d99cf1c3c8b2e734b0d69f93352beccba81de6ce0bca979fe121",
+      "caption": "Ảnh nhúng · img-006",
+      "page": 4,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-007-p005",
+      "relativePath": "images/img-007.png",
+      "sha256": "1bb305956ced214cdd26b99f650cae826e955323ab748efcb26e1c0c06b5083f",
+      "caption": "Ảnh nhúng · img-007",
+      "page": 5,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-007-p006",
+      "relativePath": "images/img-007.png",
+      "sha256": "1bb305956ced214cdd26b99f650cae826e955323ab748efcb26e1c0c06b5083f",
+      "caption": "Ảnh nhúng · img-007",
+      "page": 6,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-007-p007",
+      "relativePath": "images/img-007.png",
+      "sha256": "1bb305956ced214cdd26b99f650cae826e955323ab748efcb26e1c0c06b5083f",
+      "caption": "Ảnh nhúng · img-007",
+      "page": 7,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-007-p008",
+      "relativePath": "images/img-007.png",
+      "sha256": "1bb305956ced214cdd26b99f650cae826e955323ab748efcb26e1c0c06b5083f",
+      "caption": "Ảnh nhúng · img-007",
+      "page": 8,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-008-p005",
+      "relativePath": "images/img-008.jpg",
+      "sha256": "a4cbf9f5871acd290ad8ff6b7d0994b52626ceb9fde27a754073542828f6faa0",
+      "caption": "Ảnh nhúng · img-008",
+      "page": 5,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-009-p006",
+      "relativePath": "images/img-009.png",
+      "sha256": "fa9260c2583f459dd0d49d8a1e49686feedf7325faa00bc1cd1621d6e12a3a4a",
+      "caption": "Ảnh nhúng · img-009",
+      "page": 6,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-010-p006",
+      "relativePath": "images/img-010.png",
+      "sha256": "4852d85cfa7a4709efe39f2418689875d949cb3ca94349a9383e56b5d07cb030",
+      "caption": "Ảnh nhúng · img-010",
+      "page": 6,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-011-p006",
+      "relativePath": "images/img-011.png",
+      "sha256": "649529563518fa83b5ab0d13e8d8eeaa069481f23a5ba81f136df94dd3a783a7",
+      "caption": "Ảnh nhúng · img-011",
+      "page": 6,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-012-p007",
+      "relativePath": "images/img-012.png",
+      "sha256": "74ebf6ed148756043c1f2acc202836c041a2be6fe7c5c0adf4b3746d2165c153",
+      "caption": "Ảnh nhúng · img-012",
+      "page": 7,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-013-p007",
+      "relativePath": "images/img-013.png",
+      "sha256": "387bdbfd2361bc5157a2ec37e0900f55278a4b370473c63d3bb3f227e22aa431",
+      "caption": "Ảnh nhúng · img-013",
+      "page": 7,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-014-p007",
+      "relativePath": "images/img-014.png",
+      "sha256": "1365d279d44a294bd98217def046d4fecebb1a89e91326cfec6bbf4aea97bcc9",
+      "caption": "Ảnh nhúng · img-014",
+      "page": 7,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-015-p008",
+      "relativePath": "images/img-015.png",
+      "sha256": "36c3447f3ad7b608dcc63f86244a8eeccca70c66279347d32d5b7091af11d709",
+      "caption": "Ảnh nhúng · img-015",
+      "page": 8,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-016-p009",
+      "relativePath": "images/img-016.png",
+      "sha256": "8190d3887230239a3c8471e96a6a0edf0540b437c1f93ae2ee9534801399ca5a",
+      "caption": "Ảnh nhúng · img-016",
+      "page": 9,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-016-p010",
+      "relativePath": "images/img-016.png",
+      "sha256": "8190d3887230239a3c8471e96a6a0edf0540b437c1f93ae2ee9534801399ca5a",
+      "caption": "Ảnh nhúng · img-016",
+      "page": 10,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-017-p009",
+      "relativePath": "images/img-017.png",
+      "sha256": "ee7359ffa62ef73377be43f38cce1346e3a3d6070526b939a220411cf515fe13",
+      "caption": "Ảnh nhúng · img-017",
+      "page": 9,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-018-p010",
+      "relativePath": "images/img-018.png",
+      "sha256": "6aebf8aca07311a5050ada43f299ba39e37868c7feca7c4a870130c0480aabe7",
+      "caption": "Ảnh nhúng · img-018",
+      "page": 10,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-019-p010",
+      "relativePath": "images/img-019.png",
+      "sha256": "9f9e8f0a2480af16cc2898c6470682c318548bf9b78004ae3cafc92ca61f6be4",
+      "caption": "Ảnh nhúng · img-019",
+      "page": 10,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-020-p011",
+      "relativePath": "images/img-020.png",
+      "sha256": "4ef77ed7eb98e551557bc4addad2d8006763536eb666bc0faff870cb19627c2a",
+      "caption": "Ảnh nhúng · img-020",
+      "page": 11,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-020-p012",
+      "relativePath": "images/img-020.png",
+      "sha256": "4ef77ed7eb98e551557bc4addad2d8006763536eb666bc0faff870cb19627c2a",
+      "caption": "Ảnh nhúng · img-020",
+      "page": 12,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-021-p012",
+      "relativePath": "images/img-021.png",
+      "sha256": "7ecca02f2fec69b41553c9c61cae38e3d159bcf3443a3145ffd2f40e5579e73c",
+      "caption": "Ảnh nhúng · img-021",
+      "page": 12,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-022-p012",
+      "relativePath": "images/img-022.png",
+      "sha256": "4cd75d5ff153ea60b3717caefa8b5c99614d06839dca405594b19d8acbd18c96",
+      "caption": "Ảnh nhúng · img-022",
+      "page": 12,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-023-p013",
+      "relativePath": "images/img-023.png",
+      "sha256": "9a48e79153bc889599898fcfe60d1bc87ff11d8396ea1d0503d8adca34709a4a",
+      "caption": "Ảnh nhúng · img-023",
+      "page": 13,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-023-p014",
+      "relativePath": "images/img-023.png",
+      "sha256": "9a48e79153bc889599898fcfe60d1bc87ff11d8396ea1d0503d8adca34709a4a",
+      "caption": "Ảnh nhúng · img-023",
+      "page": 14,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-024-p013",
+      "relativePath": "images/img-024.jpg",
+      "sha256": "57fe358bec9507c9f8453958b8ba80f9489af1b343eabf20e852e33571a789df",
+      "caption": "Ảnh nhúng · img-024",
+      "page": 13,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-025-p014",
+      "relativePath": "images/img-025.png",
+      "sha256": "069127abe97054d183260f34b2b4f22b580048f68a7bac81440e27097cd429cf",
+      "caption": "Ảnh nhúng · img-025",
+      "page": 14,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-026-p014",
+      "relativePath": "images/img-026.png",
+      "sha256": "e8994d2db205665a04f445c871ab5d390ff34fc67468101f112e911a14d28378",
+      "caption": "Ảnh nhúng · img-026",
+      "page": 14,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-027-p014",
+      "relativePath": "images/img-027.png",
+      "sha256": "be116388b36378ca24decac8d834a2f8dd95b582360c72db7f4fd682456978c7",
+      "caption": "Ảnh nhúng · img-027",
+      "page": 14,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-028-p015",
+      "relativePath": "images/img-028.png",
+      "sha256": "b1336c1581fc006ac3b783d89148143820c08bb36afa93d6e54585217cc49a7c",
+      "caption": "Ảnh nhúng · img-028",
+      "page": 15,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-028-p016",
+      "relativePath": "images/img-028.png",
+      "sha256": "b1336c1581fc006ac3b783d89148143820c08bb36afa93d6e54585217cc49a7c",
+      "caption": "Ảnh nhúng · img-028",
+      "page": 16,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-029-p015",
+      "relativePath": "images/img-029.png",
+      "sha256": "3ae5f1fbb5eca572f401484ac5c2a1b2f411f68d6e15d51c2dab095ac4f35903",
+      "caption": "Ảnh nhúng · img-029",
+      "page": 15,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-030-p016",
+      "relativePath": "images/img-030.png",
+      "sha256": "8a7e9d945e2bcfa806a95f0a558680745d2a217f0d3b30a4161fc79da771e9a0",
+      "caption": "Ảnh nhúng · img-030",
+      "page": 16,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-031-p016",
+      "relativePath": "images/img-031.png",
+      "sha256": "f7cb387a084c864c5034e1082ccd2645339c23ae87cc29e4aacbb6fc00180796",
+      "caption": "Ảnh nhúng · img-031",
+      "page": 16,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-032-p016",
+      "relativePath": "images/img-032.png",
+      "sha256": "d64a6292e6148fa917c765516214f42ec1f563a5c9acdd8c1f9c8ca09080c8ce",
+      "caption": "Ảnh nhúng · img-032",
+      "page": 16,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-033-p019",
+      "relativePath": "images/img-033.png",
+      "sha256": "409f950bcb3bcbcc1badfc7d1d15363ec9eb47b825ee50c0847c9e152932e45a",
+      "caption": "Ảnh nhúng · img-033",
+      "page": 19,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-033-p020",
+      "relativePath": "images/img-033.png",
+      "sha256": "409f950bcb3bcbcc1badfc7d1d15363ec9eb47b825ee50c0847c9e152932e45a",
+      "caption": "Ảnh nhúng · img-033",
+      "page": 20,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-033-p021",
+      "relativePath": "images/img-033.png",
+      "sha256": "409f950bcb3bcbcc1badfc7d1d15363ec9eb47b825ee50c0847c9e152932e45a",
+      "caption": "Ảnh nhúng · img-033",
+      "page": 21,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-034-p019",
+      "relativePath": "images/img-034.jpg",
+      "sha256": "5f95f54614f8d4af5da5529c2e08836689b7b3868629ece68befd96eb3e74069",
+      "caption": "Ảnh nhúng · img-034",
+      "page": 19,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-035-p020",
+      "relativePath": "images/img-035.png",
+      "sha256": "8088f2769cc9316d92e85fd24660151dc91bc46bd4918c201c2df022f66a079c",
+      "caption": "Ảnh nhúng · img-035",
+      "page": 20,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-036-p020",
+      "relativePath": "images/img-036.png",
+      "sha256": "6e65578b7670362bf13c041413cfe7b98a3f9d5fde50cdbd487703fff92905d3",
+      "caption": "Ảnh nhúng · img-036",
+      "page": 20,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-037-p021",
+      "relativePath": "images/img-037.png",
+      "sha256": "65806df0b34bf13a72f240ce1c5d9803c513b6a05081005b639ef348760cf6e4",
+      "caption": "Ảnh nhúng · img-037",
+      "page": 21,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-038-p021",
+      "relativePath": "images/img-038.png",
+      "sha256": "ffd9cf2b318f46bf7588fab9b3d29cf3b2fd50d5c5af9d0d5057292fba04bd7f",
+      "caption": "Ảnh nhúng · img-038",
+      "page": 21,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-039-p022",
+      "relativePath": "images/img-039.png",
+      "sha256": "c09fea92477e06e26a1160e1596511690c3cecb283f9e71f7db1c9012a96571c",
+      "caption": "Ảnh nhúng · img-039",
+      "page": 22,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-039-p023",
+      "relativePath": "images/img-039.png",
+      "sha256": "c09fea92477e06e26a1160e1596511690c3cecb283f9e71f7db1c9012a96571c",
+      "caption": "Ảnh nhúng · img-039",
+      "page": 23,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-039-p024",
+      "relativePath": "images/img-039.png",
+      "sha256": "c09fea92477e06e26a1160e1596511690c3cecb283f9e71f7db1c9012a96571c",
+      "caption": "Ảnh nhúng · img-039",
+      "page": 24,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-040-p022",
+      "relativePath": "images/img-040.jpg",
+      "sha256": "065319f1cc106532bb9447d642b6e8fb894334e9bfc7f7bf0367f4435fa5663b",
+      "caption": "Ảnh nhúng · img-040",
+      "page": 22,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-041-p023",
+      "relativePath": "images/img-041.png",
+      "sha256": "0a9098d0db6f4d3fde9d807bb8c105ad49e0b54772f59554175cff4e1e2c7670",
+      "caption": "Ảnh nhúng · img-041",
+      "page": 23,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-042-p023",
+      "relativePath": "images/img-042.png",
+      "sha256": "737719a875a372623413e0591c9125cfbff425208771dfe360809faf09ab29ca",
+      "caption": "Ảnh nhúng · img-042",
+      "page": 23,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-043-p023",
+      "relativePath": "images/img-043.png",
+      "sha256": "18b311af09722e08caaa9708be6e23493576fddc52ec7e98dcc32c0d844ee9b3",
+      "caption": "Ảnh nhúng · img-043",
+      "page": 23,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-044-p024",
+      "relativePath": "images/img-044.png",
+      "sha256": "abdd42424e0078e35263710d33fe314b5431b3597f7a1f2ed0ad715d15a803a6",
+      "caption": "Ảnh nhúng · img-044",
+      "page": 24,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-045-p024",
+      "relativePath": "images/img-045.png",
+      "sha256": "a61f93d57321587287bff51c93d9bbf9a57fb710ae181c7306c1e40a5887c1f7",
+      "caption": "Ảnh nhúng · img-045",
+      "page": 24,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-046-p025",
+      "relativePath": "images/img-046.png",
+      "sha256": "8bfe99bace20d28bae7ffba2947d7ebbd33f3d59f3b47320a1a05f05766b6383",
+      "caption": "Ảnh nhúng · img-046",
+      "page": 25,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-046-p026",
+      "relativePath": "images/img-046.png",
+      "sha256": "8bfe99bace20d28bae7ffba2947d7ebbd33f3d59f3b47320a1a05f05766b6383",
+      "caption": "Ảnh nhúng · img-046",
+      "page": 26,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-047-p026",
+      "relativePath": "images/img-047.png",
+      "sha256": "b2c264f4284a447d3cafb0540699eeb7568a698f4b7ebede04c3f3c5dbb75acf",
+      "caption": "Ảnh nhúng · img-047",
+      "page": 26,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-048-p026",
+      "relativePath": "images/img-048.png",
+      "sha256": "a115ce2abfbefc3e18c106f60e4e9b704256451f1452347c0695b975969a09e7",
+      "caption": "Ảnh nhúng · img-048",
+      "page": 26,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-049-p027",
+      "relativePath": "images/img-049.png",
+      "sha256": "4945a8276e6ae4679c2161808a7ff2ded8852e6996fdfa4fba8d151c47211c38",
+      "caption": "Ảnh nhúng · img-049",
+      "page": 27,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-049-p028",
+      "relativePath": "images/img-049.png",
+      "sha256": "4945a8276e6ae4679c2161808a7ff2ded8852e6996fdfa4fba8d151c47211c38",
+      "caption": "Ảnh nhúng · img-049",
+      "page": 28,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-049-p029",
+      "relativePath": "images/img-049.png",
+      "sha256": "4945a8276e6ae4679c2161808a7ff2ded8852e6996fdfa4fba8d151c47211c38",
+      "caption": "Ảnh nhúng · img-049",
+      "page": 29,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-050-p027",
+      "relativePath": "images/img-050.png",
+      "sha256": "f4d429f7c3b07cd967daeced90d0d9231fd59599a7d122e582a714a812fe40e8",
+      "caption": "Ảnh nhúng · img-050",
+      "page": 27,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-051-p028",
+      "relativePath": "images/img-051.png",
+      "sha256": "40e6a0986739d18665b8f74853f04f2ae18f12dc3db688c98df9df45cef12bea",
+      "caption": "Ảnh nhúng · img-051",
+      "page": 28,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-052-p028",
+      "relativePath": "images/img-052.png",
+      "sha256": "99aa4245d44e3d34821d6cc4379aee152ff05ddeac03beade0ac6458e85d4b90",
+      "caption": "Ảnh nhúng · img-052",
+      "page": 28,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-053-p028",
+      "relativePath": "images/img-053.png",
+      "sha256": "e6dc94df187e7f148f584e048eb750370ff9cc11b8e5c1204b8662aaae52a417",
+      "caption": "Ảnh nhúng · img-053",
+      "page": 28,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-054-p029",
+      "relativePath": "images/img-054.png",
+      "sha256": "32866904c0f44e3c71dd045ed96c7cccfca551e32b89423801d2286517a4c37b",
+      "caption": "Ảnh nhúng · img-054",
+      "page": 29,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-055-p030",
+      "relativePath": "images/img-055.jpg",
+      "sha256": "15db3f1b021bbc7b3bfdd7c7c12238bf409351688e666049f7900426b71e77cd",
+      "caption": "Ảnh nhúng · img-055",
+      "page": 30,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-055-p031",
+      "relativePath": "images/img-055.jpg",
+      "sha256": "15db3f1b021bbc7b3bfdd7c7c12238bf409351688e666049f7900426b71e77cd",
+      "caption": "Ảnh nhúng · img-055",
+      "page": 31,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-056-p030",
+      "relativePath": "images/img-056.jpg",
+      "sha256": "f4a3243c50154494e083e919ff770c9a82c28249c6a8f114fdb6b2cad0df5c05",
+      "caption": "Ảnh nhúng · img-056",
+      "page": 30,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-057-p031",
+      "relativePath": "images/img-057.png",
+      "sha256": "57680d8c71c63296786b75547fe61dba0e527b8d3a03038e97dcb3f802041243",
+      "caption": "Ảnh nhúng · img-057",
+      "page": 31,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-058-p031",
+      "relativePath": "images/img-058.png",
+      "sha256": "9047340316b21b2ad6653ec755f9ab0eda0ef5856c08a40f9d5e1f792f632173",
+      "caption": "Ảnh nhúng · img-058",
+      "page": 31,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-059-p034",
+      "relativePath": "images/img-059.png",
+      "sha256": "38341047f37e0d06375a09d596e018d8750cd8d7baeec976636641d0c7785034",
+      "caption": "Ảnh nhúng · img-059",
+      "page": 34,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-060-p034",
+      "relativePath": "images/img-060.png",
+      "sha256": "00622b0d96097e1f796c76da6b1b4976fa67beedfbdb51bbfa353f8ecd77e40f",
+      "caption": "Ảnh nhúng · img-060",
+      "page": 34,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "Practical Kanji 2 bài 9.pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-001",
+      "relativePath": "pages/page-01.png",
+      "sha256": "f092e18529f3588f32e8e6e1f1ebde184b3d7b82b747bb9a98a99ffecc7eb42e",
+      "caption": "Trang gốc 1",
+      "page": 1,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Practical Kanji 2 bài 9.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-002",
+      "relativePath": "pages/page-02.png",
+      "sha256": "c3950ff5d12a41e056eef55d0e79b640c4f6192ea4ff5c0c719683a2e0003899",
+      "caption": "Trang gốc 2",
+      "page": 2,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Practical Kanji 2 bài 9.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-003",
+      "relativePath": "pages/page-03.png",
+      "sha256": "bd87f073cdcc3fa2f61e9821bae4961509c4c34e0f032412f70e27f2fd5a58f4",
+      "caption": "Trang gốc 3",
+      "page": 3,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Practical Kanji 2 bài 9.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-004",
+      "relativePath": "pages/page-04.png",
+      "sha256": "ed7f64b38955def1465d9e06ac245e8f69e1d6c1d4dbdbc57fd27fbb71fe78d1",
+      "caption": "Trang gốc 4",
+      "page": 4,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Practical Kanji 2 bài 9.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-005",
+      "relativePath": "pages/page-05.png",
+      "sha256": "2a106bcaf66ec095ed7169f57ef84e5cbd1de05d5977ce14023cca12133a049c",
+      "caption": "Trang gốc 5",
+      "page": 5,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Practical Kanji 2 bài 9.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-006",
+      "relativePath": "pages/page-06.png",
+      "sha256": "13657d5bae4d5247ca4ad2578ef348b6f100c899fa122d5f24e572b965b9169a",
+      "caption": "Trang gốc 6",
+      "page": 6,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Practical Kanji 2 bài 9.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-007",
+      "relativePath": "pages/page-07.png",
+      "sha256": "7ab45009742e0c18708ee2983ae07f91c47fe2757c26afa2aab8c2c14887f6a4",
+      "caption": "Trang gốc 7",
+      "page": 7,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Practical Kanji 2 bài 9.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-008",
+      "relativePath": "pages/page-08.png",
+      "sha256": "aab0d958a8f37ebdb5997e168d072a296193810e55599ab4b671a988a9afe83a",
+      "caption": "Trang gốc 8",
+      "page": 8,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Practical Kanji 2 bài 9.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-009",
+      "relativePath": "pages/page-09.png",
+      "sha256": "7fbf0b9e5ada5ef91f6c6145a4b9f20913e60d586afc85024163478574fdf165",
+      "caption": "Trang gốc 9",
+      "page": 9,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Practical Kanji 2 bài 9.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-010",
+      "relativePath": "pages/page-10.png",
+      "sha256": "fd36e8d63e3bc5a98504a0cf9731711f548e53b74834f3bb50931a928ae9c089",
+      "caption": "Trang gốc 10",
+      "page": 10,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Practical Kanji 2 bài 9.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-011",
+      "relativePath": "pages/page-11.png",
+      "sha256": "ec1cc252d14a48545b56cc2542db0f920cff0c019d10fb25a071fe9ddbdeb43e",
+      "caption": "Trang gốc 11",
+      "page": 11,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Practical Kanji 2 bài 9.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-012",
+      "relativePath": "pages/page-12.png",
+      "sha256": "3fcb01a29ed8a807bab84ee8a6fb62e30146a8ba7ebc0da2e64f592f2f95740f",
+      "caption": "Trang gốc 12",
+      "page": 12,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Practical Kanji 2 bài 9.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-013",
+      "relativePath": "pages/page-13.png",
+      "sha256": "3b4ebae5815e6a0fd08b471896b832efd7ace1bbb743b69b56877f5d2fa260f6",
+      "caption": "Trang gốc 13",
+      "page": 13,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Practical Kanji 2 bài 9.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-014",
+      "relativePath": "pages/page-14.png",
+      "sha256": "880cbefcbc1967a4b5bfbed957eeffe17a2e8d408d419b138d91822fd49db793",
+      "caption": "Trang gốc 14",
+      "page": 14,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Practical Kanji 2 bài 9.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-015",
+      "relativePath": "pages/page-15.png",
+      "sha256": "ac288ef3c0e6129a6da0dba8c5cee24343c7902d549741bc56f2e7fc62dfa208",
+      "caption": "Trang gốc 15",
+      "page": 15,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Practical Kanji 2 bài 9.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-016",
+      "relativePath": "pages/page-16.png",
+      "sha256": "b1662ddeb0e25ed08c825e26b61ad2348608d9adef2e9f48f271ae80ccf9b74e",
+      "caption": "Trang gốc 16",
+      "page": 16,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Practical Kanji 2 bài 9.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-017",
+      "relativePath": "pages/page-17.png",
+      "sha256": "ce89f42af9a39964dc2a4dffc56b9fb77a4aee66106d5b7e781e430c392f5806",
+      "caption": "Trang gốc 17",
+      "page": 17,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Practical Kanji 2 bài 9.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-018",
+      "relativePath": "pages/page-18.png",
+      "sha256": "4f287d714d55d61e4797037239b73f70110083176df1d0d8d425973d5907039d",
+      "caption": "Trang gốc 18",
+      "page": 18,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Practical Kanji 2 bài 9.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-019",
+      "relativePath": "pages/page-19.png",
+      "sha256": "614c1751e828c5d14340943550d5c9790f7543f69c65bc4ee62b881e0fb077f5",
+      "caption": "Trang gốc 19",
+      "page": 19,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Practical Kanji 2 bài 9.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-020",
+      "relativePath": "pages/page-20.png",
+      "sha256": "c203b18f0ff74a7dfce0fce73911bce0f92d9716ed50998f6b1a81a4b7355bfa",
+      "caption": "Trang gốc 20",
+      "page": 20,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Practical Kanji 2 bài 9.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-021",
+      "relativePath": "pages/page-21.png",
+      "sha256": "3a33bb3fdc9804b00c86499543cb1a94e28bc89b0337d55f64aaa373456f5ea7",
+      "caption": "Trang gốc 21",
+      "page": 21,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Practical Kanji 2 bài 9.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-022",
+      "relativePath": "pages/page-22.png",
+      "sha256": "38510141adff48c2c9c18a1aa5d80b985b6aecda35624fcc291d6673f7472761",
+      "caption": "Trang gốc 22",
+      "page": 22,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Practical Kanji 2 bài 9.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-023",
+      "relativePath": "pages/page-23.png",
+      "sha256": "e4841de2bfed4cbeace34bf95a568b90674cf309cc351c067cc06fa022a30d7e",
+      "caption": "Trang gốc 23",
+      "page": 23,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Practical Kanji 2 bài 9.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-024",
+      "relativePath": "pages/page-24.png",
+      "sha256": "a3ce30dcfad6274e76343e7889ed2e13a1de1e315efe248f2b01d87250851757",
+      "caption": "Trang gốc 24",
+      "page": 24,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Practical Kanji 2 bài 9.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-025",
+      "relativePath": "pages/page-25.png",
+      "sha256": "442ef25a4baf02e2816c94fb5e87d8e3e34a572485703a3cee81256e00fd89be",
+      "caption": "Trang gốc 25",
+      "page": 25,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Practical Kanji 2 bài 9.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-026",
+      "relativePath": "pages/page-26.png",
+      "sha256": "966374b06a92ca761ab783d65a47e2907717c7389f7ccc28e18fa4bf1cb83364",
+      "caption": "Trang gốc 26",
+      "page": 26,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Practical Kanji 2 bài 9.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-027",
+      "relativePath": "pages/page-27.png",
+      "sha256": "ce1c6681f94f869d46b090664666717a5d99e6236b2630434f4f9194e564789d",
+      "caption": "Trang gốc 27",
+      "page": 27,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Practical Kanji 2 bài 9.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-028",
+      "relativePath": "pages/page-28.png",
+      "sha256": "f1238868ec166a7e64617abb62bb1b9c296090b82053090ad27086a3ae480de3",
+      "caption": "Trang gốc 28",
+      "page": 28,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Practical Kanji 2 bài 9.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-029",
+      "relativePath": "pages/page-29.png",
+      "sha256": "5ba2e76851852251463b0acf205a14697c35a205eff1f9209ceea04f54a0079d",
+      "caption": "Trang gốc 29",
+      "page": 29,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Practical Kanji 2 bài 9.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-030",
+      "relativePath": "pages/page-30.png",
+      "sha256": "9a0883999f48713beb016c2af017b637a6f047de9619eecbcf30947f206e8f00",
+      "caption": "Trang gốc 30",
+      "page": 30,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Practical Kanji 2 bài 9.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-031",
+      "relativePath": "pages/page-31.png",
+      "sha256": "b08e95c2f9a8dfb529e5d1621ab373d4b71718e0657315291903b39bbe1243d3",
+      "caption": "Trang gốc 31",
+      "page": 31,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Practical Kanji 2 bài 9.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-032",
+      "relativePath": "pages/page-32.png",
+      "sha256": "055c55c05a030b8b588dad528d03e1f3fd9bf6262b43bc5f673e7000737e0002",
+      "caption": "Trang gốc 32",
+      "page": 32,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Practical Kanji 2 bài 9.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-033",
+      "relativePath": "pages/page-33.png",
+      "sha256": "3db6f2da396b54baa9f89630cab08246ab8bb113ecfba62c79c3565a285bb177",
+      "caption": "Trang gốc 33",
+      "page": 33,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Practical Kanji 2 bài 9.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-034",
+      "relativePath": "pages/page-34.png",
+      "sha256": "6e075367a0c44aa29047cde53d27987dd978ed07a18922bd7a4c8956462ebef0",
+      "caption": "Trang gốc 34",
+      "page": 34,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Practical Kanji 2 bài 9.pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    }
+  ],
+  "referenceOnly": false,
+  "importNote": "38 mục trích từ chữ gốc của PDF. 23 mục khớp từ và cách đọc chính trong OpenJLPT, có thể thêm vào FSRS. 15 mục cần đối chiếu cách đọc trước khi thêm FSRS. 1 nhãn hoặc thành phần ngoài danh sách từ, giữ trong trang gốc. Không suy đoán cấp JLPT."
+}

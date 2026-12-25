@@ -1,0 +1,2556 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "practical-kanji2-bai01",
+  "title": "Practical Kanji 2 - Bài 1",
+  "sourceFileName": "Practical Kanji 2 bài 1.pdf",
+  "sourceSha256": "671d9a1eff42575820803b6ee1c5711499d662549f25e28f164c8c28c987740e",
+  "kanji": [
+    {
+      "item": {
+        "character": "字",
+        "level": "N4",
+        "strokes": 6,
+        "radical": "子",
+        "radicalNumber": 39,
+        "onyomi": [
+          "ジ"
+        ],
+        "kunyomi": [
+          "あざ",
+          "あざな",
+          "-な"
+        ],
+        "nanori": [],
+        "meanings": [
+          "character",
+          "letter",
+          "word",
+          "section of village"
+        ],
+        "words": [
+          "漢字",
+          "字引",
+          "字",
+          "数字",
+          "文字",
+          "活字",
+          "習字",
+          "名字"
+        ]
+      },
+      "hanViet": "TỰ",
+      "mnemonic": "Đứa Trẻ (子) học Chữ (字) ở dưới Mái trường (宀).",
+      "pages": [
+        3,
+        4,
+        18
+      ],
+      "imageAssetIds": [
+        "img-002",
+        "img-003"
+      ]
+    },
+    {
+      "item": {
+        "character": "漢",
+        "level": "N4",
+        "strokes": 13,
+        "radical": "水",
+        "radicalNumber": 85,
+        "onyomi": [
+          "カン"
+        ],
+        "kunyomi": [],
+        "nanori": [
+          "はん"
+        ],
+        "meanings": [
+          "Sino-",
+          "China"
+        ],
+        "words": [
+          "漢字",
+          "漢和",
+          "漢語"
+        ]
+      },
+      "hanViet": "HÁN",
+      "mnemonic": "Ông chồng (夫) người Hán (漢) chất Cỏ (⺾) lên đầu rồi lội Nước (氵).",
+      "pages": [
+        5,
+        6,
+        18
+      ],
+      "imageAssetIds": [
+        "img-005",
+        "img-006"
+      ]
+    },
+    {
+      "item": {
+        "character": "覚",
+        "level": "N3",
+        "strokes": 12,
+        "radical": "見",
+        "radicalNumber": 147,
+        "onyomi": [
+          "カク"
+        ],
+        "kunyomi": [
+          "おぼ.える",
+          "さ.ます",
+          "さ.める",
+          "さと.る"
+        ],
+        "nanori": [],
+        "meanings": [
+          "memorize",
+          "learn",
+          "remember",
+          "awake",
+          "sober up"
+        ],
+        "words": [
+          "覚える",
+          "覚悟",
+          "感覚",
+          "覚ます",
+          "覚める",
+          "目覚し",
+          "覚え",
+          "錯覚"
+        ]
+      },
+      "hanViet": "GIÁC",
+      "mnemonic": "Nhớ những điều đã nhìn thấy (見) ở trường.",
+      "pages": [
+        7,
+        8,
+        9,
+        18
+      ],
+      "imageAssetIds": [
+        "img-008",
+        "img-009"
+      ]
+    },
+    {
+      "item": {
+        "character": "勉",
+        "level": "N4",
+        "strokes": 10,
+        "radical": "力",
+        "radicalNumber": 19,
+        "onyomi": [
+          "ベン"
+        ],
+        "kunyomi": [
+          "つと.める"
+        ],
+        "nanori": [
+          "ひこ",
+          "やつ"
+        ],
+        "meanings": [
+          "exertion",
+          "endeavour",
+          "encourage",
+          "strive",
+          "make effort",
+          "diligent"
+        ],
+        "words": [
+          "勉強",
+          "勤勉"
+        ]
+      },
+      "hanViet": "MIỄN",
+      "mnemonic": "Người đàn ông đang hết sức (力) nỗ lực.",
+      "pages": [
+        10,
+        11,
+        18
+      ],
+      "imageAssetIds": [
+        "img-019",
+        "img-020"
+      ]
+    },
+    {
+      "item": {
+        "character": "使",
+        "level": "N4",
+        "strokes": 8,
+        "radical": "人",
+        "radicalNumber": 9,
+        "onyomi": [
+          "シ"
+        ],
+        "kunyomi": [
+          "つか.う",
+          "つか.い",
+          "-つか.い",
+          "-づか.い"
+        ],
+        "nanori": [],
+        "meanings": [
+          "use",
+          "send on a mission",
+          "order",
+          "messenger",
+          "envoy",
+          "ambassador",
+          "cause"
+        ],
+        "words": [
+          "使う",
+          "大使館",
+          "使用",
+          "大使",
+          "使命",
+          "お使い",
+          "使用人",
+          "使い道"
+        ]
+      },
+      "hanViet": "SỬ, SỨ",
+      "mnemonic": "Anh ấy đang dùng người.",
+      "pages": [
+        12,
+        13,
+        18
+      ],
+      "imageAssetIds": [
+        "img-022",
+        "img-023"
+      ]
+    },
+    {
+      "item": {
+        "character": "言",
+        "level": "N4",
+        "strokes": 7,
+        "radical": "言",
+        "radicalNumber": 149,
+        "onyomi": [
+          "ゲン",
+          "ゴン"
+        ],
+        "kunyomi": [
+          "い.う",
+          "こと"
+        ],
+        "nanori": [
+          "とき"
+        ],
+        "meanings": [
+          "say",
+          "word"
+        ],
+        "words": [
+          "言う",
+          "言葉",
+          "言語",
+          "一言",
+          "言わば",
+          "方言",
+          "独り言",
+          "言い出す"
+        ]
+      },
+      "hanViet": "NGÔN",
+      "mnemonic": "Nói (言) điều gì đó bằng miệng(口).",
+      "pages": [
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "imageAssetIds": [
+        "img-028",
+        "img-029"
+      ]
+    },
+    {
+      "item": {
+        "character": "声",
+        "level": "N3",
+        "strokes": 7,
+        "radical": "士",
+        "radicalNumber": 33,
+        "onyomi": [
+          "セイ",
+          "ショウ"
+        ],
+        "kunyomi": [
+          "こえ",
+          "こわ-"
+        ],
+        "nanori": [],
+        "meanings": [
+          "voice"
+        ],
+        "words": [
+          "声",
+          "歓声",
+          "声明"
+        ]
+      },
+      "hanViet": "THANH",
+      "mnemonic": "Mặt trời (日) đã khuất bóng sau núi, âm thanh (声) chùa vang lên , các tu sĩ (士) xuống núi ngao du",
+      "pages": [
+        19,
+        20,
+        32
+      ],
+      "imageAssetIds": [
+        "img-037",
+        "img-038"
+      ]
+    },
+    {
+      "item": {
+        "character": "正",
+        "level": "N4",
+        "strokes": 5,
+        "radical": "止",
+        "radicalNumber": 77,
+        "onyomi": [
+          "セイ",
+          "ショウ"
+        ],
+        "kunyomi": [
+          "ただ.しい",
+          "ただ.す",
+          "まさ",
+          "まさ.に"
+        ],
+        "nanori": [
+          "おお",
+          "くに",
+          "ま",
+          "まさし",
+          "ただし"
+        ],
+        "meanings": [
+          "correct",
+          "justice",
+          "righteous",
+          "10**40"
+        ],
+        "words": [
+          "正しい",
+          "正",
+          "修正",
+          "正午",
+          "正直",
+          "正確",
+          "正式",
+          "不正"
+        ]
+      },
+      "hanViet": "CHÍNH",
+      "mnemonic": "Ngồi đúng kiểu Nhật",
+      "pages": [
+        21,
+        22,
+        23,
+        32
+      ],
+      "imageAssetIds": [
+        "img-041",
+        "img-042"
+      ]
+    },
+    {
+      "item": {
+        "character": "順",
+        "level": "N2",
+        "strokes": 12,
+        "radical": "頁",
+        "radicalNumber": 181,
+        "onyomi": [
+          "ジュン"
+        ],
+        "kunyomi": [],
+        "nanori": [
+          "あや",
+          "あり",
+          "おき",
+          "おさむ",
+          "しげ",
+          "したがう",
+          "とし",
+          "なお",
+          "のぶ",
+          "のり",
+          "まさ",
+          "むね",
+          "もと",
+          "ゆき",
+          "よし",
+          "より"
+        ],
+        "meanings": [
+          "obey",
+          "order",
+          "turn",
+          "right",
+          "docility",
+          "occasion"
+        ],
+        "words": [
+          "順",
+          "順調",
+          "順番",
+          "順々",
+          "順序",
+          "道順",
+          "手順",
+          "不順"
+        ]
+      },
+      "hanViet": "THUẬN",
+      "mnemonic": "Khi qua Sông (川) phải Thuận (順) theo người đứng Đầu (頁).",
+      "pages": [
+        24,
+        25,
+        32
+      ],
+      "imageAssetIds": [
+        "img-048",
+        "img-049"
+      ]
+    },
+    {
+      "item": {
+        "character": "習",
+        "level": "N4",
+        "strokes": 11,
+        "radical": "羽",
+        "radicalNumber": 124,
+        "onyomi": [
+          "シュウ",
+          "ジュ"
+        ],
+        "kunyomi": [
+          "なら.う",
+          "なら.い"
+        ],
+        "nanori": [],
+        "meanings": [
+          "learn"
+        ],
+        "words": [
+          "習う",
+          "練習",
+          "習慣",
+          "復習",
+          "予習",
+          "学習",
+          "自習",
+          "実習"
+        ]
+      },
+      "hanViet": "TẬP",
+      "mnemonic": "Trên toà nhà màu Trắng (白), những con chim vỗ Cánh (羽) Học (習) bay.",
+      "pages": [
+        26,
+        27,
+        32
+      ],
+      "imageAssetIds": [
+        "img-053",
+        "img-054"
+      ]
+    },
+    {
+      "item": {
+        "character": "練",
+        "level": "N2",
+        "strokes": 14,
+        "radical": "糸",
+        "radicalNumber": 120,
+        "onyomi": [
+          "レン"
+        ],
+        "kunyomi": [
+          "ね.る",
+          "ね.り"
+        ],
+        "nanori": [
+          "ねり"
+        ],
+        "meanings": [
+          "practice",
+          "gloss",
+          "train",
+          "drill",
+          "polish",
+          "refine"
+        ],
+        "words": [
+          "練習",
+          "訓練",
+          "練る",
+          "未練"
+        ]
+      },
+      "hanViet": "LUYỆN",
+      "mnemonic": "Tôi đã Luyện tập (練) kéo Chỉ (糸) ở phía Đông (東).",
+      "pages": [
+        28,
+        29,
+        32
+      ],
+      "imageAssetIds": [
+        "img-058",
+        "img-059"
+      ]
+    },
+    {
+      "item": {
+        "character": "形",
+        "level": "N3",
+        "strokes": 7,
+        "radical": "彡",
+        "radicalNumber": 59,
+        "onyomi": [
+          "ケイ",
+          "ギョウ"
+        ],
+        "kunyomi": [
+          "かた",
+          "-がた",
+          "かたち",
+          "なり"
+        ],
+        "nanori": [
+          "ち"
+        ],
+        "meanings": [
+          "shape",
+          "form",
+          "style"
+        ],
+        "words": [
+          "形",
+          "人形",
+          "形式",
+          "図形",
+          "形容詞",
+          "正方形",
+          "長方形",
+          "形容動詞"
+        ]
+      },
+      "hanViet": "HÌNH",
+      "mnemonic": "Tôi đang tạo hình.",
+      "pages": [
+        30,
+        31,
+        32
+      ],
+      "imageAssetIds": [
+        "img-062",
+        "img-063"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "item": {
+        "id": "dd89673ae0",
+        "word": "字",
+        "reading": "じ",
+        "romaji": "ji",
+        "level": "N4",
+        "meanings": [
+          "character"
+        ],
+        "examples": [
+          {
+            "japanese": "君は字がうまいね。",
+            "english": "You write very neatly, don't you?"
+          },
+          {
+            "japanese": "字と字の間の空きをもっと広くしなさい。",
+            "english": "Leave more space between characters."
+          }
+        ]
+      },
+      "kanjiCharacter": "字",
+      "hanViet": "TỰ",
+      "meaningVi": "Chữ",
+      "sourceFurigana": "じ",
+      "pages": [
+        4,
+        18
+      ],
+      "imageAssetIds": [
+        "img-004"
+      ],
+      "needsReview": false
+    },
+    {
+      "item": {
+        "id": "fdc787af58",
+        "word": "漢字",
+        "reading": "かんじ",
+        "romaji": "kanji",
+        "level": "N5",
+        "meanings": [
+          "Chinese character"
+        ],
+        "examples": [
+          {
+            "japanese": "この漢字はどういう意味ですか。",
+            "english": "What does this kanji mean?"
+          },
+          {
+            "japanese": "君はこの漢字が読めますか。",
+            "english": "Can you read this kanji?"
+          }
+        ]
+      },
+      "kanjiCharacter": "漢",
+      "hanViet": "HÁN TỰ",
+      "meaningVi": "Chữ hán",
+      "sourceFurigana": "かんじ",
+      "pages": [
+        6,
+        18
+      ],
+      "imageAssetIds": [
+        "img-007"
+      ],
+      "needsReview": true
+    },
+    {
+      "item": {
+        "id": "dad2d16220",
+        "word": "覚える",
+        "reading": "おぼえる",
+        "romaji": "oboeru",
+        "level": "N5",
+        "meanings": [
+          "to remember"
+        ],
+        "examples": [
+          {
+            "japanese": "日本語は外人にとって覚えにくい。",
+            "english": "It is hard for foreigners to learn Japanese."
+          },
+          {
+            "japanese": "どこでそんなこと覚えてきたんだ。",
+            "english": "Where did you get the idea?"
+          }
+        ]
+      },
+      "kanjiCharacter": "覚",
+      "hanViet": "GIÁC",
+      "meaningVi": "Ghi nhớ",
+      "sourceFurigana": "おぼ",
+      "pages": [
+        8,
+        18
+      ],
+      "imageAssetIds": [
+        "img-010"
+      ],
+      "needsReview": false
+    },
+    {
+      "item": {
+        "id": "classroom-56c92fa3a5a582d395afaf92",
+        "word": "覚え方",
+        "reading": "おぼえかた",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Cách ghi nhớ"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "覚",
+      "hanViet": "GIÁC PHƯƠNG",
+      "meaningVi": "Cách ghi nhớ",
+      "sourceFurigana": "おぼ かた",
+      "pages": [
+        8,
+        18
+      ],
+      "imageAssetIds": [
+        "img-011"
+      ],
+      "needsReview": false
+    },
+    {
+      "item": {
+        "id": "classroom-a7dbad5ef2aa95644bfa8161",
+        "word": "目が覚める",
+        "reading": "めがさめる",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Thức, tỉnh giấc"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "覚",
+      "hanViet": "MỤC GIÁC",
+      "meaningVi": "Thức, tỉnh giấc",
+      "sourceFurigana": "め さ",
+      "pages": [
+        8,
+        18
+      ],
+      "imageAssetIds": [
+        "img-012"
+      ],
+      "needsReview": false
+    },
+    {
+      "item": {
+        "id": "cdbee06a30",
+        "word": "感覚",
+        "reading": "かんかく",
+        "romaji": "kankaku",
+        "level": "N3",
+        "meanings": [
+          "sense",
+          "sensation"
+        ],
+        "examples": [
+          {
+            "japanese": "私は指に感覚が無かった。",
+            "english": "I had no feeling in my fingers."
+          },
+          {
+            "japanese": "彼は死ぬまでユーモアの感覚を持ち続けた。",
+            "english": "He kept his sense of humor until the day he died."
+          }
+        ]
+      },
+      "kanjiCharacter": "覚",
+      "hanViet": "CẢM GIÁC",
+      "meaningVi": "Cảm giác",
+      "sourceFurigana": "かんかく",
+      "pages": [
+        9,
+        18
+      ],
+      "imageAssetIds": [
+        "img-013",
+        "img-014",
+        "img-015",
+        "img-016",
+        "img-017"
+      ],
+      "needsReview": false
+    },
+    {
+      "item": {
+        "id": "classroom-d72e8c6c180d1aab9cdf90ea",
+        "word": "目覚まし時計",
+        "reading": "めざましどけい",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Đồng hồ báo thức"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "覚",
+      "hanViet": "MỤC GIÁC THỜI KẾ",
+      "meaningVi": "Đồng hồ báo thức",
+      "sourceFurigana": "め ざ どけい",
+      "pages": [
+        9
+      ],
+      "imageAssetIds": [
+        "img-018"
+      ],
+      "needsReview": false
+    },
+    {
+      "item": {
+        "id": "65783b95dd",
+        "word": "勉強",
+        "reading": "べんきょう",
+        "romaji": "benkyou",
+        "level": "N5",
+        "meanings": [
+          "to study"
+        ],
+        "examples": [
+          {
+            "japanese": "あなたは何時間勉強していますか。",
+            "english": "How many hours have you been studying?"
+          },
+          {
+            "japanese": "なぜあなたは毎日勉強するのですか。",
+            "english": "Why do you study every day?"
+          }
+        ]
+      },
+      "kanjiCharacter": "勉",
+      "hanViet": "MIỄN CƯỜNG",
+      "meaningVi": "Học",
+      "sourceFurigana": "べんきょう",
+      "pages": [
+        11,
+        18
+      ],
+      "imageAssetIds": [
+        "img-021"
+      ],
+      "needsReview": false
+    },
+    {
+      "item": {
+        "id": "c88e0ba104",
+        "word": "使う",
+        "reading": "つかう",
+        "romaji": "tsukau",
+        "level": "N5",
+        "meanings": [
+          "to use"
+        ],
+        "examples": [
+          {
+            "japanese": "フラッシュを使ってもいいですか。",
+            "english": "Is it all right to use a flash here?"
+          },
+          {
+            "japanese": "どうぞヘッドホンをお使い下さい。",
+            "english": "Please use your headsets."
+          }
+        ]
+      },
+      "kanjiCharacter": "使",
+      "hanViet": "SỬ, SỨ",
+      "meaningVi": "Sử dụng",
+      "sourceFurigana": "つか",
+      "pages": [
+        13,
+        18
+      ],
+      "imageAssetIds": [
+        "img-024"
+      ],
+      "needsReview": false
+    },
+    {
+      "item": {
+        "id": "38bf87fc8a",
+        "word": "大使",
+        "reading": "たいし",
+        "romaji": "taishi",
+        "level": "N3",
+        "meanings": [
+          "ambassador"
+        ],
+        "examples": [
+          {
+            "japanese": "大使はその任務に対して責任がある。",
+            "english": "The ambassador is responsible for the assignment."
+          },
+          {
+            "japanese": "大使はワルシャワから召還された。",
+            "english": "The ambassador was recalled from Warsaw."
+          }
+        ]
+      },
+      "kanjiCharacter": "使",
+      "hanViet": "ĐẠI SỨ",
+      "meaningVi": "Đại sứ",
+      "sourceFurigana": "たい し",
+      "pages": [
+        13,
+        18
+      ],
+      "imageAssetIds": [
+        "img-025",
+        "img-026"
+      ],
+      "needsReview": false
+    },
+    {
+      "item": {
+        "id": "21e28bfbca",
+        "word": "使用",
+        "reading": "しよう",
+        "romaji": "shiyou",
+        "level": "N3",
+        "meanings": [
+          "use",
+          "application",
+          "employment",
+          "utilization"
+        ],
+        "examples": [
+          {
+            "japanese": "体育館は式のために使用されます。",
+            "english": "The gym is used for the ceremony."
+          },
+          {
+            "japanese": "人間は大昔に道具の使用を覚えた。",
+            "english": "Man learned early to use tools."
+          }
+        ]
+      },
+      "kanjiCharacter": "使",
+      "hanViet": "SỬ DỤNG",
+      "meaningVi": "Sử dụng",
+      "sourceFurigana": "し よう",
+      "pages": [
+        13,
+        18
+      ],
+      "imageAssetIds": [
+        "img-027"
+      ],
+      "needsReview": false
+    },
+    {
+      "item": {
+        "id": "ae0cc00f94",
+        "word": "言う",
+        "reading": "いう",
+        "romaji": "iu",
+        "level": "N5",
+        "meanings": [
+          "to say"
+        ],
+        "examples": [
+          {
+            "japanese": "「みんなひと休みしようぜ」とジョンは言った。",
+            "english": "John said, \"Hey guys, let's take a break.\""
+          },
+          {
+            "japanese": "さんざん小言をいってやる。",
+            "english": "I give a good scolding."
+          }
+        ]
+      },
+      "kanjiCharacter": "言",
+      "hanViet": "NGÔN",
+      "meaningVi": "Nói",
+      "sourceFurigana": "い",
+      "pages": [
+        15,
+        18
+      ],
+      "imageAssetIds": [
+        "img-031"
+      ],
+      "needsReview": false
+    },
+    {
+      "item": {
+        "id": "491cfa69be",
+        "word": "言葉",
+        "reading": "ことば",
+        "romaji": "kotoba",
+        "level": "N5",
+        "meanings": [
+          "word",
+          "language"
+        ],
+        "examples": [
+          {
+            "japanese": "言葉が出てこなかった。",
+            "english": "Words failed me."
+          },
+          {
+            "japanese": "その言葉はラテン語から来ている。",
+            "english": "The word is derived from Latin."
+          }
+        ]
+      },
+      "kanjiCharacter": "言",
+      "hanViet": "NGÔN DIỆP",
+      "meaningVi": "Từ ngữ, ngôn từ",
+      "sourceFurigana": "ことば",
+      "pages": [
+        15,
+        18
+      ],
+      "imageAssetIds": [
+        "img-030"
+      ],
+      "needsReview": false
+    },
+    {
+      "item": {
+        "id": "classroom-c91e2d75ce224c54a4824121",
+        "word": "言語学",
+        "reading": "げんごがく",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Ngôn ngữ học"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "言",
+      "hanViet": "NGÔN NGỮ HỌC",
+      "meaningVi": "Ngôn ngữ học",
+      "sourceFurigana": "げんご がく",
+      "pages": [
+        15,
+        18
+      ],
+      "imageAssetIds": [
+        "img-032"
+      ],
+      "needsReview": true
+    },
+    {
+      "item": {
+        "id": "99b2e77abf",
+        "word": "伝言",
+        "reading": "でんごん",
+        "romaji": "dengon",
+        "level": "N1",
+        "meanings": [
+          "message",
+          "verbal message",
+          "word (from someone)"
+        ],
+        "examples": [
+          {
+            "japanese": "彼は何も伝言を頼んでいなかった。",
+            "english": "He hasn't left any message."
+          },
+          {
+            "japanese": "私は彼に伝言するのを忘れました。",
+            "english": "I forgot to give him the message."
+          }
+        ]
+      },
+      "kanjiCharacter": "言",
+      "hanViet": "TRUYỀN NGÔN",
+      "meaningVi": "Lời nhắn",
+      "sourceFurigana": "でんごん",
+      "pages": [
+        16,
+        18
+      ],
+      "imageAssetIds": [
+        "img-033"
+      ],
+      "needsReview": false
+    },
+    {
+      "item": {
+        "id": "ccf2d2747e",
+        "word": "証言",
+        "reading": "しょうげん",
+        "romaji": "shougen",
+        "level": "N1",
+        "meanings": [
+          "evidence",
+          "testimony"
+        ],
+        "examples": [
+          {
+            "japanese": "またヨハネは証言して言った。",
+            "english": "Then John gave this testimony."
+          },
+          {
+            "japanese": "彼は証言をするために召喚された。",
+            "english": "He was called to give evidence."
+          }
+        ]
+      },
+      "kanjiCharacter": "言",
+      "hanViet": "CHỨNG NGÔN",
+      "meaningVi": "Lời khai",
+      "sourceFurigana": "しょうげん",
+      "pages": [
+        16
+      ],
+      "imageAssetIds": [
+        "img-034"
+      ],
+      "needsReview": false
+    },
+    {
+      "item": {
+        "id": "classroom-01e91fe45483f19d416a8d29",
+        "word": "提言",
+        "reading": "ていげん",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Lời đề nghị"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "言",
+      "hanViet": "ĐỀ NGÔN",
+      "meaningVi": "Lời đề nghị",
+      "sourceFurigana": "ていげん",
+      "pages": [
+        16
+      ],
+      "imageAssetIds": [
+        "img-035"
+      ],
+      "needsReview": false
+    },
+    {
+      "item": {
+        "id": "65fb50ee7c",
+        "word": "発言",
+        "reading": "はつげん",
+        "romaji": "hatsugen",
+        "level": "N1",
+        "meanings": [
+          "utterance",
+          "speech",
+          "proposal"
+        ],
+        "examples": [
+          {
+            "japanese": "ジムはよけいな発言をした。",
+            "english": "Jim made a superfluous remark."
+          },
+          {
+            "japanese": "そういう発言は誤解を招きやすい。",
+            "english": "Such a remark is open to misunderstanding."
+          }
+        ]
+      },
+      "kanjiCharacter": "言",
+      "hanViet": "PHÁT NGÔN",
+      "meaningVi": "Phát ngôn, tuyên bố",
+      "sourceFurigana": "はつげん",
+      "pages": [
+        17
+      ],
+      "imageAssetIds": [
+        "img-036"
+      ],
+      "needsReview": false
+    },
+    {
+      "item": {
+        "id": "d890e45616",
+        "word": "声",
+        "reading": "こえ",
+        "romaji": "koe",
+        "level": "N5",
+        "meanings": [
+          "voice"
+        ],
+        "examples": [
+          {
+            "japanese": "あなたの声が聞けてうれしいわ。",
+            "english": "I am happy to hear your voice."
+          },
+          {
+            "japanese": "もっと大きな声で話してください。",
+            "english": "Speak louder, please."
+          }
+        ]
+      },
+      "kanjiCharacter": "声",
+      "hanViet": "THANH",
+      "meaningVi": "Tiếng nói, giọng nói",
+      "sourceFurigana": "こえ",
+      "pages": [
+        20,
+        32
+      ],
+      "imageAssetIds": [
+        "img-039"
+      ],
+      "needsReview": false
+    },
+    {
+      "item": {
+        "id": "265c8a1e27",
+        "word": "声明",
+        "reading": "せいめい",
+        "romaji": "seimei",
+        "level": "N1",
+        "meanings": [
+          "declaration",
+          "statement",
+          "proclamation"
+        ],
+        "examples": [
+          {
+            "japanese": "彼の声明は疑いの余地がない。",
+            "english": "His statement admits of no doubt."
+          },
+          {
+            "japanese": "その声明には真実のかけらもなかった。",
+            "english": "There wasn't a scrap of truth in the statement."
+          }
+        ]
+      },
+      "kanjiCharacter": "声",
+      "hanViet": "THANH MINH",
+      "meaningVi": "Trình bày, tuyên bố",
+      "sourceFurigana": "せいめい",
+      "pages": [
+        20,
+        32
+      ],
+      "imageAssetIds": [
+        "img-040"
+      ],
+      "needsReview": false
+    },
+    {
+      "item": {
+        "id": "abb49cd233",
+        "word": "正しい",
+        "reading": "ただしい",
+        "romaji": "tadashii",
+        "level": "N4",
+        "meanings": [
+          "correct"
+        ],
+        "examples": [
+          {
+            "japanese": "これが正しいかどうか自信がないんだ。",
+            "english": "I'm not sure if this is correct."
+          },
+          {
+            "japanese": "どちらの方が正しいと思いますか。",
+            "english": "Which one do you think is correct?"
+          }
+        ]
+      },
+      "kanjiCharacter": "正",
+      "hanViet": "CHÍNH",
+      "meaningVi": "Chính xác , đúng đắn",
+      "sourceFurigana": "ただ",
+      "pages": [
+        22,
+        32
+      ],
+      "imageAssetIds": [
+        "img-043"
+      ],
+      "needsReview": false
+    },
+    {
+      "item": {
+        "id": "classroom-8f85dc2b09197e2e661c34b7",
+        "word": "正月",
+        "reading": "しょうがつ",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Tết"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "正",
+      "hanViet": "CHÍNH NGUYỆT",
+      "meaningVi": "Tết",
+      "sourceFurigana": "しょうがつ",
+      "pages": [
+        22,
+        32
+      ],
+      "imageAssetIds": [
+        "img-044"
+      ],
+      "needsReview": false
+    },
+    {
+      "item": {
+        "id": "59f54d8eb5",
+        "word": "正直",
+        "reading": "しょうじき",
+        "romaji": "shoujiki",
+        "level": "N3",
+        "meanings": [
+          "honesty",
+          "integrity",
+          "frankness"
+        ],
+        "examples": [
+          {
+            "japanese": "彼は正直なので多くの友人がいる。",
+            "english": "He gains many friends through his honesty."
+          },
+          {
+            "japanese": "彼はよく働き、そして正直である。",
+            "english": "He works hard and he is honest."
+          }
+        ]
+      },
+      "kanjiCharacter": "正",
+      "hanViet": "CHÍNH TRỰC",
+      "meaningVi": "Thành thật , chính trực",
+      "sourceFurigana": "しょうじき",
+      "pages": [
+        22,
+        32
+      ],
+      "imageAssetIds": [
+        "img-045"
+      ],
+      "needsReview": false
+    },
+    {
+      "item": {
+        "id": "e3d5f33744",
+        "word": "正式",
+        "reading": "せいしき",
+        "romaji": "seishiki",
+        "level": "N3",
+        "meanings": [
+          "due form",
+          "official",
+          "formality"
+        ],
+        "examples": [
+          {
+            "japanese": "彼は息子を正式の相続人と認めた。",
+            "english": "He recognized his son as lawful heir."
+          },
+          {
+            "japanese": "どの程度正式なのですか。",
+            "english": "How formal is this ceremony?"
+          }
+        ]
+      },
+      "kanjiCharacter": "正",
+      "hanViet": "CHÍNH THỨC",
+      "meaningVi": "Chính thức",
+      "sourceFurigana": "せいしき",
+      "pages": [
+        23,
+        32
+      ],
+      "imageAssetIds": [
+        "img-046"
+      ],
+      "needsReview": false
+    },
+    {
+      "item": {
+        "id": "e8edb84ce0",
+        "word": "改正",
+        "reading": "かいせい",
+        "romaji": "kaisei",
+        "level": "N2",
+        "meanings": [
+          "revision",
+          "amendment",
+          "alteration"
+        ],
+        "examples": [
+          {
+            "japanese": "時刻表が改正された。",
+            "english": "The timetable has been revised."
+          },
+          {
+            "japanese": "彼らは税法の改正を支持している。",
+            "english": "They are in favor of the reform of the tax laws."
+          }
+        ]
+      },
+      "kanjiCharacter": "正",
+      "hanViet": "CẢI CHÍNH",
+      "meaningVi": "Cải chính , sửa đổi",
+      "sourceFurigana": "かいせい",
+      "pages": [
+        23
+      ],
+      "imageAssetIds": [
+        "img-047"
+      ],
+      "needsReview": true
+    },
+    {
+      "item": {
+        "id": "classroom-f3dbd1cb6f1da30750c6f53f",
+        "word": "書き順",
+        "reading": "かきじゅん",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Thứ tự viết"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "順",
+      "hanViet": "THƯ THUẬN",
+      "meaningVi": "Thứ tự viết",
+      "sourceFurigana": "か じゅん",
+      "pages": [
+        25,
+        32
+      ],
+      "imageAssetIds": [
+        "img-050"
+      ],
+      "needsReview": false
+    },
+    {
+      "item": {
+        "id": "d39e3de050",
+        "word": "順番",
+        "reading": "じゅんばん",
+        "romaji": "junban",
+        "level": "N3",
+        "meanings": [
+          "turn (in line)",
+          "order of things"
+        ],
+        "examples": [
+          {
+            "japanese": "私たちは彼の順番をわざと飛ばした。",
+            "english": "We skipped his turn on purpose."
+          },
+          {
+            "japanese": "あなたが質問に答える順番です。",
+            "english": "It's your turn to answer the question."
+          }
+        ]
+      },
+      "kanjiCharacter": "順",
+      "hanViet": "THUẬN PHIÊN",
+      "meaningVi": "Tuần tự , thứ tự",
+      "sourceFurigana": "じゅんばん",
+      "pages": [
+        25,
+        32
+      ],
+      "imageAssetIds": [
+        "img-051"
+      ],
+      "needsReview": false
+    },
+    {
+      "item": {
+        "id": "classroom-8a0f65f46c777a5aeaf68874",
+        "word": "順位",
+        "reading": "じゅんい",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Thứ hạng"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "順",
+      "hanViet": "THUẬN VỊ",
+      "meaningVi": "Thứ hạng",
+      "sourceFurigana": "じゅんい",
+      "pages": [
+        25
+      ],
+      "imageAssetIds": [
+        "img-052"
+      ],
+      "needsReview": false
+    },
+    {
+      "item": {
+        "id": "a95b0a87ad",
+        "word": "習う",
+        "reading": "ならう",
+        "romaji": "narau",
+        "level": "N5",
+        "meanings": [
+          "to learn"
+        ],
+        "examples": [
+          {
+            "japanese": "車の運転を習っています。",
+            "english": "I've been learning to drive."
+          },
+          {
+            "japanese": "今ギターを習っています。",
+            "english": "I am learning to play the guitar now."
+          }
+        ]
+      },
+      "kanjiCharacter": "習",
+      "hanViet": "TẬP",
+      "meaningVi": "Học",
+      "sourceFurigana": "なら",
+      "pages": [
+        27,
+        32
+      ],
+      "imageAssetIds": [
+        "img-055"
+      ],
+      "needsReview": false
+    },
+    {
+      "item": {
+        "id": "bcb8af927c",
+        "word": "学習",
+        "reading": "がくしゅう",
+        "romaji": "gakushuu",
+        "level": "N3",
+        "meanings": [
+          "study",
+          "learning"
+        ],
+        "examples": [
+          {
+            "japanese": "これは生物の学習法としてはあまりよくないと思う。",
+            "english": "I don't think this is a good approach to biology."
+          },
+          {
+            "japanese": "学習のあらゆる機会を利用すべきだ。",
+            "english": "You should avail yourself of every opportunity to learn."
+          }
+        ]
+      },
+      "kanjiCharacter": "習",
+      "hanViet": "HỌC TẬP",
+      "meaningVi": "Học tập",
+      "sourceFurigana": "がくしゅう",
+      "pages": [
+        27,
+        32
+      ],
+      "imageAssetIds": [
+        "img-056"
+      ],
+      "needsReview": false
+    },
+    {
+      "item": {
+        "id": "eacd8a5221",
+        "word": "習慣",
+        "reading": "しゅうかん",
+        "romaji": "shuukan",
+        "level": "N4",
+        "meanings": [
+          "custom",
+          "manners"
+        ],
+        "examples": [
+          {
+            "japanese": "その習慣は中国で始まった。",
+            "english": "The custom originated in China."
+          },
+          {
+            "japanese": "ケンは早起きを習慣としている。",
+            "english": "Ken makes it a rule to get up early."
+          }
+        ]
+      },
+      "kanjiCharacter": "習",
+      "hanViet": "TẬP QUÁN",
+      "meaningVi": "Tập quán, thói quen",
+      "sourceFurigana": "しゅうかん",
+      "pages": [
+        27,
+        32
+      ],
+      "imageAssetIds": [
+        "img-057"
+      ],
+      "needsReview": false
+    },
+    {
+      "item": {
+        "id": "3e7fc9179d",
+        "word": "練る",
+        "reading": "ねる",
+        "romaji": "neru",
+        "level": "N1",
+        "meanings": [
+          "to knead",
+          "to work over",
+          "to polish up"
+        ],
+        "examples": [
+          {
+            "japanese": "タイムをとって作戦を練ろう。",
+            "english": "Let's take time out to elaborate a strategy."
+          },
+          {
+            "japanese": "私の心と思いとを練り清めてください。",
+            "english": "Try out my reins and my heart."
+          }
+        ]
+      },
+      "kanjiCharacter": "練",
+      "hanViet": "LUYỆN",
+      "meaningVi": "Nhào nặn",
+      "sourceFurigana": "ね",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "img-060"
+      ],
+      "needsReview": false
+    },
+    {
+      "item": {
+        "id": "d23f06249a",
+        "word": "練習",
+        "reading": "れんしゅう",
+        "romaji": "renshuu",
+        "level": "N5",
+        "meanings": [
+          "to practice"
+        ],
+        "examples": [
+          {
+            "japanese": "あなたはいつピアノの練習をしますか。",
+            "english": "When do you practice the piano?"
+          },
+          {
+            "japanese": "後でテニスの練習があるんだよ。",
+            "english": "I have tennis practice later."
+          }
+        ]
+      },
+      "kanjiCharacter": "練",
+      "hanViet": "LUYỆN TẬP",
+      "meaningVi": "Luyện tập",
+      "sourceFurigana": "れんしゅう",
+      "pages": [
+        29,
+        32
+      ],
+      "imageAssetIds": [
+        "img-061"
+      ],
+      "needsReview": false
+    },
+    {
+      "item": {
+        "id": "26f2ddd0a2",
+        "word": "形",
+        "reading": "かたち",
+        "romaji": "katachi",
+        "level": "N4",
+        "meanings": [
+          "shape"
+        ],
+        "examples": [
+          {
+            "japanese": "物質は温度によって形を変える。",
+            "english": "Matter changes its form according to temperature."
+          },
+          {
+            "japanese": "地球はオレンジの形をしています。",
+            "english": "The earth is the shape of an orange."
+          }
+        ]
+      },
+      "kanjiCharacter": "形",
+      "hanViet": "HÌNH",
+      "meaningVi": "Hình dáng",
+      "sourceFurigana": "かたち",
+      "pages": [
+        31,
+        32
+      ],
+      "imageAssetIds": [
+        "img-064"
+      ],
+      "needsReview": false
+    },
+    {
+      "item": {
+        "id": "955d4daa75",
+        "word": "長方形",
+        "reading": "ちょうほうけい",
+        "romaji": "chouhoukei",
+        "level": "N2",
+        "meanings": [
+          "rectangle",
+          "oblong"
+        ],
+        "examples": [
+          {
+            "japanese": "長方形の対辺は平行である。",
+            "english": "The opposite sides of a rectangle are parallel."
+          },
+          {
+            "japanese": "この構成において、三角形の代わりに長方形を用いても類似の困難が生ずる。",
+            "english": "We encounter similar difficulties when we substitute rectangles for triangles in this configuration."
+          }
+        ]
+      },
+      "kanjiCharacter": "形",
+      "hanViet": "TRƯỜNG PHƯƠNG HÌNH",
+      "meaningVi": "Hình chữ nhật",
+      "sourceFurigana": "ちょうほうけい",
+      "pages": [
+        31,
+        32
+      ],
+      "imageAssetIds": [
+        "img-065"
+      ],
+      "needsReview": false
+    },
+    {
+      "item": {
+        "id": "5cda324083",
+        "word": "人形",
+        "reading": "にんぎょう",
+        "romaji": "ningyou",
+        "level": "N4",
+        "meanings": [
+          "doll",
+          "figure"
+        ],
+        "examples": [
+          {
+            "japanese": "メアリーは私にアメリカの人形をくれた。",
+            "english": "Mary gave me an American doll."
+          },
+          {
+            "japanese": "その少女は人形をじっと見ていた。",
+            "english": "The girl was gazing at the doll."
+          }
+        ]
+      },
+      "kanjiCharacter": "形",
+      "hanViet": "NHÂN HÌNH",
+      "meaningVi": "Búp bê",
+      "sourceFurigana": "にんぎょう",
+      "pages": [
+        31,
+        32
+      ],
+      "imageAssetIds": [
+        "img-066"
+      ],
+      "needsReview": false
+    }
+  ],
+  "images": [
+    {
+      "assetId": "img-001",
+      "relativePath": "images/img-001.jpg",
+      "caption": "Hình trang trí",
+      "page": 1,
+      "flipX": false,
+      "flipY": false,
+      "kind": "decorative",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "8859a32d9723b6c738f3a17926f89f3a61d3de7aba5100e446a9f586a8554d4a"
+    },
+    {
+      "assetId": "img-002",
+      "relativePath": "images/img-002.png",
+      "caption": "字",
+      "page": 3,
+      "flipX": false,
+      "flipY": false,
+      "kind": "stroke-order-reference",
+      "credit": "KAKIJUN.COM",
+      "needsReview": false,
+      "sha256": "6d552f5a67f0f75d07744ff6af33fd137312afb90dcff9ff10eba15a3b5a7e9f"
+    },
+    {
+      "assetId": "img-003",
+      "relativePath": "images/img-003.jpg",
+      "caption": "字",
+      "page": 3,
+      "flipX": false,
+      "flipY": false,
+      "kind": "mnemonic",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "98813d8e6dcc1bd515a11ccce4052c82260888944a78a57a5ad406727e1c6dd2"
+    },
+    {
+      "assetId": "img-004",
+      "relativePath": "images/img-004.jpg",
+      "caption": "字",
+      "page": 4,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "0d992e8d2f72c7c4c12e7a365a6ba40d6b09cc059c59b84dd471585eed0e2575"
+    },
+    {
+      "assetId": "img-005",
+      "relativePath": "images/img-005.png",
+      "caption": "漢",
+      "page": 5,
+      "flipX": false,
+      "flipY": false,
+      "kind": "stroke-order-reference",
+      "credit": "KAKIJUN.COM",
+      "needsReview": false,
+      "sha256": "ec681830f9a0dc18ac0fa5fe29151e9bfed4145eee34840deff7bcac67eb903e"
+    },
+    {
+      "assetId": "img-006",
+      "relativePath": "images/img-006.png",
+      "caption": "漢",
+      "page": 5,
+      "flipX": false,
+      "flipY": false,
+      "kind": "mnemonic",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "951419d185d2db46f04549fa7d1fc98f7c9cc29511000732f3fc7a3b89848521"
+    },
+    {
+      "assetId": "img-007",
+      "relativePath": "images/img-007.png",
+      "caption": "漢字",
+      "page": 6,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "1af9601a4347ab8e45043832ee5d450f13fae2fcb622ee4e369a2af649e0cae5"
+    },
+    {
+      "assetId": "img-008",
+      "relativePath": "images/img-008.png",
+      "caption": "覚",
+      "page": 7,
+      "flipX": false,
+      "flipY": false,
+      "kind": "stroke-order-reference",
+      "credit": "KAKIJUN.COM",
+      "needsReview": false,
+      "sha256": "66acac5ae431b7e56576b3c2c4b1167325da1e7f1b53df0ee3d6b455628c4896"
+    },
+    {
+      "assetId": "img-009",
+      "relativePath": "images/img-009.jpg",
+      "caption": "覚",
+      "page": 7,
+      "flipX": false,
+      "flipY": false,
+      "kind": "mnemonic",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "f7db0c2ef3f813263b12a63a67bb71078467fa267c92fcc00d5244cc01ffc732"
+    },
+    {
+      "assetId": "img-010",
+      "relativePath": "images/img-010.png",
+      "caption": "覚える",
+      "page": 8,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "fec0f51e59d2f42455f202d9c4e3777bea5fefb11da99b4f3ac149ce9892e5d1"
+    },
+    {
+      "assetId": "img-011",
+      "relativePath": "images/img-011.png",
+      "caption": "覚え方",
+      "page": 8,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "a391c56ce4e4b2b3119c332d83ea401fa050eeb5fb139480c8ae5ab4159af139"
+    },
+    {
+      "assetId": "img-012",
+      "relativePath": "images/img-012.png",
+      "caption": "目が覚める",
+      "page": 8,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "e0dfef200d6c87ce6ff4903038f31a8e409ffd66b4d2a3cc3d85a50e7f70460f"
+    },
+    {
+      "assetId": "img-013",
+      "relativePath": "images/img-013.png",
+      "caption": "感覚",
+      "page": 9,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "7a35c05eefe61eb46774da6c0f9c801406548b9b492fa4442dac9bb59568481d"
+    },
+    {
+      "assetId": "img-014",
+      "relativePath": "images/img-014.png",
+      "caption": "感覚",
+      "page": 9,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "04eb4904b2ff1724f4c57869eeca44d2814e88b097336b90f35a4979d58168a7"
+    },
+    {
+      "assetId": "img-015",
+      "relativePath": "images/img-015.png",
+      "caption": "感覚",
+      "page": 9,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "8a434f4750f0682e8ee5ff0c30f8d9f328d13fbf87041678349e3d92f0e4bd25"
+    },
+    {
+      "assetId": "img-016",
+      "relativePath": "images/img-016.png",
+      "caption": "感覚",
+      "page": 9,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "1fdc8637841aac8b788625e3b9ddc9df741db61d6e2050b341a3df009646e207"
+    },
+    {
+      "assetId": "img-017",
+      "relativePath": "images/img-017.png",
+      "caption": "感覚",
+      "page": 9,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "a54f38e9c4b6d834ee180a5f6ebe12b8ae0c49561421d3377809fca90f210d8f"
+    },
+    {
+      "assetId": "img-018",
+      "relativePath": "images/img-018.png",
+      "caption": "目覚まし時計",
+      "page": 9,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "80d0592f83132cf4cd789bfe4d5ebe931d7bfa1664dce183563ed7a167f147d6"
+    },
+    {
+      "assetId": "img-019",
+      "relativePath": "images/img-019.png",
+      "caption": "勉",
+      "page": 10,
+      "flipX": false,
+      "flipY": false,
+      "kind": "stroke-order-reference",
+      "credit": "KAKIJUN.COM",
+      "needsReview": false,
+      "sha256": "9986609a14a38af8e4b6223d7a37609ffa6a53a4981f86727b49bb077eef1587"
+    },
+    {
+      "assetId": "img-020",
+      "relativePath": "images/img-020.jpg",
+      "caption": "勉",
+      "page": 10,
+      "flipX": false,
+      "flipY": false,
+      "kind": "mnemonic",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "4c26fe4ae57d2c1a8106b57509f8c3b68f6870741d10634fc5a57af6e27e5e22"
+    },
+    {
+      "assetId": "img-021",
+      "relativePath": "images/img-021.png",
+      "caption": "勉強",
+      "page": 11,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "effd587ce26155084a4f959e32221a2df4d3faed021d1f7b61bf27f7f70f6cc7"
+    },
+    {
+      "assetId": "img-022",
+      "relativePath": "images/img-022.png",
+      "caption": "使",
+      "page": 12,
+      "flipX": false,
+      "flipY": false,
+      "kind": "stroke-order-reference",
+      "credit": "KAKIJUN.COM",
+      "needsReview": false,
+      "sha256": "032be00be3105b02ea4d30658c47fad04c16884fde0480427c251cd2a8db8f1b"
+    },
+    {
+      "assetId": "img-023",
+      "relativePath": "images/img-023.jpg",
+      "caption": "使",
+      "page": 12,
+      "flipX": false,
+      "flipY": false,
+      "kind": "mnemonic",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "c476ce431650b3af1e0370e2b56a3347bac5613f1e7c57ba5744daa44ed5bfbb"
+    },
+    {
+      "assetId": "img-024",
+      "relativePath": "images/img-024.png",
+      "caption": "使う",
+      "page": 13,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "e5f3be7396453ab38f1035fbf0c437ce7fd0274d881211d35733b35238bd1395"
+    },
+    {
+      "assetId": "img-025",
+      "relativePath": "images/img-025.png",
+      "caption": "大使",
+      "page": 13,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "15769ee7d15202bf8150d2ed1c950644923d4c533202f7527638347183c81bb1"
+    },
+    {
+      "assetId": "img-026",
+      "relativePath": "images/img-026.png",
+      "caption": "大使",
+      "page": 13,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "59228dce914430f98a24e3f24de1e6af69d3d3b48c42eda732b51c9d4a093410"
+    },
+    {
+      "assetId": "img-027",
+      "relativePath": "images/img-027.png",
+      "caption": "使用",
+      "page": 13,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "5d7ff8160ebed51ea2b2af6022a47d29b12284297f155c7cbfcd27392b212952"
+    },
+    {
+      "assetId": "img-028",
+      "relativePath": "images/img-028.jpg",
+      "caption": "言",
+      "page": 14,
+      "flipX": false,
+      "flipY": false,
+      "kind": "stroke-order-reference",
+      "credit": "KAKIJUN.COM",
+      "needsReview": false,
+      "sha256": "3b16029ba123fe528a11fcf1d7af3d6a1d1b127d3cc2883e46b4a28f6564d81b"
+    },
+    {
+      "assetId": "img-029",
+      "relativePath": "images/img-029.jpg",
+      "caption": "言",
+      "page": 14,
+      "flipX": false,
+      "flipY": false,
+      "kind": "mnemonic",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "7deec386c7344a1ac4b4825b74a55fd449c8bcdca010341377bedb64b1804580"
+    },
+    {
+      "assetId": "img-030",
+      "relativePath": "images/img-030.png",
+      "caption": "言葉",
+      "page": 15,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "e15b15fd4c2e28d84e75f474cb4f5259dd77c1cc09623a0f2ee3a03889647672"
+    },
+    {
+      "assetId": "img-031",
+      "relativePath": "images/img-031.png",
+      "caption": "言う",
+      "page": 15,
+      "flipX": true,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "60df350372ad7b8ada94e90411e574545f808790e3e206186be1ed3eda9b4a65"
+    },
+    {
+      "assetId": "img-032",
+      "relativePath": "images/img-032.png",
+      "caption": "言語学",
+      "page": 15,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "dd8401ef22a6e1aa6f906186d2de1f53c3c65971fc169ed4029e299f9356d185"
+    },
+    {
+      "assetId": "img-033",
+      "relativePath": "images/img-033.png",
+      "caption": "伝言",
+      "page": 16,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "856998cce50f90c74eec67694153970202dd92277a2d22227b5649d447d3f6e8"
+    },
+    {
+      "assetId": "img-034",
+      "relativePath": "images/img-034.png",
+      "caption": "証言",
+      "page": 16,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "8b1e89b8cde51c69b72ca2c1823e3b03a3ae8f8d2275ce65bc1fb6882057eb9b"
+    },
+    {
+      "assetId": "img-035",
+      "relativePath": "images/img-035.png",
+      "caption": "提言",
+      "page": 16,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "b8a8c11802a565054c1d5ec6685ec477f62db8adb1bf3ae553d8465938c423a2"
+    },
+    {
+      "assetId": "img-036",
+      "relativePath": "images/img-036.png",
+      "caption": "発言",
+      "page": 17,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "01564b4083ba6c5364183e21bfaf347a255d86e24eacf02d7da965d4a775a660"
+    },
+    {
+      "assetId": "img-037",
+      "relativePath": "images/img-037.png",
+      "caption": "声",
+      "page": 19,
+      "flipX": false,
+      "flipY": false,
+      "kind": "stroke-order-reference",
+      "credit": "KAKIJUN.COM",
+      "needsReview": false,
+      "sha256": "62755489584ed56976b7fc88e89e0f737a98b7f4ccb8937a7f196290e6e21e91"
+    },
+    {
+      "assetId": "img-038",
+      "relativePath": "images/img-038.png",
+      "caption": "声",
+      "page": 19,
+      "flipX": false,
+      "flipY": false,
+      "kind": "mnemonic",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "f9c4966cc6fd98250e699d2976e186ba5d9275c2a94ebb125716d5f8d86bf5ab"
+    },
+    {
+      "assetId": "img-039",
+      "relativePath": "images/img-039.png",
+      "caption": "声",
+      "page": 20,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "6d8ec9f5f2ff60967b402e7f12702ef0a921e0cb9d34a3c9c5b83a687bb98762"
+    },
+    {
+      "assetId": "img-040",
+      "relativePath": "images/img-040.png",
+      "caption": "声明",
+      "page": 20,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "3da59c54552e8eb73bd23ded01ad85a0b72fb114eaf53ac73baf69050e6e6502"
+    },
+    {
+      "assetId": "img-041",
+      "relativePath": "images/img-041.png",
+      "caption": "正",
+      "page": 21,
+      "flipX": false,
+      "flipY": false,
+      "kind": "stroke-order-reference",
+      "credit": "KAKIJUN.COM",
+      "needsReview": false,
+      "sha256": "c690a67f4884239d16c34a6e956ecd54e2247a85972d7a86bb1354c7d20d92c4"
+    },
+    {
+      "assetId": "img-042",
+      "relativePath": "images/img-042.jpg",
+      "caption": "正",
+      "page": 21,
+      "flipX": false,
+      "flipY": false,
+      "kind": "mnemonic",
+      "credit": "I love JP",
+      "needsReview": false,
+      "sha256": "1d5f14d21b0c3e1148698c1e822efab50ed6d26c0b5d584e59269c05a0a9a878"
+    },
+    {
+      "assetId": "img-043",
+      "relativePath": "images/img-043.png",
+      "caption": "正しい",
+      "page": 22,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "f73232bc1432077b5625a72e0d5fd77320e869912638c6186306bed037d68e35"
+    },
+    {
+      "assetId": "img-044",
+      "relativePath": "images/img-044.png",
+      "caption": "正月",
+      "page": 22,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "f3f84e2b526885e85c4e2f0e16a2809bb4e8e365dd6feb6ba638d1e3d6683888"
+    },
+    {
+      "assetId": "img-045",
+      "relativePath": "images/img-045.png",
+      "caption": "正直",
+      "page": 22,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "3fc659e8d5dd00658040175ec4547638ff17d30c357c8f71636f499f63e1d850"
+    },
+    {
+      "assetId": "img-046",
+      "relativePath": "images/img-046.png",
+      "caption": "正式",
+      "page": 23,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "601a8ffdb848ca49d9f9fb2f0a2fb2ce60358e713be1e2b48781fa20faaaf71d"
+    },
+    {
+      "assetId": "img-047",
+      "relativePath": "images/img-047.jpg",
+      "caption": "改正",
+      "page": 23,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": true,
+      "sha256": "574854f950284427e601608b794f6f9eb9c63611c913723644ea2a7cb1a73a2c"
+    },
+    {
+      "assetId": "img-048",
+      "relativePath": "images/img-048.png",
+      "caption": "順",
+      "page": 24,
+      "flipX": false,
+      "flipY": false,
+      "kind": "stroke-order-reference",
+      "credit": "KAKIJUN.COM",
+      "needsReview": false,
+      "sha256": "95c508bce8a67527d5ad500faff9aa91227b9ba64530a34671e628353a10abb0"
+    },
+    {
+      "assetId": "img-049",
+      "relativePath": "images/img-049.jpg",
+      "caption": "順",
+      "page": 24,
+      "flipX": false,
+      "flipY": false,
+      "kind": "mnemonic",
+      "credit": "dekiru.vn",
+      "needsReview": false,
+      "sha256": "67741bf6e08b6e304017206dcd2c43a2bcfc318757bfa94d18ad2991596c7133"
+    },
+    {
+      "assetId": "img-050",
+      "relativePath": "images/img-050.png",
+      "caption": "書き順",
+      "page": 25,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "050f8e301e62efd1bf135649a857089695be9cdc29a127afea845518738c1e34"
+    },
+    {
+      "assetId": "img-051",
+      "relativePath": "images/img-051.png",
+      "caption": "順番",
+      "page": 25,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "e52fcf6e614bb6673eedd7453e36855d95284293575d348eed7ee445c5d53ca4"
+    },
+    {
+      "assetId": "img-052",
+      "relativePath": "images/img-052.png",
+      "caption": "順位",
+      "page": 25,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "a186763f268e3a6bd3432848b8d856a797dda70c208e599276adba86a996df9c"
+    },
+    {
+      "assetId": "img-053",
+      "relativePath": "images/img-053.png",
+      "caption": "習",
+      "page": 26,
+      "flipX": false,
+      "flipY": false,
+      "kind": "stroke-order-reference",
+      "credit": "KAKIJUN.COM",
+      "needsReview": false,
+      "sha256": "f501a75506879ed4e2e91985ea98e1aca01ad860eec6dc3ed169d120c58821d4"
+    },
+    {
+      "assetId": "img-054",
+      "relativePath": "images/img-054.png",
+      "caption": "習",
+      "page": 26,
+      "flipX": false,
+      "flipY": false,
+      "kind": "mnemonic",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "15313dff48c261428c1e6d5142f8653e91436dee4f23d8aede2464301c78624c"
+    },
+    {
+      "assetId": "img-055",
+      "relativePath": "images/img-055.png",
+      "caption": "習う",
+      "page": 27,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "4f66defdc6d1dc158c3542571032e75892b1bd4070993ae65a3c2c5ff518561d"
+    },
+    {
+      "assetId": "img-056",
+      "relativePath": "images/img-056.png",
+      "caption": "学習",
+      "page": 27,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "9e0eb3b7930a0b960555b54bbe4810c8ef8e97cbcaf6e0b6c2303c7cd503c145"
+    },
+    {
+      "assetId": "img-057",
+      "relativePath": "images/img-057.jpg",
+      "caption": "習慣",
+      "page": 27,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "a303841e806675f41834d410b86f95d4f0de215dc6c9e9b6c76b276a81b7bcb3"
+    },
+    {
+      "assetId": "img-058",
+      "relativePath": "images/img-058.png",
+      "caption": "練",
+      "page": 28,
+      "flipX": false,
+      "flipY": false,
+      "kind": "stroke-order-reference",
+      "credit": "KAKIJUN.COM",
+      "needsReview": false,
+      "sha256": "b76c527dc7775d303e2b16b2bd3ae2d253a63f8524b134e69c291f7b644eba9f"
+    },
+    {
+      "assetId": "img-059",
+      "relativePath": "images/img-059.png",
+      "caption": "練",
+      "page": 28,
+      "flipX": false,
+      "flipY": false,
+      "kind": "mnemonic",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "4f08f8d4a9e788e1b2398e334d68e7dbdf4b7bfd8f389dbe39b8b8e11762d6dc"
+    },
+    {
+      "assetId": "img-060",
+      "relativePath": "images/img-060.png",
+      "caption": "練る",
+      "page": 29,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "96f23a83f99d4218f410b2eab18be2812560a12bc54d3115e0e144b1fa85bded"
+    },
+    {
+      "assetId": "img-061",
+      "relativePath": "images/img-061.png",
+      "caption": "練習",
+      "page": 29,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "f109461f5a9c6956878da507c2a0d7d718702ac00814a5844314e7e0bc1ee773"
+    },
+    {
+      "assetId": "img-062",
+      "relativePath": "images/img-062.png",
+      "caption": "形",
+      "page": 30,
+      "flipX": false,
+      "flipY": false,
+      "kind": "stroke-order-reference",
+      "credit": "KAKIJUN.COM",
+      "needsReview": false,
+      "sha256": "dac61ef95150ca90720df48bb9ac642c8157c2c5e6fcba18011695d37338bc78"
+    },
+    {
+      "assetId": "img-063",
+      "relativePath": "images/img-063.jpg",
+      "caption": "形",
+      "page": 30,
+      "flipX": false,
+      "flipY": false,
+      "kind": "mnemonic",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "84dda4e1d8875676547cc56c6f62f214971ab75afc308ba9c6404ac73650aa33"
+    },
+    {
+      "assetId": "img-064",
+      "relativePath": "images/img-064.png",
+      "caption": "形",
+      "page": 31,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "cf2d3ffd583194f1a4c6103a18b75519b493ca2fa2b61daa9c28fe0f405b9fcf"
+    },
+    {
+      "assetId": "img-065",
+      "relativePath": "images/img-065.png",
+      "caption": "長方形",
+      "page": 31,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "0674480a3612f257036e03b52af69b446cca19658d14f8059bd3bc8fbda108f5"
+    },
+    {
+      "assetId": "img-066",
+      "relativePath": "images/img-066.png",
+      "caption": "人形",
+      "page": 31,
+      "flipX": false,
+      "flipY": false,
+      "kind": "vocabulary-illustration",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "596b6e0b87c5f4bbf9cd67520fe63783323848fb4e5e3f82206026984a223856"
+    },
+    {
+      "assetId": "img-067",
+      "relativePath": "images/img-067.png",
+      "caption": "Hình trang trí",
+      "page": 33,
+      "flipX": false,
+      "flipY": false,
+      "kind": "decorative",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "dec3ccd30285a6fb7e04d809988a49da3bec8b7d0128971a15c5fa989f308342"
+    },
+    {
+      "assetId": "img-068",
+      "relativePath": "images/img-068.png",
+      "caption": "Hình trang trí",
+      "page": 33,
+      "flipX": false,
+      "flipY": false,
+      "kind": "decorative",
+      "credit": "Ảnh trong tài liệu lớp học",
+      "needsReview": false,
+      "sha256": "36d850d3b8336f2c62ede05b46bf239d43fa859cda7a71a66d802d97155e4c21"
+    }
+  ]
+}

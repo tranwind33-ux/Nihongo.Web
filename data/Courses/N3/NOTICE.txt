@@ -1,0 +1,6 @@
+Nihongo N3 course — authored educational material
+Sources: OpenJLPT bundled dictionary/grammar bank (community N3 labels), with upstream EDRDG attribution and CC BY-SA4.0; see Data/OpenJLPT/NOTICE.md.
+Course passages, dialogues, Vietnamese explanations/questions and chapter order are newly authored for Nihongo with AI assistance. They are not copied from Minna no Nihongo, Shin Kanzen Master, Irodori or official JLPT exam questions. This course is not endorsed by JLPT/Japan Foundation. Content has not been independently reviewed by a Japanese-language teacher.
+The course's adaptation/teaching content is offered under CC BY-SA4.0; retain this notice and source attributions. Links and dataset IDs do not grant redistribution rights to separately owned classroom PDFs or recordings.
+Listening uses the app's optional installed Japanese TTS voice, if available; these are authored dialogue transcripts, not native-speaker exam recordings. Vocabulary and Kanji banks remain source-linked, with meanings supplied by the original app repositories.
+Generated on2026-12-07. Rebuild: python Scripts/build_n3_course.py --root D:/Nihongo

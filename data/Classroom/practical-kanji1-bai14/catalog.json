@@ -1,0 +1,2392 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "pk1-14",
+  "title": "Practical Kanji 1 - Bài 14",
+  "sourceFileName": "第14課 (PDF).pdf",
+  "sourceSha256": "95938a92ac94d73555c2b264ff4fb3cc34f658d1bc485a5773c4ef0f1713616e",
+  "kanji": [
+    {
+      "item": {
+        "character": "工",
+        "level": "N4",
+        "strokes": 3,
+        "radical": "工",
+        "radicalNumber": 48,
+        "onyomi": [
+          "コウ",
+          "ク",
+          "グ"
+        ],
+        "kunyomi": [],
+        "nanori": [
+          "もく"
+        ],
+        "meanings": [
+          "craft",
+          "construction",
+          "katakana e radical (no. 48)"
+        ],
+        "words": [
+          "工業",
+          "工場",
+          "人工",
+          "工夫",
+          "工員",
+          "工芸",
+          "工事",
+          "大工"
+        ]
+      },
+      "hanViet": "CÔNG",
+      "mnemonic": "Xem mẹo nhớ và hình minh họa trong trang gốc. Đây là gợi nhớ theo tài liệu, không phải phân tách bộ thủ.",
+      "pages": [
+        3
+      ],
+      "imageAssetIds": [
+        "img-002-p003",
+        "page-003"
+      ]
+    },
+    {
+      "item": {
+        "character": "受",
+        "level": "N3",
+        "strokes": 8,
+        "radical": "又",
+        "radicalNumber": 29,
+        "onyomi": [
+          "ジュ"
+        ],
+        "kunyomi": [
+          "う.ける",
+          "-う.け",
+          "う.かる"
+        ],
+        "nanori": [
+          "じょ"
+        ],
+        "meanings": [
+          "accept",
+          "undergo",
+          "answer (phone)",
+          "take",
+          "get",
+          "catch",
+          "receive"
+        ],
+        "words": [
+          "受付",
+          "受ける",
+          "受け取る",
+          "受取",
+          "受験",
+          "受話器",
+          "受け持つ",
+          "引き受ける"
+        ]
+      },
+      "hanViet": "THỤ",
+      "mnemonic": "Xem mẹo nhớ và hình minh họa trong trang gốc. Đây là gợi nhớ theo tài liệu, không phải phân tách bộ thủ.",
+      "pages": [
+        4
+      ],
+      "imageAssetIds": [
+        "img-006-p004",
+        "page-004"
+      ]
+    },
+    {
+      "item": {
+        "character": "付",
+        "level": "N3",
+        "strokes": 5,
+        "radical": "人",
+        "radicalNumber": 9,
+        "onyomi": [
+          "フ"
+        ],
+        "kunyomi": [
+          "つ.ける",
+          "-つ.ける",
+          "-づ.ける",
+          "つ.け",
+          "つ.け-",
+          "-つ.け",
+          "-づ.け",
+          "-づけ",
+          "つ.く",
+          "-づ.く",
+          "つ.き",
+          "-つ.き",
+          "-つき",
+          "-づ.き",
+          "-づき"
+        ],
+        "nanori": [
+          "つけ"
+        ],
+        "meanings": [
+          "adhere",
+          "attach",
+          "refer to",
+          "append"
+        ],
+        "words": [
+          "受付",
+          "付く",
+          "片付ける",
+          "寄付",
+          "日付",
+          "気付く",
+          "付ける",
+          "追い付く"
+        ]
+      },
+      "hanViet": "PHÓ",
+      "mnemonic": "Xem mẹo nhớ và hình minh họa trong trang gốc. Đây là gợi nhớ theo tài liệu, không phải phân tách bộ thủ.",
+      "pages": [
+        5,
+        6
+      ],
+      "imageAssetIds": [
+        "img-009-p005",
+        "img-009-p006",
+        "page-005",
+        "page-006"
+      ]
+    },
+    {
+      "item": {
+        "character": "務",
+        "level": "N3",
+        "strokes": 11,
+        "radical": "力",
+        "radicalNumber": 19,
+        "onyomi": [
+          "ム"
+        ],
+        "kunyomi": [
+          "つと.める"
+        ],
+        "nanori": [
+          "つかさ",
+          "み"
+        ],
+        "meanings": [
+          "task",
+          "duties"
+        ],
+        "words": [
+          "公務員",
+          "事務所",
+          "義務",
+          "事務",
+          "務め",
+          "公務",
+          "務める",
+          "業務"
+        ]
+      },
+      "hanViet": "VỤ",
+      "mnemonic": "Xem mẹo nhớ và hình minh họa trong trang gốc. Đây là gợi nhớ theo tài liệu, không phải phân tách bộ thủ.",
+      "pages": [
+        7
+      ],
+      "imageAssetIds": [
+        "img-013-p007",
+        "page-007"
+      ]
+    },
+    {
+      "item": {
+        "character": "所",
+        "level": "N3",
+        "strokes": 8,
+        "radical": "戶",
+        "radicalNumber": 63,
+        "onyomi": [
+          "ショ"
+        ],
+        "kunyomi": [
+          "ところ",
+          "-ところ",
+          "どころ",
+          "とこ"
+        ],
+        "nanori": [
+          "せ"
+        ],
+        "meanings": [
+          "place",
+          "extent"
+        ],
+        "words": [
+          "所",
+          "台所",
+          "近所",
+          "住所",
+          "場所",
+          "事務所",
+          "停留所",
+          "個所"
+        ]
+      },
+      "hanViet": "SỞ",
+      "mnemonic": "Xem mẹo nhớ và hình minh họa trong trang gốc. Đây là gợi nhớ theo tài liệu, không phải phân tách bộ thủ.",
+      "pages": [
+        9,
+        10
+      ],
+      "imageAssetIds": [
+        "img-017-p009",
+        "img-017-p010",
+        "page-009",
+        "page-010"
+      ]
+    },
+    {
+      "item": {
+        "character": "部",
+        "level": "N3",
+        "strokes": 11,
+        "radical": "邑",
+        "radicalNumber": 163,
+        "onyomi": [
+          "ブ"
+        ],
+        "kunyomi": [
+          "-べ"
+        ],
+        "nanori": [
+          "とり",
+          "ふ",
+          "ぺ",
+          "ま"
+        ],
+        "meanings": [
+          "section",
+          "bureau",
+          "dept",
+          "class",
+          "copy",
+          "part",
+          "portion",
+          "counter for copies of a newspaper or magazine"
+        ],
+        "words": [
+          "全部",
+          "部屋",
+          "部長",
+          "部分",
+          "大部分",
+          "外部",
+          "学部",
+          "部首"
+        ]
+      },
+      "hanViet": "BỘ",
+      "mnemonic": "Xem mẹo nhớ và hình minh họa trong trang gốc. Đây là gợi nhớ theo tài liệu, không phải phân tách bộ thủ.",
+      "pages": [
+        11,
+        12
+      ],
+      "imageAssetIds": [
+        "img-022-p011",
+        "img-022-p012",
+        "page-011",
+        "page-012"
+      ]
+    },
+    {
+      "item": {
+        "character": "課",
+        "level": "N2",
+        "strokes": 15,
+        "radical": "言",
+        "radicalNumber": 149,
+        "onyomi": [
+          "カ"
+        ],
+        "kunyomi": [],
+        "nanori": [],
+        "meanings": [
+          "chapter",
+          "lesson",
+          "section",
+          "department",
+          "division",
+          "counter for chapters (of a book)"
+        ],
+        "words": [
+          "課長",
+          "課",
+          "課税",
+          "課程",
+          "日課",
+          "課外",
+          "課題"
+        ]
+      },
+      "hanViet": "KHÓA",
+      "mnemonic": "Xem mẹo nhớ và hình minh họa trong trang gốc. Đây là gợi nhớ theo tài liệu, không phải phân tách bộ thủ.",
+      "pages": [
+        13
+      ],
+      "imageAssetIds": [
+        "img-029-p013",
+        "page-013"
+      ]
+    },
+    {
+      "item": {
+        "character": "長",
+        "level": "N5",
+        "strokes": 8,
+        "radical": "長",
+        "radicalNumber": 168,
+        "onyomi": [
+          "チョウ"
+        ],
+        "kunyomi": [
+          "なが.い",
+          "おさ"
+        ],
+        "nanori": [
+          "お",
+          "おしゃ",
+          "たかし",
+          "たけ",
+          "な",
+          "は",
+          "ひさ"
+        ],
+        "meanings": [
+          "long",
+          "leader",
+          "superior",
+          "senior"
+        ],
+        "words": [
+          "長い",
+          "課長",
+          "校長",
+          "社長",
+          "部長",
+          "議長",
+          "身長",
+          "成長"
+        ]
+      },
+      "hanViet": "TRƯỜNG",
+      "mnemonic": "Xem mẹo nhớ và hình minh họa trong trang gốc. Đây là gợi nhớ theo tài liệu, không phải phân tách bộ thủ.",
+      "pages": [
+        14,
+        15,
+        16
+      ],
+      "imageAssetIds": [
+        "img-032-p014",
+        "img-032-p015",
+        "img-032-p016",
+        "page-014",
+        "page-015",
+        "page-016"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "item": {
+        "id": "8b7434e649",
+        "word": "工場",
+        "reading": "こうじょう",
+        "romaji": "koujou",
+        "level": "N4",
+        "meanings": [
+          "factory"
+        ],
+        "examples": [
+          {
+            "japanese": "その工場は来月から作業を中止する。",
+            "english": "The factory will cease operations next month."
+          },
+          {
+            "japanese": "むこうに見える建物は自動車工場です。",
+            "english": "The building you see over there is an auto factory."
+          }
+        ]
+      },
+      "kanjiCharacter": "工",
+      "kanjiCharacters": [
+        "工"
+      ],
+      "hanViet": "CÔNG TRƯỜNG",
+      "meaningVi": "Nhà máy",
+      "sourceFurigana": "こうじょう",
+      "pages": [
+        3
+      ],
+      "imageAssetIds": [
+        "img-003-p003",
+        "page-003"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "816ebfcccc",
+        "word": "工事",
+        "reading": "こうじ",
+        "romaji": "kouji",
+        "level": "N2",
+        "meanings": [
+          "construction work"
+        ],
+        "examples": [
+          {
+            "japanese": "その工事は住民からの強い反対にもかかわらず、続けられた。",
+            "english": "They carried on with the construction in the face of strong opposition from the residents."
+          },
+          {
+            "japanese": "作業員は新しい家に配線工事をしている。",
+            "english": "The workers are wiring the new house."
+          }
+        ]
+      },
+      "kanjiCharacter": "工",
+      "kanjiCharacters": [
+        "工"
+      ],
+      "hanViet": "CÔNG SỰ",
+      "meaningVi": "Công trường xây dựng",
+      "sourceFurigana": "こうじ",
+      "pages": [
+        3
+      ],
+      "imageAssetIds": [
+        "img-004-p003",
+        "page-003"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "5f2c3ba54c",
+        "word": "工夫",
+        "reading": "くふう",
+        "romaji": "kufuu",
+        "level": "N2",
+        "meanings": [
+          "labourer",
+          "worker"
+        ],
+        "examples": [
+          {
+            "japanese": "これは私が工夫した計画です。",
+            "english": "This is a plan of my own devising."
+          },
+          {
+            "japanese": "うまい写真をとるにはちょっとした工夫とコツがあるんです。",
+            "english": "To take good pictures there are some knacks to learn and a little trick."
+          }
+        ]
+      },
+      "kanjiCharacter": "工",
+      "kanjiCharacters": [
+        "工"
+      ],
+      "hanViet": "CÔNG PHU",
+      "meaningVi": "Công phu, cất công",
+      "sourceFurigana": "くふう",
+      "pages": [
+        3
+      ],
+      "imageAssetIds": [
+        "img-005-p003",
+        "page-003"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "20989c0cb5",
+        "word": "受ける",
+        "reading": "うける",
+        "romaji": "ukeru",
+        "level": "N4",
+        "meanings": [
+          "to take a lesson or test"
+        ],
+        "examples": [
+          {
+            "japanese": "病気なので試験が受けられません。",
+            "english": "I can't sit for the examination because I am ill."
+          },
+          {
+            "japanese": "入学試験を受けるつもりですか。",
+            "english": "Are you going to take the entrance examination?"
+          }
+        ]
+      },
+      "kanjiCharacter": "受",
+      "kanjiCharacters": [
+        "受"
+      ],
+      "hanViet": "THỤ",
+      "meaningVi": "Nhận, chấp nhận",
+      "sourceFurigana": "う",
+      "pages": [
+        4
+      ],
+      "imageAssetIds": [
+        "img-007-p004",
+        "page-004"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "18b65422bb",
+        "word": "受験",
+        "reading": "じゅけん",
+        "romaji": "juken",
+        "level": "N2",
+        "meanings": [
+          "taking an examination"
+        ],
+        "examples": [
+          {
+            "japanese": "受験したが失敗するだけだった。",
+            "english": "I sat the exam only to fail it."
+          },
+          {
+            "japanese": "私は受験勉強に専念するつもりです。",
+            "english": "I will devote myself to studying for the entrance exams."
+          }
+        ]
+      },
+      "kanjiCharacter": "受",
+      "kanjiCharacters": [
+        "受"
+      ],
+      "hanViet": "THỤ NGHIỆM",
+      "meaningVi": "Dự thi",
+      "sourceFurigana": "じゅけん",
+      "pages": [
+        4
+      ],
+      "imageAssetIds": [
+        "img-008-p004",
+        "page-004"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-d0e679f903aa078a5688e1ea",
+        "word": "が付く",
+        "reading": "がつく",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "(Cái gì đó) Kèm theo"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "付",
+      "kanjiCharacters": [
+        "付"
+      ],
+      "hanViet": "PHÓ",
+      "meaningVi": "(Cái gì đó) Kèm theo",
+      "sourceFurigana": "つ",
+      "pages": [
+        5
+      ],
+      "imageAssetIds": [
+        "page-005"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-822123d443f6967fb2f1cf56",
+        "word": "を付ける",
+        "reading": "をつける",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Đính kèm(cái gì đó)"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "付",
+      "kanjiCharacters": [
+        "付"
+      ],
+      "hanViet": "PHÓ",
+      "meaningVi": "Đính kèm(cái gì đó)",
+      "sourceFurigana": "つ",
+      "pages": [
+        5
+      ],
+      "imageAssetIds": [
+        "page-005"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "4bdd43130b",
+        "word": "受付",
+        "reading": "うけつけ",
+        "romaji": "uketsuke",
+        "level": "N4",
+        "meanings": [
+          "receipt"
+        ],
+        "examples": [
+          {
+            "japanese": "受付で入院の手続きをしてください。",
+            "english": "You have to fill out an application for admission to the hospital at the front desk."
+          },
+          {
+            "japanese": "入院の受付窓口はどこですか。",
+            "english": "Where is the admission's office?"
+          }
+        ]
+      },
+      "kanjiCharacter": "付",
+      "kanjiCharacters": [
+        "付"
+      ],
+      "hanViet": "THỤ PHÓ",
+      "meaningVi": "Lễ tân",
+      "sourceFurigana": "うけつけ",
+      "pages": [
+        5
+      ],
+      "imageAssetIds": [
+        "img-010-p005",
+        "page-005"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-e20297955c3891009aed8b48",
+        "word": "朝食付",
+        "reading": "ちょうしょくつき",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Kèm bữa sáng"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "付",
+      "kanjiCharacters": [
+        "付"
+      ],
+      "hanViet": "TRIỀU THỰC PHÓ",
+      "meaningVi": "Kèm bữa sáng",
+      "sourceFurigana": "ちょうしょくつき",
+      "pages": [
+        6
+      ],
+      "imageAssetIds": [
+        "img-011-p006",
+        "page-006"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-ca9f2b9ffc4822154d2c8b26",
+        "word": "を送付",
+        "reading": "をそうふ",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Gửi"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "付",
+      "kanjiCharacters": [
+        "付"
+      ],
+      "hanViet": "TỐNG PHÓ",
+      "meaningVi": "Gửi",
+      "sourceFurigana": "そうふ",
+      "pages": [
+        6
+      ],
+      "imageAssetIds": [
+        "img-012-p006",
+        "page-006"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "049cebeff8",
+        "word": "務める",
+        "reading": "つとめる",
+        "romaji": "tsutomeru",
+        "level": "N2",
+        "meanings": [
+          "to serve",
+          "to fill a post",
+          "to serve under",
+          "to work (for)"
+        ],
+        "examples": [
+          {
+            "japanese": "彼女は私たちの団体では重要な役を務めている。",
+            "english": "She is playing an important role in our organization."
+          },
+          {
+            "japanese": "オリビアがハムレットの役を務めた。",
+            "english": "Olivier acted the part of Hamlet."
+          }
+        ]
+      },
+      "kanjiCharacter": "務",
+      "kanjiCharacters": [
+        "務"
+      ],
+      "hanViet": "VỤ",
+      "meaningVi": "Làm việc",
+      "sourceFurigana": "つと",
+      "pages": [
+        7
+      ],
+      "imageAssetIds": [
+        "img-014-p007",
+        "page-007"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "9690043102",
+        "word": "事務所",
+        "reading": "じむしょ",
+        "romaji": "jimusho",
+        "level": "N4",
+        "meanings": [
+          "office"
+        ],
+        "examples": [
+          {
+            "japanese": "私のおじはこの事務所で働いている。",
+            "english": "My uncle works in this office."
+          },
+          {
+            "japanese": "事務所の方につないでください。",
+            "english": "Put on me to the office."
+          }
+        ]
+      },
+      "kanjiCharacter": "務",
+      "kanjiCharacters": [
+        "務"
+      ],
+      "hanViet": "SỰ VỤ SỞ",
+      "meaningVi": "Văn phòng",
+      "sourceFurigana": "じむしょ",
+      "pages": [
+        7
+      ],
+      "imageAssetIds": [
+        "img-015-p007",
+        "page-007"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "a431dff83f",
+        "word": "公務員",
+        "reading": "こうむいん",
+        "romaji": "koumuin",
+        "level": "N4",
+        "meanings": [
+          "government worker"
+        ],
+        "examples": [
+          {
+            "japanese": "私は公務員です。",
+            "english": "I'm a government worker."
+          },
+          {
+            "japanese": "彼は２０年前、大学を卒業するとすぐに公務員になった。",
+            "english": "He entered civil service 20 years ago right after college."
+          }
+        ]
+      },
+      "kanjiCharacter": "務",
+      "kanjiCharacters": [
+        "務"
+      ],
+      "hanViet": "CÔNG VỤ VIÊN",
+      "meaningVi": "Viên chức nhà nước",
+      "sourceFurigana": "こうむいん",
+      "pages": [
+        7
+      ],
+      "imageAssetIds": [
+        "img-016-p007",
+        "page-007"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "ca332ac7b4",
+        "word": "所",
+        "reading": "ところ",
+        "romaji": "tokoro",
+        "level": "N5",
+        "meanings": [
+          "place"
+        ],
+        "examples": [
+          {
+            "japanese": "どんな所でアルバイトできるの。",
+            "english": "Where can you get a part-time job?"
+          },
+          {
+            "japanese": "どういう所を見学したいですか。",
+            "english": "What kind of places would you like to see?"
+          }
+        ]
+      },
+      "kanjiCharacter": "所",
+      "kanjiCharacters": [
+        "所"
+      ],
+      "hanViet": "SỞ",
+      "meaningVi": "Nơi, chỗ, địa điểm",
+      "sourceFurigana": "ところ",
+      "pages": [
+        9
+      ],
+      "imageAssetIds": [
+        "img-018-p009",
+        "page-009"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "1c0b0f77b6",
+        "word": "台所",
+        "reading": "だいどころ",
+        "romaji": "daidokoro",
+        "level": "N5",
+        "meanings": [
+          "kitchen"
+        ],
+        "examples": [
+          {
+            "japanese": "ルーシーは今台所にいるでしょう。",
+            "english": "Lucy should be in the kitchen now."
+          },
+          {
+            "japanese": "そのドアから台所へ出入りできる。",
+            "english": "The door gives access to the kitchen."
+          }
+        ]
+      },
+      "kanjiCharacter": "所",
+      "kanjiCharacters": [
+        "所"
+      ],
+      "hanViet": "ĐÀI SỞ",
+      "meaningVi": "Nhà bếp",
+      "sourceFurigana": "だいどころ",
+      "pages": [
+        9
+      ],
+      "imageAssetIds": [
+        "img-019-p009",
+        "page-009"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "32ca6422d6",
+        "word": "場所",
+        "reading": "ばしょ",
+        "romaji": "basho",
+        "level": "N4",
+        "meanings": [
+          "location"
+        ],
+        "examples": [
+          {
+            "japanese": "このソファーは場所を取りすぎる。",
+            "english": "This sofa takes too much room."
+          },
+          {
+            "japanese": "本が読める場所を教えてください。",
+            "english": "Please tell me a place to read books."
+          }
+        ]
+      },
+      "kanjiCharacter": "所",
+      "kanjiCharacters": [
+        "所"
+      ],
+      "hanViet": "TRƯỜNG SỞ",
+      "meaningVi": "Nơi, chỗ, địa điểm",
+      "sourceFurigana": "ばしょ",
+      "pages": [
+        9
+      ],
+      "imageAssetIds": [
+        "img-020-p009",
+        "page-009"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "47593d1123",
+        "word": "住所",
+        "reading": "じゅうしょ",
+        "romaji": "juusho",
+        "level": "N4",
+        "meanings": [
+          "an address",
+          "a residence"
+        ],
+        "examples": [
+          {
+            "japanese": "あなたの名前と住所を記入しなさい。",
+            "english": "Fill in your name and address."
+          },
+          {
+            "japanese": "住所をお聞きしてよろしいですか。",
+            "english": "Might I ask your address?"
+          }
+        ]
+      },
+      "kanjiCharacter": "所",
+      "kanjiCharacters": [
+        "所"
+      ],
+      "hanViet": "TRÚ SỞ",
+      "meaningVi": "Địa chỉ",
+      "sourceFurigana": "じゅうしょ",
+      "pages": [
+        10
+      ],
+      "imageAssetIds": [
+        "img-021-p010",
+        "page-010"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-351cb56a032c7d68051e0f61",
+        "word": "システム部",
+        "reading": "しすてむぶ",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Ban hệ thống"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "部",
+      "kanjiCharacters": [
+        "部"
+      ],
+      "hanViet": "BỘ",
+      "meaningVi": "Ban hệ thống",
+      "sourceFurigana": "ぶ",
+      "pages": [
+        11
+      ],
+      "imageAssetIds": [
+        "img-023-p011",
+        "page-011"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "8e9d8bfa84",
+        "word": "部分",
+        "reading": "ぶぶん",
+        "romaji": "bubun",
+        "level": "N3",
+        "meanings": [
+          "portion",
+          "section",
+          "part"
+        ],
+        "examples": [
+          {
+            "japanese": "パズルのここの部分が仕上がらない。",
+            "english": "I can't finish this part of the puzzle."
+          },
+          {
+            "japanese": "ある部分は部下にやらせばいいんだよ。",
+            "english": "You could always hand off some of the work to the junior staff."
+          }
+        ]
+      },
+      "kanjiCharacter": "部",
+      "kanjiCharacters": [
+        "部"
+      ],
+      "hanViet": "BỘ PHÂN",
+      "meaningVi": "Bộ phận, phần",
+      "sourceFurigana": "ぶぶん",
+      "pages": [
+        11
+      ],
+      "imageAssetIds": [
+        "img-024-p011",
+        "page-011"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-a28490f1e9677309bf165b71",
+        "word": "工学部",
+        "reading": "こうがくぶ",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Ban kỹ thuật"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "部",
+      "kanjiCharacters": [
+        "部"
+      ],
+      "hanViet": "CÔNG HỌC BỘ",
+      "meaningVi": "Ban kỹ thuật",
+      "sourceFurigana": "こうがくぶ",
+      "pages": [
+        11
+      ],
+      "imageAssetIds": [
+        "img-025-p011",
+        "page-011"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "fd04af50fd",
+        "word": "部下",
+        "reading": "ぶか",
+        "romaji": "buka",
+        "level": "N1",
+        "meanings": [
+          "subordinate person"
+        ],
+        "examples": [
+          {
+            "japanese": "主任は部下を意のままに支配している。",
+            "english": "The boss controls his men at will."
+          },
+          {
+            "japanese": "彼は部下にどなって命令をした。",
+            "english": "He growled out orders to his subordinates."
+          }
+        ]
+      },
+      "kanjiCharacter": "部",
+      "kanjiCharacters": [
+        "部"
+      ],
+      "hanViet": "BỘ HẠ",
+      "meaningVi": "Cấp dưới",
+      "sourceFurigana": "ぶか",
+      "pages": [
+        12
+      ],
+      "imageAssetIds": [
+        "img-026-p012",
+        "page-012"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-4528028548a0b88fb99a2fd5",
+        "word": "部員",
+        "reading": "ぶいん",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Thành viên (đội/ nhóm)"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "部",
+      "kanjiCharacters": [
+        "部"
+      ],
+      "hanViet": "BỘ VIÊN",
+      "meaningVi": "Thành viên (đội/ nhóm)",
+      "sourceFurigana": "ぶいん",
+      "pages": [
+        12
+      ],
+      "imageAssetIds": [
+        "img-027-p012",
+        "page-012"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "e78074927c",
+        "word": "部屋",
+        "reading": "へや",
+        "romaji": "heya",
+        "level": "N5",
+        "meanings": [
+          "room"
+        ],
+        "examples": [
+          {
+            "japanese": "マユコは部屋に入った。",
+            "english": "Mayuko entered the room."
+          },
+          {
+            "japanese": "部屋をそのままにしておきなさい。",
+            "english": "Leave the room as it is."
+          }
+        ]
+      },
+      "kanjiCharacter": "部",
+      "kanjiCharacters": [
+        "部"
+      ],
+      "hanViet": "BỘ ỐC",
+      "meaningVi": "Căn phòng",
+      "sourceFurigana": "へや",
+      "pages": [
+        12
+      ],
+      "imageAssetIds": [
+        "img-028-p012",
+        "page-012"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-70b8733a5c312e1e4c185146",
+        "word": "デザイン課",
+        "reading": "でざいんか",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Phòng/ ban thiết kế"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "課",
+      "kanjiCharacters": [
+        "課"
+      ],
+      "hanViet": "KHÓA",
+      "meaningVi": "Phòng/ ban thiết kế",
+      "sourceFurigana": "か",
+      "pages": [
+        13
+      ],
+      "imageAssetIds": [
+        "img-030-p013",
+        "page-013"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-d3c92661dbac5472a6ae2ab2",
+        "word": "2課",
+        "reading": "…か…",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "Bài 2"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "課",
+      "kanjiCharacters": [
+        "課"
+      ],
+      "hanViet": "KHÓA",
+      "meaningVi": "Bài 2",
+      "sourceFurigana": "か",
+      "pages": [
+        13
+      ],
+      "imageAssetIds": [
+        "img-031-p013",
+        "page-013"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": false
+    },
+    {
+      "item": {
+        "id": "fcea29f192",
+        "word": "長い",
+        "reading": "ながい",
+        "romaji": "nagai",
+        "level": "N5",
+        "meanings": [
+          "long"
+        ],
+        "examples": [
+          {
+            "japanese": "だんだん日が長くなっています。",
+            "english": "The days are getting longer and longer."
+          },
+          {
+            "japanese": "長くいらっしゃるつもりですか。",
+            "english": "Are you going to stay long?"
+          }
+        ]
+      },
+      "kanjiCharacter": "長",
+      "kanjiCharacters": [
+        "長"
+      ],
+      "hanViet": "TRƯỜNG",
+      "meaningVi": "Dài",
+      "sourceFurigana": "なが",
+      "pages": [
+        14
+      ],
+      "imageAssetIds": [
+        "img-033-p014",
+        "page-014"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "26a19196b7",
+        "word": "課長",
+        "reading": "かちょう",
+        "romaji": "kachou",
+        "level": "N4",
+        "meanings": [
+          "section manager"
+        ],
+        "examples": [
+          {
+            "japanese": "私は課長に任命された。",
+            "english": "I was appointed to section chief."
+          },
+          {
+            "japanese": "彼女は課長に話しかけた。",
+            "english": "She spoke to the section manager."
+          }
+        ]
+      },
+      "kanjiCharacter": "長",
+      "kanjiCharacters": [
+        "長"
+      ],
+      "hanViet": "KHÓA TRƯỜNG",
+      "meaningVi": "Tổ trưởng",
+      "sourceFurigana": "かちょう",
+      "pages": [
+        14
+      ],
+      "imageAssetIds": [
+        "img-034-p014",
+        "page-014"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "346a5da3c2",
+        "word": "部長",
+        "reading": "ぶちょう",
+        "romaji": "buchou",
+        "level": "N4",
+        "meanings": [
+          "head of a section"
+        ],
+        "examples": [
+          {
+            "japanese": "社長は新しい部長を任命した。",
+            "english": "The president appointed a new manager."
+          },
+          {
+            "japanese": "誰も部長をごまかせません。",
+            "english": "Nobody can put anything over on the bureau chief."
+          }
+        ]
+      },
+      "kanjiCharacter": "長",
+      "kanjiCharacters": [
+        "長"
+      ],
+      "hanViet": "BỘ TRƯỜNG",
+      "meaningVi": "Trưởng phòng",
+      "sourceFurigana": "ぶちょう",
+      "pages": [
+        14
+      ],
+      "imageAssetIds": [
+        "img-035-p014",
+        "page-014"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "a40ee6e509",
+        "word": "社長",
+        "reading": "しゃちょう",
+        "romaji": "shachou",
+        "level": "N4",
+        "meanings": [
+          "company president"
+        ],
+        "examples": [
+          {
+            "japanese": "この会社の社長は誰ですか。",
+            "english": "Who is the boss of this company?"
+          },
+          {
+            "japanese": "私はその社長としりあいになった。",
+            "english": "I got acquainted with the chief executive."
+          }
+        ]
+      },
+      "kanjiCharacter": "長",
+      "kanjiCharacters": [
+        "長"
+      ],
+      "hanViet": "XÃ TRƯỜNG",
+      "meaningVi": "Giám đốc",
+      "sourceFurigana": "しゃちょう",
+      "pages": [
+        15
+      ],
+      "imageAssetIds": [
+        "img-036-p015",
+        "page-015"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "7456693bdd",
+        "word": "議長",
+        "reading": "ぎちょう",
+        "romaji": "gichou",
+        "level": "N3",
+        "meanings": [
+          "chairman"
+        ],
+        "examples": [
+          {
+            "japanese": "彼らはスミスさんを議長に任命した。",
+            "english": "They appointed Miss Smith chairperson."
+          },
+          {
+            "japanese": "私たちは彼をその会の議長に選んだ。",
+            "english": "We have elected him chairman of the meeting."
+          }
+        ]
+      },
+      "kanjiCharacter": "長",
+      "kanjiCharacters": [
+        "長"
+      ],
+      "hanViet": "NGHỊ TRƯỜNG",
+      "meaningVi": "Chủ tịch hội đồng",
+      "sourceFurigana": "ぎちょう",
+      "pages": [
+        15
+      ],
+      "imageAssetIds": [
+        "img-037-p015",
+        "page-015"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "0c49fbf17c",
+        "word": "校長",
+        "reading": "こうちょう",
+        "romaji": "kouchou",
+        "level": "N4",
+        "meanings": [
+          "headmaster"
+        ],
+        "examples": [
+          {
+            "japanese": "校長が先生の後ろから入ってきた。",
+            "english": "The principal came in after the teacher."
+          },
+          {
+            "japanese": "うちの校長は学生とよく会ってくれる。",
+            "english": "Our principal is accessible to students."
+          }
+        ]
+      },
+      "kanjiCharacter": "長",
+      "kanjiCharacters": [
+        "長"
+      ],
+      "hanViet": "HIỆU TRƯỜNG",
+      "meaningVi": "Hiệu trưởng",
+      "sourceFurigana": "こうちょう",
+      "pages": [
+        15
+      ],
+      "imageAssetIds": [
+        "img-038-p015",
+        "img-039-p015",
+        "page-015"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "bcbf5309e2",
+        "word": "長期",
+        "reading": "ちょうき",
+        "romaji": "chouki",
+        "level": "N3",
+        "meanings": [
+          "long time period"
+        ],
+        "examples": [
+          {
+            "japanese": "長期にわたる病気のあとでジェーンはカウチ・ポテトになった。",
+            "english": "After being ill for a long time, Jane turned into a couch potato."
+          },
+          {
+            "japanese": "長期予報によると、暖冬だそうだ。",
+            "english": "The long-range forecast says we will have a mild winter."
+          }
+        ]
+      },
+      "kanjiCharacter": "長",
+      "kanjiCharacters": [
+        "長"
+      ],
+      "hanViet": "TRƯỜNG KỲ",
+      "meaningVi": "Thời gian dài",
+      "sourceFurigana": "ちょうき",
+      "pages": [
+        16
+      ],
+      "imageAssetIds": [
+        "img-040-p016",
+        "page-016"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    }
+  ],
+  "images": [
+    {
+      "assetId": "img-001-p001",
+      "relativePath": "images/img-001.jpg",
+      "sha256": "e6cc1b300545893f0963f678144432abd40cf8d7befcee8bad0033c49d86fe1a",
+      "caption": "Ảnh nhúng · img-001",
+      "page": 1,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-002-p003",
+      "relativePath": "images/img-002.png",
+      "sha256": "6fc053fd875e1dc9ee34833c2bc95878ccf5b50b46cd65995966d4c3c26e44c6",
+      "caption": "Ảnh nhúng · img-002",
+      "page": 3,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-003-p003",
+      "relativePath": "images/img-003.png",
+      "sha256": "6b89433a3fc7b9081ba9f977b0ed44f0c9a976bb24be474041c647434742fe6e",
+      "caption": "Ảnh nhúng · img-003",
+      "page": 3,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-004-p003",
+      "relativePath": "images/img-004.png",
+      "sha256": "7b52cea39a25f2051b7110400a837553f1b3d6c59c5b24165a573ca23c2362be",
+      "caption": "Ảnh nhúng · img-004",
+      "page": 3,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-005-p003",
+      "relativePath": "images/img-005.png",
+      "sha256": "88197c0a97f2ddc639bba7ead29e4c92538a7963e2707d3bb485a3e47c1c749d",
+      "caption": "Ảnh nhúng · img-005",
+      "page": 3,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-006-p004",
+      "relativePath": "images/img-006.png",
+      "sha256": "47e0e60c4da18686a36846ca8e52df1aa9cbcfbbf7c546cb2a96f782bdd62fac",
+      "caption": "Ảnh nhúng · img-006",
+      "page": 4,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-007-p004",
+      "relativePath": "images/img-007.png",
+      "sha256": "8f20311927c0ffea0f894e26847803890a10c0a19eb2f3db31f2fa67bdf4f746",
+      "caption": "Ảnh nhúng · img-007",
+      "page": 4,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-008-p004",
+      "relativePath": "images/img-008.png",
+      "sha256": "8461485aeef28169abe5cac61963eae76174259ff98869b30c07a84754b914de",
+      "caption": "Ảnh nhúng · img-008",
+      "page": 4,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-009-p005",
+      "relativePath": "images/img-009.png",
+      "sha256": "13855ac5a266a6f8b5da5a90344aac1a53160205e0e7365692bb71fdf1f9bf6d",
+      "caption": "Ảnh nhúng · img-009",
+      "page": 5,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-009-p006",
+      "relativePath": "images/img-009.png",
+      "sha256": "13855ac5a266a6f8b5da5a90344aac1a53160205e0e7365692bb71fdf1f9bf6d",
+      "caption": "Ảnh nhúng · img-009",
+      "page": 6,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-010-p005",
+      "relativePath": "images/img-010.png",
+      "sha256": "0e1173ced94b27b09bda9a9a7b6acb538589eef5e68323b4278ad6869d866e88",
+      "caption": "Ảnh nhúng · img-010",
+      "page": 5,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-011-p006",
+      "relativePath": "images/img-011.png",
+      "sha256": "280680c59f087e927bd1277a418740d8f8be707417958883486e69134a55ee91",
+      "caption": "Ảnh nhúng · img-011",
+      "page": 6,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-012-p006",
+      "relativePath": "images/img-012.png",
+      "sha256": "5e578b62cb1b8d27a2df9521d3f0a2469a97b3cef044701431a79e8afbe54583",
+      "caption": "Ảnh nhúng · img-012",
+      "page": 6,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-013-p007",
+      "relativePath": "images/img-013.png",
+      "sha256": "bec69367ec0b5dce0207b6247f967c2a429d6216a7c887c6c4424e1d95531338",
+      "caption": "Ảnh nhúng · img-013",
+      "page": 7,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-014-p007",
+      "relativePath": "images/img-014.png",
+      "sha256": "41cc96e230c51aa679ed79c37e56e8a92fc4129c92d70ad426dc40f0c9a45223",
+      "caption": "Ảnh nhúng · img-014",
+      "page": 7,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-015-p007",
+      "relativePath": "images/img-015.png",
+      "sha256": "b8f7ccfa4a695ce2ff8276bf06b485184bcacea099aa591c63dbc70661ed438c",
+      "caption": "Ảnh nhúng · img-015",
+      "page": 7,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-016-p007",
+      "relativePath": "images/img-016.png",
+      "sha256": "9cc3ec56c2136008bb438f9f5db6297af696d27f2f081bc31b0827411f169115",
+      "caption": "Ảnh nhúng · img-016",
+      "page": 7,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-017-p009",
+      "relativePath": "images/img-017.png",
+      "sha256": "380a468c51aac5953241553725d07400ac412d7e07d18d65d3881e917b11daae",
+      "caption": "Ảnh nhúng · img-017",
+      "page": 9,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-017-p010",
+      "relativePath": "images/img-017.png",
+      "sha256": "380a468c51aac5953241553725d07400ac412d7e07d18d65d3881e917b11daae",
+      "caption": "Ảnh nhúng · img-017",
+      "page": 10,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-018-p009",
+      "relativePath": "images/img-018.png",
+      "sha256": "bf614802f5170a94d8ddad108355859accce25d3fbd0605ea514ec3d90970e5f",
+      "caption": "Ảnh nhúng · img-018",
+      "page": 9,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-019-p009",
+      "relativePath": "images/img-019.png",
+      "sha256": "542f5849503f1fd184004ebe3f69b038a69e43563fd9e8bf38783656c1bb806c",
+      "caption": "Ảnh nhúng · img-019",
+      "page": 9,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-020-p009",
+      "relativePath": "images/img-020.png",
+      "sha256": "afc7a1e6ca3f58ecb73d207dda0ddb8be3a0f55997ddee3374c984e401c1b7f1",
+      "caption": "Ảnh nhúng · img-020",
+      "page": 9,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-021-p010",
+      "relativePath": "images/img-021.png",
+      "sha256": "54c928d73b868fcc95e0ad2caef8d09f440218d8c316db1c4e054adc6a102772",
+      "caption": "Ảnh nhúng · img-021",
+      "page": 10,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-022-p011",
+      "relativePath": "images/img-022.png",
+      "sha256": "3d9e925aebcf620ffbf29db414b7b1ff3ff55e4ee8e11f8c7e05bc656339e585",
+      "caption": "Ảnh nhúng · img-022",
+      "page": 11,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-022-p012",
+      "relativePath": "images/img-022.png",
+      "sha256": "3d9e925aebcf620ffbf29db414b7b1ff3ff55e4ee8e11f8c7e05bc656339e585",
+      "caption": "Ảnh nhúng · img-022",
+      "page": 12,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-023-p011",
+      "relativePath": "images/img-023.png",
+      "sha256": "bfe5c2db28d4f78bcb66d50355f9c51217c7da92a82b7825e1367872466d6675",
+      "caption": "Ảnh nhúng · img-023",
+      "page": 11,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-024-p011",
+      "relativePath": "images/img-024.jpg",
+      "sha256": "31a139cfc30b0f533065a18c224c8d00e65866f0bb6702548a63c853eabadb7d",
+      "caption": "Ảnh nhúng · img-024",
+      "page": 11,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-025-p011",
+      "relativePath": "images/img-025.png",
+      "sha256": "41eec9f72bf38ef1e34679c3e315970abaf377f7c743d51a2f42488f4766348b",
+      "caption": "Ảnh nhúng · img-025",
+      "page": 11,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-026-p012",
+      "relativePath": "images/img-026.png",
+      "sha256": "d42f40f45b1bfbc503814bac36d584152334311179dbc7c0780b43e107327efe",
+      "caption": "Ảnh nhúng · img-026",
+      "page": 12,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-027-p012",
+      "relativePath": "images/img-027.png",
+      "sha256": "a7e1b986234f88b427740b90007a108b88e2cada917c2567d92b21958f6fd8f5",
+      "caption": "Ảnh nhúng · img-027",
+      "page": 12,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-028-p012",
+      "relativePath": "images/img-028.jpg",
+      "sha256": "9b4c8def4535ce5ad205aa8c568fbe53b287a61483e04cbf7e4f3deed7539bf9",
+      "caption": "Ảnh nhúng · img-028",
+      "page": 12,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-029-p013",
+      "relativePath": "images/img-029.png",
+      "sha256": "a001ce06899514ebb63c33c59dca4c7369e7a28cc6c372bb6e736fa17c3cbd77",
+      "caption": "Ảnh nhúng · img-029",
+      "page": 13,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-030-p013",
+      "relativePath": "images/img-030.png",
+      "sha256": "fba2d98b0857e189665a7166f7c10e5ca1dc43212b074e9efac1b74bc08230ab",
+      "caption": "Ảnh nhúng · img-030",
+      "page": 13,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-031-p013",
+      "relativePath": "images/img-031.png",
+      "sha256": "bcc4f7a608180bebdeac05e3a2bd14fb26ae789540ff259e296c26965f63ad89",
+      "caption": "Ảnh nhúng · img-031",
+      "page": 13,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-032-p014",
+      "relativePath": "images/img-032.png",
+      "sha256": "89e12a25881bbed69081fae6e9dc80d8534a31df99d3277062a0de693df00c68",
+      "caption": "Ảnh nhúng · img-032",
+      "page": 14,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-032-p015",
+      "relativePath": "images/img-032.png",
+      "sha256": "89e12a25881bbed69081fae6e9dc80d8534a31df99d3277062a0de693df00c68",
+      "caption": "Ảnh nhúng · img-032",
+      "page": 15,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-032-p016",
+      "relativePath": "images/img-032.png",
+      "sha256": "89e12a25881bbed69081fae6e9dc80d8534a31df99d3277062a0de693df00c68",
+      "caption": "Ảnh nhúng · img-032",
+      "page": 16,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-033-p014",
+      "relativePath": "images/img-033.png",
+      "sha256": "889838a8fc5a24f005057d74a079bb272e9b21e9daa59863f31df42991022a01",
+      "caption": "Ảnh nhúng · img-033",
+      "page": 14,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-034-p014",
+      "relativePath": "images/img-034.png",
+      "sha256": "15f6d3bf58c85720a0f6cfb43b4ca5fd63d427bb570bc7255b71de1d2c329ef0",
+      "caption": "Ảnh nhúng · img-034",
+      "page": 14,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-035-p014",
+      "relativePath": "images/img-035.png",
+      "sha256": "fea98cd428675bd7659ebfcddca1547fbc2e28ee3f88edcfd2d9e0d5756ce6e1",
+      "caption": "Ảnh nhúng · img-035",
+      "page": 14,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-036-p015",
+      "relativePath": "images/img-036.png",
+      "sha256": "087764ab4fbbcecc82db1cdaf3f3d91baa9471b6cfd6779db22172a85cb9507f",
+      "caption": "Ảnh nhúng · img-036",
+      "page": 15,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-037-p015",
+      "relativePath": "images/img-037.png",
+      "sha256": "86a0e04e502959922e2556c9efe2fdeac74781ed10a794301bf6a5ebabd77b18",
+      "caption": "Ảnh nhúng · img-037",
+      "page": 15,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-038-p015",
+      "relativePath": "images/img-038.png",
+      "sha256": "f9e2a6450c3f5ca87ca9fac900f99335300a32dabf11fa0ea47a232886783b80",
+      "caption": "Ảnh nhúng · img-038",
+      "page": 15,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-039-p015",
+      "relativePath": "images/img-039.png",
+      "sha256": "d628c20ba6465ec8f87f143413dbcf2e7aa5a878199eb400c0833cd0afa36a10",
+      "caption": "Ảnh nhúng · img-039",
+      "page": 15,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-040-p016",
+      "relativePath": "images/img-040.png",
+      "sha256": "71a6c0f0dfb01c03c0285acd69201e07d536cf633f56baeeb7179852b11cf6aa",
+      "caption": "Ảnh nhúng · img-040",
+      "page": 16,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-041-p021",
+      "relativePath": "images/img-041.png",
+      "sha256": "bdacd10bd2254d647a58a6f3b18d33d6c15639edd2ee4c25ab3fe911dbe2b37f",
+      "caption": "Ảnh nhúng · img-041",
+      "page": 21,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "img-042-p021",
+      "relativePath": "images/img-042.png",
+      "sha256": "36d850d3b8336f2c62ede05b46bf239d43fa859cda7a71a66d802d97155e4c21",
+      "caption": "Ảnh nhúng · img-042",
+      "page": 21,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-illustration",
+      "credit": "第14課 (PDF).pdf · Nguồn cá nhân, giữ credit trong ảnh",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-001",
+      "relativePath": "pages/page-01.png",
+      "sha256": "cb3b0e7f11905d79858e24119f91296c44651ef58ae981ea5552776c7919549c",
+      "caption": "Trang gốc 1",
+      "page": 1,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第14課 (PDF).pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-002",
+      "relativePath": "pages/page-02.png",
+      "sha256": "170f12c50ea2ed0c7f8cb4b7495298b77995dd38f2b8031870035cc01734a5e4",
+      "caption": "Trang gốc 2",
+      "page": 2,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第14課 (PDF).pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-003",
+      "relativePath": "pages/page-03.png",
+      "sha256": "446b33e648e5ffe9e0a726741cee68ff24e7626d19f38bab90c5f58ebaf134c6",
+      "caption": "Trang gốc 3",
+      "page": 3,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第14課 (PDF).pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-004",
+      "relativePath": "pages/page-04.png",
+      "sha256": "1942e56a38e0eca54dc96858b8ae2e658cc8e0937222b55e7d8ae8ad790b425a",
+      "caption": "Trang gốc 4",
+      "page": 4,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第14課 (PDF).pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-005",
+      "relativePath": "pages/page-05.png",
+      "sha256": "c52dff8526ff3687713acfaa08eee5de73cdb75dbce071966a96e426ea95ab5e",
+      "caption": "Trang gốc 5",
+      "page": 5,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第14課 (PDF).pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-006",
+      "relativePath": "pages/page-06.png",
+      "sha256": "2c4aeb9f9836261859e90c38ed7aabcca43a9bc61a87deefc6b4d79f4fbbd008",
+      "caption": "Trang gốc 6",
+      "page": 6,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第14課 (PDF).pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-007",
+      "relativePath": "pages/page-07.png",
+      "sha256": "3944855ffb82a3666baa94f1991aba04e81f02258bf3b5d9f56daf69572cac36",
+      "caption": "Trang gốc 7",
+      "page": 7,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第14課 (PDF).pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-008",
+      "relativePath": "pages/page-08.png",
+      "sha256": "580821b43be02d521b798cc3dd2a7be1e1c25c29a5af748ab95d19c380daed7a",
+      "caption": "Trang gốc 8",
+      "page": 8,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第14課 (PDF).pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-009",
+      "relativePath": "pages/page-09.png",
+      "sha256": "2b35534c85a0e24d01d16c4a7e6efabbd125059277e3edb80869de2d1e7c2500",
+      "caption": "Trang gốc 9",
+      "page": 9,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第14課 (PDF).pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-010",
+      "relativePath": "pages/page-10.png",
+      "sha256": "b2b62e2788de816df4d64d32eaef62428da4036052e69a60db73fd9415238bfb",
+      "caption": "Trang gốc 10",
+      "page": 10,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第14課 (PDF).pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-011",
+      "relativePath": "pages/page-11.png",
+      "sha256": "6dbf6616d568ba78b99076a16cbbc9cdde243f04618e522c96b8fa28c090482b",
+      "caption": "Trang gốc 11",
+      "page": 11,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第14課 (PDF).pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-012",
+      "relativePath": "pages/page-12.png",
+      "sha256": "323607d0933386903363ce7bfb3e02bfbf858463ec0a52ed41776b754f269493",
+      "caption": "Trang gốc 12",
+      "page": 12,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第14課 (PDF).pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-013",
+      "relativePath": "pages/page-13.png",
+      "sha256": "42917e604f752117fcd347abf7f820f8ee47ca43e7f6379b8783be5b1b7ce4fa",
+      "caption": "Trang gốc 13",
+      "page": 13,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第14課 (PDF).pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-014",
+      "relativePath": "pages/page-14.png",
+      "sha256": "2c84065ca425dc8fd68069a04596073a9a9a97cac9fa09c9c26d4af33d8bb2e5",
+      "caption": "Trang gốc 14",
+      "page": 14,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第14課 (PDF).pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-015",
+      "relativePath": "pages/page-15.png",
+      "sha256": "e0709c3343f8becb9adb2cb544c4fec75a994ba7210513cef10488cacf7dfaa6",
+      "caption": "Trang gốc 15",
+      "page": 15,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第14課 (PDF).pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-016",
+      "relativePath": "pages/page-16.png",
+      "sha256": "b3455b9bdd4d813ffc00a0b8c6134e3d386e8960b13c37b1408ad2298ad92f88",
+      "caption": "Trang gốc 16",
+      "page": 16,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第14課 (PDF).pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-017",
+      "relativePath": "pages/page-17.png",
+      "sha256": "2f2e17185e616d2f938be2bb09324982ae0b24c99201b0735c171def2be26162",
+      "caption": "Trang gốc 17",
+      "page": 17,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第14課 (PDF).pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-018",
+      "relativePath": "pages/page-18.png",
+      "sha256": "eb90fb7766ac09adb3c4ca8a03a12ae4595b1eadfcbe1e9f371629edbde4be49",
+      "caption": "Trang gốc 18",
+      "page": 18,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第14課 (PDF).pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-019",
+      "relativePath": "pages/page-19.png",
+      "sha256": "bdec7b481775aae1f4e84c47da0b883ebb4f654668cf30109f530956434640d5",
+      "caption": "Trang gốc 19",
+      "page": 19,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第14課 (PDF).pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-020",
+      "relativePath": "pages/page-20.png",
+      "sha256": "733cb4c2c137b53769cc887878687961df752fcb0b139e32d8141938f5b33e14",
+      "caption": "Trang gốc 20",
+      "page": 20,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第14課 (PDF).pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-021",
+      "relativePath": "pages/page-21.png",
+      "sha256": "acc08cb0eaddc868d8d5ab3bc7449104029209c20ff97d8bf768bc8221cb190d",
+      "caption": "Trang gốc 21",
+      "page": 21,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "第14課 (PDF).pdf · Bản dựng trang từ PDF cá nhân",
+      "needsReview": false
+    }
+  ],
+  "referenceOnly": false,
+  "importNote": "32 mục trích từ chữ gốc của PDF. 23 mục khớp từ và cách đọc chính trong OpenJLPT, có thể thêm vào FSRS. 9 mục cần đối chiếu cách đọc trước khi thêm FSRS. 0 nhãn hoặc thành phần ngoài danh sách từ, giữ trong trang gốc. Không suy đoán cấp JLPT."
+}

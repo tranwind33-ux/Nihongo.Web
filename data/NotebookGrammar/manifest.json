@@ -1,0 +1,920 @@
+{
+  "schemaVersion": 1,
+  "notebookId": "a3ea7c7f-d4a2-40bb-9e3e-38c8ddf71477",
+  "retrievedOn": "2026-12-07",
+  "sourceCount": 32,
+  "uniqueDocuments": 27,
+  "lessonCount": 27,
+  "entries": 120,
+  "withExplicitVietnameseMeaning": 102,
+  "examplePairs": 96,
+  "reviewedExampleExclusions": [
+    {
+      "lessonId": "lesson-16",
+      "japanese": "キリンさんは くびが ながいです。",
+      "vietnamese": "Bánh mì",
+      "reason": "Adjacent picture label describes bread, not the giraffe sentence."
+    },
+    {
+      "lessonId": "lesson-10",
+      "japanese": "だれも いません。",
+      "vietnamese": "Không có cái gì cả.",
+      "reason": "Source translates a person question using a thing translation; retain original only."
+    },
+    {
+      "lessonId": "lesson-22",
+      "japanese": "家が ほしいです。",
+      "vietnamese": "Tôi muốn có ngôi nhà có bể bơi.",
+      "reason": "PDF layout separated the pool modifier; extracted Japanese sentence is incomplete for this translation."
+    },
+    {
+      "lessonId": "lesson-22",
+      "japanese": "時間がありません。",
+      "vietnamese": "Tôi không có thời gian ăn sáng",
+      "reason": "Layout-separated modifier; extracted Japanese lacks the breakfast clause."
+    },
+    {
+      "lessonId": "lesson-22",
+      "japanese": "時間が ありません。",
+      "vietnamese": "Tôi không có thời gian viết thư",
+      "reason": "Layout-separated modifier; extracted Japanese lacks the write-letter clause."
+    },
+    {
+      "lessonId": "lesson-22",
+      "japanese": "用事が あります。",
+      "vietnamese": "Tôi có việc bận đi đến ngân hàng",
+      "reason": "Layout-separated modifier; extracted Japanese lacks the bank clause."
+    },
+    {
+      "lessonId": "lesson-22",
+      "japanese": "約束があります。",
+      "vietnamese": "Tôi có hẹn đi mua sắm với bạn trai ở siêu thị.",
+      "reason": "Layout-separated modifier; extracted Japanese lacks the shopping clause."
+    },
+    {
+      "lessonId": "lesson-27",
+      "japanese": "隣の部屋から 声が 聞こえます。",
+      "vietnamese": "Nghe thấy giọng hát từ nhà bên.",
+      "reason": "Translation adds singing and house beyond the Japanese voice/next-room sentence; keep original for review."
+    }
+  ],
+  "auditWarnings": [
+    "Sổ ghi chú chưa có Bài 26.",
+    "Bài 3: mục 文型1 không có trong văn bản đã lập chỉ mục; phần mở đầu vẫn được giữ trong Văn bản nguồn.",
+    "Đã giữ toàn bộ văn bản lập chỉ mục, nhưng chưa đối chiếu từng trang PDF/ảnh gốc; nội dung vẫn có thể có lỗi OCR hoặc lỗi sẵn trong tài liệu."
+  ],
+  "sources": [
+    {
+      "id": "cae71516-d7d3-470d-9e35-cd07b49af8a6",
+      "title": "Bài 16 (giải thích ngữ pháp).pdf",
+      "rawSha256": "7b5b0dac459928c81e669d5e2e16e35d4bc01e145230275c9efc908fbeec0ffd",
+      "textSha256": "c5fe4314c0498095e683c066adf07409aad222c66a8344911097b14989119a14",
+      "normalizedSha256": "eda9b6816755dd185b2379b06aec44d0e875f16fc019342d6d6dc9eaab9a3aad",
+      "lessonId": "lesson-16",
+      "rawCharacters": 6170
+    },
+    {
+      "id": "317aad1d-c6a3-4a09-817f-a662d2c4854f",
+      "title": "Bài 17 (giải thích ngữ pháp).pdf",
+      "rawSha256": "08e97a9863e1bf52c005462afb8fa9e7b113aaa908abdbd0ce0d021780cbb2bb",
+      "textSha256": "5f41a6d5c29e168e8b705497eff42a12c9ca114b9403887a92c067a88b8fbe99",
+      "normalizedSha256": "bf755701537f95a881c660cf043f7df1c7a675f0f5d75b49f6e5051ea84d1653",
+      "lessonId": "lesson-17",
+      "rawCharacters": 6056
+    },
+    {
+      "id": "3710c025-0689-4031-9545-2ab161bcdf11",
+      "title": "Bảng tập chia thể Te.pdf",
+      "rawSha256": "d75beb05cca9b9a6c23ee41adb2c648a157961eaf6c098320620d042e2e23d5b",
+      "textSha256": "ddb32f1b00aca28154e020ee3dba04aa4f7211f8c229a315e83d7f6d942bf9cc",
+      "normalizedSha256": "77b8c762f332beb886abb42d19e3d44d30366129a11c9753098fb4e340742692",
+      "lessonId": "te-practice",
+      "rawCharacters": 663
+    },
+    {
+      "id": "7acaccda-5b2b-43b9-9846-abdbc9492e5b",
+      "title": "L1.pdf",
+      "rawSha256": "e4e538e494eb335b3ae0849ab98dc1e9f76dfad861ee4d08b15d24d5d03bb5eb",
+      "textSha256": "c5bbf644614d380df772d90263bde42fd325d12130a7233910bf2802dfa4d333",
+      "normalizedSha256": "a30e43e2ccb9029f815659ab466f1e78eaa619b5025ae5f904dd904dba5ddcc6",
+      "lessonId": "lesson-01",
+      "rawCharacters": 4752
+    },
+    {
+      "id": "6fb26ae4-5e32-4a52-baf5-fdcfc6728d65",
+      "title": "L10.pdf",
+      "rawSha256": "1975d7429a56a2fc96ff34d55524835ded2ee4e6f20401896db07b9aa6e6495b",
+      "textSha256": "7dadb2ce25c033df1717cbea57dbaeb440872547b620addd5e00979e44854c9e",
+      "normalizedSha256": "661bf22a219e3bd34a818443c807a3148a6d02936e0ec16d4a38f9c644597ae8",
+      "lessonId": "lesson-10",
+      "rawCharacters": 5538
+    },
+    {
+      "id": "7cb9545c-db44-4627-b7f6-590527c00c7a",
+      "title": "L11.pdf",
+      "rawSha256": "962da31b7a54aaf3479c09bd2234230d23180127b06fcf28e60587e6e2df999d",
+      "textSha256": "b266b428f0f7f20fe12f15e2ecdeacc671a4c89a2ac901ab9c9069dac5391aa3",
+      "normalizedSha256": "7e1513d2541aed68019bd6fd6b76d87f2e76d9ce8388414a9c56c26a26213bb8",
+      "lessonId": "lesson-11",
+      "rawCharacters": 7451
+    },
+    {
+      "id": "825ed0d0-bcae-4a72-b32f-550ab7841173",
+      "title": "L12(PDF).pdf",
+      "rawSha256": "2afa75a703e49a8ea38524d360dd05d50eeb4648bd6e13993c97656b45fcf769",
+      "textSha256": "804ae64132968913d8a1b1d4cd15786f9f8d3488f32afc90807798c25927fefb",
+      "normalizedSha256": "3e33e84a523c9e90a5bde1493c2cfab728963ac5b1a3b4740a3615817a9466b4",
+      "lessonId": "lesson-12",
+      "rawCharacters": 8422
+    },
+    {
+      "id": "48900745-c8ad-45c7-837a-40294f820805",
+      "title": "L13(0711).pdf",
+      "rawSha256": "7038019af6968c5010e2d9ec3bc2cbc6e7406db435414a362ed8d10f9d740ea5",
+      "textSha256": "a5d9a188901fda7dc13e0a7fcf755ec69f420911941c296b38e695bbbf5cff7d",
+      "normalizedSha256": "ba9280e6b452adc7d98f492801d6681fed9a7233b9509114d7dad3016b1b1950",
+      "lessonId": "lesson-13",
+      "rawCharacters": 4588
+    },
+    {
+      "id": "23f577c1-db30-4bc3-aa01-9d887d354623",
+      "title": "L14.pdf",
+      "rawSha256": "2694a3016de5f72d3d511081253d4cc95a8a995b813d0a8eb9af673d1d75e4b3",
+      "textSha256": "8527d1deb48d668a3a0842613d5c5cd5225840abc7b14c594f8902cc402ffa45",
+      "normalizedSha256": "590cdcb3e48de8b2a4d93c213763aac9afc4de95d55c7baf067a3529f8315f2f",
+      "lessonId": "lesson-14",
+      "rawCharacters": 6266
+    },
+    {
+      "id": "05ba5183-ea83-4721-83c3-4be54904bf03",
+      "title": "L15.pdf",
+      "rawSha256": "4b1a577871ed7a58e5c9ac353585e1ee9224adfc6337e450b6b83d402bd985db",
+      "textSha256": "e00bdd5a7138efec281a6c7c44f9025e28560a20aed7cba931b3ed2911fd3a3e",
+      "normalizedSha256": "948abdfd729db2822fd426262fd2343218291f489ab1952043ded2c60b622c72",
+      "lessonId": "lesson-15",
+      "rawCharacters": 2641
+    },
+    {
+      "id": "768bcbbb-6836-42d5-b6da-45bb539ccb69",
+      "title": "L2.pdf",
+      "rawSha256": "bc2bf43639d3fe9461099912353a7679543b707300daf3d21c1c22b9d7695d7e",
+      "textSha256": "f56bb0f268aa9bea83c4189ea70e2bb7e60bd23709f056a032b421af42fe5d8a",
+      "normalizedSha256": "f953deb14efb24a0e3fc56ff88850fa6fede075f42868a678e7c47bc117d314d",
+      "lessonId": "lesson-02",
+      "rawCharacters": 5214
+    },
+    {
+      "id": "f7f0d9ec-d8c1-404d-b015-5c249b06e0fe",
+      "title": "L3.pdf",
+      "rawSha256": "39bf7c2b657a1dd9cb850fd0fecd10fb574112127ca3c2aae529cca74422b682",
+      "textSha256": "efb108529542cd1d0c81606f4667e94000a55a7fbada592acda29dadd922fa76",
+      "normalizedSha256": "d3964f68f40146aa68225e1a9aed67fa454e151db105580574ff79397df0106c",
+      "lessonId": "lesson-03",
+      "rawCharacters": 5677
+    },
+    {
+      "id": "b9613eb9-337d-4000-a589-f0891996065c",
+      "title": "L4.pdf",
+      "rawSha256": "8f5e15890f3e2c175441b3ce8e3fed4cb004c175925d9746a7f345d3b244790c",
+      "textSha256": "b6a4467974f1c7a677da50deb807eef81830f89efe712fe27487e0127df555a8",
+      "normalizedSha256": "43db3e44a3e33c426a36ddc0170f25f4514461c7b2f9276cdfd410ea266e289f",
+      "lessonId": "lesson-04",
+      "rawCharacters": 9127
+    },
+    {
+      "id": "588334e3-f2ba-4260-a197-91c0e3298777",
+      "title": "L5.pdf",
+      "rawSha256": "6e41a48088e29c110feafff14ccef1333b8b7ce4a3d40f7961b09d8f8237b5fc",
+      "textSha256": "9707ad9ea951e7f6e5123686b0d6716303d0956b64a3694390d15ad1a19dd6dd",
+      "normalizedSha256": "8238ca3460004b4e10b4b731275c898bc5fbfbe6917bd0d617e8e5a56b194f13",
+      "lessonId": "lesson-05",
+      "rawCharacters": 9514
+    },
+    {
+      "id": "8491fa2e-fcf1-4df2-a287-d47ad6612e7d",
+      "title": "L6.pdf",
+      "rawSha256": "d209346a52610e6cdc6fe57563327757f4ba529fd355398af96fbb7a33ffb12c",
+      "textSha256": "2dad7cab1526ac3b337121bed2796479833c62cc1fff9cf2a1dd23419691d743",
+      "normalizedSha256": "55014a9909171d2dbd23ad3732c0165522139e841be6dd8cf20ae45a248e5a62",
+      "lessonId": "lesson-06",
+      "rawCharacters": 6941
+    },
+    {
+      "id": "b7176d05-d23f-411f-a2a0-29e370129612",
+      "title": "L7.pdf",
+      "rawSha256": "640dce1f9b2129f3b76c1c051f3b639f877af063f6defbde9e665bd03a52020f",
+      "textSha256": "7002017a36511af91160f10ad32cfaf7d221ee9c0aad28ced4e4e2f8d8b7209a",
+      "normalizedSha256": "4e6771da3cf679e8c57b793683f415307e8fb28699fa32e195778f7380b88adf",
+      "lessonId": "lesson-07",
+      "rawCharacters": 8475
+    },
+    {
+      "id": "001f7ad9-4c82-4783-a244-423527f320fd",
+      "title": "L8.pdf",
+      "rawSha256": "b2933e7ac36bdf5a1321b6d8c387eb928333ae0e0724ea26ff411fa3ccd3d9b5",
+      "textSha256": "436b4377f0e01489c5700fb78cbb2657dc7f7aa06fbc69a33ebb095aca0cc603",
+      "normalizedSha256": "6e199fbf170cc84d3b9e20d3989edd71cfa2e5f36f56fceab44e0b6979e5383f",
+      "lessonId": "lesson-08",
+      "rawCharacters": 6169
+    },
+    {
+      "id": "fd7c6992-538c-49e1-b4ce-815baa867e5d",
+      "title": "L9.pdf",
+      "rawSha256": "62186e9df3e4df86a2eb01075b2bb6c1936e795281e8d913e3a3ae4ce0572bb1",
+      "textSha256": "f2018ff8dc7ad90dfda45e578a99befd7c42369f3d13db74ea1db9b48888ce88",
+      "normalizedSha256": "b7e41360b768d9381473b1ee9e4093263700fe77790f53881b077659d53208e9",
+      "lessonId": "lesson-09",
+      "rawCharacters": 4661
+    },
+    {
+      "id": "a49f992c-fb4d-47b2-b186-c928e16ed0f4",
+      "title": "Mina bài 18.pdf",
+      "rawSha256": "095d24772c19ce102053b44d6ae5535d73a9531388f9e37df446cf24fef71868",
+      "textSha256": "77633f21a6b0b2032c3f20073b1a60e913370515a693523772bcd7161c3eec70",
+      "normalizedSha256": "545098c103e9dfa77a6f931fc25fa8f7ffe2058d0f28a7343cc9258d9e0319b0",
+      "lessonId": "lesson-18",
+      "rawCharacters": 5143
+    },
+    {
+      "id": "a1e2c9f5-8d23-4f36-b847-561f5e17f4b3",
+      "title": "Mina bài 19.pdf",
+      "rawSha256": "72a45f874b2297d720d1a662399a084bc8582670df3a643b0ec8c246dcddec2f",
+      "textSha256": "2fdbc0b1480875f8bd942ab78ee7ef697bd078233af0058f1215661a4f88a5e8",
+      "normalizedSha256": "0c671e9f4b7c49bfa37fbefe43ae3ed35e46c49740164ee2ba3153d1d9eb6e01",
+      "lessonId": "lesson-19",
+      "rawCharacters": 4974
+    },
+    {
+      "id": "09cdb638-08f9-4a19-84b9-23884c7f2b13",
+      "title": "Mina bài 20.pdf",
+      "rawSha256": "82508d7be7912ee8d095d2f7deac0311b8b706ba59406f617390d2baeff8a4e8",
+      "textSha256": "3aac413a23b239ad38163601f66ff2bd40cdac9bd7d70021a8dc3dc4cbe37dae",
+      "normalizedSha256": "1402900b3d749ba50402ceabcd75b4008c46cc1458b57e8a57b64dd445634167",
+      "lessonId": "lesson-20",
+      "rawCharacters": 9051
+    },
+    {
+      "id": "42e977cc-b583-4dba-bb83-795ca878498c",
+      "title": "Mina bài 21.pdf",
+      "rawSha256": "02a8fcfb1f43b31fb98af949d6fabe15834e81a5a394829150bfcb5620690018",
+      "textSha256": "417445cede2892fecee003c9e2ca941d6b4df163b56585c7c3766123f2379d4e",
+      "normalizedSha256": "c04c96686ffe576c126a543bc56df3430599ee2861cae271f0d307f939a216b1",
+      "lessonId": "lesson-21",
+      "rawCharacters": 36383
+    },
+    {
+      "id": "49b87975-4a37-4157-944f-b9c21e7857b6",
+      "title": "Mina bài 21.pdf",
+      "rawSha256": "e60766afba72c7937bac963e90cd6092d24543c12f65ced2351f7d4f37e50a44",
+      "textSha256": "7ea3b3a8930b06d33d5c2d7473b0d3b8e3cfb3e8814a204d630f69dacfe8a604",
+      "normalizedSha256": "c04c96686ffe576c126a543bc56df3430599ee2861cae271f0d307f939a216b1",
+      "lessonId": "lesson-21",
+      "rawCharacters": 5706
+    },
+    {
+      "id": "d2770a90-28cc-4897-b5a4-707030ba85a0",
+      "title": "Mina bài 22.pdf",
+      "rawSha256": "4b761f96e6815fee0eafdfb56fa4720175b7058b3406a0486c23d8bd0c147aaf",
+      "textSha256": "4b9dc80e1e5ecf80e520bc977da0877f2ad09ff210b0d3f868e6a6de600556cc",
+      "normalizedSha256": "518877425d554b49422400b5d509b4963ce86767528aa6a9c628cd84ce0d4958",
+      "lessonId": "lesson-22",
+      "rawCharacters": 45699
+    },
+    {
+      "id": "d3b47f9f-47f2-4ca4-bb7f-cd059f06e546",
+      "title": "Mina bài 22.pdf",
+      "rawSha256": "3b7aa10e1f60c490bca54db35c80e50efc957b722ba6b53f55c7389028def59f",
+      "textSha256": "6c5829622e2a805603a237aadd5ffc82fda68b51693c915e8ecdb5a4fc68eb1b",
+      "normalizedSha256": "518877425d554b49422400b5d509b4963ce86767528aa6a9c628cd84ce0d4958",
+      "lessonId": "lesson-22",
+      "rawCharacters": 5819
+    },
+    {
+      "id": "78ac6c02-2b32-4414-8aed-94da4362eaf0",
+      "title": "Mina bài 23.pdf",
+      "rawSha256": "1a145f6dfcddf3e1898d3089de9115684ee44cfc7061668e1d39c1a5c6ad8655",
+      "textSha256": "175b03ce04cea454ef0ae2b31f9548ac08eeb0a9e6a59ca09063432e56ce6c72",
+      "normalizedSha256": "db237b978e3d6b43446850a33397ffbc8fd9b9dd2015a7c75f066179df3d7b57",
+      "lessonId": "lesson-23",
+      "rawCharacters": 4078
+    },
+    {
+      "id": "7959cdb0-e33d-4d4f-a18f-920fb27477c6",
+      "title": "Mina bài 23.pdf",
+      "rawSha256": "0bd91a8b4f54534abf087e3a09e3f0d9b6dab57ccb8d26bccae16d6f90361b6e",
+      "textSha256": "d3f949e15372ad83179ad65883969f31f2bd0bf8d34f0ac06dacf13039e221a5",
+      "normalizedSha256": "db237b978e3d6b43446850a33397ffbc8fd9b9dd2015a7c75f066179df3d7b57",
+      "lessonId": "lesson-23",
+      "rawCharacters": 34522
+    },
+    {
+      "id": "2236e7d6-5e50-4dbe-a736-2ff2d2f05dc6",
+      "title": "Mina bài 24.pdf",
+      "rawSha256": "7e04973e36ca5ff2749a95708eee5bfb4a22cb7ffd492b584072c73efbb7e6ed",
+      "textSha256": "a34a97c2cc76a8ee472d77b67db00cd82267d09bd0ede56624567e15d259c7a3",
+      "normalizedSha256": "f73cf70bcbb21f293a91517c47137271724c2ac0d4e3258d92bc7475b804861c",
+      "lessonId": "lesson-24",
+      "rawCharacters": 5960
+    },
+    {
+      "id": "55e55841-1c51-48e9-a5df-85fb6a18de18",
+      "title": "Mina bài 24.pdf",
+      "rawSha256": "ba3cc26858684f135a3ff0aed1a2bf572aefadeb03e41284306e81a6fe800e62",
+      "textSha256": "da1079ea6f7cb7dab6dfa01be1e39ea6838d6180b2508ff933e29caf489374ce",
+      "normalizedSha256": "f73cf70bcbb21f293a91517c47137271724c2ac0d4e3258d92bc7475b804861c",
+      "lessonId": "lesson-24",
+      "rawCharacters": 43543
+    },
+    {
+      "id": "29e96a2e-8800-4906-85e3-3a3c75aa642a",
+      "title": "Mina bài 25.pdf",
+      "rawSha256": "2cce981b167b11caad6bdf6d02eaea6a10bf48a52b7e11942b30750c96784759",
+      "textSha256": "76db5ecd4aad9ac22cd9d07c0f201405e37f58ea10c9cd938c85b5029548fda5",
+      "normalizedSha256": "87a7184a477da7c18641f595b4f086572c730fa97e4796ac89fa28db0e790042",
+      "lessonId": "lesson-25",
+      "rawCharacters": 4406
+    },
+    {
+      "id": "9567ed28-6dac-4634-ba14-c599f57b969a",
+      "title": "Mina bài 25.pdf",
+      "rawSha256": "4effdbd2e0bb9a682598c4528a177aa55a71827de49e5bba64ed0aba4e767033",
+      "textSha256": "76db5ecd4aad9ac22cd9d07c0f201405e37f58ea10c9cd938c85b5029548fda5",
+      "normalizedSha256": "87a7184a477da7c18641f595b4f086572c730fa97e4796ac89fa28db0e790042",
+      "lessonId": "lesson-25",
+      "rawCharacters": 36254
+    },
+    {
+      "id": "035c6667-18a2-4bf9-8074-4b5d6243a2a8",
+      "title": "PDF ngữ pháp bài Mina 27.pdf",
+      "rawSha256": "c1a23ae8c741e51a3c525081af521eb830ac0901bbdf952f50b1acc69a90f362",
+      "textSha256": "63e9d3cde35848b28fb1eea57967d4300e162105d4bac105e3a88f6429d31b6f",
+      "normalizedSha256": "3e605a5b779f270e9e4589471a5cfd8c8dd6254f80540a5b444fa57c8156091c",
+      "lessonId": "lesson-27",
+      "rawCharacters": 24171
+    }
+  ],
+  "coverage": [
+    {
+      "documentId": "cae71516-d7d3-470d-9e35-cd07b49af8a6",
+      "lessonId": "lesson-16",
+      "numberedSections": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "missingSectionNumbers": [],
+      "tocNumbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tocAligned": true,
+      "prefixCharacters": 936,
+      "indexedCharacters": 5811,
+      "notes": ""
+    },
+    {
+      "documentId": "317aad1d-c6a3-4a09-817f-a662d2c4854f",
+      "lessonId": "lesson-17",
+      "numberedSections": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "missingSectionNumbers": [],
+      "tocNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "tocAligned": true,
+      "prefixCharacters": 519,
+      "indexedCharacters": 5686,
+      "notes": ""
+    },
+    {
+      "documentId": "3710c025-0689-4031-9545-2ab161bcdf11",
+      "lessonId": "te-practice",
+      "numberedSections": [],
+      "missingSectionNumbers": [],
+      "tocNumbers": [],
+      "tocAligned": false,
+      "prefixCharacters": 0,
+      "indexedCharacters": 483,
+      "notes": ""
+    },
+    {
+      "documentId": "7acaccda-5b2b-43b9-9846-abdbc9492e5b",
+      "lessonId": "lesson-01",
+      "numberedSections": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "missingSectionNumbers": [],
+      "tocNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "tocAligned": true,
+      "prefixCharacters": 87,
+      "indexedCharacters": 4422,
+      "notes": ""
+    },
+    {
+      "documentId": "6fb26ae4-5e32-4a52-baf5-fdcfc6728d65",
+      "lessonId": "lesson-10",
+      "numberedSections": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "missingSectionNumbers": [],
+      "tocNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "tocAligned": true,
+      "prefixCharacters": 1054,
+      "indexedCharacters": 5127,
+      "notes": ""
+    },
+    {
+      "documentId": "7cb9545c-db44-4627-b7f6-590527c00c7a",
+      "lessonId": "lesson-11",
+      "numberedSections": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "missingSectionNumbers": [],
+      "tocNumbers": [
+        1,
+        2
+      ],
+      "tocAligned": false,
+      "prefixCharacters": 778,
+      "indexedCharacters": 6981,
+      "notes": ""
+    },
+    {
+      "documentId": "825ed0d0-bcae-4a72-b32f-550ab7841173",
+      "lessonId": "lesson-12",
+      "numberedSections": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "missingSectionNumbers": [],
+      "tocNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "tocAligned": true,
+      "prefixCharacters": 1066,
+      "indexedCharacters": 7764,
+      "notes": ""
+    },
+    {
+      "documentId": "48900745-c8ad-45c7-837a-40294f820805",
+      "lessonId": "lesson-13",
+      "numberedSections": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "missingSectionNumbers": [],
+      "tocNumbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tocAligned": true,
+      "prefixCharacters": 590,
+      "indexedCharacters": 4281,
+      "notes": ""
+    },
+    {
+      "documentId": "23f577c1-db30-4bc3-aa01-9d887d354623",
+      "lessonId": "lesson-14",
+      "numberedSections": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "missingSectionNumbers": [],
+      "tocNumbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tocAligned": true,
+      "prefixCharacters": 310,
+      "indexedCharacters": 5717,
+      "notes": ""
+    },
+    {
+      "documentId": "05ba5183-ea83-4721-83c3-4be54904bf03",
+      "lessonId": "lesson-15",
+      "numberedSections": [
+        1,
+        2,
+        3
+      ],
+      "missingSectionNumbers": [],
+      "tocNumbers": [],
+      "tocAligned": false,
+      "prefixCharacters": 569,
+      "indexedCharacters": 2357,
+      "notes": ""
+    },
+    {
+      "documentId": "768bcbbb-6836-42d5-b6da-45bb539ccb69",
+      "lessonId": "lesson-02",
+      "numberedSections": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "missingSectionNumbers": [],
+      "tocNumbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tocAligned": true,
+      "prefixCharacters": 1035,
+      "indexedCharacters": 4807,
+      "notes": ""
+    },
+    {
+      "documentId": "f7f0d9ec-d8c1-404d-b015-5c249b06e0fe",
+      "lessonId": "lesson-03",
+      "numberedSections": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "missingSectionNumbers": [
+        1
+      ],
+      "tocNumbers": [],
+      "tocAligned": false,
+      "prefixCharacters": 368,
+      "indexedCharacters": 5243,
+      "notes": "All indexed text retained in original document; section1 is absent from indexed L3 text, not synthesized."
+    },
+    {
+      "documentId": "b9613eb9-337d-4000-a589-f0891996065c",
+      "lessonId": "lesson-04",
+      "numberedSections": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "missingSectionNumbers": [],
+      "tocNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "tocAligned": false,
+      "prefixCharacters": 1816,
+      "indexedCharacters": 8331,
+      "notes": ""
+    },
+    {
+      "documentId": "588334e3-f2ba-4260-a197-91c0e3298777",
+      "lessonId": "lesson-05",
+      "numberedSections": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "missingSectionNumbers": [],
+      "tocNumbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tocAligned": true,
+      "prefixCharacters": 1468,
+      "indexedCharacters": 8536,
+      "notes": ""
+    },
+    {
+      "documentId": "8491fa2e-fcf1-4df2-a287-d47ad6612e7d",
+      "lessonId": "lesson-06",
+      "numberedSections": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "missingSectionNumbers": [],
+      "tocNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "tocAligned": true,
+      "prefixCharacters": 1133,
+      "indexedCharacters": 6366,
+      "notes": ""
+    },
+    {
+      "documentId": "b7176d05-d23f-411f-a2a0-29e370129612",
+      "lessonId": "lesson-07",
+      "numberedSections": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "missingSectionNumbers": [],
+      "tocNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "tocAligned": true,
+      "prefixCharacters": 90,
+      "indexedCharacters": 7798,
+      "notes": ""
+    },
+    {
+      "documentId": "001f7ad9-4c82-4783-a244-423527f320fd",
+      "lessonId": "lesson-08",
+      "numberedSections": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "missingSectionNumbers": [],
+      "tocNumbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tocAligned": true,
+      "prefixCharacters": 1418,
+      "indexedCharacters": 5784,
+      "notes": ""
+    },
+    {
+      "documentId": "fd7c6992-538c-49e1-b4ce-815baa867e5d",
+      "lessonId": "lesson-09",
+      "numberedSections": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "missingSectionNumbers": [],
+      "tocNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "tocAligned": true,
+      "prefixCharacters": 96,
+      "indexedCharacters": 4417,
+      "notes": ""
+    },
+    {
+      "documentId": "a49f992c-fb4d-47b2-b186-c928e16ed0f4",
+      "lessonId": "lesson-18",
+      "numberedSections": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "missingSectionNumbers": [],
+      "tocNumbers": [
+        1
+      ],
+      "tocAligned": false,
+      "prefixCharacters": 559,
+      "indexedCharacters": 4779,
+      "notes": ""
+    },
+    {
+      "documentId": "a1e2c9f5-8d23-4f36-b847-561f5e17f4b3",
+      "lessonId": "lesson-19",
+      "numberedSections": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "missingSectionNumbers": [],
+      "tocNumbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tocAligned": true,
+      "prefixCharacters": 597,
+      "indexedCharacters": 4620,
+      "notes": ""
+    },
+    {
+      "documentId": "09cdb638-08f9-4a19-84b9-23884c7f2b13",
+      "lessonId": "lesson-20",
+      "numberedSections": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "missingSectionNumbers": [],
+      "tocNumbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tocAligned": true,
+      "prefixCharacters": 1683,
+      "indexedCharacters": 8374,
+      "notes": ""
+    },
+    {
+      "documentId": "42e977cc-b583-4dba-bb83-795ca878498c",
+      "lessonId": "lesson-21",
+      "numberedSections": [
+        1,
+        2,
+        3
+      ],
+      "missingSectionNumbers": [],
+      "tocNumbers": [
+        1,
+        2,
+        3
+      ],
+      "tocAligned": true,
+      "prefixCharacters": 433,
+      "indexedCharacters": 5446,
+      "notes": ""
+    },
+    {
+      "documentId": "d2770a90-28cc-4897-b5a4-707030ba85a0",
+      "lessonId": "lesson-22",
+      "numberedSections": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "missingSectionNumbers": [],
+      "tocNumbers": [
+        1,
+        3,
+        6
+      ],
+      "tocAligned": false,
+      "prefixCharacters": 550,
+      "indexedCharacters": 5577,
+      "notes": ""
+    },
+    {
+      "documentId": "78ac6c02-2b32-4414-8aed-94da4362eaf0",
+      "lessonId": "lesson-23",
+      "numberedSections": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "missingSectionNumbers": [],
+      "tocNumbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tocAligned": true,
+      "prefixCharacters": 568,
+      "indexedCharacters": 3875,
+      "notes": ""
+    },
+    {
+      "documentId": "2236e7d6-5e50-4dbe-a736-2ff2d2f05dc6",
+      "lessonId": "lesson-24",
+      "numberedSections": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "missingSectionNumbers": [],
+      "tocNumbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tocAligned": true,
+      "prefixCharacters": 691,
+      "indexedCharacters": 5702,
+      "notes": ""
+    },
+    {
+      "documentId": "29e96a2e-8800-4906-85e3-3a3c75aa642a",
+      "lessonId": "lesson-25",
+      "numberedSections": [
+        1,
+        2,
+        3
+      ],
+      "missingSectionNumbers": [],
+      "tocNumbers": [
+        1,
+        2,
+        3
+      ],
+      "tocAligned": true,
+      "prefixCharacters": 651,
+      "indexedCharacters": 4183,
+      "notes": ""
+    },
+    {
+      "documentId": "035c6667-18a2-4bf9-8074-4b5d6243a2a8",
+      "lessonId": "lesson-27",
+      "numberedSections": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "missingSectionNumbers": [],
+      "tocNumbers": [],
+      "tocAligned": false,
+      "prefixCharacters": 16,
+      "indexedCharacters": 4137,
+      "notes": ""
+    }
+  ],
+  "method": "Indexed text only; preserve exact raw snapshots; remove standalone transport image URLs/UUIDs; group every numbered root 文型; exact normalized document dedup only. Same-line or directly adjacent Japanese/Vietnamese examples, optionally one kana reading line. No generated translation or guessed JLPT. No arbitrary example/meaning limits. TOC formulas only when complete body numbering agrees; original text remains available. Explicit review exclusions remove known mismatched/incomplete pairs without rewriting originals.",
+  "catalogSha256": "4d5c1df02b1a4e2601936367c204cebfcff6f35b0aac41ba8a6e09d5acf69220"
+}

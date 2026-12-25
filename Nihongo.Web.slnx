@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/api/">
+    <Project Path="api/Nihongo.Api.csproj" />
+    <Project Path="api.tests/Nihongo.Api.Tests.csproj" />
+  </Folder>
+  <Folder Name="/desktop/">
+    <Project Path="desktop-widget/Nihongo.DailyWidget.csproj" />
+  </Folder>
+</Solution>

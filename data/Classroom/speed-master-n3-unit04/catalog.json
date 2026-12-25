@@ -1,0 +1,7167 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "sm-n3-u4",
+  "title": "Speed Master N3 - Unit 4: Cuộc sống của Mario 1 (マリオの生活 1)",
+  "sourceFileName": "Sách chữ hán Speed Master N3.pdf",
+  "sourceSha256": "e3fbbfb38c27c25bdab102a17f53db464a02953891e8d2f577f3f4e0f01f0e8e",
+  "kanji": [
+    {
+      "item": {
+        "character": "冷",
+        "level": "N3",
+        "strokes": 7,
+        "radical": "冫",
+        "radicalNumber": 15,
+        "onyomi": [
+          "レイ"
+        ],
+        "kunyomi": [
+          "つめ.たい",
+          "ひ.える",
+          "ひ.や",
+          "ひ.ややか",
+          "ひ.やす",
+          "ひ.やかす",
+          "さ.める",
+          "さ.ます"
+        ],
+        "nanori": [],
+        "meanings": [
+          "cool",
+          "cold (beer, person)",
+          "chill"
+        ],
+        "words": [
+          "冷たい",
+          "冷蔵庫",
+          "冷房",
+          "冷える",
+          "冷静",
+          "冷凍",
+          "冷ます",
+          "冷める"
+        ]
+      },
+      "hanViet": "LÃNH",
+      "mnemonic": "4-1 留学生会館 · Hội quán lưu học sinh (trang sách 52). Nghĩa gốc trong sách: cold (to the touch).",
+      "pages": [
+        27
+      ],
+      "imageAssetIds": [
+        "page-027-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "蔵",
+        "level": "N2",
+        "strokes": 15,
+        "radical": "艸",
+        "radicalNumber": 140,
+        "onyomi": [
+          "ゾウ",
+          "ソウ"
+        ],
+        "kunyomi": [
+          "くら",
+          "おさ.める",
+          "かく.れる"
+        ],
+        "nanori": [
+          "くらし",
+          "くらん",
+          "くろう",
+          "さし",
+          "ざ",
+          "ろう"
+        ],
+        "meanings": [
+          "storehouse",
+          "hide",
+          "own",
+          "have",
+          "possess"
+        ],
+        "words": [
+          "冷蔵庫",
+          "貯蔵",
+          "蔵",
+          "蔵相",
+          "埋蔵",
+          "冷蔵"
+        ]
+      },
+      "hanViet": "TÀNG",
+      "mnemonic": "4-1 留学生会館 · Hội quán lưu học sinh (trang sách 52). Nghĩa gốc trong sách: storage area.",
+      "pages": [
+        27
+      ],
+      "imageAssetIds": [
+        "page-027-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "庫",
+        "level": "N2",
+        "strokes": 10,
+        "radical": "广",
+        "radicalNumber": 53,
+        "onyomi": [
+          "コ",
+          "ク"
+        ],
+        "kunyomi": [
+          "くら"
+        ],
+        "nanori": [],
+        "meanings": [
+          "warehouse",
+          "storehouse"
+        ],
+        "words": [
+          "冷蔵庫",
+          "金庫",
+          "車庫",
+          "倉庫",
+          "在庫"
+        ]
+      },
+      "hanViet": "KHỐ",
+      "mnemonic": "4-1 留学生会館 · Hội quán lưu học sinh (trang sách 52). Nghĩa gốc trong sách: storage area, garage.",
+      "pages": [
+        27
+      ],
+      "imageAssetIds": [
+        "page-027-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "型",
+        "level": "N2",
+        "strokes": 9,
+        "radical": "土",
+        "radicalNumber": 32,
+        "onyomi": [
+          "ケイ"
+        ],
+        "kunyomi": [
+          "かた",
+          "-がた"
+        ],
+        "nanori": [],
+        "meanings": [
+          "mould",
+          "type",
+          "model"
+        ],
+        "words": [
+          "型",
+          "典型",
+          "模型"
+        ]
+      },
+      "hanViet": "HÌNH",
+      "mnemonic": "4-1 留学生会館 · Hội quán lưu học sinh (trang sách 52). Nghĩa gốc trong sách: type, model.",
+      "pages": [
+        27
+      ],
+      "imageAssetIds": [
+        "page-027-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "暖",
+        "level": "N1",
+        "strokes": 13,
+        "radical": "日",
+        "radicalNumber": 72,
+        "onyomi": [
+          "ダン",
+          "ノン"
+        ],
+        "kunyomi": [
+          "あたた.か",
+          "あたた.かい",
+          "あたた.まる",
+          "あたた.める"
+        ],
+        "nanori": [],
+        "meanings": [
+          "warmth"
+        ],
+        "words": [
+          "暖かい",
+          "暖房",
+          "温暖",
+          "暖まる",
+          "暖める"
+        ]
+      },
+      "hanViet": "NOÃN",
+      "mnemonic": "4-1 留学生会館 · Hội quán lưu học sinh (trang sách 52). Nghĩa gốc trong sách: warm (weather, surroundings).",
+      "pages": [
+        27
+      ],
+      "imageAssetIds": [
+        "page-027-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "凍",
+        "level": "N2",
+        "strokes": 10,
+        "radical": "冫",
+        "radicalNumber": 15,
+        "onyomi": [
+          "トウ"
+        ],
+        "kunyomi": [
+          "こお.る",
+          "こご.える",
+          "こご.る",
+          "い.てる",
+          "し.みる"
+        ],
+        "nanori": [
+          "こおり"
+        ],
+        "meanings": [
+          "frozen",
+          "congeal",
+          "refrigerate"
+        ],
+        "words": [
+          "凍る",
+          "冷凍",
+          "凍える"
+        ]
+      },
+      "hanViet": "ĐÔNG",
+      "mnemonic": "4-1 留学生会館 · Hội quán lưu học sinh (trang sách 52). Nghĩa gốc trong sách: frozen.",
+      "pages": [
+        27
+      ],
+      "imageAssetIds": [
+        "page-027-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "温",
+        "level": "N2",
+        "strokes": 12,
+        "radical": "水",
+        "radicalNumber": 85,
+        "onyomi": [
+          "オン"
+        ],
+        "kunyomi": [
+          "あたた.か",
+          "あたた.かい",
+          "あたた.まる",
+          "あたた.める",
+          "ぬく"
+        ],
+        "nanori": [
+          "あつ",
+          "あつし",
+          "なお",
+          "はる",
+          "ゆ",
+          "ゆたか"
+        ],
+        "meanings": [
+          "warm"
+        ],
+        "words": [
+          "温い",
+          "温暖",
+          "温度",
+          "気温",
+          "体温",
+          "温室",
+          "温泉",
+          "温帯"
+        ]
+      },
+      "hanViet": "ÔN",
+      "mnemonic": "4-1 留学生会館 · Hội quán lưu học sinh (trang sách 52). Nghĩa gốc trong sách: warm (to the touch).",
+      "pages": [
+        27
+      ],
+      "imageAssetIds": [
+        "page-027-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "授",
+        "level": "N1",
+        "strokes": 11,
+        "radical": "手",
+        "radicalNumber": 64,
+        "onyomi": [
+          "ジュ"
+        ],
+        "kunyomi": [
+          "さず.ける",
+          "さず.かる"
+        ],
+        "nanori": [],
+        "meanings": [
+          "impart",
+          "instruct",
+          "grant",
+          "confer"
+        ],
+        "words": [
+          "授業",
+          "教授",
+          "助教授",
+          "授ける"
+        ]
+      },
+      "hanViet": "THỤ",
+      "mnemonic": "4-2 日本語の授業 · Giờ học tiếng Nhật (trang sách 54). Nghĩa gốc trong sách: receive, bestow.",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "page-028-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "級",
+        "level": "N1",
+        "strokes": 9,
+        "radical": "糸",
+        "radicalNumber": 120,
+        "onyomi": [
+          "キュウ"
+        ],
+        "kunyomi": [],
+        "nanori": [
+          "しな"
+        ],
+        "meanings": [
+          "class",
+          "rank",
+          "grade"
+        ],
+        "words": [
+          "級",
+          "学級",
+          "高級",
+          "上級",
+          "初級",
+          "階級",
+          "等級",
+          "同級"
+        ]
+      },
+      "hanViet": "CẤP",
+      "mnemonic": "4-2 日本語の授業 · Giờ học tiếng Nhật (trang sách 54). Nghĩa gốc trong sách: level, grade.",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "page-028-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "単",
+        "level": "N3",
+        "strokes": 9,
+        "radical": "十",
+        "radicalNumber": 24,
+        "onyomi": [
+          "タン"
+        ],
+        "kunyomi": [
+          "ひとえ"
+        ],
+        "nanori": [],
+        "meanings": [
+          "simple",
+          "one",
+          "single",
+          "merely"
+        ],
+        "words": [
+          "簡単",
+          "単位",
+          "単語",
+          "単純",
+          "単に",
+          "単なる",
+          "単数",
+          "単"
+        ]
+      },
+      "hanViet": "ĐƠN",
+      "mnemonic": "4-2 日本語の授業 · Giờ học tiếng Nhật (trang sách 54). Nghĩa gốc trong sách: single, simple.",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "page-028-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "法",
+        "level": "N3",
+        "strokes": 8,
+        "radical": "水",
+        "radicalNumber": 85,
+        "onyomi": [
+          "ホウ",
+          "ハッ",
+          "ホッ",
+          "フラン"
+        ],
+        "kunyomi": [
+          "のり"
+        ],
+        "nanori": [
+          "ほ"
+        ],
+        "meanings": [
+          "method",
+          "law",
+          "rule",
+          "principle",
+          "model",
+          "system"
+        ],
+        "words": [
+          "文法",
+          "法律",
+          "法",
+          "憲法",
+          "作法",
+          "方法",
+          "寸法",
+          "法則"
+        ]
+      },
+      "hanViet": "PHÁP",
+      "mnemonic": "4-2 日本語の授業 · Giờ học tiếng Nhật (trang sách 54). Nghĩa gốc trong sách: law, rule.",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "page-028-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "難",
+        "level": "N3",
+        "strokes": 18,
+        "radical": "隹",
+        "radicalNumber": 172,
+        "onyomi": [
+          "ナン"
+        ],
+        "kunyomi": [
+          "かた.い",
+          "-がた.い",
+          "むずか.しい",
+          "むづか.しい",
+          "むつか.しい",
+          "-にく.い"
+        ],
+        "nanori": [
+          "な",
+          "なに"
+        ],
+        "meanings": [
+          "difficult",
+          "impossible",
+          "trouble",
+          "accident",
+          "defect"
+        ],
+        "words": [
+          "難しい",
+          "困難",
+          "災難",
+          "盗難",
+          "有難い",
+          "難",
+          "難い",
+          "遭難"
+        ]
+      },
+      "hanViet": "NẠN",
+      "mnemonic": "4-2 日本語の授業 · Giờ học tiếng Nhật (trang sách 54). Nghĩa gốc trong sách: difficult.",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "page-028-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "簡",
+        "level": "N2",
+        "strokes": 18,
+        "radical": "竹",
+        "radicalNumber": 118,
+        "onyomi": [
+          "カン",
+          "ケン"
+        ],
+        "kunyomi": [
+          "えら.ぶ",
+          "ふだ"
+        ],
+        "nanori": [],
+        "meanings": [
+          "simplicity",
+          "brevity"
+        ],
+        "words": [
+          "簡単",
+          "簡易",
+          "簡潔",
+          "簡素"
+        ]
+      },
+      "hanViet": "GIẢN",
+      "mnemonic": "4-2 日本語の授業 · Giờ học tiếng Nhật (trang sách 54). Nghĩa gốc trong sách: simple.",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "page-028-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "専",
+        "level": "N2",
+        "strokes": 9,
+        "radical": "寸",
+        "radicalNumber": 41,
+        "onyomi": [
+          "セン"
+        ],
+        "kunyomi": [
+          "もっぱ.ら"
+        ],
+        "nanori": [],
+        "meanings": [
+          "specialty",
+          "exclusive",
+          "mainly",
+          "solely"
+        ],
+        "words": [
+          "専攻",
+          "専制",
+          "専修",
+          "専用",
+          "専ら"
+        ]
+      },
+      "hanViet": "CHUYÊN",
+      "mnemonic": "4-2 日本語の授業 · Giờ học tiếng Nhật (trang sách 54). Nghĩa gốc trong sách: specialize, exclusively.",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "page-028-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "宿",
+        "level": "N3",
+        "strokes": 11,
+        "radical": "宀",
+        "radicalNumber": 40,
+        "onyomi": [
+          "シュク"
+        ],
+        "kunyomi": [
+          "やど",
+          "やど.る",
+          "やど.す"
+        ],
+        "nanori": [
+          "すく",
+          "ぶすき",
+          "やけ"
+        ],
+        "meanings": [
+          "inn",
+          "lodging",
+          "relay station",
+          "dwell",
+          "lodge",
+          "be pregnant",
+          "home",
+          "dwelling"
+        ],
+        "words": [
+          "宿題",
+          "下宿",
+          "宿",
+          "宿泊",
+          "宿命",
+          "民宿"
+        ]
+      },
+      "hanViet": "TÚC",
+      "mnemonic": "4-2 日本語の授業 · Giờ học tiếng Nhật (trang sách 54). Nghĩa gốc trong sách: lodging.",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "page-028-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "受",
+        "level": "N3",
+        "strokes": 8,
+        "radical": "又",
+        "radicalNumber": 29,
+        "onyomi": [
+          "ジュ"
+        ],
+        "kunyomi": [
+          "う.ける",
+          "-う.け",
+          "う.かる"
+        ],
+        "nanori": [
+          "じょ"
+        ],
+        "meanings": [
+          "accept",
+          "undergo",
+          "answer (phone)",
+          "take",
+          "get",
+          "catch",
+          "receive"
+        ],
+        "words": [
+          "受付",
+          "受ける",
+          "受け取る",
+          "受取",
+          "受験",
+          "受話器",
+          "受け持つ",
+          "引き受ける"
+        ]
+      },
+      "hanViet": "THỤ",
+      "mnemonic": "4-2 日本語の授業 · Giờ học tiếng Nhật (trang sách 54). Nghĩa gốc trong sách: receive, accept.",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "page-028-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "般",
+        "level": "N2",
+        "strokes": 10,
+        "radical": "舟",
+        "radicalNumber": 137,
+        "onyomi": [
+          "ハン"
+        ],
+        "kunyomi": [],
+        "nanori": [],
+        "meanings": [
+          "carrier",
+          "carry",
+          "all",
+          "general",
+          "sort",
+          "kind"
+        ],
+        "words": [
+          "一般",
+          "全般"
+        ]
+      },
+      "hanViet": "BAN",
+      "mnemonic": "4-2 日本語の授業 · Giờ học tiếng Nhật (trang sách 54). Nghĩa gốc trong sách: in general.",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "page-028-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "資",
+        "level": "N3",
+        "strokes": 13,
+        "radical": "貝",
+        "radicalNumber": 154,
+        "onyomi": [
+          "シ"
+        ],
+        "kunyomi": [],
+        "nanori": [
+          "すけ",
+          "もと"
+        ],
+        "meanings": [
+          "assets",
+          "resources",
+          "capital",
+          "funds",
+          "data",
+          "be conducive to",
+          "contribute to"
+        ],
+        "words": [
+          "資源",
+          "資本",
+          "資料",
+          "資格",
+          "資金",
+          "資産",
+          "投資",
+          "物資"
+        ]
+      },
+      "hanViet": "TƯ",
+      "mnemonic": "4-3 資料集 · Tập tài liệu (trang sách 56). Nghĩa gốc trong sách: assets, materials.",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "page-029-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "集",
+        "level": "N4",
+        "strokes": 12,
+        "radical": "隹",
+        "radicalNumber": 172,
+        "onyomi": [
+          "シュウ"
+        ],
+        "kunyomi": [
+          "あつ.まる",
+          "あつ.める",
+          "つど.う"
+        ],
+        "nanori": [
+          "あつまり",
+          "ず"
+        ],
+        "meanings": [
+          "gather",
+          "meet",
+          "congregate",
+          "swarm",
+          "flock"
+        ],
+        "words": [
+          "集まる",
+          "集める",
+          "集団",
+          "集中",
+          "集まり",
+          "集会",
+          "集金",
+          "集合"
+        ]
+      },
+      "hanViet": "TẬP",
+      "mnemonic": "4-3 資料集 · Tập tài liệu (trang sách 56). Nghĩa gốc trong sách: gather, collect.",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "page-029-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "辞",
+        "level": "N3",
+        "strokes": 13,
+        "radical": "辛",
+        "radicalNumber": 160,
+        "onyomi": [
+          "ジ"
+        ],
+        "kunyomi": [
+          "や.める",
+          "いな.む"
+        ],
+        "nanori": [],
+        "meanings": [
+          "resign",
+          "word",
+          "term",
+          "expression"
+        ],
+        "words": [
+          "辞書",
+          "辞典",
+          "辞める",
+          "御辞儀",
+          "辞職",
+          "辞退",
+          "世辞",
+          "お世辞"
+        ]
+      },
+      "hanViet": "TỪ",
+      "mnemonic": "4-3 資料集 · Tập tài liệu (trang sách 56). Nghĩa gốc trong sách: language, resign.",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "page-029-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "情",
+        "level": "N3",
+        "strokes": 11,
+        "radical": "心",
+        "radicalNumber": 61,
+        "onyomi": [
+          "ジョウ",
+          "セイ"
+        ],
+        "kunyomi": [
+          "なさ.け"
+        ],
+        "nanori": [],
+        "meanings": [
+          "feelings",
+          "emotion",
+          "passion",
+          "sympathy",
+          "circumstances",
+          "facts"
+        ],
+        "words": [
+          "愛情",
+          "感情",
+          "事情",
+          "情報",
+          "表情",
+          "友情",
+          "苦情",
+          "純情"
+        ]
+      },
+      "hanViet": "TÌNH",
+      "mnemonic": "4-3 資料集 · Tập tài liệu (trang sách 56). Nghĩa gốc trong sách: emotion, empathy.",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "page-029-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "整",
+        "level": "N1",
+        "strokes": 16,
+        "radical": "攴",
+        "radicalNumber": 66,
+        "onyomi": [
+          "セイ"
+        ],
+        "kunyomi": [
+          "ととの.える",
+          "ととの.う"
+        ],
+        "nanori": [
+          "ひとし"
+        ],
+        "meanings": [
+          "organize",
+          "arranging",
+          "tune",
+          "tone",
+          "meter",
+          "key (music)"
+        ],
+        "words": [
+          "整理",
+          "整数",
+          "整備",
+          "調整",
+          "整う",
+          "整然",
+          "整列",
+          "整える"
+        ]
+      },
+      "hanViet": "CHỈNH",
+      "mnemonic": "4-3 資料集 · Tập tài liệu (trang sách 56). Nghĩa gốc trong sách: organize.",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "page-029-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "調",
+        "level": "N3",
+        "strokes": 15,
+        "radical": "言",
+        "radicalNumber": 149,
+        "onyomi": [
+          "チョウ"
+        ],
+        "kunyomi": [
+          "しら.べる",
+          "しら.べ",
+          "ととの.う",
+          "ととの.える"
+        ],
+        "nanori": [
+          "ぎ",
+          "つぎ"
+        ],
+        "meanings": [
+          "tune",
+          "tone",
+          "meter",
+          "key (music)",
+          "writing style",
+          "prepare",
+          "exorcise",
+          "investigate",
+          "harmonize",
+          "mediate"
+        ],
+        "words": [
+          "調べる",
+          "強調",
+          "順調",
+          "調査",
+          "調子",
+          "調整",
+          "調節",
+          "調味料"
+        ]
+      },
+      "hanViet": "ĐIỀU",
+      "mnemonic": "4-3 資料集 · Tập tài liệu (trang sách 56). Nghĩa gốc trong sách: investigate, research.",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "page-029-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "進",
+        "level": "N3",
+        "strokes": 11,
+        "radical": "辵",
+        "radicalNumber": 162,
+        "onyomi": [
+          "シン"
+        ],
+        "kunyomi": [
+          "すす.む",
+          "すす.める"
+        ],
+        "nanori": [
+          "のぶ"
+        ],
+        "meanings": [
+          "advance",
+          "proceed",
+          "progress",
+          "promote"
+        ],
+        "words": [
+          "進む",
+          "進学",
+          "進歩",
+          "前進",
+          "進める",
+          "行進",
+          "昇進",
+          "進化"
+        ]
+      },
+      "hanViet": "TIẾN",
+      "mnemonic": "4-3 資料集 · Tập tài liệu (trang sách 56). Nghĩa gốc trong sách: progress.",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "page-029-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "歩",
+        "level": "N4",
+        "strokes": 8,
+        "radical": "止",
+        "radicalNumber": 77,
+        "onyomi": [
+          "ホ",
+          "ブ",
+          "フ"
+        ],
+        "kunyomi": [
+          "ある.く",
+          "あゆ.む"
+        ],
+        "nanori": [
+          "あ",
+          "ゆき",
+          "ゆみ"
+        ],
+        "meanings": [
+          "walk",
+          "counter for steps"
+        ],
+        "words": [
+          "歩く",
+          "散歩",
+          "進歩",
+          "歩道",
+          "歩",
+          "歩み",
+          "歩む",
+          "譲歩"
+        ]
+      },
+      "hanViet": "BỘ",
+      "mnemonic": "4-3 資料集 · Tập tài liệu (trang sách 56). Nghĩa gốc trong sách: walk.",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "page-029-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "歴",
+        "level": "N2",
+        "strokes": 14,
+        "radical": "止",
+        "radicalNumber": 77,
+        "onyomi": [
+          "レキ",
+          "レッキ"
+        ],
+        "kunyomi": [],
+        "nanori": [],
+        "meanings": [
+          "curriculum",
+          "continuation",
+          "passage of time"
+        ],
+        "words": [
+          "歴史",
+          "学歴",
+          "経歴",
+          "履歴"
+        ]
+      },
+      "hanViet": "LỊCH",
+      "mnemonic": "4-4 歴史の授業 · Giờ học lịch sử (trang sách 58). Nghĩa gốc trong sách: history.",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "種",
+        "level": "N3",
+        "strokes": 14,
+        "radical": "禾",
+        "radicalNumber": 115,
+        "onyomi": [
+          "シュ"
+        ],
+        "kunyomi": [
+          "たね",
+          "-ぐさ"
+        ],
+        "nanori": [
+          "おい",
+          "くさ",
+          "た",
+          "ほ"
+        ],
+        "meanings": [
+          "species",
+          "kind",
+          "class",
+          "variety",
+          "seed"
+        ],
+        "words": [
+          "種",
+          "一種",
+          "種類",
+          "人種",
+          "各種",
+          "種々",
+          "品種"
+        ]
+      },
+      "hanViet": "CHỦNG",
+      "mnemonic": "4-4 歴史の授業 · Giờ học lịch sử (trang sách 58). Nghĩa gốc trong sách: type, variety, seed.",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "類",
+        "level": "N3",
+        "strokes": 18,
+        "radical": "頁",
+        "radicalNumber": 181,
+        "onyomi": [
+          "ルイ"
+        ],
+        "kunyomi": [
+          "たぐ.い"
+        ],
+        "nanori": [],
+        "meanings": [
+          "sort",
+          "kind",
+          "variety",
+          "class",
+          "genus"
+        ],
+        "words": [
+          "種類",
+          "書類",
+          "人類",
+          "親類",
+          "分類",
+          "類",
+          "衣類",
+          "類似"
+        ]
+      },
+      "hanViet": "LOẠI",
+      "mnemonic": "4-4 歴史の授業 · Giờ học lịch sử (trang sách 58). Nghĩa gốc trong sách: type, variety.",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "変",
+        "level": "N3",
+        "strokes": 9,
+        "radical": "夂",
+        "radicalNumber": 34,
+        "onyomi": [
+          "ヘン"
+        ],
+        "kunyomi": [
+          "か.わる",
+          "か.わり",
+          "か.える"
+        ],
+        "nanori": [],
+        "meanings": [
+          "unusual",
+          "change",
+          "strange"
+        ],
+        "words": [
+          "変",
+          "変える",
+          "変わる",
+          "変化",
+          "変更",
+          "一変",
+          "変革",
+          "変遷"
+        ]
+      },
+      "hanViet": "BIẾN",
+      "mnemonic": "4-4 歴史の授業 · Giờ học lịch sử (trang sách 58). Nghĩa gốc trong sách: change, transform.",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "化",
+        "level": "N3",
+        "strokes": 4,
+        "radical": "匕",
+        "radicalNumber": 21,
+        "onyomi": [
+          "カ",
+          "ケ"
+        ],
+        "kunyomi": [
+          "ば.ける",
+          "ば.かす",
+          "ふ.ける",
+          "け.する"
+        ],
+        "nanori": [],
+        "meanings": [
+          "change",
+          "take the form of",
+          "influence",
+          "enchant",
+          "delude",
+          "-ization"
+        ],
+        "words": [
+          "文化",
+          "化学",
+          "化粧",
+          "変化",
+          "強化",
+          "消化",
+          "悪化",
+          "化合"
+        ]
+      },
+      "hanViet": "HÓA",
+      "mnemonic": "4-4 歴史の授業 · Giờ học lịch sử (trang sách 58). Nghĩa gốc trong sách: transformation, adaptation.",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "解",
+        "level": "N3",
+        "strokes": 13,
+        "radical": "角",
+        "radicalNumber": 148,
+        "onyomi": [
+          "カイ",
+          "ゲ"
+        ],
+        "kunyomi": [
+          "と.く",
+          "と.かす",
+          "と.ける",
+          "ほど.く",
+          "ほぐ.す",
+          "わか.る",
+          "さと.る"
+        ],
+        "nanori": [
+          "さとる",
+          "とけ"
+        ],
+        "meanings": [
+          "unravel",
+          "notes",
+          "key",
+          "explanation",
+          "understanding",
+          "untie",
+          "undo",
+          "solve",
+          "answer",
+          "cancel",
+          "absolve",
+          "explain",
+          "minute"
+        ],
+        "words": [
+          "解決",
+          "解釈",
+          "見解",
+          "誤解",
+          "解く",
+          "理解",
+          "解ける",
+          "解散"
+        ]
+      },
+      "hanViet": "GIẢI",
+      "mnemonic": "4-4 歴史の授業 · Giờ học lịch sử (trang sách 58). Nghĩa gốc trong sách: break apart, comprehend.",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "比",
+        "level": "N2",
+        "strokes": 4,
+        "radical": "比",
+        "radicalNumber": 81,
+        "onyomi": [
+          "ヒ"
+        ],
+        "kunyomi": [
+          "くら.べる"
+        ],
+        "nanori": [
+          "い",
+          "ぴっ"
+        ],
+        "meanings": [
+          "compare",
+          "race",
+          "ratio",
+          "Philippines"
+        ],
+        "words": [
+          "比べる",
+          "比較",
+          "比較的",
+          "対比",
+          "比重",
+          "比率",
+          "比例"
+        ]
+      },
+      "hanViet": "TỈ",
+      "mnemonic": "4-4 歴史の授業 · Giờ học lịch sử (trang sách 58). Nghĩa gốc trong sách: compare.",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "課",
+        "level": "N2",
+        "strokes": 15,
+        "radical": "言",
+        "radicalNumber": 149,
+        "onyomi": [
+          "カ"
+        ],
+        "kunyomi": [],
+        "nanori": [],
+        "meanings": [
+          "chapter",
+          "lesson",
+          "section",
+          "department",
+          "division",
+          "counter for chapters (of a book)"
+        ],
+        "words": [
+          "課長",
+          "課",
+          "課税",
+          "課程",
+          "日課",
+          "課外",
+          "課題"
+        ]
+      },
+      "hanViet": "KHÓA",
+      "mnemonic": "4-4 歴史の授業 · Giờ học lịch sử (trang sách 58). Nghĩa gốc trong sách: section.",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "形",
+        "level": "N3",
+        "strokes": 7,
+        "radical": "彡",
+        "radicalNumber": 59,
+        "onyomi": [
+          "ケイ",
+          "ギョウ"
+        ],
+        "kunyomi": [
+          "かた",
+          "-がた",
+          "かたち",
+          "なり"
+        ],
+        "nanori": [
+          "ち"
+        ],
+        "meanings": [
+          "shape",
+          "form",
+          "style"
+        ],
+        "words": [
+          "形",
+          "人形",
+          "形式",
+          "図形",
+          "形容詞",
+          "正方形",
+          "長方形",
+          "形容動詞"
+        ]
+      },
+      "hanViet": "HÌNH",
+      "mnemonic": "4-4 歴史の授業 · Giờ học lịch sử (trang sách 58). Nghĩa gốc trong sách: form.",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "答",
+        "level": "N4",
+        "strokes": 12,
+        "radical": "竹",
+        "radicalNumber": 118,
+        "onyomi": [
+          "トウ"
+        ],
+        "kunyomi": [
+          "こた.える",
+          "こた.え"
+        ],
+        "nanori": [
+          "どう"
+        ],
+        "meanings": [
+          "solution",
+          "answer"
+        ],
+        "words": [
+          "答える",
+          "答",
+          "答案",
+          "解答",
+          "回答",
+          "問答",
+          "返答"
+        ]
+      },
+      "hanViet": "ĐÁP",
+      "mnemonic": "4-4 歴史の授業 · Giờ học lịch sử (trang sách 58). Nghĩa gốc trong sách: answer.",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "準",
+        "level": "N2",
+        "strokes": 13,
+        "radical": "水",
+        "radicalNumber": 85,
+        "onyomi": [
+          "ジュン"
+        ],
+        "kunyomi": [
+          "じゅん.じる",
+          "じゅん.ずる",
+          "なぞら.える",
+          "のり",
+          "ひと.しい",
+          "みずもり"
+        ],
+        "nanori": [],
+        "meanings": [
+          "semi-",
+          "correspond to",
+          "proportionate to",
+          "conform",
+          "imitate"
+        ],
+        "words": [
+          "準備",
+          "水準",
+          "基準",
+          "規準",
+          "標準",
+          "準急",
+          "準じる",
+          "準ずる"
+        ]
+      },
+      "hanViet": "CHUẨN",
+      "mnemonic": "4-5 近所の店 · Cửa hàng gần nhà (trang sách 60). Nghĩa gốc trong sách: corresponding.",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "page-031-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "備",
+        "level": "N3",
+        "strokes": 12,
+        "radical": "人",
+        "radicalNumber": 9,
+        "onyomi": [
+          "ビ"
+        ],
+        "kunyomi": [
+          "そな.える",
+          "そな.わる",
+          "つぶさ.に"
+        ],
+        "nanori": [
+          "びっ",
+          "びん"
+        ],
+        "meanings": [
+          "equip",
+          "provision",
+          "preparation"
+        ],
+        "words": [
+          "準備",
+          "設備",
+          "備える",
+          "警備",
+          "整備",
+          "予備",
+          "軍備",
+          "守備"
+        ]
+      },
+      "hanViet": "BỊ",
+      "mnemonic": "4-5 近所の店 · Cửa hàng gần nhà (trang sách 60). Nghĩa gốc trong sách: preparation.",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "page-031-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "期",
+        "level": "N3",
+        "strokes": 12,
+        "radical": "月",
+        "radicalNumber": 74,
+        "onyomi": [
+          "キ",
+          "ゴ"
+        ],
+        "kunyomi": [],
+        "nanori": [],
+        "meanings": [
+          "period",
+          "time",
+          "date",
+          "term"
+        ],
+        "words": [
+          "延期",
+          "学期",
+          "期間",
+          "期待",
+          "時期",
+          "長期",
+          "定期",
+          "予期"
+        ]
+      },
+      "hanViet": "CƠ, KÌ",
+      "mnemonic": "4-5 近所の店 · Cửa hàng gần nhà (trang sách 60). Nghĩa gốc trong sách: period of time.",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "page-031-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "限",
+        "level": "N3",
+        "strokes": 9,
+        "radical": "阜",
+        "radicalNumber": 170,
+        "onyomi": [
+          "ゲン"
+        ],
+        "kunyomi": [
+          "かぎ.る",
+          "かぎ.り",
+          "-かぎ.り"
+        ],
+        "nanori": [],
+        "meanings": [
+          "limit",
+          "restrict",
+          "to best of ability"
+        ],
+        "words": [
+          "限る",
+          "限界",
+          "制限",
+          "期限",
+          "限度",
+          "無限",
+          "局限",
+          "権限"
+        ]
+      },
+      "hanViet": "HẠN",
+      "mnemonic": "4-5 近所の店 · Cửa hàng gần nhà (trang sách 60). Nghĩa gốc trong sách: limit.",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "page-031-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "数",
+        "level": "N3",
+        "strokes": 13,
+        "radical": "攴",
+        "radicalNumber": 66,
+        "onyomi": [
+          "スウ",
+          "ス",
+          "サク",
+          "ソク",
+          "シュ"
+        ],
+        "kunyomi": [
+          "かず",
+          "かぞ.える",
+          "しばしば",
+          "せ.める",
+          "わずらわ.しい"
+        ],
+        "nanori": [
+          "じゅ"
+        ],
+        "meanings": [
+          "number",
+          "strength",
+          "fate",
+          "law",
+          "figures"
+        ],
+        "words": [
+          "数学",
+          "数",
+          "数字",
+          "数える",
+          "回数",
+          "偶数",
+          "算数",
+          "小数"
+        ]
+      },
+      "hanViet": "SỐ",
+      "mnemonic": "4-5 近所の店 · Cửa hàng gần nhà (trang sách 60). Nghĩa gốc trong sách: count, number.",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "page-031-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "販",
+        "level": "N2",
+        "strokes": 11,
+        "radical": "貝",
+        "radicalNumber": 154,
+        "onyomi": [
+          "ハン"
+        ],
+        "kunyomi": [],
+        "nanori": [],
+        "meanings": [
+          "marketing",
+          "sell",
+          "trade"
+        ],
+        "words": [
+          "販売"
+        ]
+      },
+      "hanViet": "PHIẾN, PHÁN",
+      "mnemonic": "4-5 近所の店 · Cửa hàng gần nhà (trang sách 60). Nghĩa gốc trong sách: sale.",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "page-031-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "値",
+        "level": "N3",
+        "strokes": 10,
+        "radical": "人",
+        "radicalNumber": 9,
+        "onyomi": [
+          "チ"
+        ],
+        "kunyomi": [
+          "ね",
+          "あたい"
+        ],
+        "nanori": [
+          "じ"
+        ],
+        "meanings": [
+          "price",
+          "cost",
+          "value"
+        ],
+        "words": [
+          "価値",
+          "値",
+          "値する",
+          "値打ち",
+          "値引き"
+        ]
+      },
+      "hanViet": "TRỊ",
+      "mnemonic": "4-5 近所の店 · Cửa hàng gần nhà (trang sách 60). Nghĩa gốc trong sách: price.",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "page-031-left"
+      ]
+    },
+    {
+      "item": {
+        "character": "容",
+        "level": "N3",
+        "strokes": 10,
+        "radical": "宀",
+        "radicalNumber": 40,
+        "onyomi": [
+          "ヨウ"
+        ],
+        "kunyomi": [
+          "い.れる"
+        ],
+        "nanori": [
+          "かた",
+          "ひろ",
+          "まさ"
+        ],
+        "meanings": [
+          "contain",
+          "form",
+          "looks"
+        ],
+        "words": [
+          "内容",
+          "容易",
+          "美容",
+          "容器",
+          "容積",
+          "形容詞",
+          "形容動詞",
+          "寛容"
+        ]
+      },
+      "hanViet": "DUNG",
+      "mnemonic": "4-5 近所の店 · Cửa hàng gần nhà (trang sách 60). Nghĩa gốc trong sách: contents.",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "page-031-left"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "item": {
+        "id": "a23d308800",
+        "word": "冷たい",
+        "reading": "つめたい",
+        "romaji": "tsumetai",
+        "level": "N5",
+        "meanings": [
+          "cold to the touch"
+        ],
+        "examples": [
+          {
+            "japanese": "もう手が冷たくって。",
+            "english": "My hand's getting too cold."
+          },
+          {
+            "japanese": "夏は冷たいポテトサラダがいいな。",
+            "english": "I like cold potato salad in the summertime."
+          }
+        ]
+      },
+      "kanjiCharacter": "冷",
+      "kanjiCharacters": [
+        "冷"
+      ],
+      "hanViet": "LÃNH",
+      "meaningVi": "lạnh",
+      "sourceFurigana": "つめたい",
+      "pages": [
+        27
+      ],
+      "imageAssetIds": [
+        "page-027-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "28c2a94407",
+        "word": "冷える",
+        "reading": "ひえる",
+        "romaji": "hieru",
+        "level": "N4",
+        "meanings": [
+          "to grow cold"
+        ],
+        "examples": [
+          {
+            "japanese": "冷えたビールがあればたまらないね。",
+            "english": "A cold beer would hit the spot!"
+          },
+          {
+            "japanese": "手足がすっかり冷えきってしまった。",
+            "english": "My hands and feet have got as cold as ice."
+          }
+        ]
+      },
+      "kanjiCharacter": "冷",
+      "kanjiCharacters": [
+        "冷"
+      ],
+      "hanViet": "LÃNH",
+      "meaningVi": "bị lạnh",
+      "sourceFurigana": "ひえる",
+      "pages": [
+        27
+      ],
+      "imageAssetIds": [
+        "page-027-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "30d9cc84d3",
+        "word": "冷やす",
+        "reading": "ひやす",
+        "romaji": "hiyasu",
+        "level": "N2",
+        "meanings": [
+          "to cool",
+          "to refrigerate"
+        ],
+        "examples": [
+          {
+            "japanese": "ワインをもっと冷やしたいんだ。",
+            "english": "I want to chill the wine more."
+          },
+          {
+            "japanese": "白ワインは出す前に冷やす方がいいよ。",
+            "english": "It's better to chill white wine before you serve it."
+          }
+        ]
+      },
+      "kanjiCharacter": "冷",
+      "kanjiCharacters": [
+        "冷"
+      ],
+      "hanViet": "LÃNH",
+      "meaningVi": "làm lạnh",
+      "sourceFurigana": "ひやす",
+      "pages": [
+        27
+      ],
+      "imageAssetIds": [
+        "page-027-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "e9eff104ec",
+        "word": "冷める",
+        "reading": "さめる",
+        "romaji": "sameru",
+        "level": "N2",
+        "meanings": [
+          "to become cool",
+          "to wear off",
+          "to abate",
+          "to subside"
+        ],
+        "examples": [
+          {
+            "japanese": "スープは冷めていない。",
+            "english": "The soup is not cool."
+          },
+          {
+            "japanese": "彼への愛はもう冷めてしまった。",
+            "english": "My love for him has already cooled."
+          }
+        ]
+      },
+      "kanjiCharacter": "冷",
+      "kanjiCharacters": [
+        "冷"
+      ],
+      "hanViet": "LÃNH",
+      "meaningVi": "nguội",
+      "sourceFurigana": "さめる",
+      "pages": [
+        27
+      ],
+      "imageAssetIds": [
+        "page-027-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "a89a7c27d1",
+        "word": "冷ます",
+        "reading": "さます",
+        "romaji": "samasu",
+        "level": "N2",
+        "meanings": [
+          "to cool",
+          "to dampen",
+          "to let cool"
+        ],
+        "examples": [
+          {
+            "japanese": "ちょっと冷まして、熱いうちは食べないように。",
+            "english": "Let your food cool off a bit; don't eat it while it's hot."
+          },
+          {
+            "japanese": "スープをさまさないように。",
+            "english": "Don't let the soup get cold."
+          }
+        ]
+      },
+      "kanjiCharacter": "冷",
+      "kanjiCharacters": [
+        "冷"
+      ],
+      "hanViet": "LÃNH",
+      "meaningVi": "làm nguội",
+      "sourceFurigana": "さます",
+      "pages": [
+        27
+      ],
+      "imageAssetIds": [
+        "page-027-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "8ff4f12975",
+        "word": "冷房",
+        "reading": "れいぼう",
+        "romaji": "reibou",
+        "level": "N4",
+        "meanings": [
+          "air conditioning"
+        ],
+        "examples": [
+          {
+            "japanese": "冷房が効きすぎているのですが。",
+            "english": "How do I fix the air-conditioner?"
+          },
+          {
+            "japanese": "その部屋は冷房がついていますか。",
+            "english": "Does the room have air conditioning?"
+          }
+        ]
+      },
+      "kanjiCharacter": "冷",
+      "kanjiCharacters": [
+        "冷"
+      ],
+      "hanViet": "LÃNH PHÒNG",
+      "meaningVi": "điều hòa lạnh",
+      "sourceFurigana": "れいぼう",
+      "pages": [
+        27
+      ],
+      "imageAssetIds": [
+        "page-027-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "f7a15687a1",
+        "word": "冷蔵庫",
+        "reading": "れいぞうこ",
+        "romaji": "reizouko",
+        "level": "N5",
+        "meanings": [
+          "refrigerator"
+        ],
+        "examples": [
+          {
+            "japanese": "冷蔵庫の中にバターが２ポンドある。",
+            "english": "There are two pounds of butter in the icebox."
+          },
+          {
+            "japanese": "冷蔵庫にバターはありますか。",
+            "english": "Is there any butter in the refrigerator?"
+          }
+        ]
+      },
+      "kanjiCharacter": "蔵",
+      "kanjiCharacters": [
+        "蔵",
+        "冷",
+        "庫"
+      ],
+      "hanViet": "LÃNH TÀNG KHỐ",
+      "meaningVi": "tủ lạnh",
+      "sourceFurigana": "れいぞうこ",
+      "pages": [
+        27
+      ],
+      "imageAssetIds": [
+        "page-027-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "71229cb421",
+        "word": "金庫",
+        "reading": "きんこ",
+        "romaji": "kinko",
+        "level": "N3",
+        "meanings": [
+          "safe",
+          "vault",
+          "treasury",
+          "provider of funds"
+        ],
+        "examples": [
+          {
+            "japanese": "貴重品は金庫にしまっておきなさい。",
+            "english": "Put your valuables in the safe."
+          },
+          {
+            "japanese": "金庫にカギをかけてください。",
+            "english": "Please lock the safe."
+          }
+        ]
+      },
+      "kanjiCharacter": "庫",
+      "kanjiCharacters": [
+        "庫"
+      ],
+      "hanViet": "KIM KHỐ",
+      "meaningVi": "két sắt",
+      "sourceFurigana": "きんこ",
+      "pages": [
+        27
+      ],
+      "imageAssetIds": [
+        "page-027-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "2a74ee18f9",
+        "word": "車庫",
+        "reading": "しゃこ",
+        "romaji": "shako",
+        "level": "N2",
+        "meanings": [
+          "garage",
+          "car shed"
+        ],
+        "examples": [
+          {
+            "japanese": "私は車庫付きの家を借りた。",
+            "english": "I rented a house with a garage."
+          },
+          {
+            "japanese": "彼は車をバックさせて車庫に入れた。",
+            "english": "He backed his car into the garage."
+          }
+        ]
+      },
+      "kanjiCharacter": "庫",
+      "kanjiCharacters": [
+        "庫"
+      ],
+      "hanViet": "XA KHỐ",
+      "meaningVi": "gara ô tô",
+      "sourceFurigana": "しゃこ",
+      "pages": [
+        27
+      ],
+      "imageAssetIds": [
+        "page-027-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "d4a0853377",
+        "word": "倉庫",
+        "reading": "そうこ",
+        "romaji": "souko",
+        "level": "N2",
+        "meanings": [
+          "storehouse",
+          "warehouse",
+          "godown"
+        ],
+        "examples": [
+          {
+            "japanese": "彼は倉庫の警備員として仕事をしている。",
+            "english": "He is working as a security guard at a warehouse."
+          },
+          {
+            "japanese": "倉庫には家具が一つの他には何もなかった。",
+            "english": "The warehouse was empty except for a piece of furniture."
+          }
+        ]
+      },
+      "kanjiCharacter": "庫",
+      "kanjiCharacters": [
+        "庫"
+      ],
+      "hanViet": "THƯƠNG KHỐ",
+      "meaningVi": "nhà kho",
+      "sourceFurigana": "そうこ",
+      "pages": [
+        27
+      ],
+      "imageAssetIds": [
+        "page-027-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-6b27f1a0c7059615e439d737",
+        "word": "大型",
+        "reading": "おおがた",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "large scale/size"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "型",
+      "kanjiCharacters": [
+        "型"
+      ],
+      "hanViet": "ĐẠI HÌNH",
+      "meaningVi": "cỡ lớn",
+      "sourceFurigana": "おおがた",
+      "pages": [
+        27
+      ],
+      "imageAssetIds": [
+        "page-027-left"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-2bc83759fcdd6350e86f0458",
+        "word": "新型",
+        "reading": "しんがた",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "new model"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "型",
+      "kanjiCharacters": [
+        "型"
+      ],
+      "hanViet": "TÂN HÌNH",
+      "meaningVi": "loại mới",
+      "sourceFurigana": "しんがた",
+      "pages": [
+        27
+      ],
+      "imageAssetIds": [
+        "page-027-left"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "4d006aea23",
+        "word": "暖まる",
+        "reading": "あたたまる",
+        "romaji": "atatamaru",
+        "level": "N2",
+        "meanings": [
+          "to warm up",
+          "to get warm"
+        ],
+        "examples": [
+          {
+            "japanese": "ここにお掛けになって暖まってください。",
+            "english": "Sit down here and warm yourself."
+          },
+          {
+            "japanese": "暖まるまでエンジンをかけておきなさい。",
+            "english": "Run the engine till it gets warm."
+          }
+        ]
+      },
+      "kanjiCharacter": "暖",
+      "kanjiCharacters": [
+        "暖"
+      ],
+      "hanViet": "NOÃN",
+      "meaningVi": "ấm",
+      "sourceFurigana": "あたたまる",
+      "pages": [
+        27
+      ],
+      "imageAssetIds": [
+        "page-027-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "a7a7a09d5d",
+        "word": "暖める",
+        "reading": "あたためる",
+        "romaji": "atatameru",
+        "level": "N2",
+        "meanings": [
+          "to warm",
+          "to heat"
+        ],
+        "examples": [
+          {
+            "japanese": "ミルクを温めてくれませんか。",
+            "english": "Will you warm the milk, please?"
+          },
+          {
+            "japanese": "彼女は冷えたスープを夕食に暖めた。",
+            "english": "She heated up the cold soup for supper."
+          }
+        ]
+      },
+      "kanjiCharacter": "暖",
+      "kanjiCharacters": [
+        "暖"
+      ],
+      "hanViet": "NOÃN",
+      "meaningVi": "làm ấm",
+      "sourceFurigana": "あたためる",
+      "pages": [
+        27
+      ],
+      "imageAssetIds": [
+        "page-027-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "f665c2128a",
+        "word": "暖かい",
+        "reading": "あたたかい",
+        "romaji": "atatakai",
+        "level": "N5",
+        "meanings": [
+          "warm"
+        ],
+        "examples": [
+          {
+            "japanese": "だんだん暖かくなります。",
+            "english": "It will get warmer and warmer."
+          },
+          {
+            "japanese": "日毎にだんだん暖かくなっている。",
+            "english": "It is getting warmer and warmer day by day."
+          }
+        ]
+      },
+      "kanjiCharacter": "暖",
+      "kanjiCharacters": [
+        "暖"
+      ],
+      "hanViet": "NOÃN",
+      "meaningVi": "ấm",
+      "sourceFurigana": "あたたかい",
+      "pages": [
+        27
+      ],
+      "imageAssetIds": [
+        "page-027-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "aaac8221c9",
+        "word": "暖房",
+        "reading": "だんぼう",
+        "romaji": "danbou",
+        "level": "N4",
+        "meanings": [
+          "heating"
+        ],
+        "examples": [
+          {
+            "japanese": "お宅の暖房はどのようにしていますか。",
+            "english": "How do you heat the house?"
+          },
+          {
+            "japanese": "暖房を消しましたか。",
+            "english": "Did you turn off the heater?"
+          }
+        ]
+      },
+      "kanjiCharacter": "暖",
+      "kanjiCharacters": [
+        "暖"
+      ],
+      "hanViet": "NOÃN PHÒNG",
+      "meaningVi": "điều hòa ấm",
+      "sourceFurigana": "だんぼう",
+      "pages": [
+        27
+      ],
+      "imageAssetIds": [
+        "page-027-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "76369c4c63",
+        "word": "凍る",
+        "reading": "こおる",
+        "romaji": "kooru",
+        "level": "N3",
+        "meanings": [
+          "to freeze",
+          "to be frozen over",
+          "to congeal"
+        ],
+        "examples": [
+          {
+            "japanese": "道が凍っているから気を付けなさい。",
+            "english": "The road is icy, so take care."
+          },
+          {
+            "japanese": "中に入らないと、耳が凍りそうだ。",
+            "english": "My ears are going to freeze if I don't go in."
+          }
+        ]
+      },
+      "kanjiCharacter": "凍",
+      "kanjiCharacters": [
+        "凍"
+      ],
+      "hanViet": "ĐỐNG",
+      "meaningVi": "đóng băng",
+      "sourceFurigana": "こおる",
+      "pages": [
+        27
+      ],
+      "imageAssetIds": [
+        "page-027-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-d117926b134593e6efd7405b",
+        "word": "冷凍庫",
+        "reading": "れいとうこ",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "freezer"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "凍",
+      "kanjiCharacters": [
+        "凍",
+        "冷",
+        "庫"
+      ],
+      "hanViet": "LÃNH ĐỐNG KHỐ",
+      "meaningVi": "tủ lạnh",
+      "sourceFurigana": "れいとうこ",
+      "pages": [
+        27
+      ],
+      "imageAssetIds": [
+        "page-027-left"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-19a8f7eb5ed4699780506c3d",
+        "word": "冷凍食品",
+        "reading": "れいとうしょくひん",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "frozen goods"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "凍",
+      "kanjiCharacters": [
+        "凍",
+        "冷"
+      ],
+      "hanViet": "LÃNH ĐỐNG THỰC PHẨM",
+      "meaningVi": "thực phẩm đông lạnh",
+      "sourceFurigana": "れいとうしょくひん",
+      "pages": [
+        27
+      ],
+      "imageAssetIds": [
+        "page-027-left"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-82d968b9456df1c0365e2cb9",
+        "word": "温まる",
+        "reading": "あたたまる",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "to warm up"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "温",
+      "kanjiCharacters": [
+        "温"
+      ],
+      "hanViet": "ÔN",
+      "meaningVi": "ấm",
+      "sourceFurigana": "あたたまる",
+      "pages": [
+        27
+      ],
+      "imageAssetIds": [
+        "page-027-left"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-673bf99db8a90699d28f5dc1",
+        "word": "温める",
+        "reading": "あたためる",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "to warm up, to heat up"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "温",
+      "kanjiCharacters": [
+        "温"
+      ],
+      "hanViet": "ÔN",
+      "meaningVi": "làm ấm",
+      "sourceFurigana": "あたためる",
+      "pages": [
+        27
+      ],
+      "imageAssetIds": [
+        "page-027-left"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-26a82bb50157299c922f1066",
+        "word": "温かい",
+        "reading": "あたたかい",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "warm, hot"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "温",
+      "kanjiCharacters": [
+        "温"
+      ],
+      "hanViet": "ÔN",
+      "meaningVi": "ấm, nóng",
+      "sourceFurigana": "あたたかい",
+      "pages": [
+        27
+      ],
+      "imageAssetIds": [
+        "page-027-left"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "3767dad3d1",
+        "word": "温度",
+        "reading": "おんど",
+        "romaji": "ondo",
+        "level": "N3",
+        "meanings": [
+          "temperature"
+        ],
+        "examples": [
+          {
+            "japanese": "物質は温度によって形を変える。",
+            "english": "Matter changes its form according to temperature."
+          },
+          {
+            "japanese": "朝から温度が下がってきた。",
+            "english": "The temperature has fallen since morning."
+          }
+        ]
+      },
+      "kanjiCharacter": "温",
+      "kanjiCharacters": [
+        "温"
+      ],
+      "hanViet": "ÔN ĐỘ",
+      "meaningVi": "độ ấm",
+      "sourceFurigana": "おんど",
+      "pages": [
+        27
+      ],
+      "imageAssetIds": [
+        "page-027-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "ca1f1bf9f2",
+        "word": "体温",
+        "reading": "たいおん",
+        "romaji": "taion",
+        "level": "N3",
+        "meanings": [
+          "temperature (body)"
+        ],
+        "examples": [
+          {
+            "japanese": "さあ、あなたの体温を計りましょう。",
+            "english": "Now, I'll take your temperature."
+          },
+          {
+            "japanese": "体温を計ってみましたが、平熱でした。",
+            "english": "I took my temperature, but it was normal."
+          }
+        ]
+      },
+      "kanjiCharacter": "温",
+      "kanjiCharacters": [
+        "温"
+      ],
+      "hanViet": "THỂ ÔN",
+      "meaningVi": "nhiệt độ cơ thể",
+      "sourceFurigana": "たいおん",
+      "pages": [
+        27
+      ],
+      "imageAssetIds": [
+        "page-027-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "6b3917013d",
+        "word": "気温",
+        "reading": "きおん",
+        "romaji": "kion",
+        "level": "N3",
+        "meanings": [
+          "temperature"
+        ],
+        "examples": [
+          {
+            "japanese": "気温が下がると関節が痛むんだ。",
+            "english": "My joints ache when it gets cold."
+          },
+          {
+            "japanese": "高く登れば登るほど気温が下がる。",
+            "english": "The higher you climb, the colder it becomes."
+          }
+        ]
+      },
+      "kanjiCharacter": "温",
+      "kanjiCharacters": [
+        "温"
+      ],
+      "hanViet": "KHÍ ÔN",
+      "meaningVi": "nhiệt độ",
+      "sourceFurigana": "きおん",
+      "pages": [
+        27
+      ],
+      "imageAssetIds": [
+        "page-027-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "6457f2eab8",
+        "word": "温泉",
+        "reading": "おんせん",
+        "romaji": "onsen",
+        "level": "N2",
+        "meanings": [
+          "spa",
+          "hot spring",
+          "onsen"
+        ],
+        "examples": [
+          {
+            "japanese": "温泉はあなたに効くでしょう。",
+            "english": "The hot spring will do you good."
+          },
+          {
+            "japanese": "私はひなびた温泉が好きだ。",
+            "english": "I like onsen off the beaten track."
+          }
+        ]
+      },
+      "kanjiCharacter": "温",
+      "kanjiCharacters": [
+        "温"
+      ],
+      "hanViet": "ÔN TUYỀN",
+      "meaningVi": "suối nước nóng",
+      "sourceFurigana": "おんせん",
+      "pages": [
+        27
+      ],
+      "imageAssetIds": [
+        "page-027-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "5bae559507",
+        "word": "授業",
+        "reading": "じゅぎょう",
+        "romaji": "jugyou",
+        "level": "N5",
+        "meanings": [
+          "lesson",
+          "class work"
+        ],
+        "examples": [
+          {
+            "japanese": "それは授業の終わりだった。",
+            "english": "That was the end of the class."
+          },
+          {
+            "japanese": "そんなに授業をさぼっちゃダメよ。",
+            "english": "Don't cut your classes so often."
+          }
+        ]
+      },
+      "kanjiCharacter": "授",
+      "kanjiCharacters": [
+        "授"
+      ],
+      "hanViet": "THỤ NGHIỆP",
+      "meaningVi": "giờ học",
+      "sourceFurigana": "じゅぎょう",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "page-028-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "9453cb20ca",
+        "word": "教授",
+        "reading": "きょうじゅ",
+        "romaji": "kyouju",
+        "level": "N3",
+        "meanings": [
+          "teaching",
+          "instruction",
+          "professor"
+        ],
+        "examples": [
+          {
+            "japanese": "一人の教授がささやいた。",
+            "english": "One of his colleagues whispered."
+          },
+          {
+            "japanese": "彼はリーズ大学の英語の教授です。",
+            "english": "He is a professor of English at Leeds."
+          }
+        ]
+      },
+      "kanjiCharacter": "授",
+      "kanjiCharacters": [
+        "授"
+      ],
+      "hanViet": "GIÁO THỤ",
+      "meaningVi": "giáo sư",
+      "sourceFurigana": "きょうじゅ",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "page-028-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "3b1ff7f0c5",
+        "word": "上級",
+        "reading": "じょうきゅう",
+        "romaji": "joukyuu",
+        "level": "N2",
+        "meanings": [
+          "advanced level",
+          "high grade",
+          "senior"
+        ],
+        "examples": [
+          {
+            "japanese": "この辞書は初級者に、いやそれどころか上級者にも役に立つ。",
+            "english": "This dictionary is useful to beginners, yes, and to advanced learners."
+          },
+          {
+            "japanese": "例えば、私は、来年進学する大学の単位が実際にもらえる数学の上級クラスにいます。",
+            "english": "For example, I am in a high-level math class that actually gives me college credits for next year."
+          }
+        ]
+      },
+      "kanjiCharacter": "級",
+      "kanjiCharacters": [
+        "級"
+      ],
+      "hanViet": "THƯỢNG CẤP",
+      "meaningVi": "trình độ cao",
+      "sourceFurigana": "じょうきゅう",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "page-028-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "9756805cd8",
+        "word": "初級",
+        "reading": "しょきゅう",
+        "romaji": "shokyuu",
+        "level": "N2",
+        "meanings": [
+          "elementary level"
+        ],
+        "examples": [
+          {
+            "japanese": "この辞書は初級者に、いやそれどころか上級者にも役に立つ。",
+            "english": "This dictionary is useful to beginners, yes, and to advanced learners."
+          }
+        ]
+      },
+      "kanjiCharacter": "級",
+      "kanjiCharacters": [
+        "級"
+      ],
+      "hanViet": "SƠ CẤP",
+      "meaningVi": "sơ cấp",
+      "sourceFurigana": "しょきゅう",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "page-028-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-87e6954a9620562cc5510ff9",
+        "word": "3級",
+        "reading": "さんきゅう",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "level 3, grade 3"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "級",
+      "kanjiCharacters": [
+        "級"
+      ],
+      "hanViet": "CẤP",
+      "meaningVi": "cấp độ 3",
+      "sourceFurigana": "きゅう",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "page-028-left"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "ee9620e522",
+        "word": "高級",
+        "reading": "こうきゅう",
+        "romaji": "koukyuu",
+        "level": "N2",
+        "meanings": [
+          "high class",
+          "high grade"
+        ],
+        "examples": [
+          {
+            "japanese": "彼の祖父は高級軍人だった。",
+            "english": "His grandfather was a soldier of high degree."
+          },
+          {
+            "japanese": "高級な品物を買う事は、結局は損にならない。",
+            "english": "It pays in the long run to buy goods of high quality."
+          }
+        ]
+      },
+      "kanjiCharacter": "級",
+      "kanjiCharacters": [
+        "級"
+      ],
+      "hanViet": "CCAAOO CẤP",
+      "meaningVi": "cao cấp, đắt tiền",
+      "sourceFurigana": "こうきゅう",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "page-028-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "b91001d17a",
+        "word": "単語",
+        "reading": "たんご",
+        "romaji": "tango",
+        "level": "N3",
+        "meanings": [
+          "word",
+          "vocabulary",
+          "(usually) single-character word"
+        ],
+        "examples": [
+          {
+            "japanese": "これらの単語を一つずつ覚えなさい。",
+            "english": "Learn these words, one by one."
+          },
+          {
+            "japanese": "知らない単語を辞書で調べなさい。",
+            "english": "Look up words you don't know in your dictionary."
+          }
+        ]
+      },
+      "kanjiCharacter": "単",
+      "kanjiCharacters": [
+        "単"
+      ],
+      "hanViet": "ĐAN NGỮ",
+      "meaningVi": "từ đơn",
+      "sourceFurigana": "たんご",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "page-028-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "938fc7e369",
+        "word": "単位",
+        "reading": "たんい",
+        "romaji": "tan'i",
+        "level": "N3",
+        "meanings": [
+          "unit",
+          "denomination",
+          "credit (in school)"
+        ],
+        "examples": [
+          {
+            "japanese": "この科目は何単位ですか。",
+            "english": "How many credits is this course?"
+          },
+          {
+            "japanese": "ここでは、魚はポンド単位で売られています。",
+            "english": "Fish is sold by the pound here."
+          }
+        ]
+      },
+      "kanjiCharacter": "単",
+      "kanjiCharacters": [
+        "単"
+      ],
+      "hanViet": "ĐAN VỊ",
+      "meaningVi": "đơn vị",
+      "sourceFurigana": "たんい",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "page-028-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "9eaa627a73",
+        "word": "文法",
+        "reading": "ぶんぽう",
+        "romaji": "bunpou",
+        "level": "N4",
+        "meanings": [
+          "grammar"
+        ],
+        "examples": [
+          {
+            "japanese": "文法なんかくそくらえだ。",
+            "english": "Grammar be hanged."
+          },
+          {
+            "japanese": "あなたはもっと文法を勉強しなくてはいけない。",
+            "english": "You must study grammar more."
+          }
+        ]
+      },
+      "kanjiCharacter": "法",
+      "kanjiCharacters": [
+        "法"
+      ],
+      "hanViet": "VĂN PHÁP",
+      "meaningVi": "ngữ pháp",
+      "sourceFurigana": "ぶんぽう",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "page-028-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "edba4848b0",
+        "word": "方法",
+        "reading": "ほうほう",
+        "romaji": "houhou",
+        "level": "N3",
+        "meanings": [
+          "method",
+          "manner",
+          "way",
+          "means",
+          "technique"
+        ],
+        "examples": [
+          {
+            "japanese": "これが、私が英語を勉強した方法だ。",
+            "english": "This is how I learned English."
+          },
+          {
+            "japanese": "猫を殺すにも方法はいろいろある。",
+            "english": "There's more ways than one to kill a cat."
+          }
+        ]
+      },
+      "kanjiCharacter": "法",
+      "kanjiCharacters": [
+        "法"
+      ],
+      "hanViet": "PHƯƠNG PHÁP",
+      "meaningVi": "phương pháp",
+      "sourceFurigana": "ほうほう",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "page-028-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-248f5235dc0d4d4df0733b44",
+        "word": "法学部",
+        "reading": "ほうがくぶ",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "law department"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "法",
+      "kanjiCharacters": [
+        "法"
+      ],
+      "hanViet": "PHÁP HỌC BỘ",
+      "meaningVi": "khoa luật",
+      "sourceFurigana": "ほうがくぶ",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "page-028-left"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "0a3894175f",
+        "word": "難しい",
+        "reading": "むずかしい",
+        "romaji": "muzukashii",
+        "level": "N5",
+        "meanings": [
+          "difficult"
+        ],
+        "examples": [
+          {
+            "japanese": "外国人が日本語を学ぶのは難しい。",
+            "english": "It is difficult for a foreigner to study Japanese."
+          },
+          {
+            "japanese": "フランス語を話すことは難しい。",
+            "english": "To speak French is difficult."
+          }
+        ]
+      },
+      "kanjiCharacter": "難",
+      "kanjiCharacters": [
+        "難"
+      ],
+      "hanViet": "NAN",
+      "meaningVi": "khó",
+      "sourceFurigana": "むずかしい",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "page-028-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "a873a6e522",
+        "word": "困難",
+        "reading": "こんなん",
+        "romaji": "konnan",
+        "level": "N3",
+        "meanings": [
+          "difficulty",
+          "distress"
+        ],
+        "examples": [
+          {
+            "japanese": "彼の言ってる事を理解するのは困難だ。",
+            "english": "I found it difficult to understand what he was saying."
+          },
+          {
+            "japanese": "仕事がだんだん困難になってきた。",
+            "english": "The work begins to get more difficult."
+          }
+        ]
+      },
+      "kanjiCharacter": "難",
+      "kanjiCharacters": [
+        "難"
+      ],
+      "hanViet": "KHỐN NAN",
+      "meaningVi": "khó khăn",
+      "sourceFurigana": "こんなん",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "page-028-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "ac20bba998",
+        "word": "簡単",
+        "reading": "かんたん",
+        "romaji": "kantan",
+        "level": "N4",
+        "meanings": [
+          "simple"
+        ],
+        "examples": [
+          {
+            "japanese": "テニスをすることは私には簡単だ。",
+            "english": "Playing tennis is easy for me."
+          },
+          {
+            "japanese": "この本を読むのは私には簡単です。",
+            "english": "It is easy for me to read this book."
+          }
+        ]
+      },
+      "kanjiCharacter": "簡",
+      "kanjiCharacters": [
+        "簡",
+        "単"
+      ],
+      "hanViet": "GIẢN ĐAN",
+      "meaningVi": "đơn giản",
+      "sourceFurigana": "かんたん",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "page-028-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-ef10bf26926e62ac931c4167",
+        "word": "専門",
+        "reading": "せんもん",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "specialization, major"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "専",
+      "kanjiCharacters": [
+        "専"
+      ],
+      "hanViet": "CHUYÊN MÔN",
+      "meaningVi": "chuyên môn",
+      "sourceFurigana": "せんもん",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "page-028-left"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-1d5fd18de672c4c40f5b2c7f",
+        "word": "専門家",
+        "reading": "せんもんか",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "specialist, expert"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "専",
+      "kanjiCharacters": [
+        "専"
+      ],
+      "hanViet": "CHUYÊN MÔN GIA",
+      "meaningVi": "nhà chuyên môn",
+      "sourceFurigana": "せんもんか",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "page-028-left"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "4daa103d7d",
+        "word": "宿題",
+        "reading": "しゅくだい",
+        "romaji": "shukudai",
+        "level": "N5",
+        "meanings": [
+          "homework"
+        ],
+        "examples": [
+          {
+            "japanese": "宿題はもうやってしまいましたか。",
+            "english": "Have you done your assignment yet?"
+          },
+          {
+            "japanese": "やるべき宿題がたくさんあります。",
+            "english": "I have a lot of homework to do."
+          }
+        ]
+      },
+      "kanjiCharacter": "宿",
+      "kanjiCharacters": [
+        "宿"
+      ],
+      "hanViet": "TÚC ĐỀ",
+      "meaningVi": "bài tập",
+      "sourceFurigana": "しゅくだい",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "page-028-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "1cc7aa8d65",
+        "word": "宿泊",
+        "reading": "しゅくはく",
+        "romaji": "shukuhaku",
+        "level": "N3",
+        "meanings": [
+          "lodging"
+        ],
+        "examples": [
+          {
+            "japanese": "６人宿泊させて欲しい。",
+            "english": "We need accommodation for six."
+          },
+          {
+            "japanese": "彼はホテルに電話で宿泊を頼んだ。",
+            "english": "He called a hotel for accommodations."
+          }
+        ]
+      },
+      "kanjiCharacter": "宿",
+      "kanjiCharacters": [
+        "宿"
+      ],
+      "hanViet": "TÚC BẠC",
+      "meaningVi": "ở trọ",
+      "sourceFurigana": "しゅくはく",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "page-028-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "20989c0cb5",
+        "word": "受ける",
+        "reading": "うける",
+        "romaji": "ukeru",
+        "level": "N4",
+        "meanings": [
+          "to take a lesson or test"
+        ],
+        "examples": [
+          {
+            "japanese": "病気なので試験が受けられません。",
+            "english": "I can't sit for the examination because I am ill."
+          },
+          {
+            "japanese": "入学試験を受けるつもりですか。",
+            "english": "Are you going to take the entrance examination?"
+          }
+        ]
+      },
+      "kanjiCharacter": "受",
+      "kanjiCharacters": [
+        "受"
+      ],
+      "hanViet": "THỤ",
+      "meaningVi": "nhận, tiếp nhận",
+      "sourceFurigana": "うける",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "page-028-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-4b6800df50f4b0500eae24de",
+        "word": "試験に受かる",
+        "reading": "しけんにうかる",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "to take an exam"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "受",
+      "kanjiCharacters": [
+        "受"
+      ],
+      "hanViet": "THÍ NGHIỆM THỤ",
+      "meaningVi": "đỗ kì thi",
+      "sourceFurigana": "しけんにうかる",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "page-028-left"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "ae7bf4b275",
+        "word": "受け取る",
+        "reading": "うけとる",
+        "romaji": "uketoru",
+        "level": "N3",
+        "meanings": [
+          "to receive",
+          "to get",
+          "to accept",
+          "to take"
+        ],
+        "examples": [
+          {
+            "japanese": "この贈り物は受け取れません。",
+            "english": "I cannot accept this gift."
+          },
+          {
+            "japanese": "小切手で受け取ってもらえますか。",
+            "english": "Will you take a check?"
+          }
+        ]
+      },
+      "kanjiCharacter": "受",
+      "kanjiCharacters": [
+        "受"
+      ],
+      "hanViet": "THỤ THỦ",
+      "meaningVi": "nhận",
+      "sourceFurigana": "うけとる",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "page-028-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "4bdd43130b",
+        "word": "受付",
+        "reading": "うけつけ",
+        "romaji": "uketsuke",
+        "level": "N4",
+        "meanings": [
+          "receipt"
+        ],
+        "examples": [
+          {
+            "japanese": "受付で入院の手続きをしてください。",
+            "english": "You have to fill out an application for admission to the hospital at the front desk."
+          },
+          {
+            "japanese": "入院の受付窓口はどこですか。",
+            "english": "Where is the admission's office?"
+          }
+        ]
+      },
+      "kanjiCharacter": "受",
+      "kanjiCharacters": [
+        "受"
+      ],
+      "hanViet": "THỤ PHÓ",
+      "meaningVi": "lễ tân",
+      "sourceFurigana": "うけつけ",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "page-028-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "18b65422bb",
+        "word": "受験",
+        "reading": "じゅけん",
+        "romaji": "juken",
+        "level": "N2",
+        "meanings": [
+          "taking an examination"
+        ],
+        "examples": [
+          {
+            "japanese": "受験したが失敗するだけだった。",
+            "english": "I sat the exam only to fail it."
+          },
+          {
+            "japanese": "私は受験勉強に専念するつもりです。",
+            "english": "I will devote myself to studying for the entrance exams."
+          }
+        ]
+      },
+      "kanjiCharacter": "受",
+      "kanjiCharacters": [
+        "受"
+      ],
+      "hanViet": "THỤ NGHIỆM",
+      "meaningVi": "dự thi",
+      "sourceFurigana": "じゅけん",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "page-028-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-cf87fe335d8e29e19ade5a23",
+        "word": "受信",
+        "reading": "じゅしん",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "to receive a message"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "受",
+      "kanjiCharacters": [
+        "受"
+      ],
+      "hanViet": "THỤ TÍN",
+      "meaningVi": "nhận tin",
+      "sourceFurigana": "じゅしん",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "page-028-left"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-6e151630d18bccd0dcb923ea",
+        "word": "受賞",
+        "reading": "じゅしょう",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "to receive an award"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "受",
+      "kanjiCharacters": [
+        "受"
+      ],
+      "hanViet": "THỤ THƯỞNG",
+      "meaningVi": "giành giải thưởng",
+      "sourceFurigana": "じゅしょう",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "page-028-left"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "b65151eaec",
+        "word": "一般",
+        "reading": "いっぱん",
+        "romaji": "ippan",
+        "level": "N3",
+        "meanings": [
+          "general",
+          "liberal",
+          "universal",
+          "ordinary",
+          "average"
+        ],
+        "examples": [
+          {
+            "japanese": "その理論はまだ一般に認められていない。",
+            "english": "The theory is not accepted yet."
+          },
+          {
+            "japanese": "一般入場料は大人が７ドルです。",
+            "english": "General admission is $7 for adults."
+          }
+        ]
+      },
+      "kanjiCharacter": "般",
+      "kanjiCharacters": [
+        "般"
+      ],
+      "hanViet": "NHẤT BÀN",
+      "meaningVi": "thông thường",
+      "sourceFurigana": "いっぱん",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "page-028-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-f722bbb368a2b65167df6ead",
+        "word": "一般的",
+        "reading": "いっぱんてき",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "usual, general, ordinary"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "般",
+      "kanjiCharacters": [
+        "般"
+      ],
+      "hanViet": "NHẤT BÀN ĐÍCH",
+      "meaningVi": "kiểu thông thường",
+      "sourceFurigana": "いっぱんてき",
+      "pages": [
+        28
+      ],
+      "imageAssetIds": [
+        "page-028-left"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "3adb9ea016",
+        "word": "資料",
+        "reading": "しりょう",
+        "romaji": "shiryou",
+        "level": "N2",
+        "meanings": [
+          "materials",
+          "data"
+        ],
+        "examples": [
+          {
+            "japanese": "新しい資料をお送りください。",
+            "english": "Please send us more information."
+          },
+          {
+            "japanese": "その資料はこの部署にはありません。",
+            "english": "Our department doesn't have that information."
+          }
+        ]
+      },
+      "kanjiCharacter": "資",
+      "kanjiCharacters": [
+        "資"
+      ],
+      "hanViet": "TƯ LIỆU",
+      "meaningVi": "tài liệu",
+      "sourceFurigana": "しりょう",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "page-029-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "8b7f4fc480",
+        "word": "資格",
+        "reading": "しかく",
+        "romaji": "shikaku",
+        "level": "N1",
+        "meanings": [
+          "qualifications",
+          "requirements",
+          "capabilities"
+        ],
+        "examples": [
+          {
+            "japanese": "彼には弁護士の資格がある。",
+            "english": "He is qualified as a solicitor."
+          },
+          {
+            "japanese": "彼女は看護婦の資格を持っている。",
+            "english": "She is qualified as a nurse."
+          }
+        ]
+      },
+      "kanjiCharacter": "資",
+      "kanjiCharacters": [
+        "資"
+      ],
+      "hanViet": "TƯ CÁCH",
+      "meaningVi": "tư cách, chứng chỉ",
+      "sourceFurigana": "しかく",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "page-029-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "6711714ac5",
+        "word": "資源",
+        "reading": "しげん",
+        "romaji": "shigen",
+        "level": "N3",
+        "meanings": [
+          "resources"
+        ],
+        "examples": [
+          {
+            "japanese": "海は各種の資源を与えてくれる。",
+            "english": "The ocean affords various kinds of resources."
+          },
+          {
+            "japanese": "戦争が国の資源と労働力を使い果たしてしまった。",
+            "english": "War bankrupted the nation's resources and manpower."
+          }
+        ]
+      },
+      "kanjiCharacter": "資",
+      "kanjiCharacters": [
+        "資"
+      ],
+      "hanViet": "TƯ NGUYÊN",
+      "meaningVi": "tài nguyên",
+      "sourceFurigana": "しげん",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "page-029-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "8c98c01eff",
+        "word": "集まる",
+        "reading": "あつまる",
+        "romaji": "atsumaru",
+        "level": "N4",
+        "meanings": [
+          "to gather"
+        ],
+        "examples": [
+          {
+            "japanese": "通りに人がたくさん集まっている。",
+            "english": "There is a crowd of people on the street."
+          },
+          {
+            "japanese": "たくさんの学生がそこに集まった。",
+            "english": "Dozens of students gathered there."
+          }
+        ]
+      },
+      "kanjiCharacter": "集",
+      "kanjiCharacters": [
+        "集"
+      ],
+      "hanViet": "TẬP",
+      "meaningVi": "tập chung",
+      "sourceFurigana": "あつまる",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "page-029-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "b00801af22",
+        "word": "集める",
+        "reading": "あつめる",
+        "romaji": "atsumeru",
+        "level": "N4",
+        "meanings": [
+          "to collect something"
+        ],
+        "examples": [
+          {
+            "japanese": "毎週月曜日にゴミを集めにきます。",
+            "english": "They collect our garbage every Monday."
+          },
+          {
+            "japanese": "ケンは古いコインを集めている。",
+            "english": "Ken collects old coins."
+          }
+        ]
+      },
+      "kanjiCharacter": "集",
+      "kanjiCharacters": [
+        "集"
+      ],
+      "hanViet": "TẬP",
+      "meaningVi": "thu gom, sưu tập",
+      "sourceFurigana": "あつめる",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "page-029-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "90d6ce8c2d",
+        "word": "集合",
+        "reading": "しゅうごう",
+        "romaji": "shuugou",
+        "level": "N2",
+        "meanings": [
+          "gathering",
+          "assembly",
+          "meeting",
+          "set (math)"
+        ],
+        "examples": [
+          {
+            "japanese": "隊長は部下に直ちに集合するように命令した。",
+            "english": "The captain ordered his men to gather at once."
+          },
+          {
+            "japanese": "日曜日に集合しよう。",
+            "english": "Let's get together on Sunday."
+          }
+        ]
+      },
+      "kanjiCharacter": "集",
+      "kanjiCharacters": [
+        "集"
+      ],
+      "hanViet": "TẬP HỢP",
+      "meaningVi": "tập chung, tập hợp",
+      "sourceFurigana": "しゅうごう",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "page-029-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "f427f2ab2d",
+        "word": "集中",
+        "reading": "しゅうちゅう",
+        "romaji": "shuuchuu",
+        "level": "N3",
+        "meanings": [
+          "concentration",
+          "focusing the mind"
+        ],
+        "examples": [
+          {
+            "japanese": "私は読書に集中していた。",
+            "english": "I was concentrating on reading."
+          },
+          {
+            "japanese": "彼の仕事の大半が都市部に集中している。",
+            "english": "The bulk of his work is in the urban area."
+          }
+        ]
+      },
+      "kanjiCharacter": "集",
+      "kanjiCharacters": [
+        "集"
+      ],
+      "hanViet": "TẬP TRUNG",
+      "meaningVi": "tập trung",
+      "sourceFurigana": "しゅうちゅう",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "page-029-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "50a9da1fbd",
+        "word": "集金",
+        "reading": "しゅうきん",
+        "romaji": "shuukin",
+        "level": "N2",
+        "meanings": [
+          "money collection"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "集",
+      "kanjiCharacters": [
+        "集"
+      ],
+      "hanViet": "TẬP KIM",
+      "meaningVi": "thu tiền",
+      "sourceFurigana": "しゅうきん",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "page-029-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-d121146f926d6ab1e52b7708",
+        "word": "写真集",
+        "reading": "しゃしんしゅう",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "photo album"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "集",
+      "kanjiCharacters": [
+        "集"
+      ],
+      "hanViet": "TẢ CHÂN TẬP",
+      "meaningVi": "album ảnh",
+      "sourceFurigana": "しゃしんしゅう",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "page-029-left"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "ff42db8965",
+        "word": "集団",
+        "reading": "しゅうだん",
+        "romaji": "shuudan",
+        "level": "N3",
+        "meanings": [
+          "group",
+          "mass"
+        ],
+        "examples": [
+          {
+            "japanese": "君はいまやエリート集団の一員だ。",
+            "english": "You are now among the elite."
+          },
+          {
+            "japanese": "日本人は集団で旅行するのが好きだ。",
+            "english": "The Japanese like to travel in groups."
+          }
+        ]
+      },
+      "kanjiCharacter": "集",
+      "kanjiCharacters": [
+        "集"
+      ],
+      "hanViet": "TẬP ĐOÀN",
+      "meaningVi": "tập thể",
+      "sourceFurigana": "しゅうだん",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "page-029-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "8ec35978bd",
+        "word": "辞書",
+        "reading": "じしょ",
+        "romaji": "jisho",
+        "level": "N5",
+        "meanings": [
+          "dictionary"
+        ],
+        "examples": [
+          {
+            "japanese": "それはどの辞書にもでています。",
+            "english": "You find it in any dictionary."
+          },
+          {
+            "japanese": "これこそずっとほしかった辞書です。",
+            "english": "This is the very dictionary that I have wanted so long."
+          }
+        ]
+      },
+      "kanjiCharacter": "辞",
+      "kanjiCharacters": [
+        "辞"
+      ],
+      "hanViet": "TỪ THƯ",
+      "meaningVi": "từ điển",
+      "sourceFurigana": "じしょ",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "page-029-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "695b6626d4",
+        "word": "辞典",
+        "reading": "じてん",
+        "romaji": "jiten",
+        "level": "N4",
+        "meanings": [
+          "dictionary"
+        ],
+        "examples": [
+          {
+            "japanese": "私はいつも辞典を３冊手元に置いています。",
+            "english": "I always keep three dictionaries at hand."
+          }
+        ]
+      },
+      "kanjiCharacter": "辞",
+      "kanjiCharacters": [
+        "辞"
+      ],
+      "hanViet": "TỪ ĐIỂN",
+      "meaningVi": "từ điển",
+      "sourceFurigana": "じてん",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "page-029-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "22cc737e03",
+        "word": "辞める",
+        "reading": "やめる",
+        "romaji": "yameru",
+        "level": "N3",
+        "meanings": [
+          "to retire"
+        ],
+        "examples": [
+          {
+            "japanese": "彼は首相を辞めざるを得なかった。",
+            "english": "He was forced to resign as prime minister."
+          },
+          {
+            "japanese": "今は仕事を辞めたいとは思わない。",
+            "english": "I don't want to resign my job at present."
+          }
+        ]
+      },
+      "kanjiCharacter": "辞",
+      "kanjiCharacters": [
+        "辞"
+      ],
+      "hanViet": "TỪ",
+      "meaningVi": "thôi, từ bỏ",
+      "sourceFurigana": "やめる",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "page-029-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "59d3bcdf1e",
+        "word": "情報",
+        "reading": "じょうほう",
+        "romaji": "jouhou",
+        "level": "N3",
+        "meanings": [
+          "information",
+          "(military) intelligence"
+        ],
+        "examples": [
+          {
+            "japanese": "この情報は正しいか。",
+            "english": "Is this information right?"
+          },
+          {
+            "japanese": "今週の映画情報を教えてください。",
+            "english": "What movies are playing this week?"
+          }
+        ]
+      },
+      "kanjiCharacter": "情",
+      "kanjiCharacters": [
+        "情"
+      ],
+      "hanViet": "TÌNH BÁO",
+      "meaningVi": "thông tin",
+      "sourceFurigana": "じょうほう",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "page-029-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "fbf3bca708",
+        "word": "事情",
+        "reading": "じじょう",
+        "romaji": "jijou",
+        "level": "N3",
+        "meanings": [
+          "circumstances",
+          "consideration",
+          "conditions",
+          "situation",
+          "reasons"
+        ],
+        "examples": [
+          {
+            "japanese": "彼女はすべての事情を利用する。",
+            "english": "She takes every circumstance into account."
+          },
+          {
+            "japanese": "彼は中国の事情に通じている。",
+            "english": "He is familiar with what is going on in China."
+          }
+        ]
+      },
+      "kanjiCharacter": "情",
+      "kanjiCharacters": [
+        "情"
+      ],
+      "hanViet": "SỰ TÌNH",
+      "meaningVi": "hoàn cảnh, tình hình",
+      "sourceFurigana": "じじょう",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "page-029-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "c2dcadfe14",
+        "word": "感情",
+        "reading": "かんじょう",
+        "romaji": "kanjou",
+        "level": "N3",
+        "meanings": [
+          "emotion(s)",
+          "feeling(s)",
+          "sentiment"
+        ],
+        "examples": [
+          {
+            "japanese": "声の調子が感情を伝える事もある。",
+            "english": "Tone of voice can indicate feelings."
+          },
+          {
+            "japanese": "彼は人間としての感情を欠いていた。",
+            "english": "He was devoid of human feeling."
+          }
+        ]
+      },
+      "kanjiCharacter": "情",
+      "kanjiCharacters": [
+        "情"
+      ],
+      "hanViet": "CẢM TÌNH",
+      "meaningVi": "cảm tình",
+      "sourceFurigana": "かんじょう",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "page-029-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "186847c962",
+        "word": "苦情",
+        "reading": "くじょう",
+        "romaji": "kujou",
+        "level": "N2",
+        "meanings": [
+          "complaint",
+          "troubles",
+          "objection"
+        ],
+        "examples": [
+          {
+            "japanese": "私はあなたの苦情について書いている。",
+            "english": "I am writing in relation to your complaint."
+          },
+          {
+            "japanese": "彼女は支配人にサービスが悪いと苦情を言った。",
+            "english": "She complained to the manager about the service."
+          }
+        ]
+      },
+      "kanjiCharacter": "情",
+      "kanjiCharacters": [
+        "情"
+      ],
+      "hanViet": "KHỔ TÌNH",
+      "meaningVi": "phàn nàn",
+      "sourceFurigana": "くじょう",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "page-029-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "f5a8d92a63",
+        "word": "整理",
+        "reading": "せいり",
+        "romaji": "seiri",
+        "level": "N3",
+        "meanings": [
+          "sorting",
+          "arrangement",
+          "adjustment",
+          "regulation"
+        ],
+        "examples": [
+          {
+            "japanese": "部屋の整理をしたほうがいいよ。",
+            "english": "You should set your room in order."
+          },
+          {
+            "japanese": "部屋の中をきちんと整理しなさい。",
+            "english": "Make your room tidy."
+          }
+        ]
+      },
+      "kanjiCharacter": "整",
+      "kanjiCharacters": [
+        "整"
+      ],
+      "hanViet": "CHỈNH LÝ",
+      "meaningVi": "sắp xếp",
+      "sourceFurigana": "せいり",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "page-029-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "45ba6efa0f",
+        "word": "調整",
+        "reading": "ちょうせい",
+        "romaji": "chousei",
+        "level": "N2",
+        "meanings": [
+          "regulation",
+          "adjustment",
+          "tuning"
+        ],
+        "examples": [
+          {
+            "japanese": "シートを自分に合うように調整してください。",
+            "english": "Please adjust the seat to fit you."
+          },
+          {
+            "japanese": "彼はクラリネットを調整してもらった。",
+            "english": "He had his clarinet tuned."
+          }
+        ]
+      },
+      "kanjiCharacter": "整",
+      "kanjiCharacters": [
+        "整",
+        "調"
+      ],
+      "hanViet": "ĐIỀU CHỈNH",
+      "meaningVi": "điều chỉnh",
+      "sourceFurigana": "ちょうせい",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "page-029-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "beb32f751c",
+        "word": "調べる",
+        "reading": "しらべる",
+        "romaji": "shiraberu",
+        "level": "N4",
+        "meanings": [
+          "to investigate"
+        ],
+        "examples": [
+          {
+            "japanese": "ちょっと調べてることがあるから。",
+            "english": "I just wanna nose around a bit."
+          },
+          {
+            "japanese": "家は買う前によく調べるべきだ。",
+            "english": "You should go over a house before buying it."
+          }
+        ]
+      },
+      "kanjiCharacter": "調",
+      "kanjiCharacters": [
+        "調"
+      ],
+      "hanViet": "ĐIỀU",
+      "meaningVi": "điều tra",
+      "sourceFurigana": "しらべる",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "page-029-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "4dc252fa39",
+        "word": "調査",
+        "reading": "ちょうさ",
+        "romaji": "chousa",
+        "level": "N3",
+        "meanings": [
+          "investigation",
+          "examination",
+          "inquiry",
+          "survey"
+        ],
+        "examples": [
+          {
+            "japanese": "その調査は進行中です。",
+            "english": "The investigation is under way."
+          },
+          {
+            "japanese": "彼らはその問題の調査をはじめた。",
+            "english": "They began to look into the problem."
+          }
+        ]
+      },
+      "kanjiCharacter": "調",
+      "kanjiCharacters": [
+        "調"
+      ],
+      "hanViet": "ĐIỀU TRA",
+      "meaningVi": "điều tra",
+      "sourceFurigana": "ちょうさ",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "page-029-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "94696ff83d",
+        "word": "調子",
+        "reading": "ちょうし",
+        "romaji": "choushi",
+        "level": "N3",
+        "meanings": [
+          "tune",
+          "tone",
+          "key"
+        ],
+        "examples": [
+          {
+            "japanese": "あなたの新しい車は調子よく動いていますか。",
+            "english": "Is your new car behaving well?"
+          },
+          {
+            "japanese": "声の調子が感情を伝える事もある。",
+            "english": "Tone of voice can indicate feelings."
+          }
+        ]
+      },
+      "kanjiCharacter": "調",
+      "kanjiCharacters": [
+        "調"
+      ],
+      "hanViet": "ĐIỀU TỬ",
+      "meaningVi": "tình trạng",
+      "sourceFurigana": "ちょうし",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "page-029-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "e96e1a98b6",
+        "word": "調味料",
+        "reading": "ちょうみりょう",
+        "romaji": "choumiryou",
+        "level": "N2",
+        "meanings": [
+          "condiment",
+          "seasoning"
+        ],
+        "examples": [
+          {
+            "japanese": "市販の調味料よりうまいと言いきれる。",
+            "english": "I can definitively say that this seasoning tastes better than anything you could buy in a store."
+          },
+          {
+            "japanese": "この調味料、万能すぎて何にでもかけてる。",
+            "english": "This seasoning is so versatile that you can put it on anything."
+          }
+        ]
+      },
+      "kanjiCharacter": "調",
+      "kanjiCharacters": [
+        "調"
+      ],
+      "hanViet": "ĐIỀU VỊ LIỆU",
+      "meaningVi": "gia vị",
+      "sourceFurigana": "ちょうみりょう",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "page-029-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "88053a8557",
+        "word": "調節",
+        "reading": "ちょうせつ",
+        "romaji": "chousetsu",
+        "level": "N2",
+        "meanings": [
+          "regulation",
+          "adjustment",
+          "control"
+        ],
+        "examples": [
+          {
+            "japanese": "このつまみを回すことでテレビの色を調節できます。",
+            "english": "You can adjust the color on the TV by turning this knob."
+          },
+          {
+            "japanese": "彼女はテレビの調節を彼に頼んだ。",
+            "english": "She asked him to adjust the TV set."
+          }
+        ]
+      },
+      "kanjiCharacter": "調",
+      "kanjiCharacters": [
+        "調"
+      ],
+      "hanViet": "ĐIỀU TIẾT",
+      "meaningVi": "điều chỉnh",
+      "sourceFurigana": "ちょうせつ",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "page-029-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "5c8702fe01",
+        "word": "進む",
+        "reading": "すすむ",
+        "romaji": "susumu",
+        "level": "N4",
+        "meanings": [
+          "to make progress"
+        ],
+        "examples": [
+          {
+            "japanese": "英語の勉強は進んでいますか？",
+            "english": "How are you getting along with your English study?"
+          },
+          {
+            "japanese": "その国はさらに工業化が進んでいる。",
+            "english": "The country is well on the way to industrialization."
+          }
+        ]
+      },
+      "kanjiCharacter": "進",
+      "kanjiCharacters": [
+        "進"
+      ],
+      "hanViet": "TIẾN",
+      "meaningVi": "tiến",
+      "sourceFurigana": "すすむ",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "page-029-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "0cc06624f2",
+        "word": "進める",
+        "reading": "すすめる",
+        "romaji": "susumeru",
+        "level": "N3",
+        "meanings": [
+          "to advance",
+          "to promote",
+          "to hasten"
+        ],
+        "examples": [
+          {
+            "japanese": "その計画は進められている。",
+            "english": "The project is underway."
+          },
+          {
+            "japanese": "この仕事をどんどん進めなさい。",
+            "english": "Go ahead with this work."
+          }
+        ]
+      },
+      "kanjiCharacter": "進",
+      "kanjiCharacters": [
+        "進"
+      ],
+      "hanViet": "TIẾN",
+      "meaningVi": "tiến hành",
+      "sourceFurigana": "すすめる",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "page-029-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "4ee42f5330",
+        "word": "進学",
+        "reading": "しんがく",
+        "romaji": "shingaku",
+        "level": "N3",
+        "meanings": [
+          "going on to university"
+        ],
+        "examples": [
+          {
+            "japanese": "彼は大学院に進学しないだろう。",
+            "english": "He won't go on to graduate school."
+          },
+          {
+            "japanese": "４０％もの生徒が大学に進学する。",
+            "english": "No less than 40 percent of students go on to university."
+          }
+        ]
+      },
+      "kanjiCharacter": "進",
+      "kanjiCharacters": [
+        "進"
+      ],
+      "hanViet": "TIẾN HỌC",
+      "meaningVi": "học lên cao",
+      "sourceFurigana": "しんがく",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "page-029-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "c3426903e6",
+        "word": "前進",
+        "reading": "ぜんしん",
+        "romaji": "zenshin",
+        "level": "N3",
+        "meanings": [
+          "advance",
+          "drive",
+          "progress"
+        ],
+        "examples": [
+          {
+            "japanese": "彼は前進も後退もすまいと決めた。",
+            "english": "He decided neither to advance nor to retreat."
+          },
+          {
+            "japanese": "前進しないことは後退につながる。",
+            "english": "Not to advance is to go back."
+          }
+        ]
+      },
+      "kanjiCharacter": "進",
+      "kanjiCharacters": [
+        "進"
+      ],
+      "hanViet": "TIỀN TIẾN",
+      "meaningVi": "tiến về phía trước",
+      "sourceFurigana": "ぜんしん",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "page-029-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "e7e0343eb0",
+        "word": "進歩",
+        "reading": "しんぽ",
+        "romaji": "shinpo",
+        "level": "N3",
+        "meanings": [
+          "progress",
+          "development"
+        ],
+        "examples": [
+          {
+            "japanese": "科学の進歩は止まることがない。",
+            "english": "Advance in science is continuous."
+          },
+          {
+            "japanese": "彼は英語がほとんど進歩しなかった。",
+            "english": "He has made little progress in his English."
+          }
+        ]
+      },
+      "kanjiCharacter": "歩",
+      "kanjiCharacters": [
+        "歩",
+        "進"
+      ],
+      "hanViet": "TIẾN BỘ",
+      "meaningVi": "tiến bộ",
+      "sourceFurigana": "しんぽ",
+      "pages": [
+        29
+      ],
+      "imageAssetIds": [
+        "page-029-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "bcb7922671",
+        "word": "歴史",
+        "reading": "れきし",
+        "romaji": "rekishi",
+        "level": "N4",
+        "meanings": [
+          "history"
+        ],
+        "examples": [
+          {
+            "japanese": "私は地理より歴史が好きだ。",
+            "english": "I prefer history to geography."
+          },
+          {
+            "japanese": "私は歴史を研究したいと思います。",
+            "english": "I want to study history."
+          }
+        ]
+      },
+      "kanjiCharacter": "歴",
+      "kanjiCharacters": [
+        "歴"
+      ],
+      "hanViet": "LỊCH SỬ",
+      "meaningVi": "lịch sử",
+      "sourceFurigana": "れきし",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "6714738f83",
+        "word": "学歴",
+        "reading": "がくれき",
+        "romaji": "gakureki",
+        "level": "N1",
+        "meanings": [
+          "academic background"
+        ],
+        "examples": [
+          {
+            "japanese": "給料は、経験と学歴に基づいて決まります。",
+            "english": "Pay will be based on experience and educational background."
+          },
+          {
+            "japanese": "彼は学歴を鼻にかけている。",
+            "english": "He boasts of his education."
+          }
+        ]
+      },
+      "kanjiCharacter": "歴",
+      "kanjiCharacters": [
+        "歴"
+      ],
+      "hanViet": "HỌC LỊCH",
+      "meaningVi": "học vấn",
+      "sourceFurigana": "がくれき",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "0167b18f74",
+        "word": "種",
+        "reading": "たね",
+        "romaji": "tane",
+        "level": "N3",
+        "meanings": [
+          "seed",
+          "material",
+          "cause",
+          "source"
+        ],
+        "examples": [
+          {
+            "japanese": "そんなことをすれば笑いものの種なるよ。",
+            "english": "If you do that, you're going to subject yourself to ridicule."
+          },
+          {
+            "japanese": "彼には不平の種なんか一つもない。",
+            "english": "He's got nothing to grouse about."
+          }
+        ]
+      },
+      "kanjiCharacter": "種",
+      "kanjiCharacters": [
+        "種"
+      ],
+      "hanViet": "CHỦNG",
+      "meaningVi": "hạt",
+      "sourceFurigana": "たね",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "04ee2e546f",
+        "word": "種類",
+        "reading": "しゅるい",
+        "romaji": "shurui",
+        "level": "N3",
+        "meanings": [
+          "variety",
+          "kind",
+          "type"
+        ],
+        "examples": [
+          {
+            "japanese": "動物園にはたくさんの種類の動物がいる。",
+            "english": "There are many kinds of animals in the zoo."
+          },
+          {
+            "japanese": "どんな種類のビールがありますか。",
+            "english": "What kinds of beers do you have?"
+          }
+        ]
+      },
+      "kanjiCharacter": "種",
+      "kanjiCharacters": [
+        "種",
+        "類"
+      ],
+      "hanViet": "CHỦNG LOẠI",
+      "meaningVi": "loại, chủng loại",
+      "sourceFurigana": "しゅるい",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "2a534a4917",
+        "word": "書類",
+        "reading": "しょるい",
+        "romaji": "shorui",
+        "level": "N3",
+        "meanings": [
+          "documents",
+          "official papers"
+        ],
+        "examples": [
+          {
+            "japanese": "この手紙を書類にしてもらいたい。",
+            "english": "I want this letter registered."
+          },
+          {
+            "japanese": "彼はその書類を見る地位にあった。",
+            "english": "He had access to the papers."
+          }
+        ]
+      },
+      "kanjiCharacter": "類",
+      "kanjiCharacters": [
+        "類"
+      ],
+      "hanViet": "THƯ LOẠI",
+      "meaningVi": "giấy tờ",
+      "sourceFurigana": "しょるい",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "16c8d1b9b7",
+        "word": "衣類",
+        "reading": "いるい",
+        "romaji": "irui",
+        "level": "N1",
+        "meanings": [
+          "clothes",
+          "clothing",
+          "garments"
+        ],
+        "examples": [
+          {
+            "japanese": "男性用の衣類はゆったりしている。",
+            "english": "Men's clothing is loose fitting."
+          },
+          {
+            "japanese": "上着は、衣類の１つである。",
+            "english": "A coat is an article of clothing."
+          }
+        ]
+      },
+      "kanjiCharacter": "類",
+      "kanjiCharacters": [
+        "類"
+      ],
+      "hanViet": "Y LOẠI",
+      "meaningVi": "quần áo",
+      "sourceFurigana": "いるい",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "ec1bdccf03",
+        "word": "変わる",
+        "reading": "かわる",
+        "romaji": "kawaru",
+        "level": "N4",
+        "meanings": [
+          "to change"
+        ],
+        "examples": [
+          {
+            "japanese": "私のE-mailアドレスが変わりました。",
+            "english": "My e-mail address has been changed."
+          },
+          {
+            "japanese": "最近変わった海洋生物が発見された。",
+            "english": "A strange marine creature was found recently."
+          }
+        ]
+      },
+      "kanjiCharacter": "変",
+      "kanjiCharacters": [
+        "変"
+      ],
+      "hanViet": "BIẾN",
+      "meaningVi": "thay đổi",
+      "sourceFurigana": "かわる",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "64e3e16740",
+        "word": "変える",
+        "reading": "かえる",
+        "romaji": "kaeru",
+        "level": "N4",
+        "meanings": [
+          "to change"
+        ],
+        "examples": [
+          {
+            "japanese": "なんで彼は考えを変えたのか。",
+            "english": "What made him change his mind?"
+          },
+          {
+            "japanese": "父さんは考えを変えると思うかい。",
+            "english": "Do you think Dad will change his mind?"
+          }
+        ]
+      },
+      "kanjiCharacter": "変",
+      "kanjiCharacters": [
+        "変"
+      ],
+      "hanViet": "BIẾN",
+      "meaningVi": "thay đổi",
+      "sourceFurigana": "かえる",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "eac8dadcd3",
+        "word": "変化",
+        "reading": "へんか",
+        "romaji": "henka",
+        "level": "N3",
+        "meanings": [
+          "change",
+          "variation",
+          "alteration",
+          "mutation"
+        ],
+        "examples": [
+          {
+            "japanese": "言語は人間と同じように変化する。",
+            "english": "Language changes as human beings do."
+          },
+          {
+            "japanese": "この動詞の変化を言えますか。",
+            "english": "Can you conjugate this verb?"
+          }
+        ]
+      },
+      "kanjiCharacter": "変",
+      "kanjiCharacters": [
+        "変",
+        "化"
+      ],
+      "hanViet": "BIẾN HOÁ",
+      "meaningVi": "thay đổi",
+      "sourceFurigana": "へんか",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "0f80788417",
+        "word": "変",
+        "reading": "へん",
+        "romaji": "hen",
+        "level": "N4",
+        "meanings": [
+          "strange"
+        ],
+        "examples": [
+          {
+            "japanese": "そのオレンジは後味が変だった。",
+            "english": "The orange left a strange taste in my mouth."
+          },
+          {
+            "japanese": "その男の行動はとても変だった。",
+            "english": "The man's behavior was very odd."
+          }
+        ]
+      },
+      "kanjiCharacter": "変",
+      "kanjiCharacters": [
+        "変"
+      ],
+      "hanViet": "BIẾN",
+      "meaningVi": "kì lạ",
+      "sourceFurigana": "へん",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-9985d71cb313ea459308e1aa",
+        "word": "大変",
+        "reading": "たいへん",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "very, serious"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "変",
+      "kanjiCharacters": [
+        "変"
+      ],
+      "hanViet": "ĐẠI BIẾN",
+      "meaningVi": "vất vả",
+      "sourceFurigana": "たいへん",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "a2838ec535",
+        "word": "化学",
+        "reading": "かがく",
+        "romaji": "kagaku",
+        "level": "N3",
+        "meanings": [
+          "chemistry"
+        ],
+        "examples": [
+          {
+            "japanese": "貴方は、化学を勉強しますか。",
+            "english": "Do you study chemistry?"
+          },
+          {
+            "japanese": "彼らは化学の新しい実験をした。",
+            "english": "They carried out a new experiment in chemistry."
+          }
+        ]
+      },
+      "kanjiCharacter": "化",
+      "kanjiCharacters": [
+        "化"
+      ],
+      "hanViet": "HOÁ HỌC",
+      "meaningVi": "hóa học",
+      "sourceFurigana": "かがく",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "2f79469321",
+        "word": "文化",
+        "reading": "ぶんか",
+        "romaji": "bunka",
+        "level": "N4",
+        "meanings": [
+          "culture"
+        ],
+        "examples": [
+          {
+            "japanese": "私はギリシャ文化について学んだ。",
+            "english": "I learned about Greek culture."
+          },
+          {
+            "japanese": "外国の文化について学ぶのは楽しい。",
+            "english": "It's fun to learn about foreign cultures."
+          }
+        ]
+      },
+      "kanjiCharacter": "化",
+      "kanjiCharacters": [
+        "化"
+      ],
+      "hanViet": "VĂN HOÁ",
+      "meaningVi": "văn hóa",
+      "sourceFurigana": "ぶんか",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "b76277df15",
+        "word": "化粧",
+        "reading": "けしょう",
+        "romaji": "keshou",
+        "level": "N3",
+        "meanings": [
+          "make-up (cosmetic)"
+        ],
+        "examples": [
+          {
+            "japanese": "こってり化粧した顔は異様である。",
+            "english": "A face with too much make up looks strange."
+          },
+          {
+            "japanese": "彼女はいつもうまく化粧している。",
+            "english": "She is always well made up."
+          }
+        ]
+      },
+      "kanjiCharacter": "化",
+      "kanjiCharacters": [
+        "化"
+      ],
+      "hanViet": "HOÁ TRANG",
+      "meaningVi": "mỹ phẩm",
+      "sourceFurigana": "けしょう",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-151aff8444cf95b934ef5959",
+        "word": "機械化",
+        "reading": "きかいか",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "mechanization"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "化",
+      "kanjiCharacters": [
+        "化"
+      ],
+      "hanViet": "CƠ GIỚI HOÁ",
+      "meaningVi": "cơ giới hóa",
+      "sourceFurigana": "きかいか",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-e729c1b1dcee24388f76a7f1",
+        "word": "～化",
+        "reading": "か",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "change to ～"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "化",
+      "kanjiCharacters": [
+        "化"
+      ],
+      "hanViet": "HOÁ",
+      "meaningVi": "～ hóa",
+      "sourceFurigana": "か",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "400fee0ea3",
+        "word": "理解",
+        "reading": "りかい",
+        "romaji": "rikai",
+        "level": "N3",
+        "meanings": [
+          "understanding",
+          "comprehension"
+        ],
+        "examples": [
+          {
+            "japanese": "わたしはあなたの言うことが理解できる。",
+            "english": "I can understand what you are saying."
+          },
+          {
+            "japanese": "母だけが本当に私を理解している。",
+            "english": "Only my mother really understands me."
+          }
+        ]
+      },
+      "kanjiCharacter": "解",
+      "kanjiCharacters": [
+        "解"
+      ],
+      "hanViet": "LÝ GIẢI",
+      "meaningVi": "lí giải, hiểu",
+      "sourceFurigana": "りかい",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "f25bc9cd9e",
+        "word": "解決",
+        "reading": "かいけつ",
+        "romaji": "kaiketsu",
+        "level": "N3",
+        "meanings": [
+          "settlement",
+          "solution",
+          "resolution"
+        ],
+        "examples": [
+          {
+            "japanese": "その問題はまだ解決されていない。",
+            "english": "The problem is not settled yet."
+          },
+          {
+            "japanese": "彼女は容易にその問題を解決した。",
+            "english": "She solved the problem with ease."
+          }
+        ]
+      },
+      "kanjiCharacter": "解",
+      "kanjiCharacters": [
+        "解"
+      ],
+      "hanViet": "GIẢI QUYẾT",
+      "meaningVi": "giải quyết",
+      "sourceFurigana": "かいけつ",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "5bfe1d2c25",
+        "word": "比べる",
+        "reading": "くらべる",
+        "romaji": "kuraberu",
+        "level": "N4",
+        "meanings": [
+          "to compare"
+        ],
+        "examples": [
+          {
+            "japanese": "ロンドンはパリに比べると大きい。",
+            "english": "London is large, compared with Paris."
+          },
+          {
+            "japanese": "東京と比べたら、ロンドンは小さい。",
+            "english": "In comparison with Tokyo, London is small."
+          }
+        ]
+      },
+      "kanjiCharacter": "比",
+      "kanjiCharacters": [
+        "比"
+      ],
+      "hanViet": "BỈ",
+      "meaningVi": "so sánh",
+      "sourceFurigana": "くらべる",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "34372f5e76",
+        "word": "比較",
+        "reading": "ひかく",
+        "romaji": "hikaku",
+        "level": "N3",
+        "meanings": [
+          "comparison"
+        ],
+        "examples": [
+          {
+            "japanese": "あなたの答えとトムの答えと比較しなさい。",
+            "english": "Compare your answer with Tom's."
+          },
+          {
+            "japanese": "書き写したものを原文と比較せよ。",
+            "english": "Compare the copy with the original."
+          }
+        ]
+      },
+      "kanjiCharacter": "比",
+      "kanjiCharacters": [
+        "比"
+      ],
+      "hanViet": "BỈ GIÁC",
+      "meaningVi": "so sánh",
+      "sourceFurigana": "ひかく",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "f61f8da3d3",
+        "word": "課題",
+        "reading": "かだい",
+        "romaji": "kadai",
+        "level": "N1",
+        "meanings": [
+          "subject",
+          "theme",
+          "task"
+        ],
+        "examples": [
+          {
+            "japanese": "私はとうとうこの課題を終えた。",
+            "english": "At last, I finished this homework."
+          },
+          {
+            "japanese": "その学生は自分の課題に専念した。",
+            "english": "The student concentrated on his subject."
+          }
+        ]
+      },
+      "kanjiCharacter": "課",
+      "kanjiCharacters": [
+        "課"
+      ],
+      "hanViet": "KHÓA ĐỀ",
+      "meaningVi": "bài, vấn đề",
+      "sourceFurigana": "かだい",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-788bf6a6edade839e2f1eb6d",
+        "word": "第1課",
+        "reading": "だいいっか",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "lesson 1"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "課",
+      "kanjiCharacters": [
+        "課"
+      ],
+      "hanViet": "ĐỆ KHÓA",
+      "meaningVi": "bài số 1",
+      "sourceFurigana": "だいか",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "26a19196b7",
+        "word": "課長",
+        "reading": "かちょう",
+        "romaji": "kachou",
+        "level": "N4",
+        "meanings": [
+          "section manager"
+        ],
+        "examples": [
+          {
+            "japanese": "私は課長に任命された。",
+            "english": "I was appointed to section chief."
+          },
+          {
+            "japanese": "彼女は課長に話しかけた。",
+            "english": "She spoke to the section manager."
+          }
+        ]
+      },
+      "kanjiCharacter": "課",
+      "kanjiCharacters": [
+        "課"
+      ],
+      "hanViet": "KHÓA TRƯỜNG",
+      "meaningVi": "trưởng ban",
+      "sourceFurigana": "かちょう",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "26f2ddd0a2",
+        "word": "形",
+        "reading": "かたち",
+        "romaji": "katachi",
+        "level": "N4",
+        "meanings": [
+          "shape"
+        ],
+        "examples": [
+          {
+            "japanese": "物質は温度によって形を変える。",
+            "english": "Matter changes its form according to temperature."
+          },
+          {
+            "japanese": "地球はオレンジの形をしています。",
+            "english": "The earth is the shape of an orange."
+          }
+        ]
+      },
+      "kanjiCharacter": "形",
+      "kanjiCharacters": [
+        "形"
+      ],
+      "hanViet": "HÌNH",
+      "meaningVi": "hình dạng",
+      "sourceFurigana": "かたち",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "5cda324083",
+        "word": "人形",
+        "reading": "にんぎょう",
+        "romaji": "ningyou",
+        "level": "N4",
+        "meanings": [
+          "doll",
+          "figure"
+        ],
+        "examples": [
+          {
+            "japanese": "メアリーは私にアメリカの人形をくれた。",
+            "english": "Mary gave me an American doll."
+          },
+          {
+            "japanese": "その少女は人形をじっと見ていた。",
+            "english": "The girl was gazing at the doll."
+          }
+        ]
+      },
+      "kanjiCharacter": "形",
+      "kanjiCharacters": [
+        "形"
+      ],
+      "hanViet": "NHÂN HÌNH",
+      "meaningVi": "búp bê",
+      "sourceFurigana": "にんぎょう",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-59a96c8567d70f49185e11f8",
+        "word": "三角形",
+        "reading": "さんかくけい",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "triangle"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "形",
+      "kanjiCharacters": [
+        "形"
+      ],
+      "hanViet": "TAM GIÁC HÌNH",
+      "meaningVi": "hình tam giác",
+      "sourceFurigana": "さんかくけい",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-15f4e44ffdad8e025d6e3000",
+        "word": "四角形",
+        "reading": "しかくけい",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "square"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "形",
+      "kanjiCharacters": [
+        "形"
+      ],
+      "hanViet": "TỨ GIÁC HÌNH",
+      "meaningVi": "hình tứ giác",
+      "sourceFurigana": "しかくけい",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "6db2edc7e2",
+        "word": "解答",
+        "reading": "かいとう",
+        "romaji": "kaitou",
+        "level": "N2",
+        "meanings": [
+          "answer",
+          "solution"
+        ],
+        "examples": [
+          {
+            "japanese": "あなたの解答には私たちとしてはまったく不満だ。",
+            "english": "Your answer is anything but satisfactory to us."
+          },
+          {
+            "japanese": "たいがいの場合、彼の解答は正確だ。",
+            "english": "In most cases, his answers are right."
+          }
+        ]
+      },
+      "kanjiCharacter": "答",
+      "kanjiCharacters": [
+        "答",
+        "解"
+      ],
+      "hanViet": "GIẢI ĐÁP",
+      "meaningVi": "trả lời",
+      "sourceFurigana": "かいとう",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-00b555172ebf8371cabb8d40",
+        "word": "正答",
+        "reading": "せいとう",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "correct answer"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "答",
+      "kanjiCharacters": [
+        "答"
+      ],
+      "hanViet": "CHÍNH ĐÁP",
+      "meaningVi": "trả lời đúng",
+      "sourceFurigana": "せいとう",
+      "pages": [
+        30
+      ],
+      "imageAssetIds": [
+        "page-030-left"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "6ce523bcb6",
+        "word": "準備",
+        "reading": "じゅんび",
+        "romaji": "junbi",
+        "level": "N4",
+        "meanings": [
+          "to prepare"
+        ],
+        "examples": [
+          {
+            "japanese": "準備ができるまでちょっと待ってくれ。",
+            "english": "Hang on a bit until I'm ready."
+          },
+          {
+            "japanese": "母は私に昼食の準備をしてくれた。",
+            "english": "Mother prepared lunch for me."
+          }
+        ]
+      },
+      "kanjiCharacter": "準",
+      "kanjiCharacters": [
+        "準",
+        "備"
+      ],
+      "hanViet": "CHUẨN BỊ",
+      "meaningVi": "chuẩn bị",
+      "sourceFurigana": "じゅんび",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "page-031-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "0d7bfd0602",
+        "word": "備える",
+        "reading": "そなえる",
+        "romaji": "sonaeru",
+        "level": "N3",
+        "meanings": [
+          "to furnish",
+          "to provide for",
+          "to equip",
+          "to install"
+        ],
+        "examples": [
+          {
+            "japanese": "このビルは非常階段を備えている。",
+            "english": "The building is equipped with emergency stairs."
+          },
+          {
+            "japanese": "彼女は部屋に美しい家具を備えた。",
+            "english": "She furnished the room with beautiful furniture."
+          }
+        ]
+      },
+      "kanjiCharacter": "備",
+      "kanjiCharacters": [
+        "備"
+      ],
+      "hanViet": "BỊ",
+      "meaningVi": "chuẩn bị, dự phòng",
+      "sourceFurigana": "そなえる",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "page-031-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "140ef1e848",
+        "word": "設備",
+        "reading": "せつび",
+        "romaji": "setsubi",
+        "level": "N3",
+        "meanings": [
+          "equipment",
+          "device",
+          "facilities",
+          "installation"
+        ],
+        "examples": [
+          {
+            "japanese": "諸設備の費用は払っていただきます。",
+            "english": "You have to pay for utilities."
+          },
+          {
+            "japanese": "その実験室には最新式の設備がある。",
+            "english": "The laboratory has the most up-to-date equipment."
+          }
+        ]
+      },
+      "kanjiCharacter": "備",
+      "kanjiCharacters": [
+        "備"
+      ],
+      "hanViet": "THIẾT BỊ",
+      "meaningVi": "thiết bị",
+      "sourceFurigana": "せつび",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "page-031-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "c18796bfd9",
+        "word": "期間",
+        "reading": "きかん",
+        "romaji": "kikan",
+        "level": "N3",
+        "meanings": [
+          "period",
+          "term"
+        ],
+        "examples": [
+          {
+            "japanese": "治るのにどのくらいの期間がかかりますか。",
+            "english": "How long will it take to get well?"
+          },
+          {
+            "japanese": "春休みはどれくらいの期間ですか。",
+            "english": "How long is your spring vacation?"
+          }
+        ]
+      },
+      "kanjiCharacter": "期",
+      "kanjiCharacters": [
+        "期"
+      ],
+      "hanViet": "KỲ GIAN",
+      "meaningVi": "thời gian",
+      "sourceFurigana": "きかん",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "page-031-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "acc981db7a",
+        "word": "短期",
+        "reading": "たんき",
+        "romaji": "tanki",
+        "level": "N2",
+        "meanings": [
+          "short term"
+        ],
+        "examples": [
+          {
+            "japanese": "どんな語学も短期では無理だ。",
+            "english": "Whatever language you study, it takes time."
+          },
+          {
+            "japanese": "短期契約社員達は予告なしに解雇された。",
+            "english": "The short term contract employees were dismissed without notice."
+          }
+        ]
+      },
+      "kanjiCharacter": "期",
+      "kanjiCharacters": [
+        "期"
+      ],
+      "hanViet": "ĐOẢN KỲ",
+      "meaningVi": "ngắn hạn",
+      "sourceFurigana": "たんき",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "page-031-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "5bd15630c9",
+        "word": "学期",
+        "reading": "がっき",
+        "romaji": "gakki",
+        "level": "N3",
+        "meanings": [
+          "term (school)"
+        ],
+        "examples": [
+          {
+            "japanese": "前学期は成績がよかった。",
+            "english": "I had a good report last term."
+          },
+          {
+            "japanese": "今学期は政治学を取っていますか。",
+            "english": "Are you taking politics this semester?"
+          }
+        ]
+      },
+      "kanjiCharacter": "期",
+      "kanjiCharacters": [
+        "期"
+      ],
+      "hanViet": "HỌC KỲ",
+      "meaningVi": "học kì",
+      "sourceFurigana": "がっき",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "page-031-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "29899828b1",
+        "word": "時期",
+        "reading": "じき",
+        "romaji": "jiki",
+        "level": "N3",
+        "meanings": [
+          "time",
+          "season",
+          "period"
+        ],
+        "examples": [
+          {
+            "japanese": "１年のこの時期は天候がよく変わる。",
+            "english": "The weather changes very often at this time of year."
+          },
+          {
+            "japanese": "君は新しい仕事を始める時期だ。",
+            "english": "It is high time you started a new business."
+          }
+        ]
+      },
+      "kanjiCharacter": "期",
+      "kanjiCharacters": [
+        "期"
+      ],
+      "hanViet": "THỜI KỲ",
+      "meaningVi": "thời kì",
+      "sourceFurigana": "じき",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "page-031-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "a4974412ed",
+        "word": "期待",
+        "reading": "きたい",
+        "romaji": "kitai",
+        "level": "N3",
+        "meanings": [
+          "expectation",
+          "anticipation",
+          "hope"
+        ],
+        "examples": [
+          {
+            "japanese": "とにかく万事うまくいくように期待しよう。",
+            "english": "Let's hope for the best anyway."
+          },
+          {
+            "japanese": "彼は両親の財産を期待していた。",
+            "english": "He looked to his parents' property."
+          }
+        ]
+      },
+      "kanjiCharacter": "期",
+      "kanjiCharacters": [
+        "期"
+      ],
+      "hanViet": "KỲ TRÌ",
+      "meaningVi": "mong đợi, kì vọng",
+      "sourceFurigana": "きたい",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "page-031-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "382bde5adf",
+        "word": "限る",
+        "reading": "かぎる",
+        "romaji": "kagiru",
+        "level": "N3",
+        "meanings": [
+          "to restrict",
+          "to limit",
+          "to confine"
+        ],
+        "examples": [
+          {
+            "japanese": "金持ちが必ずしも幸福とは限らない。",
+            "english": "The rich are not always happy."
+          },
+          {
+            "japanese": "暑い日は冷たいビールに限る。",
+            "english": "There is nothing like cold beer on a hot day."
+          }
+        ]
+      },
+      "kanjiCharacter": "限",
+      "kanjiCharacters": [
+        "限"
+      ],
+      "hanViet": "HẠN",
+      "meaningVi": "giới hạn",
+      "sourceFurigana": "かぎる",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "page-031-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "673e068f93",
+        "word": "限定",
+        "reading": "げんてい",
+        "romaji": "gentei",
+        "level": "N1",
+        "meanings": [
+          "limit",
+          "restriction"
+        ],
+        "examples": [
+          {
+            "japanese": "切符の数は限定されていた。",
+            "english": "The number of tickets was limited."
+          },
+          {
+            "japanese": "この版は7,000部に限定されています。",
+            "english": "This edition is limited to seven thousand copies."
+          }
+        ]
+      },
+      "kanjiCharacter": "限",
+      "kanjiCharacters": [
+        "限"
+      ],
+      "hanViet": "HẠN ĐỊNH",
+      "meaningVi": "giới hạn",
+      "sourceFurigana": "げんてい",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "page-031-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "2bbee375a5",
+        "word": "制限",
+        "reading": "せいげん",
+        "romaji": "seigen",
+        "level": "N3",
+        "meanings": [
+          "restriction",
+          "restraint",
+          "limitation"
+        ],
+        "examples": [
+          {
+            "japanese": "彼女はやせるために食事を制限した。",
+            "english": "She went on a reducing diet."
+          },
+          {
+            "japanese": "制限スピードを超えるなよ。",
+            "english": "Don't go beyond the speed limit."
+          }
+        ]
+      },
+      "kanjiCharacter": "限",
+      "kanjiCharacters": [
+        "限"
+      ],
+      "hanViet": "CHẾ HẠN",
+      "meaningVi": "giới hạn",
+      "sourceFurigana": "せいげん",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "page-031-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "c3b808e41e",
+        "word": "数える",
+        "reading": "かぞえる",
+        "romaji": "kazoeru",
+        "level": "N3",
+        "meanings": [
+          "to count"
+        ],
+        "examples": [
+          {
+            "japanese": "あの子は２０まで数えられる。",
+            "english": "That child can count to twenty."
+          },
+          {
+            "japanese": "目を閉じて、１０まで数えなさい。",
+            "english": "Close your eyes, and count to ten."
+          }
+        ]
+      },
+      "kanjiCharacter": "数",
+      "kanjiCharacters": [
+        "数"
+      ],
+      "hanViet": "SỐ",
+      "meaningVi": "đếm",
+      "sourceFurigana": "かぞえる",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "page-031-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "44d7586ff3",
+        "word": "数",
+        "reading": "かず",
+        "romaji": "kazu",
+        "level": "N3",
+        "meanings": [
+          "number",
+          "figure"
+        ],
+        "examples": [
+          {
+            "japanese": "旅行者の数が近年大きく増加した。",
+            "english": "The number of tourists has increased greatly in recent years."
+          },
+          {
+            "japanese": "市内を走る自動車の数が増えた。",
+            "english": "The number of cars driven in the city has increased."
+          }
+        ]
+      },
+      "kanjiCharacter": "数",
+      "kanjiCharacters": [
+        "数"
+      ],
+      "hanViet": "SỐ",
+      "meaningVi": "số lượng, số",
+      "sourceFurigana": "かず",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "page-031-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "55c4301a2c",
+        "word": "数字",
+        "reading": "すうじ",
+        "romaji": "suuji",
+        "level": "N3",
+        "meanings": [
+          "numeral",
+          "figure"
+        ],
+        "examples": [
+          {
+            "japanese": "メーターの数字を読んでください。",
+            "english": "Read the meter."
+          },
+          {
+            "japanese": "それらの数字は、合計があわない。",
+            "english": "These figures don't add up."
+          }
+        ]
+      },
+      "kanjiCharacter": "数",
+      "kanjiCharacters": [
+        "数"
+      ],
+      "hanViet": "SỐ TỰ",
+      "meaningVi": "con số",
+      "sourceFurigana": "すうじ",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "page-031-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "48341cc3a0",
+        "word": "数学",
+        "reading": "すうがく",
+        "romaji": "suugaku",
+        "level": "N4",
+        "meanings": [
+          "mathematics",
+          "arithmetic"
+        ],
+        "examples": [
+          {
+            "japanese": "私にはこの数学の問題はわからない。",
+            "english": "This math problem beats me."
+          },
+          {
+            "japanese": "数学のテストはどうでしたか。",
+            "english": "How was the math test?"
+          }
+        ]
+      },
+      "kanjiCharacter": "数",
+      "kanjiCharacters": [
+        "数"
+      ],
+      "hanViet": "SỐ HỌC",
+      "meaningVi": "toán học",
+      "sourceFurigana": "すうがく",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "page-031-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-23e35ce2f43522047346bca3",
+        "word": "数量",
+        "reading": "すうりょう",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "quantity"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "数",
+      "kanjiCharacters": [
+        "数"
+      ],
+      "hanViet": "SỐ LƯỢNG",
+      "meaningVi": "số lượng",
+      "sourceFurigana": "すうりょう",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "page-031-left"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "f0857f2b13",
+        "word": "点数",
+        "reading": "てんすう",
+        "romaji": "tensuu",
+        "level": "N2",
+        "meanings": [
+          "marks",
+          "points",
+          "score",
+          "runs"
+        ],
+        "examples": [
+          {
+            "japanese": "彼女は英語の点数がよい。",
+            "english": "She gets good marks in English."
+          },
+          {
+            "japanese": "あなたはよい点数をとりましたか。",
+            "english": "Did you get good marks?"
+          }
+        ]
+      },
+      "kanjiCharacter": "数",
+      "kanjiCharacters": [
+        "数"
+      ],
+      "hanViet": "ĐIỂM SỐ",
+      "meaningVi": "điểm số",
+      "sourceFurigana": "てんすう",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "page-031-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-70f7cd372ea2c8afb1ea716e",
+        "word": "数か月",
+        "reading": "すうかげつ",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "several months"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "数",
+      "kanjiCharacters": [
+        "数"
+      ],
+      "hanViet": "SỐ NGUYỆT",
+      "meaningVi": "vài tháng",
+      "sourceFurigana": "すうげつ",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "page-031-left"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-3fefc63b28c93391d82be9f3",
+        "word": "人数",
+        "reading": "にんずう",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "amount (of people)"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "数",
+      "kanjiCharacters": [
+        "数"
+      ],
+      "hanViet": "NHÂN SỐ",
+      "meaningVi": "số người",
+      "sourceFurigana": "にんずう",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "page-031-left"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "f568334fa2",
+        "word": "販売",
+        "reading": "はんばい",
+        "romaji": "hanbai",
+        "level": "N3",
+        "meanings": [
+          "sale",
+          "selling",
+          "marketing"
+        ],
+        "examples": [
+          {
+            "japanese": "その報告は販売に関しては思わしくない。",
+            "english": "The report is not encouraging sales wise."
+          },
+          {
+            "japanese": "彼はコンピューターの販売をまかされていた。",
+            "english": "He was entrusted with the sales of computers."
+          }
+        ]
+      },
+      "kanjiCharacter": "販",
+      "kanjiCharacters": [
+        "販"
+      ],
+      "hanViet": "PHÁN MẠI",
+      "meaningVi": "bán hàng",
+      "sourceFurigana": "はんばい",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "page-031-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-30d8b51be3932e1094b10d5f",
+        "word": "自動販売機",
+        "reading": "じどうはんばいき",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "vending machine"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "販",
+      "kanjiCharacters": [
+        "販"
+      ],
+      "hanViet": "TỰ ĐỘNG PHÁN MẠI CƠ",
+      "meaningVi": "máy bán hàng tự động",
+      "sourceFurigana": "じどうはんばいき",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "page-031-left"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-2ca110c8da0e55cb74105cd9",
+        "word": "値段",
+        "reading": "ねだん",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "price"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "値",
+      "kanjiCharacters": [
+        "値"
+      ],
+      "hanViet": "TRỊ ĐOẠN",
+      "meaningVi": "giá",
+      "sourceFurigana": "ねだん",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "page-031-left"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-0caaa4c9a37799ee1bb8fd76",
+        "word": "値上げ",
+        "reading": "ねあげ",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "to raise the price"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "値",
+      "kanjiCharacters": [
+        "値"
+      ],
+      "hanViet": "TRỊ THƯỢNG",
+      "meaningVi": "tăng giá",
+      "sourceFurigana": "ねあげ",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "page-031-left"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-268c70ac14c56c8ff71c002d",
+        "word": "値下げ",
+        "reading": "ねさげ",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "to lower the price"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "値",
+      "kanjiCharacters": [
+        "値"
+      ],
+      "hanViet": "TRỊ HẠ",
+      "meaningVi": "hạ giá",
+      "sourceFurigana": "ねさげ",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "page-031-left"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "24c7b38c0b",
+        "word": "価値",
+        "reading": "かち",
+        "romaji": "kachi",
+        "level": "N3",
+        "meanings": [
+          "value",
+          "worth",
+          "merit"
+        ],
+        "examples": [
+          {
+            "japanese": "この本にはある程度の価値はあります。",
+            "english": "This book has a certain value."
+          },
+          {
+            "japanese": "彼は非常に価値のある発見をした。",
+            "english": "He made a very valuable discovery."
+          }
+        ]
+      },
+      "kanjiCharacter": "値",
+      "kanjiCharacters": [
+        "値"
+      ],
+      "hanViet": "GIÁ TRỊ",
+      "meaningVi": "giá trị",
+      "sourceFurigana": "かち",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "page-031-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "15bfdc638d",
+        "word": "内容",
+        "reading": "ないよう",
+        "romaji": "naiyou",
+        "level": "N3",
+        "meanings": [
+          "subject",
+          "contents",
+          "matter",
+          "substance",
+          "detail",
+          "import"
+        ],
+        "examples": [
+          {
+            "japanese": "料理の内容を見せてもらえますか。",
+            "english": "Could you show me what you're serving?"
+          },
+          {
+            "japanese": "本日のランチの内容はなんですか。",
+            "english": "What are you serving today?"
+          }
+        ]
+      },
+      "kanjiCharacter": "容",
+      "kanjiCharacters": [
+        "容"
+      ],
+      "hanViet": "NỘI DONG",
+      "meaningVi": "nội dung",
+      "sourceFurigana": "ないよう",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "page-031-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "fa4c3baabd",
+        "word": "容器",
+        "reading": "ようき",
+        "romaji": "youki",
+        "level": "N2",
+        "meanings": [
+          "container",
+          "vessel"
+        ],
+        "examples": [
+          {
+            "japanese": "これらの容器は気密になっている。",
+            "english": "These containers are airtight."
+          },
+          {
+            "japanese": "彼は容器から中に入っている物をすっかり出した。",
+            "english": "He emptied the container of its contents."
+          }
+        ]
+      },
+      "kanjiCharacter": "容",
+      "kanjiCharacters": [
+        "容"
+      ],
+      "hanViet": "DONG KHÍ",
+      "meaningVi": "đồ đựng",
+      "sourceFurigana": "ようき",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "page-031-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "576d64fbe4",
+        "word": "美容",
+        "reading": "びよう",
+        "romaji": "biyou",
+        "level": "N2",
+        "meanings": [
+          "beauty of figure or form"
+        ],
+        "examples": [
+          {
+            "japanese": "間食は美容に悪い。",
+            "english": "Eating between meals is bad for the figure."
+          },
+          {
+            "japanese": "彼女は美容室に行った。",
+            "english": "She went to the hairdresser's."
+          }
+        ]
+      },
+      "kanjiCharacter": "容",
+      "kanjiCharacters": [
+        "容"
+      ],
+      "hanViet": "MỸ DONG",
+      "meaningVi": "việc làm đẹp",
+      "sourceFurigana": "びよう",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "page-031-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "classroom-523f7ff0e6e68a3b93731d15",
+        "word": "美容院",
+        "reading": "びよういん",
+        "romaji": "",
+        "level": "Bài học",
+        "meanings": [
+          "beauty salon"
+        ],
+        "examples": []
+      },
+      "kanjiCharacter": "容",
+      "kanjiCharacters": [
+        "容"
+      ],
+      "hanViet": "MỸ DONG VIỆN",
+      "meaningVi": "tiệm cắt tóc",
+      "sourceFurigana": "びよういん",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "page-031-left"
+      ],
+      "needsReview": true,
+      "reviewReady": false,
+      "readingComplete": true
+    },
+    {
+      "item": {
+        "id": "120086e720",
+        "word": "容易",
+        "reading": "ようい",
+        "romaji": "youi",
+        "level": "N3",
+        "meanings": [
+          "easy",
+          "simple",
+          "plain"
+        ],
+        "examples": [
+          {
+            "japanese": "ココの知能指数を調べるのは容易ではない。",
+            "english": "Testing Koko's IQ is not easy."
+          },
+          {
+            "japanese": "彼女は容易に試験にとおると思う。",
+            "english": "I expect her to pass the examination easily."
+          }
+        ]
+      },
+      "kanjiCharacter": "容",
+      "kanjiCharacters": [
+        "容"
+      ],
+      "hanViet": "DONG DỊCH",
+      "meaningVi": "đơn giản",
+      "sourceFurigana": "ようい",
+      "pages": [
+        31
+      ],
+      "imageAssetIds": [
+        "page-031-left"
+      ],
+      "needsReview": false,
+      "reviewReady": true,
+      "readingComplete": true
+    }
+  ],
+  "images": [
+    {
+      "assetId": "page-027-left",
+      "relativePath": "pages/page-27-left.png",
+      "sha256": "0151dd1facec252671c1da02de0f65a36fcce817a3124278b31fc06d2baa2064",
+      "caption": "4-1 留学生会館 · Hội quán lưu học sinh · Bảng chữ Hán (trang sách 52, PDF trang 27)",
+      "page": 27,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Sách chữ hán Speed Master N3.pdf · Trang sách gốc do người dùng cung cấp",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-027-right",
+      "relativePath": "pages/page-27-right.png",
+      "sha256": "263674ba07838f7e77223d4807ba3bca933c9e6347e69b08f13775acb0d34536",
+      "caption": "4-1 留学生会館 · Hội quán lưu học sinh · Bài tập (trang sách 53, PDF trang 27)",
+      "page": 27,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Sách chữ hán Speed Master N3.pdf · Trang sách gốc do người dùng cung cấp",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-028-left",
+      "relativePath": "pages/page-28-left.png",
+      "sha256": "c4d7e56a9d9dfe3b4675681f130a3d62bf2b8257736bcad57d58118a2454c731",
+      "caption": "4-2 日本語の授業 · Giờ học tiếng Nhật · Bảng chữ Hán (trang sách 54, PDF trang 28)",
+      "page": 28,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Sách chữ hán Speed Master N3.pdf · Trang sách gốc do người dùng cung cấp",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-028-right",
+      "relativePath": "pages/page-28-right.png",
+      "sha256": "0a97610439bf56c7c4cf872179492b485c629f451e62d43ca64b03665e36b472",
+      "caption": "4-2 日本語の授業 · Giờ học tiếng Nhật · Bài tập (trang sách 55, PDF trang 28)",
+      "page": 28,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Sách chữ hán Speed Master N3.pdf · Trang sách gốc do người dùng cung cấp",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-029-left",
+      "relativePath": "pages/page-29-left.png",
+      "sha256": "6f268dbb83173bc8c2f505e5ba295af1eb156199a94f46deea131a9d82ced130",
+      "caption": "4-3 資料集 · Tập tài liệu · Bảng chữ Hán (trang sách 56, PDF trang 29)",
+      "page": 29,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Sách chữ hán Speed Master N3.pdf · Trang sách gốc do người dùng cung cấp",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-029-right",
+      "relativePath": "pages/page-29-right.png",
+      "sha256": "b3103dec90883a5e20dc264e6069578bcc06546a06d5d9de43baf9da8d85e0b2",
+      "caption": "4-3 資料集 · Tập tài liệu · Bài tập (trang sách 57, PDF trang 29)",
+      "page": 29,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Sách chữ hán Speed Master N3.pdf · Trang sách gốc do người dùng cung cấp",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-030-left",
+      "relativePath": "pages/page-30-left.png",
+      "sha256": "575b6d7cfa800d7891e5190194511dbe840ab922187d98969b833b2da5cfbca2",
+      "caption": "4-4 歴史の授業 · Giờ học lịch sử · Bảng chữ Hán (trang sách 58, PDF trang 30)",
+      "page": 30,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Sách chữ hán Speed Master N3.pdf · Trang sách gốc do người dùng cung cấp",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-030-right",
+      "relativePath": "pages/page-30-right.png",
+      "sha256": "6907002a4d2a638ae193b57c73d967783ebc3c8ee3024e8f62279151cc924718",
+      "caption": "4-4 歴史の授業 · Giờ học lịch sử · Bài tập (trang sách 59, PDF trang 30)",
+      "page": 30,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Sách chữ hán Speed Master N3.pdf · Trang sách gốc do người dùng cung cấp",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-031-left",
+      "relativePath": "pages/page-31-left.png",
+      "sha256": "8800873b6a4ef3d3a43747b4a4859550e231dc8fe2b24970539b6b5ac821b68c",
+      "caption": "4-5 近所の店 · Cửa hàng gần nhà · Bảng chữ Hán (trang sách 60, PDF trang 31)",
+      "page": 31,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Sách chữ hán Speed Master N3.pdf · Trang sách gốc do người dùng cung cấp",
+      "needsReview": false
+    },
+    {
+      "assetId": "page-031-right",
+      "relativePath": "pages/page-31-right.png",
+      "sha256": "a62794c3177d344c3eb32149fd63a88f7dec59eff0f3b1c76af5dbcab8a46a78",
+      "caption": "4-5 近所の店 · Cửa hàng gần nhà · Bài tập (trang sách 61, PDF trang 31)",
+      "page": 31,
+      "flipX": false,
+      "flipY": false,
+      "kind": "source-page",
+      "credit": "Sách chữ hán Speed Master N3.pdf · Trang sách gốc do người dùng cung cấp",
+      "needsReview": false
+    }
+  ],
+  "referenceOnly": false,
+  "importNote": "Trích trực tiếp từ bản scan Sách chữ hán Speed Master N3.pdf (NotebookLM N3 Kanji · trang sách 52–61, PDF trang 27–31). 43 chữ Kanji và 141 từ vựng; 110 từ khớp chính xác OpenJLPT để thêm vào FSRS, 31 từ giữ mức Bài học cần đối chiếu trước khi ôn FSRS."
+}

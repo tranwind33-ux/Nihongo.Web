@@ -1,0 +1,346 @@
+<Window x:Class="Nihongo.DailyWidget.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:a="clr-namespace:System.Windows.Automation;assembly=PresentationCore"
+        Title="Nihongo Daily 10 — Luyện Kanji &amp; Từ vựng mỗi ngày"
+        Width="484"
+        Height="712"
+        MinWidth="450"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        ResizeMode="NoResize"
+        ShowInTaskbar="True"
+        KeyDown="Window_KeyDown"
+        Loaded="Window_Loaded"
+        Closing="Window_Closing">
+
+    <Border x:Name="OuterFrame"
+            Margin="10"
+            CornerRadius="20"
+            Background="{StaticResource PageBrush}"
+            BorderBrush="{StaticResource LineStrongBrush}"
+            BorderThickness="1.2">
+        <Border.Effect>
+            <DropShadowEffect BlurRadius="22" ShadowDepth="6" Opacity="0.20" Color="#221820" />
+        </Border.Effect>
+
+        <Grid>
+            <!-- ==================== COMPACT MINI-BAR MODE ==================== -->
+            <Grid x:Name="CompactView" Visibility="Collapsed" Margin="12,10" MouseLeftButtonDown="Header_MouseLeftButtonDown">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+
+                <Border Width="34" Height="34" CornerRadius="10" Background="{StaticResource CoralBrush}" VerticalAlignment="Center" Margin="0,0,10,0">
+                    <TextBlock Text="あ" Foreground="White" FontFamily="Yu Gothic UI, Meiryo" FontSize="17" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                </Border>
+
+                <StackPanel Grid.Column="1" VerticalAlignment="Center" Margin="0,0,8,0">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock x:Name="MiniWordText" FontFamily="Yu Gothic UI, Meiryo" FontSize="18" FontWeight="Bold" Foreground="{StaticResource TextBrush}" Text="水" />
+                        <TextBlock x:Name="MiniReadingText" FontFamily="Yu Gothic UI, Meiryo" FontSize="12.5" Foreground="{StaticResource CoralTextBrush}" FontWeight="SemiBold" Margin="7,4,0,0" Text="THỦY" />
+                    </StackPanel>
+                    <TextBlock x:Name="MiniMeaningText" FontSize="12" Foreground="{StaticResource GreenBrush}" FontWeight="SemiBold" TextTrimming="CharacterEllipsis" Text="Nước · Kanji 1/10" />
+                </StackPanel>
+
+                <StackPanel Grid.Column="2" Orientation="Horizontal" VerticalAlignment="Center">
+                    <Button Style="{StaticResource IconBtn}" Content="◀" Margin="0,0,4,0" Click="PrevBtn_Click" ToolTip="Từ trước (←)" a:AutomationProperties.Name="Từ trước" />
+                    <Button Style="{StaticResource IconBtn}" Content="▶" Margin="0,0,4,0" Click="NextBtn_Click" ToolTip="Từ tiếp theo (→)" a:AutomationProperties.Name="Từ tiếp theo" />
+                    <Button Style="{StaticResource IconBtn}" Content="🔊" Margin="0,0,4,0" Click="SpeakBtn_Click" ToolTip="Nghe phát âm (R)" a:AutomationProperties.Name="Nghe phát âm" />
+                    <Button x:Name="MiniRememberBtn" Style="{StaticResource IconBtn}" Content="☆" Margin="0,0,4,0" Click="RememberBtn_Click" ToolTip="Đánh dấu đã nhớ (M)" a:AutomationProperties.Name="Đánh dấu đã nhớ" />
+                    <Button Style="{StaticResource IconBtn}" Content="◳" Margin="0,0,4,0" Click="ToggleCompact_Click" ToolTip="Mở rộng cửa sổ đầy đủ" a:AutomationProperties.Name="Mở rộng cửa sổ" />
+                    <Button Style="{StaticResource IconBtn}" Content="✕" Click="CloseBtn_Click" ToolTip="Đóng" a:AutomationProperties.Name="Đóng cửa sổ" />
+                </StackPanel>
+            </Grid>
+
+            <!-- ==================== FULL DAILY 10 STUDY CARD ==================== -->
+            <Grid x:Name="FullView" Margin="14,12,14,12">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="*" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+
+                <!-- Row 0: Draggable Title Bar -->
+                <Grid Grid.Row="0" MouseLeftButtonDown="Header_MouseLeftButtonDown" Background="Transparent" Margin="0,0,0,10">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+
+                    <Border Width="34" Height="34" CornerRadius="10" Background="{StaticResource CoralBrush}" VerticalAlignment="Center" Margin="0,0,9,0">
+                        <TextBlock Text="あ" Foreground="White" FontFamily="Yu Gothic UI, Meiryo" FontSize="17" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                    </Border>
+
+                    <StackPanel Grid.Column="1" VerticalAlignment="Center">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="Nihongo Daily 10" FontSize="14.5" FontWeight="Bold" Foreground="{StaticResource TextBrush}" />
+                            <Border x:Name="StreakBadge" Background="{StaticResource YellowSoftBrush}" CornerRadius="8" Padding="6,1" Margin="7,0,0,0" VerticalAlignment="Center">
+                                <TextBlock x:Name="StreakText" Text="🔥 0 ngày" FontSize="11.5" FontWeight="Bold" Foreground="{StaticResource YellowBrush}" />
+                            </Border>
+                        </StackPanel>
+                        <TextBlock x:Name="DateSubtitleText" Text="Hôm nay · 10 Kanji &amp; 10 Từ vựng" FontSize="11.5" Foreground="{StaticResource MutedBrush}" />
+                    </StackPanel>
+
+                    <StackPanel Grid.Column="2" Orientation="Horizontal" VerticalAlignment="Center">
+                        <Button x:Name="PinBtn" Style="{StaticResource IconBtn}" Content="📌" Margin="0,0,4,0" Click="PinBtn_Click" ToolTip="Ghim cửa sổ luôn trên cùng" a:AutomationProperties.Name="Ghim trên cùng" />
+                        <Button Style="{StaticResource IconBtn}" Content="◧" Margin="0,0,4,0" Click="ToggleCompact_Click" ToolTip="Thu gọn thành thanh mini trên Desktop" a:AutomationProperties.Name="Thu gọn thanh mini" />
+                        <Button Style="{StaticResource IconBtn}" Content="—" Margin="0,0,4,0" Click="MinimizeBtn_Click" ToolTip="Thu nhỏ xuống thanh tác vụ" a:AutomationProperties.Name="Thu nhỏ" />
+                        <Button Style="{StaticResource IconBtn}" Content="✕" Click="CloseBtn_Click" ToolTip="Đóng cửa sổ" a:AutomationProperties.Name="Đóng" />
+                    </StackPanel>
+                </Grid>
+
+                <!-- Row 1: Daily Goal Progress Strip + Level Selector -->
+                <Border Grid.Row="1" Background="{StaticResource SurfaceBrush}" BorderBrush="{StaticResource LineBrush}" BorderThickness="1" CornerRadius="12" Padding="10,7" Margin="0,0,0,9">
+                    <StackPanel>
+                        <Grid Margin="0,0,0,6">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+                            <ComboBox x:Name="LevelCombo" Grid.Column="0" Width="56" Height="26" FontSize="11.5" FontWeight="Bold"
+                                      VerticalContentAlignment="Center" Margin="0,0,8,0"
+                                      SelectionChanged="LevelCombo_SelectionChanged"
+                                      a:AutomationProperties.Name="Chọn cấp độ JLPT">
+                                <ComboBoxItem Content="N5" />
+                                <ComboBoxItem Content="N4" />
+                                <ComboBoxItem Content="N3" />
+                                <ComboBoxItem Content="N2" />
+                                <ComboBoxItem Content="N1" />
+                            </ComboBox>
+                            <TextBlock x:Name="DailyGoalText" Grid.Column="1" Text="Kanji hôm nay: 0/10 · Từ vựng: 0/10" FontSize="12" FontWeight="SemiBold" Foreground="{StaticResource SecondaryBrush}" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" />
+                            <TextBlock x:Name="DailyPctText" Grid.Column="2" Text="0/20" FontSize="12" FontWeight="Bold" Foreground="{StaticResource CoralTextBrush}" VerticalAlignment="Center" Margin="8,0,0,0" />
+                        </Grid>
+                        <Border Height="7" CornerRadius="4" Background="{StaticResource PageBrush}">
+                            <Border x:Name="DailyProgressFill" Height="7" CornerRadius="4" Background="{StaticResource CoralBrush}" HorizontalAlignment="Left" Width="0" />
+                        </Border>
+                    </StackPanel>
+                </Border>
+
+                <!-- Row 2: 3 Segmented Mode Tabs -->
+                <Grid Grid.Row="2" Margin="0,0,0,10">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="6" />
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="6" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+                    <Button x:Name="TabKanjiBtn" Grid.Column="0" Style="{StaticResource PillBtn}" Content="Kanji (10)" Click="TabKanji_Click" />
+                    <Button x:Name="TabVocabBtn" Grid.Column="2" Style="{StaticResource PillBtn}" Content="Từ vựng (10)" Click="TabVocab_Click" />
+                    <Button x:Name="TabQuizBtn" Grid.Column="4" Style="{StaticResource PillBtn}" Content="⚡ Kiểm tra (10)" Click="TabQuiz_Click" />
+                </Grid>
+
+                <!-- Row 3: Main Study Surface -->
+                <Border Grid.Row="3" Background="{StaticResource SurfaceBrush}" BorderBrush="{StaticResource LineBrush}" BorderThickness="1" CornerRadius="16" Padding="14,12">
+                    <Grid>
+                        <!-- Loading / Error Banner -->
+                        <StackPanel x:Name="StatusPanel" VerticalAlignment="Center" HorizontalAlignment="Center" Visibility="Collapsed">
+                            <TextBlock x:Name="StatusTitle" Text="Đang tải 10 Kanji &amp; 10 Từ vựng hôm nay…" FontSize="14" FontWeight="Bold" Foreground="{StaticResource TextBrush}" HorizontalAlignment="Center" />
+                            <TextBlock x:Name="StatusDetail" Text="" FontSize="12" Foreground="{StaticResource MutedBrush}" TextWrapping="Wrap" TextAlignment="Center" Margin="0,6,0,10" MaxWidth="340" />
+                            <Button Style="{StaticResource PrimaryBtn}" Content="Thử tải lại" Click="RetryBtn_Click" HorizontalAlignment="Center" />
+                        </StackPanel>
+
+                        <!-- ===== STUDY VIEW (KANJI & VOCAB) ===== -->
+                        <Grid x:Name="StudyPanel">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="*" />
+                                <RowDefinition Height="Auto" />
+                            </Grid.RowDefinitions>
+
+                            <!-- 10 Step Dots -->
+                            <UniformGrid x:Name="StepDotsGrid" Grid.Row="0" Rows="1" Columns="10" Margin="0,0,0,10" />
+
+                            <!-- Active Card Content -->
+                            <ScrollViewer x:Name="StudyScrollViewer" Grid.Row="1" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+                                <StackPanel>
+                                    <!-- Kanji Hero Card -->
+                                    <StackPanel x:Name="KanjiDetailPanel">
+                                        <Grid Margin="0,0,0,8">
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="Auto" />
+                                                <ColumnDefinition Width="*" />
+                                                <ColumnDefinition Width="Auto" />
+                                            </Grid.ColumnDefinitions>
+
+                                            <Border Width="76" Height="76" CornerRadius="15" Background="{StaticResource BlueSoftBrush}" BorderBrush="{StaticResource LineBrush}" BorderThickness="1" Margin="0,0,12,0">
+                                                <TextBlock x:Name="KanjiCharText" Text="水" FontFamily="Yu Gothic UI, Meiryo" FontSize="48" FontWeight="Bold" Foreground="{StaticResource TextBrush}" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                                            </Border>
+
+                                            <StackPanel Grid.Column="1" VerticalAlignment="Center">
+                                                <TextBlock x:Name="KanjiHanVietText" Text="THỦY" FontSize="20" FontWeight="Bold" Foreground="{StaticResource CoralTextBrush}" />
+                                                <TextBlock x:Name="KanjiMetaText" Text="N5 · 4 nét · Bộ 水" FontSize="12" Foreground="{StaticResource MutedBrush}" Margin="0,1,0,5" />
+                                                <StackPanel Orientation="Horizontal">
+                                                    <Button Style="{StaticResource IconBtn}" Content="🔊" Margin="0,0,6,0" Click="SpeakBtn_Click" ToolTip="Nghe âm đọc (R)" a:AutomationProperties.Name="Nghe âm đọc" />
+                                                    <Button x:Name="KanjiRememberBtn" Style="{StaticResource PillBtn}" MinHeight="32" Content="☆ Đánh dấu nhớ" Click="RememberBtn_Click" />
+                                                </StackPanel>
+                                            </StackPanel>
+                                        </Grid>
+
+                                        <!-- Meaning & Readings (click or Space to reveal when hidden) -->
+                                        <Border x:Name="KanjiRecallBox" Background="{StaticResource GreenSoftBrush}" BorderBrush="{StaticResource GreenBrush}" BorderThickness="3,0,0,0" CornerRadius="10" Padding="10,7" Margin="0,0,0,7" Cursor="Hand" MouseLeftButtonUp="RevealToggle_Click">
+                                            <StackPanel>
+                                                <TextBlock Text="NGHĨA TIẾNG VIỆT" FontSize="10" FontWeight="Bold" Foreground="{StaticResource GreenBrush}" />
+                                                <TextBlock x:Name="KanjiMeaningText" Text="Nước" FontSize="16" FontWeight="Bold" Foreground="{StaticResource TextBrush}" TextWrapping="Wrap" Margin="0,1,0,0" />
+                                            </StackPanel>
+                                        </Border>
+
+                                        <Border Background="{StaticResource PageBrush}" CornerRadius="10" Padding="10,6" Margin="0,0,0,8">
+                                            <Grid>
+                                                <Grid.ColumnDefinitions>
+                                                    <ColumnDefinition Width="*" />
+                                                    <ColumnDefinition Width="*" />
+                                                </Grid.ColumnDefinitions>
+                                                <StackPanel Grid.Column="0">
+                                                    <TextBlock Text="ÂM ON" FontSize="10" FontWeight="Bold" Foreground="{StaticResource MutedBrush}" />
+                                                    <TextBlock x:Name="KanjiOnText" Text="スイ" FontFamily="Yu Gothic UI, Meiryo" FontSize="13" FontWeight="SemiBold" Foreground="{StaticResource TextBrush}" TextWrapping="Wrap" />
+                                                </StackPanel>
+                                                <StackPanel Grid.Column="1">
+                                                    <TextBlock Text="ÂM KUN" FontSize="10" FontWeight="Bold" Foreground="{StaticResource MutedBrush}" />
+                                                    <TextBlock x:Name="KanjiKunText" Text="みず" FontFamily="Yu Gothic UI, Meiryo" FontSize="13" FontWeight="SemiBold" Foreground="{StaticResource TextBrush}" TextWrapping="Wrap" />
+                                                </StackPanel>
+                                            </Grid>
+                                        </Border>
+
+                                        <TextBlock Text="TỪ GHÉP TIÊU BIỂU" FontSize="10" FontWeight="Bold" Foreground="{StaticResource MutedBrush}" Margin="0,0,0,5" />
+                                        <StackPanel x:Name="KanjiCompoundsList" />
+                                    </StackPanel>
+
+                                    <!-- Vocabulary Hero Card -->
+                                    <StackPanel x:Name="VocabDetailPanel" Visibility="Collapsed">
+                                        <Border Background="{StaticResource SurfaceTintBrush}" BorderBrush="{StaticResource LineBrush}" BorderThickness="1" CornerRadius="14" Padding="14,12" Margin="0,0,0,10">
+                                            <StackPanel>
+                                                <Grid>
+                                                    <StackPanel Orientation="Horizontal">
+                                                        <Border Background="{StaticResource BlueSoftBrush}" CornerRadius="8" Padding="7,2" Margin="0,0,6,0">
+                                                            <TextBlock x:Name="VocabLevelText" Text="N5" FontSize="11.5" FontWeight="Bold" Foreground="{StaticResource BlueBrush}" />
+                                                        </Border>
+                                                        <Border x:Name="VocabHvBadge" Background="{StaticResource CoralSoftBrush}" CornerRadius="8" Padding="7,2">
+                                                            <TextBlock x:Name="VocabHanVietText" Text="HỌC SINH" FontSize="11.5" FontWeight="Bold" Foreground="{StaticResource CoralTextBrush}" />
+                                                        </Border>
+                                                    </StackPanel>
+                                                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                                                        <Button Style="{StaticResource IconBtn}" Content="🔊" Margin="0,0,6,0" Click="SpeakBtn_Click" ToolTip="Nghe phát âm (R)" a:AutomationProperties.Name="Nghe từ vựng" />
+                                                        <Button x:Name="VocabRememberBtn" Style="{StaticResource PillBtn}" MinHeight="32" Content="☆ Nhớ" Click="RememberBtn_Click" />
+                                                    </StackPanel>
+                                                </Grid>
+
+                                                <TextBlock x:Name="VocabReadingText" Text="がくせい" FontFamily="Yu Gothic UI, Meiryo" FontSize="14" FontWeight="SemiBold" Foreground="{StaticResource MutedBrush}" Margin="0,10,0,0" />
+                                                <TextBlock x:Name="VocabWordText" Text="学生" FontFamily="Yu Gothic UI, Meiryo" FontSize="36" FontWeight="Bold" Foreground="{StaticResource TextBrush}" TextWrapping="Wrap" />
+                                                <TextBlock x:Name="VocabRomajiText" Text="gakusei" FontSize="12" Foreground="{StaticResource MutedBrush}" Margin="0,2,0,0" />
+                                            </StackPanel>
+                                        </Border>
+
+                                        <Border x:Name="VocabRecallBox" Background="{StaticResource GreenSoftBrush}" BorderBrush="{StaticResource GreenBrush}" BorderThickness="3,0,0,0" CornerRadius="10" Padding="12,10" Margin="0,0,0,10" Cursor="Hand" MouseLeftButtonUp="RevealToggle_Click">
+                                            <StackPanel>
+                                                <TextBlock Text="NGHĨA TIẾNG VIỆT" FontSize="10.5" FontWeight="Bold" Foreground="{StaticResource GreenBrush}" />
+                                                <TextBlock x:Name="VocabMeaningText" Text="Học sinh, sinh viên" FontSize="18" FontWeight="Bold" Foreground="{StaticResource TextBrush}" TextWrapping="Wrap" Margin="0,3,0,0" />
+                                                <TextBlock x:Name="VocabMeaningEnText" Text="student" FontSize="12" Foreground="{StaticResource SecondaryBrush}" TextWrapping="Wrap" Margin="0,3,0,0" />
+                                            </StackPanel>
+                                        </Border>
+
+                                        <Border x:Name="VocabExampleBox" Background="{StaticResource BlueSoftBrush}" BorderBrush="{StaticResource BlueBrush}" BorderThickness="3,0,0,0" CornerRadius="10" Padding="12,9">
+                                            <Grid>
+                                                <Grid.ColumnDefinitions>
+                                                    <ColumnDefinition Width="*" />
+                                                    <ColumnDefinition Width="Auto" />
+                                                </Grid.ColumnDefinitions>
+                                                <StackPanel Grid.Column="0" Margin="0,0,8,0">
+                                                    <TextBlock Text="VÍ DỤ THỰC TẾ" FontSize="10.5" FontWeight="Bold" Foreground="{StaticResource BlueBrush}" />
+                                                    <TextBlock x:Name="VocabExampleJaText" FontFamily="Yu Gothic UI, Meiryo" FontSize="14.5" FontWeight="SemiBold" Foreground="{StaticResource TextBrush}" TextWrapping="Wrap" Margin="0,4,0,0" />
+                                                    <TextBlock x:Name="VocabExampleSubText" FontSize="12" Foreground="{StaticResource SecondaryBrush}" TextWrapping="Wrap" Margin="0,3,0,0" />
+                                                </StackPanel>
+                                                <Button Grid.Column="1" Style="{StaticResource IconBtn}" Content="🔊" VerticalAlignment="Center" Click="SpeakExampleBtn_Click" ToolTip="Nghe câu ví dụ" a:AutomationProperties.Name="Nghe câu ví dụ" />
+                                            </Grid>
+                                        </Border>
+                                    </StackPanel>
+                                </StackPanel>
+                            </ScrollViewer>
+
+                            <!-- Bottom Navigation Bar -->
+                            <Grid Grid.Row="2" Margin="0,10,0,0">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto" />
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="Auto" />
+                                </Grid.ColumnDefinitions>
+                                <Button x:Name="PrevBtn" Grid.Column="0" Style="{StaticResource PillBtn}" Content="← Trước" Click="PrevBtn_Click" />
+                                <Button x:Name="HideModeBtn" Grid.Column="1" Style="{StaticResource PillBtn}" Margin="8,0" Content="👁 Ẩn nghĩa (tự kiểm tra)" Click="ToggleHideMode_Click" />
+                                <Button x:Name="NextBtn" Grid.Column="2" Style="{StaticResource PrimaryBtn}" MinHeight="36" Content="Tiếp →" Click="NextBtn_Click" />
+                            </Grid>
+                        </Grid>
+
+                        <!-- ===== QUICK 10-QUESTION QUIZ VIEW ===== -->
+                        <Grid x:Name="QuizPanel" Visibility="Collapsed">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="*" />
+                                <RowDefinition Height="Auto" />
+                            </Grid.RowDefinitions>
+
+                            <Grid Grid.Row="0" Margin="0,0,0,10">
+                                <TextBlock x:Name="QuizHeaderText" Text="Câu 1/10 · Kiểm tra bộ hôm nay" FontSize="12.5" FontWeight="Bold" Foreground="{StaticResource CoralTextBrush}" />
+                                <TextBlock x:Name="QuizScoreText" Text="Đúng: 0" FontSize="12.5" FontWeight="Bold" Foreground="{StaticResource GreenBrush}" HorizontalAlignment="Right" />
+                            </Grid>
+
+                            <!-- Active Question -->
+                            <StackPanel x:Name="QuizActivePanel" Grid.Row="1">
+                                <Border Background="{StaticResource BlueSoftBrush}" CornerRadius="14" Padding="14,16" Margin="0,0,0,12">
+                                    <Grid>
+                                        <StackPanel HorizontalAlignment="Center">
+                                            <TextBlock x:Name="QuizKindText" Text="KANJI" FontSize="11" FontWeight="Bold" Foreground="{StaticResource BlueBrush}" HorizontalAlignment="Center" />
+                                            <TextBlock x:Name="QuizPromptText" Text="水" FontFamily="Yu Gothic UI, Meiryo" FontSize="44" FontWeight="Bold" Foreground="{StaticResource TextBrush}" HorizontalAlignment="Center" Margin="0,4,0,2" />
+                                            <TextBlock x:Name="QuizSubText" Text="N5 · 4 nét" FontSize="12.5" Foreground="{StaticResource SecondaryBrush}" HorizontalAlignment="Center" />
+                                        </StackPanel>
+                                        <Button Style="{StaticResource IconBtn}" Content="🔊" HorizontalAlignment="Right" VerticalAlignment="Top" Click="QuizSpeakBtn_Click" ToolTip="Nghe phát âm (R)" a:AutomationProperties.Name="Nghe câu hỏi" />
+                                    </Grid>
+                                </Border>
+
+                                <StackPanel x:Name="QuizOptionsPanel" />
+                                <TextBlock x:Name="QuizFeedbackText" FontSize="13" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,8,0,0" />
+                            </StackPanel>
+
+                            <!-- Quiz Completed Summary -->
+                            <StackPanel x:Name="QuizDonePanel" Grid.Row="1" Visibility="Collapsed" VerticalAlignment="Center" HorizontalAlignment="Center">
+                                <TextBlock Text="🎉" FontSize="44" HorizontalAlignment="Center" />
+                                <TextBlock x:Name="QuizDoneTitle" Text="Hoàn thành 10/10!" FontSize="22" FontWeight="Bold" Foreground="{StaticResource GreenBrush}" HorizontalAlignment="Center" Margin="0,6,0,4" />
+                                <TextBlock x:Name="QuizDoneSub" Text="Tuyệt vời! Chuỗi học mỗi ngày đã được cập nhật." FontSize="13" Foreground="{StaticResource SecondaryBrush}" TextWrapping="Wrap" TextAlignment="Center" MaxWidth="320" Margin="0,0,0,16" />
+                                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                                    <Button Style="{StaticResource PillBtn}" Content="Về học tiếp" Margin="0,0,8,0" Click="TabKanji_Click" />
+                                    <Button Style="{StaticResource PrimaryBtn}" Content="Làm lại 10 câu ↻" Click="QuizRestartBtn_Click" />
+                                </StackPanel>
+                            </StackPanel>
+
+                            <Button x:Name="QuizNextBtn" Grid.Row="2" Style="{StaticResource PrimaryBtn}" Content="Câu tiếp theo →" Visibility="Collapsed" Click="QuizNextBtn_Click" Margin="0,8,0,0" />
+                        </Grid>
+                    </Grid>
+                </Border>
+
+                <!-- Row 4: Compact Footer -->
+                <Grid Grid.Row="4" Margin="0,10,0,0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+
+                    <Button Grid.Column="0" Style="{StaticResource PillBtn}" MinHeight="32" Padding="10,0" Content="↻ Đổi bộ 10 mới" Click="NewBatchBtn_Click" ToolTip="Tạo bộ 10 Kanji &amp; 10 Từ vựng mới cho hôm nay" />
+
+                    <CheckBox x:Name="AutoStartCheck" Grid.Column="1" Content="Mở cùng Windows" FontSize="12" Foreground="{StaticResource SecondaryBrush}"
+                              VerticalAlignment="Center" HorizontalAlignment="Center"
+                              Checked="AutoStartCheck_Changed" Unchecked="AutoStartCheck_Changed" />
+
+                    <Button Grid.Column="2" Style="{StaticResource PillBtn}" MinHeight="32" Padding="10,0" Content="Mở Web ↗" Foreground="{StaticResource BlueBrush}" Click="OpenWebBtn_Click" ToolTip="Mở ứng dụng web đầy đủ (http://localhost:5178)" />
+                </Grid>
+            </Grid>
+        </Grid>
+    </Border>
+</Window>

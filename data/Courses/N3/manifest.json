@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "courseId": "nihongo-n3-v1",
+  "builtOn": "2026-12-07",
+  "chapters": 24,
+  "grammarItems": 101,
+  "vocabularyReferences": 1659,
+  "kanjiReferences": 387,
+  "readingPassages": 24,
+  "dialogues": 24,
+  "passageQuestions": 96,
+  "databaseSha256": "5263ba7a5000a9013baa646b3b80241161028fc561c092d57dc8b864ae92b271",
+  "courseSha256": "3e98397328aaf2cb476d7acd4f7dc243f4acfc4b21c576874cd4af3a57c12d53",
+  "allocation": {
+    "method": "Exact English-gloss theme affinity, then stable capacity-balanced extension references; each source ID appears once.",
+    "semanticVocabularyReferences": 329,
+    "semanticKanjiReferences": 209,
+    "noteVi": "Danh sách từ và Kanji gồm từ chủ đề và mục ôn mở rộng; không khẳng định mọi mục đều xuất hiện trong bài đọc hoặc phải học hết trong một buổi."
+  },
+  "sources": [
+    {
+      "name": "OpenJLPT",
+      "path": "Resources/OpenJLPT/openjlpt.sqlite",
+      "license": "CC BY-SA4.0",
+      "levelStatus": "community classification, not an official JLPT content specification"
+    }
+  ],
+  "authorship": "AI-assisted newly authored learning passages/dialogues/VI comprehension questions; not independently teacher-reviewed.",
+  "grammarVietnameseSha256": "d43fe0f41585d86bc4dd7088c3e3841592667f8af1992c6031ec2646f2912c5c",
+  "grammarQuestions": 101,
+  "totalQuestions": 197
+}

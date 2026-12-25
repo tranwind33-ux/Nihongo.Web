@@ -1,0 +1,1 @@
+Bài mẫu từ Practical Kanji 2 bài1 do người học cung cấp. Giữ nghĩa Việt, Hán Việt và mẹo nhớ theo nguồn; mẹo nhớ không thay cho phân tích bộ thủ. Ảnh tĩnh trích từ PDF, giữ ghi nguồn xuất hiện trong ảnh. Ảnh cạnh 改正 ởtrang23 cần xác nhận độ phù hợp. Không suy ra đáp án cho các mục chỉ nằm ở phần ôn tập.

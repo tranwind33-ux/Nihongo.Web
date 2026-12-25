@@ -1,0 +1,541 @@
+/* ==========================================================================
+   GAME MATCH CARDS, STEPPER, TONE BLOCKS, MODAL, DRAW CANVAS
+   ========================================================================== */
+.match-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.match-card {
+  position: relative;
+  min-height: 112px;
+  padding: 24px 14px 14px;
+  border-radius: 14px;
+  border: 1.5px solid var(--line);
+  background: var(--surface);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  transition: all 0.15s ease;
+}
+
+.match-card-meta {
+  position: absolute;
+  top: 7px;
+  left: 11px;
+  right: 11px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 10.5px;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.match-card.selected {
+  background: var(--info-soft);
+  border-color: var(--info);
+  box-shadow: 0 0 0 3px rgba(38, 74, 122, 0.14);
+}
+
+.match-card.matched {
+  background: var(--success-soft);
+  border-color: var(--success);
+  opacity: 0.65;
+  cursor: default;
+}
+
+.match-card.wrong {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
+
+
+/* Mini-Game Correct / Wrong Visual & Background Feedback */
+.sheet-flash-correct {
+  border-color: var(--success);
+  box-shadow: 0 0 0 4px rgba(46, 125, 91, 0.18), var(--shadow-lg);
+  animation: bgPulseCorrect 0.45s ease;
+}
+
+.sheet-flash-wrong {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 4px rgba(201, 74, 74, 0.2), var(--shadow-lg);
+  animation: bgPulseWrong 0.4s ease;
+}
+
+.quiz-prompt-box {
+  transition: background-color 0.25s ease, border-color 0.25s ease;
+}
+
+.quiz-prompt-box.is-correct {
+  background: var(--success-soft);
+  border-color: var(--success);
+}
+
+.quiz-prompt-box.is-wrong {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
+
+.quiz-opt-btn {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 54px;
+  padding: 13px 44px;
+  border-radius: 13px;
+  border: 1.5px solid var(--line);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 14.5px;
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.12s ease, background 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+}
+
+.quiz-opt-btn > .badge:first-child,
+.quiz-opt-btn > .quiz-opt-index {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.quiz-opt-btn > strong:last-child,
+.quiz-opt-btn > .quiz-opt-mark {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.quiz-opt-btn:hover:not(:disabled) {
+  border-color: var(--info);
+  background: var(--info-soft);
+  transform: translateY(-1px);
+}
+
+.quiz-opt-btn:disabled {
+  cursor: default;
+}
+
+.quiz-opt-btn.is-correct {
+  background: var(--success);
+  border-color: var(--success);
+  color: #FFFFFF;
+  box-shadow: 0 6px 16px rgba(46, 125, 91, 0.28);
+  animation: popCorrect 0.28s ease;
+}
+
+.quiz-opt-btn.is-wrong {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #FFFFFF;
+  box-shadow: 0 6px 16px rgba(201, 74, 74, 0.28);
+  animation: shakeWrong 0.34s ease;
+}
+
+@keyframes popCorrect {
+  0% { transform: scale(0.97); }
+  55% { transform: scale(1.03); }
+  100% { transform: scale(1); }
+}
+
+@keyframes shakeWrong {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  45% { transform: translateX(6px); }
+  70% { transform: translateX(-4px); }
+}
+
+@keyframes bgPulseCorrect {
+  0% { background-color: var(--success-soft); }
+  100% { background-color: var(--surface); }
+}
+
+@keyframes bgPulseWrong {
+  0% { background-color: var(--accent-soft); }
+  100% { background-color: var(--surface); }
+}
+
+
+/* ==========================================================================
+   DOJO PROGRESSION, TIER LADDER, MILESTONES & FULL-SCREEN CELEBRATIONS
+   ========================================================================== */
+.dojo-rank-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 12px 4px 6px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.dojo-rank-seal {
+  display: inline-grid;
+  place-items: center;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #FFFFFF;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.tier-ladder-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+  border-radius: 14px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-sm);
+}
+
+.tier-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 34px;
+  padding: 0 11px;
+  border-radius: 10px;
+  border: 1.5px solid var(--line);
+  background: var(--surface-tint);
+  color: var(--secondary);
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+
+.tier-pill:hover:not(.locked) {
+  border-color: var(--accent);
+  color: var(--accent-text);
+}
+
+.tier-pill.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #FFFFFF;
+  box-shadow: 0 4px 12px rgba(201, 74, 74, 0.24);
+}
+
+.tier-pill.cleared:not(.active) {
+  border-color: var(--success);
+  background: var(--success-soft);
+  color: var(--success);
+}
+
+.tier-pill.locked {
+  opacity: 0.56;
+  cursor: not-allowed;
+}
+
+.tier-pill-kanji {
+  font-size: 11px;
+  font-weight: 800;
+  opacity: 0.9;
+}
+
+.tier-pill-state {
+  font-size: 11px;
+}
+
+.tier-goal-caption {
+  margin-left: auto;
+  font-size: 12px;
+  color: var(--secondary);
+}
+
+.milestone-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 8px;
+}
+
+.milestone-tile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 11px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--page);
+  opacity: 0.72;
+  transition: border-color 0.16s ease, opacity 0.16s ease;
+}
+
+.milestone-tile.unlocked {
+  opacity: 1;
+  background: var(--success-soft);
+  border-color: var(--success);
+}
+
+.milestone-seal {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  display: inline-grid;
+  place-items: center;
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--accent-text);
+  flex-shrink: 0;
+}
+
+.milestone-tile.unlocked .milestone-seal {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #FFFFFF;
+}
+
+.escalation-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
+.escalation-badge--info {
+  background: var(--info-soft);
+  color: var(--info);
+}
+
+.escalation-badge--warn {
+  background: var(--warn-soft);
+  color: var(--warn);
+}
+
+.escalation-badge--accent {
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+
+.escalation-badge--gold {
+  background: linear-gradient(135deg, #f6c445 0%, #e67e22 100%);
+  color: #FFFFFF;
+  box-shadow: 0 3px 10px rgba(230, 126, 34, 0.35);
+}
+
+.q-timer-track {
+  height: 5px;
+  border-radius: 999px;
+  background: var(--page);
+  overflow: hidden;
+}
+
+.q-timer-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--info);
+  transition: width 0.9s linear, background-color 0.25s ease;
+}
+
+.q-timer-fill.warn {
+  background: var(--warn);
+}
+
+.q-timer-fill.danger {
+  background: var(--accent);
+}
+
+/* FULL-SCREEN CELEBRATION OVERLAY */
+.celebration-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  backdrop-filter: blur(5px);
+  animation: celebFadeIn 0.28s ease-out;
+}
+
+.celebration-backdrop--hanabi {
+  background: radial-gradient(circle at 50% 35%, rgba(28, 22, 54, 0.72), rgba(10, 12, 28, 0.86));
+}
+
+.celebration-backdrop--sakura_storm {
+  background: radial-gradient(circle at 50% 35%, rgba(92, 32, 52, 0.52), rgba(28, 16, 26, 0.72));
+}
+
+.celebration-backdrop--confetti_burst {
+  background: radial-gradient(circle at 50% 35%, rgba(24, 48, 80, 0.56), rgba(14, 22, 38, 0.78));
+}
+
+.celebration-backdrop--lantern_sky {
+  background: radial-gradient(circle at 50% 45%, rgba(74, 34, 16, 0.68), rgba(16, 12, 24, 0.86));
+}
+
+.celebration-backdrop--golden_stars {
+  background: radial-gradient(circle at 50% 40%, rgba(94, 62, 16, 0.66), rgba(16, 14, 28, 0.86));
+}
+
+.celebration-canvas {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 121;
+}
+
+.celebration-card {
+  position: relative;
+  z-index: 122;
+  width: 100%;
+  max-width: 520px;
+  padding: 20px 24px 24px;
+  border-radius: 24px;
+  background: var(--surface);
+  border: 2px solid var(--accent);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.36);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  animation: celebPopIn 0.44s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.celebration-emblem {
+  width: 78px;
+  height: 78px;
+  border-radius: 22px;
+  background: linear-gradient(135deg, #df5656 0%, #b83232 100%);
+  color: #FFFFFF;
+  display: grid;
+  place-items: center;
+  font-size: 34px;
+  font-weight: 800;
+  box-shadow: 0 10px 26px rgba(184, 50, 50, 0.38), 0 0 0 6px rgba(223, 86, 86, 0.16);
+  animation: emblemFloat 2.4s ease-in-out infinite;
+}
+
+.celebration-title {
+  font-size: 25px;
+  font-weight: 800;
+  margin: 6px 0 4px;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+.celebration-sub {
+  font-size: 13.5px;
+  color: var(--secondary);
+  margin: 0;
+  line-height: 1.5;
+  max-width: 420px;
+}
+
+.celebration-reward-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 13px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 800;
+}
+
+.celebration-reward-pill--xp {
+  background: var(--success-soft);
+  color: var(--success);
+  border: 1px solid rgba(46, 125, 91, 0.3);
+}
+
+.celebration-reward-pill--tier {
+  background: linear-gradient(135deg, #f6c445 0%, #e67e22 100%);
+  color: #FFFFFF;
+  box-shadow: 0 4px 12px rgba(230, 126, 34, 0.32);
+}
+
+.celebration-milestones {
+  width: 100%;
+  margin-top: 14px;
+  padding: 12px;
+  border-radius: 14px;
+  background: var(--success-soft);
+  border: 1px solid rgba(46, 125, 91, 0.3);
+}
+
+.celebration-milestone-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 8px;
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+.celebration-style-bar {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px dashed var(--line);
+  width: 100%;
+}
+
+.celebration-style-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--page);
+  color: var(--secondary);
+  font-size: 11.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+
+.celebration-style-chip:hover,
+.celebration-style-chip.active {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+
+@keyframes celebFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes celebPopIn {
+  from { opacity: 0; transform: scale(0.86) translateY(20px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+@keyframes emblemFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+
+@media (max-width: 960px) {
+  .kanji-workspace,
+  .split-workspace,
+  .kanji-compounds-grid,
+  .kanji-compounds-grid.wide { grid-template-columns: 1fr; }
+  .match-grid { grid-template-columns: repeat(2, 1fr); }
+  .compound-card { grid-template-columns: 1fr; gap: 6px; }
+}

@@ -1,0 +1,13 @@
+**/bin
+**/obj
+**/node_modules
+**/.git
+api.tests
+desktop-widget
+nihongo
+web/dist
+data/Classroom/*/images
+data/Classroom/*/pages
+*.user
+*.suo
+*.log
